@@ -9,7 +9,17 @@ The Italian Serie B from the 1970-71 season to 2025-26 as an almanac in the [Ope
 
 ## The scale
 
-Ratings are on a scale of this almanac's own: a star level means what it means in Serie B, so the values are not comparable with those of another almanac. 7 stars is the best player the league has had, 4 a regular starter over several seasons, 1 one or two appearances. The manifest `description` states the whole ladder and the same ladder for each skill.
+Ratings are on a scale of this almanac's own: a star level means what it means in Serie B, so the values are not comparable with those of another almanac. A player's stars:
+
+- 7: the best the league has had, the world-class players who passed through it (Buffon, Del Piero and Nedvěd with Juventus in 2006-07).
+- 6: the best player of a promotion side, or the season's top scorer.
+- 5: a leading starter of a good Serie B side for years.
+- 4: a regular starter over several seasons.
+- 3: a rotation player.
+- 2.5: a bench player with a few appearances a season.
+- 1: one or two appearances.
+
+A skill's stars use the same ladder: 4 is the level of an average Serie B starter at it, 7 the best the league has had at it.
 
 The ratings were given by a language model (`deepseek/deepseek-v4.1-flash-1214`) from each player's name, birth year, role, nationality and career rows, together with what the model knows of football, and every answer was checked against the grid the format allows. A rating is an estimate, not a measurement.
 
@@ -27,7 +37,7 @@ One league of 20 clubs is drawn from the 100. Until the format has an area per c
 
 ## Layout
 
-- `manifest.json`: name, year, licence, authors and the scale.
+- `manifest.json`: name, year, licence, authors and a two-sentence description.
 - `clubs/<id>.json`: one file a club. The id is the name followed by the founding year.
 - `people/<id>.json`: one file a player. The id is the known name followed by the birth year.
 - `build/almanac.json`: the file the game downloads, 23 MB. It is written by `build`, never by hand, and committed with the change that produced it.

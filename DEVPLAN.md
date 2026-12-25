@@ -191,7 +191,7 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 **Deviations:** the CI workflow (commit `a6e46e0`, kept on the local branch `ci-pending`) is not published, because the credentials used to push cannot create workflow files yet. Both repositories have no CI until M9; the gitleaks run was made by hand.
 
-### M9: CI on both repositories 🔄
+### M9: CI on both repositories
 
 **Why:** A push should run the three test flows and gitleaks over the full history without anybody remembering to.
 
@@ -204,6 +204,23 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 - [ ] Commit & push
 
 **Done when:** CI is green on `main` of both repositories.
+
+### M10: Release v0.1.1 with a short manifest description ✅
+
+**Why:** The game shows the manifest `description` in full on the row of the chosen almanac, and the whole scale fills most of a phone's screen.
+
+**Approach:** Cut the description to two sentences, move the full scale into the README (DEC-7), rebuild, and publish v0.1.1 from the public repository as a second commit on top of v0.1.0, with the same tests, scans and release steps as M8.
+
+**Tasks:**
+- [x] Write DEC-7, shorten the manifest `description`, put the whole scale in the README, rebuild and validate
+- [x] Test: conformance and security flows green on both the working tree and the exported public tree; gitleaks clean
+- [x] Commit & push the working repository
+- [x] Add one commit to the public repository, tag `v0.1.1` and publish the release with `almanac.json`
+- [x] Check the release as an anonymous download and in the game's size report
+
+**Done when:** `v0.1.1` is the latest release, its manifest description is two sentences, and `build/almanac.json` at the tag loads.
+
+**Result:** the manifest description went from 966 to 256 characters; the built file differs from v0.1.0 only in the manifest and the fingerprint.
 
 ## Out of scope
 
