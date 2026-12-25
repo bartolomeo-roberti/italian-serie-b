@@ -1,0 +1,35 @@
+{
+  "name": "Pistoiese FC",
+  "fullName": "Associazione Sportiva Dilettantistica Pistoiese",
+  "shortName": "PIS",
+  "country": "ITA",
+  "founded": "1921",
+  "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
+  "crest": { "partition": "chief", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f8370e",
+        "pattern": "plain",
+        "trim": "#ff9000",
+        "shorts": "#ff9000",
+        "socks": "#ff0000",
+        "description": "red, orange trim; orange shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1279917" }
+  ],
+  "extensions": {
+    "serieB": { "area": "centre", "region": "Tuscany" }
+  }
+}

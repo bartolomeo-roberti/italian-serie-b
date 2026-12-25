@@ -1,0 +1,53 @@
+# Serie B Almanac
+
+The Italian Serie B from the 1970-71 season to 2025-26 as an almanac in the [Open Football Almanac](https://github.com/football-reborn/open-football-almanac) format 1.1, made to be played in Football Reborn.
+
+- 100 clubs, every one of which played at least one Serie B season in that span.
+- 6,204 players: everyone with a Wikidata item who appears in a Serie B squad of those 56 seasons. 4,368 of them rate four stars or more (stature 128 or higher), which is the level the game counts when it fills a world with players.
+- 87,416 career rows. 60,537 name a club of this almanac; the other 26,879 name a club outside it (Serie A, abroad, lower series) as plain text, and those clubs are not playable.
+- No coaches, referees or national teams.
+
+## The scale
+
+Ratings are on a scale of this almanac's own: a star level means what it means in Serie B, so the values are not comparable with those of another almanac. 7 stars is the best player the league has had, 4 a regular starter over several seasons, 1 one or two appearances. The manifest `description` states the whole ladder and the same ladder for each skill.
+
+The ratings were given by a language model (`deepseek/deepseek-v4.1-flash-1214`) from each player's name, birth year, role, nationality and career rows, together with what the model knows of football, and every answer was checked against the grid the format allows. A rating is an estimate, not a measurement.
+
+## Playing it
+
+Each release carries `build/almanac.json`. To try a checkout in Football Reborn, run the game from its own folder:
+
+```
+LOCAL_ALMANAC_DIR=<this folder> bash scripts/game.sh
+```
+
+The game then offers it on the first page of a new career as a local DNA bank.
+
+One league of 20 clubs is drawn from the 100. Until the format has an area per club (`club.area`, planned for 1.2), the game puts all of them in one area and generates the other leagues of the world with invented clubs and players. Each club's intended area (north, centre or south-islands) is kept under `extensions.serieB.area` for that day.
+
+## Layout
+
+- `manifest.json`: name, year, licence, authors and the scale.
+- `clubs/<id>.json`: one file a club. The id is the name followed by the founding year.
+- `people/<id>.json`: one file a player. The id is the known name followed by the birth year.
+- `build/almanac.json`: the file the game downloads, 23 MB. It is written by `build`, never by hand, and committed with the change that produced it.
+- `research/`: the tables the almanac is built from, as identifiers, years and counts.
+- `scripts/`: the scripts that built it. They keep their caches in `scripts/out/`, which git ignores, and the ones that call a model read `OPENROUTER_API_KEY` from your shell.
+- `specs/` and `test/`: the rules every file must meet, and the tests that check them.
+- `DEVPLAN.md`, `PRINCIPLES.md`, `DECISIONS.md`, `THREATS.md`: how it was planned and why it is the way it is.
+
+## Validate and build
+
+You need Node.js 22.18 or later and a clone of the format's repository, `football-reborn/open-football-almanac`, beside this folder (the scripts also accept `OFA_DIR`):
+
+```
+node ../open-football-almanac/src/cli.ts validate .
+node ../open-football-almanac/src/cli.ts build .
+./run-tests.sh all
+```
+
+`validate` lists every refusal with its code and file, and prints the size report: how many players of each role the almanac holds and which world sizes it fills alone. `run-tests.sh` runs the conformance rows of `specs/`, the security tests and the unit tests.
+
+## Licence and credits
+
+The data is published under CC-BY-SA-4.0 (see `LICENSE`). Club and player facts come from Wikidata (CC0) and from Wikipedia (CC BY-SA 4.0); the `sources` of each file name the Wikidata item and the Wikipedia page of that club or player.

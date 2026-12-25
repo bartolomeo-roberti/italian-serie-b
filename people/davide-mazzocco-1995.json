@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Davide Mazzocco" },
+  "born": "1995",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2019,
+    "mainClub": "as-cittadella-1973",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 213,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "calcio-padova-1910", "apps": 17, "goals": 4 },
+      { "season": "2019/20", "club": "pordenone-fc-1920", "apps": 25, "goals": 3 },
+      { "season": "2020/21", "club": "virtus-entella-1914", "apps": 15, "goals": 0 },
+      { "season": "2021/22", "club": "as-cittadella-1973", "apps": 18, "goals": 0 },
+      { "season": "2022/23", "club": "as-cittadella-1973" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q58010520" }
+  ]
+}

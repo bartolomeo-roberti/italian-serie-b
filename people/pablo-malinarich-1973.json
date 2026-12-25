@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Pablo Malinarich" },
+  "born": "1973",
+  "nationality": "ARG",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1996,
+    "mainClub": "torino",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 99,
+        "vision": 42,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 80,
+        "shotStopping": 80,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 61,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1990/91", "clubName": "Club Atlético Vélez Sarsfield" },
+      { "season": "1991/92", "clubName": "Club Atlético Vélez Sarsfield" },
+      { "season": "1992/93", "clubName": "Club Atlético Vélez Sarsfield" },
+      { "season": "1993/94", "clubName": "Sevilla Atlético" },
+      { "season": "1996/97", "clubName": "Newell's Old Boys" },
+      { "season": "1997/98", "club": "torino" },
+      { "season": "1998/99", "club": "ssd-savoia-1908-fc-1908", "apps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16585666" }
+  ]
+}

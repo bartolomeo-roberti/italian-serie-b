@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Drillionaire" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2013,
+    "mainClub": "fc-trapani-1905-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 61,
+        "strength": 80,
+        "stamina": 61,
+        "elevation": 80,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 80,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 80,
+        "roleLearning": 61,
+        "consistency": 23,
+        "ambition": 213,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "fc-trapani-1905-1905", "apps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q101868019" }
+  ]
+}

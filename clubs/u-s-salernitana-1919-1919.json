@@ -1,0 +1,35 @@
+{
+  "name": "U.S. Salernitana 1919",
+  "shortName": "SLR",
+  "country": "ITA",
+  "founded": "1919",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "flamma" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#671912",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#671912",
+        "socks": "#671912",
+        "description": "maroon, white trim; maroon shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#2fb6fe",
+        "trim": "#601710",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and turquoise vertical stripes, maroon trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q847587" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Campania" }
+  }
+}

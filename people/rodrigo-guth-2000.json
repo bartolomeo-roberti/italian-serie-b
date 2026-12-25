@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Rodrigo Guth" },
+  "born": "2000",
+  "nationality": "BRA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 42,
+    "primeYear": 2020,
+    "mainClub": "pescara-1936",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "pescara-1936" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q56809236" }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Michele Rogliani" },
+  "born": "1961",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1978,
+    "mainClub": "lr-vicenza-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "calcio-padova-1910" },
+      { "season": "1979/80", "club": "lr-vicenza-1902", "apps": 2, "goals": 0 },
+      { "season": "1981/82", "clubName": "Casale FBC" },
+      { "season": "1981/82", "clubName": "Vicenza Calcio" },
+      { "season": "1982/83", "clubName": "Monselice Calcio 1926", "apps": 23, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3856785" }
+  ]
+}

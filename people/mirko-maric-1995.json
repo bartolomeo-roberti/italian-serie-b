@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Mirko Marić" },
+  "born": "1995",
+  "nationality": "BIH",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2021,
+    "mainClub": "ac-monza-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "NK Široki Brijeg" },
+      { "season": "2013/14", "clubName": "NK Široki Brijeg", "apps": 22, "goals": 8 },
+      { "season": "2014/15", "clubName": "NK Lokomotiva" },
+      { "season": "2014/15", "clubName": "GNK Dinamo Zagreb" },
+      { "season": "2014/15", "clubName": "NK Široki Brijeg" },
+      { "season": "2020/21", "club": "ac-monza-1912", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "f-c-crotone-1923", "apps": 17, "goals": 4 },
+      { "season": "2025/26", "club": "ac-monza-1912", "apps": 13, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16115418" }
+  ]
+}

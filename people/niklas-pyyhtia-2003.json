@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Niklas Pyyhtiä" },
+  "born": "2003",
+  "nationality": "FIN",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2025,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 31, "goals": 1 },
+      { "season": "2024/25", "club": "fc-sudtirol-1974" },
+      { "season": "2024/25", "club": "fc-sudtirol-1974" },
+      { "season": "2025/26", "club": "modena-f-c-1912", "apps": 28, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q97592880" }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Kees de Boer" },
+  "born": "2000",
+  "nationality": "NED",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2023,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 213,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 23, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q66707693" }
+  ]
+}

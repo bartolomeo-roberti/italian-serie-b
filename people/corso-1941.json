@@ -1,0 +1,121 @@
+{
+  "name": { "known": "Corso", "given": "Mario", "family": "Corso", "full": "Mario Corso", "nickname": "Mandrake" },
+  "born": "1941",
+  "nationality": "ITA",
+  "appearance": {
+    "height": 175,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Slim, unassuming physique that belied his talent. Often played with a relaxed, almost casual posture on the pitch that infuriated opponents."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "foot": "left",
+    "stature": 250,
+    "primeYear": 1965,
+    "mainClub": "genoa-cfc-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 232,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 232,
+        "workRate": 156,
+        "leadership": 213,
+        "flair": 250,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
+      }
+    },
+    "career": [
+      { "season": "1956/57", "clubName": "Associazione Calcio Audace" },
+      { "season": "1957/58", "clubName": "Inter Milan" },
+      { "season": "1958/59", "clubName": "Inter Milan", "apps": 18, "goals": 4 },
+      { "season": "1959/60", "clubName": "Inter Milan", "apps": 31, "goals": 7 },
+      { "season": "1960/61", "clubName": "Inter Milan", "apps": 31, "goals": 10 },
+      { "season": "1961/62", "clubName": "Inter Milan", "apps": 30, "goals": 9 },
+      { "season": "1962/63", "clubName": "Inter Milan", "apps": 30, "goals": 8 },
+      { "season": "1963/64", "clubName": "Inter Milan", "apps": 28, "goals": 6 },
+      { "season": "1964/65", "clubName": "Inter Milan", "apps": 30, "goals": 8 },
+      { "season": "1965/66", "clubName": "Inter Milan", "apps": 30, "goals": 3 },
+      { "season": "1966/67", "clubName": "Inter Milan", "apps": 32, "goals": 4 },
+      { "season": "1967/68", "clubName": "Inter Milan", "apps": 24, "goals": 2 },
+      { "season": "1968/69", "clubName": "Inter Milan", "apps": 27, "goals": 4 },
+      { "season": "1969/70", "clubName": "Inter Milan", "apps": 23, "goals": 2 },
+      { "season": "1970/71", "clubName": "Inter Milan", "apps": 29, "goals": 3 },
+      { "season": "1971/72", "clubName": "Inter Milan", "apps": 29, "goals": 2 },
+      { "season": "1972/73", "clubName": "Inter Milan", "apps": 21, "goals": 3 },
+      { "season": "1973/74", "club": "genoa-cfc-1893", "apps": 23, "goals": 3 },
+      { "season": "1974/75", "club": "genoa-cfc-1893", "apps": 3, "goals": 0 },
+      { "season": "1975/76", "club": "genoa-cfc-1893" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q388959" }
+  ]
+}

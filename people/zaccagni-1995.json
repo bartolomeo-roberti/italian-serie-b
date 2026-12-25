@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Zaccagni", "given": "Mattia", "family": "Zaccagni", "full": "Mattia Zaccagni" },
+  "born": "1995",
+  "nationality": "ITA",
+  "appearance": {
+    "height": 176,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "full",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LAM",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2022,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "A.C. Bellaria Igea Marina" },
+      { "season": "2013/14", "club": "hellas-verona-1903" },
+      { "season": "2014/15", "club": "hellas-verona-1903" },
+      { "season": "2014/15", "club": "venezia-1907", "apps": 33, "goals": 1 },
+      { "season": "2015/16", "club": "hellas-verona-1903" },
+      { "season": "2016/17", "club": "hellas-verona-1903", "apps": 26, "goals": 2 },
+      { "season": "2017/18", "club": "hellas-verona-1903", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "club": "hellas-verona-1903", "apps": 29, "goals": 3 },
+      { "season": "2019/20", "club": "hellas-verona-1903", "apps": 34, "goals": 2 },
+      { "season": "2020/21", "club": "hellas-verona-1903", "apps": 36, "goals": 5 },
+      { "season": "2021/22", "club": "lazio-1900" },
+      { "season": "2021/22", "club": "hellas-verona-1903" },
+      { "season": "2022/23", "club": "lazio-1900", "apps": 35, "goals": 10 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q28968068" }
+  ]
+}

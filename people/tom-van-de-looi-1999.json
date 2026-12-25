@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Tom van de Looi" },
+  "born": "1999",
+  "nationality": "NED",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "brescia-1911", "apps": 34, "goals": 2 },
+      { "season": "2021/22", "club": "brescia-1911", "apps": 30, "goals": 3 },
+      { "season": "2022/23", "club": "brescia-1911", "apps": 32, "goals": 1 },
+      { "season": "2023/24", "club": "brescia-1911", "apps": 30, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q47487018" }
+  ]
+}

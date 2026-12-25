@@ -1,0 +1,93 @@
+{
+  "name": { "known": "Nicola Rauti" },
+  "born": "2000",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2022,
+    "mainClub": "spal-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 175,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2022/23", "club": "spal-1907", "apps": 17, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q69879398" }
+  ]
+}

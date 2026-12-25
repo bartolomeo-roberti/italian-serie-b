@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Roberto Tombolato" },
+  "born": "1954",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1976,
+    "mainClub": "s-s-arezzo-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1969/70", "club": "calcio-padova-1910" },
+      { "season": "1970/71", "club": "calcio-padova-1910" },
+      { "season": "1971/72", "club": "calcio-padova-1910" },
+      { "season": "1972/73", "club": "calcio-padova-1910", "apps": 33, "goals": 5 },
+      { "season": "1973/74", "clubName": "AC Cesena", "apps": 5, "goals": 0 },
+      { "season": "1974/75", "club": "s-s-arezzo-1923", "apps": 14, "goals": 2 },
+      { "season": "1975/76", "club": "s-s-arezzo-1923", "apps": 22, "goals": 4 },
+      { "season": "1976/77", "club": "s-s-arezzo-1923" },
+      { "season": "1977/78", "club": "s-s-arezzo-1923", "apps": 34, "goals": 5 },
+      { "season": "1978/79", "club": "s-s-arezzo-1923", "apps": 4, "goals": 0 },
+      { "season": "1979/80", "clubName": "Paganese Calcio 1926" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3939198" }
+  ]
+}

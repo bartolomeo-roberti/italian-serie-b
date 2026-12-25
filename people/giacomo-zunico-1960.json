@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Giacomo Zunico" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1989,
+    "mainClub": "cosenza-calcio-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 156,
+        "aerialCommand": 175,
+        "oneOnOnes": 137,
+        "gkPositioning": 156,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1979/80", "clubName": "A.S.D. S.F. Gladiator" },
+      { "season": "1980/81", "clubName": "A.S.D. SanGiovanniValdarno" },
+      { "season": "1981/82", "club": "varese-calcio-1910" },
+      { "season": "1982/83", "club": "varese-calcio-1910", "apps": 8, "conceded": 8 },
+      { "season": "1983/84", "club": "varese-calcio-1910", "apps": 38, "conceded": 38 },
+      { "season": "1984/85", "club": "varese-calcio-1910", "apps": 36, "goals": 0 },
+      { "season": "1985/86", "club": "varese-calcio-1910", "apps": 30, "goals": 0 },
+      { "season": "1986/87", "club": "unione-sportiva-catanzaro-1927", "apps": 34, "goals": 0 },
+      { "season": "1987/88", "club": "unione-sportiva-catanzaro-1927", "apps": 38, "conceded": 24 },
+      { "season": "1988/89", "club": "unione-sportiva-catanzaro-1927", "apps": 38, "conceded": 26 },
+      { "season": "1989/90", "club": "parma-1913", "apps": 33, "conceded": 25 },
+      { "season": "1990/91", "club": "lecce-1908", "apps": 29, "goals": 0 },
+      { "season": "1991/92", "club": "cosenza-calcio-1914", "apps": 29, "goals": 0 },
+      { "season": "1992/93", "club": "cosenza-calcio-1914", "apps": 33, "goals": 0 },
+      { "season": "1993/94", "club": "cosenza-calcio-1914", "apps": 36, "goals": 0 },
+      { "season": "1994/95", "club": "cosenza-calcio-1914", "apps": 34, "conceded": 31 },
+      { "season": "1995/96", "club": "cosenza-calcio-1914", "apps": 38, "goals": 0 },
+      { "season": "1996/97", "club": "brescia-1911", "apps": 33, "conceded": 25 },
+      { "season": "1997/98", "club": "brescia-1911", "apps": 7, "goals": 0 },
+      { "season": "1998/99", "club": "cosenza-calcio-1914", "apps": 7, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3762324" }
+  ]
+}

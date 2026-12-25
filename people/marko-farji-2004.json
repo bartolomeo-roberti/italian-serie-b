@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Marko Farji" },
+  "born": "2004",
+  "nationality": "IRQ",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2025,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 213,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 175,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2025/26", "club": "venezia-1907", "apps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q126373302" }
+  ]
+}

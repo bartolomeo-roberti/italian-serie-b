@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Mario Giacomi" },
+  "born": "1949",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1973,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 99,
+        "parrying": 80,
+        "aerialCommand": 61,
+        "oneOnOnes": 61,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "hellas-verona-1903" },
+      { "season": "1968/69", "clubName": "F.C. Legnago Salus S.S.D." },
+      { "season": "1970/71", "club": "hellas-verona-1903" },
+      { "season": "1971/72", "club": "hellas-verona-1903" },
+      { "season": "1972/73", "club": "hellas-verona-1903" },
+      { "season": "1973/74", "club": "hellas-verona-1903", "apps": 10, "goals": 0 },
+      { "season": "1974/75", "club": "hellas-verona-1903", "apps": 27, "conceded": 23 },
+      { "season": "1975/76", "club": "hellas-verona-1903" },
+      { "season": "1976/77", "club": "pescara-1936" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3848631" }
+  ]
+}

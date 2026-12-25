@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Sluga", "given": "Simon", "family": "Sluga", "full": "Simon Sluga" },
+  "born": "1993",
+  "nationality": "CRO",
+  "appearance": {
+    "height": 191,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2018,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 99,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "HNK Rijeka" },
+      { "season": "2011/12", "clubName": "Juventus F.C. Youth Sector" },
+      { "season": "2012/13", "clubName": "HNK Rijeka" },
+      { "season": "2013/14", "clubName": "HNK Rijeka" },
+      { "season": "2013/14", "clubName": "NK Pomorac Kostrena", "apps": 31, "goals": 0 },
+      { "season": "2014/15", "clubName": "HNK Rijeka" },
+      { "season": "2014/15", "clubName": "NK Lokomotiva" },
+      { "season": "2015/16", "club": "spezia-calcio-1906" },
+      { "season": "2016/17", "clubName": "HNK Rijeka" },
+      { "season": "2017/18", "clubName": "HNK Rijeka", "apps": 27, "goals": 0 },
+      { "season": "2018/19", "clubName": "HNK Rijeka", "apps": 35, "goals": 0 },
+      { "season": "2019/20", "clubName": "Luton Town F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16606329" }
+  ]
+}

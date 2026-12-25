@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Tobías Reinhart" },
+  "born": "2000",
+  "nationality": "ARG",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2024,
+    "mainClub": "a-c-reggiana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "spezia-calcio-1906" },
+      { "season": "2023/24", "club": "a-c-reggiana-1919-1919", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "club": "a-c-reggiana-1919-1919", "apps": 31, "goals": 1 },
+      { "season": "2025/26", "club": "a-c-reggiana-1919-1919", "apps": 33, "goals": 3 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q62582317" }
+  ]
+}

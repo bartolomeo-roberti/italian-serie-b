@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Marco Rossi" },
+  "born": "1964",
+  "nationality": "ITA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 1993,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1982/83", "club": "torino" },
+      { "season": "1983/84", "club": "torino", "apps": 2, "goals": 0 },
+      { "season": "1984/85", "clubName": "Società Sportiva Calcio Campania" },
+      { "season": "1985/86", "clubName": "Società Sportiva Calcio Campania" },
+      { "season": "1986/87", "clubName": "S.S.D. Puteolana 1902 Internapoli" },
+      { "season": "1986/87", "clubName": "Società Sportiva Calcio Campania" },
+      { "season": "1987/88", "club": "unione-sportiva-catanzaro-1927", "apps": 38, "goals": 3 },
+      { "season": "1988/89", "club": "brescia-1911", "apps": 32, "goals": 2 },
+      { "season": "1989/90", "club": "brescia-1911", "apps": 34, "goals": 1 },
+      { "season": "1990/91", "club": "brescia-1911", "apps": 34, "goals": 3 },
+      { "season": "1991/92", "club": "brescia-1911", "apps": 34, "goals": 2 },
+      { "season": "1992/93", "club": "brescia-1911", "apps": 30, "goals": 2 },
+      { "season": "1993/94", "club": "u-c-sampdoria-1946", "apps": 16, "goals": 0 },
+      { "season": "1994/95", "club": "u-c-sampdoria-1946", "apps": 9, "goals": 1 },
+      { "season": "1995/96", "clubName": "Club América" },
+      { "season": "1996/97", "clubName": "Eintracht Frankfurt", "apps": 14, "goals": 0 },
+      { "season": "1997/98", "club": "piacenza-1919", "apps": 24, "goals": 0 },
+      { "season": "1998/99", "clubName": "Football Club Ospitaletto 2000" },
+      { "season": "1999/00", "clubName": "A.C. Salò" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3846438" }
+  ]
+}

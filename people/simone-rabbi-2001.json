@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Simone Rabbi" },
+  "born": "2001",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2024,
+    "mainClub": "as-cittadella-1973",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2022/23", "club": "spal-1907", "apps": 23, "goals": 2 },
+      { "season": "2024/25", "club": "as-cittadella-1973", "apps": 35, "goals": 4 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q105025726" }
+  ]
+}

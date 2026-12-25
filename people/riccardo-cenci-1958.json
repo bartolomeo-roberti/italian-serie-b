@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Riccardo Cenci" },
+  "born": "1958",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1982,
+    "mainClub": "lazio-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 80,
+        "balance": 80,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 213,
+        "determination": 99,
+        "aggression": 61,
+        "bravery": 61,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 61,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 80,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 80,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "pistoiese-fc-1921" },
+      { "season": "1977/78", "club": "pistoiese-fc-1921", "apps": 1, "goals": 0 },
+      { "season": "1978/79", "clubName": "Real Cerretese", "apps": 24, "goals": 8 },
+      { "season": "1979/80", "club": "lazio-1900", "apps": 5, "goals": 0 },
+      { "season": "1980/81", "club": "lazio-1900", "apps": 5, "goals": 1 },
+      { "season": "1981/82", "club": "piacenza-1919", "apps": 32, "goals": 6 },
+      { "season": "1982/83", "club": "piacenza-1919", "apps": 23, "goals": 2 },
+      { "season": "1983/84", "club": "mantova-1911-1911", "apps": 29, "goals": 6 },
+      { "season": "1984/85", "clubName": "ASD Derthona FBC 1908" },
+      { "season": "1985/86", "clubName": "ASD Derthona FBC 1908" },
+      { "season": "1986/87", "clubName": "US Fiorenzuola 1922" },
+      { "season": "1987/88", "clubName": "ASD Derthona FBC 1908" },
+      { "season": "1988/89", "clubName": "ASD Derthona FBC 1908" },
+      { "season": "1989/90", "clubName": "Cuoiovaldarno R.F.C." },
+      { "season": "1991/92", "clubName": "San Frediano Rondinella S.S." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1612244" }
+  ]
+}

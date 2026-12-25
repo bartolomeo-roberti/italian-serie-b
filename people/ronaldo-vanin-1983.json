@@ -1,0 +1,113 @@
+{
+  "name": { "known": "Ronaldo Vanin" },
+  "born": "1983",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2009,
+    "mainClub": "torino",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2002/03", "club": "torino", "apps": 3, "goals": 0 },
+      { "season": "2003/04", "club": "torino" },
+      { "season": "2004/05", "club": "torino" },
+      { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2005/06", "club": "torino" },
+      { "season": "2006/07", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2006/07", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2007/08", "clubName": "A.S.D. Manfredonia Calcio 1932" },
+      { "season": "2007/08", "club": "sorrento-calcio-1945-1945", "apps": 29, "goals": 0 },
+      { "season": "2008/09", "club": "sorrento-calcio-1945-1945", "apps": 30, "goals": 0 },
+      { "season": "2009/10", "club": "sorrento-calcio-1945-1945", "apps": 32, "goals": 0 },
+      { "season": "2010/11", "club": "sorrento-calcio-1945-1945", "apps": 33, "goals": 0 },
+      { "season": "2011/12", "club": "sorrento-calcio-1945-1945", "apps": 32, "goals": 0 },
+      { "season": "2012/13", "club": "lecce-1908", "apps": 19, "goals": 1 },
+      { "season": "2013/14", "club": "parma-1913" },
+      { "season": "2013/14", "clubName": "ND Gorica" },
+      { "season": "2014/15", "club": "parma-1913" },
+      { "season": "2014/15", "clubName": "ND Gorica", "apps": 13, "goals": 0 },
+      { "season": "2015/16", "club": "s-s-arezzo-1923" },
+      { "season": "2015/16", "club": "sorrento-calcio-1945-1945" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3941032" }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Tio Cipot" },
+  "born": "2003",
+  "nationality": "SVN",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2023,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 80,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 80,
+        "ambition": 156,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "spezia-calcio-1906", "apps": 9, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q115899475" }
+  ]
+}

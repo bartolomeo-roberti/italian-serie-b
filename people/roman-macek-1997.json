@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Roman Macek" },
+  "born": "1997",
+  "nationality": "CZE",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2016,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "ssc-bari-1908", "apps": 16, "goals": 0 },
+      { "season": "2017/18", "club": "us-cremonese-1903", "apps": 10, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q22006475" }
+  ]
+}

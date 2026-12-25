@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Mauro Zanotti" },
+  "born": "1985",
+  "nationality": "ARG",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2005,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 175,
+        "offTheBall": 42,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2003/04", "club": "ternana-calcio-1925", "apps": 4, "goals": 0 },
+      { "season": "2004/05", "club": "ternana-calcio-1925", "apps": 5, "goals": 0 },
+      { "season": "2005/06", "clubName": "Potenza Calcio", "apps": 21, "goals": 1 },
+      { "season": "2006/07", "clubName": "Associazione Sportiva Portuense" },
+      { "season": "2007/08", "clubName": "Associazione Sportiva Portuense" },
+      { "season": "2008/09", "clubName": "Associazione Sportiva Portuense" },
+      { "season": "2010/11", "clubName": "Club Destroyers" },
+      { "season": "2011/12", "clubName": "Club Destroyers" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6007236" }
+  ]
+}

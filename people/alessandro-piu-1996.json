@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Alessandro Piu" },
+  "born": "1996",
+  "nationality": "ITA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2016,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "empoli-fc-1920", "apps": 10, "goals": 0 },
+      { "season": "2016/17", "club": "spezia-calcio-1906", "apps": 21, "goals": 3 },
+      { "season": "2017/18", "club": "empoli-fc-1920", "apps": 13, "goals": 1 },
+      { "season": "2018/19", "club": "ac-carpi-1909" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q21126389" }
+  ]
+}

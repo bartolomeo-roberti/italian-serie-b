@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Marco Di Costanzo" },
+  "born": "1973",
+  "nationality": "FRA",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1996,
+    "mainClub": "a-c-reggiana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 61,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "OGC Nice" },
+      { "season": "1992/93", "clubName": "OGC Nice" },
+      { "season": "1993/94", "clubName": "OGC Nice", "apps": 19, "goals": 2 },
+      { "season": "1994/95", "clubName": "OGC Nice", "apps": 10, "goals": 0 },
+      { "season": "1995/96", "club": "a-c-reggiana-1919-1919", "apps": 15, "goals": 1 },
+      { "season": "1996/97", "club": "us-triestina-calcio-1918-1918", "apps": 26, "goals": 3 },
+      { "season": "1997/98", "clubName": "Stade Rennais F.C." },
+      { "season": "1998/99", "clubName": "Hapoel Be'er Sheva F.C." },
+      { "season": "1998/99", "clubName": "Hapoel Be'er Sheva F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3846068" }
+  ]
+}

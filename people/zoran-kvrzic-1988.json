@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Zoran Kvržić" },
+  "born": "1988",
+  "nationality": "BIH",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2013,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009/10", "clubName": "HAŠK" },
+      { "season": "2009/10", "clubName": "NK HAŠK 1903" },
+      { "season": "2010/11", "clubName": "NK Osijek", "apps": 21, "goals": 2 },
+      { "season": "2011/12", "clubName": "NK Osijek", "apps": 24, "goals": 0 },
+      { "season": "2012/13", "clubName": "NK Osijek", "apps": 30, "goals": 4 },
+      { "season": "2013/14", "clubName": "HNK Rijeka", "apps": 29, "goals": 5 },
+      { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 16, "goals": 1 },
+      { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 18, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4024799" }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Giovanni Di Noia" },
+  "born": "1994",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2016,
+    "mainClub": "ac-chievoverona-1929",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "ssc-bari-1908", "apps": 19, "goals": 0 },
+      { "season": "2016/17", "club": "ternana-calcio-1925", "apps": 32, "goals": 5 },
+      { "season": "2017/18", "club": "ac-cesena", "apps": 27, "goals": 1 },
+      { "season": "2018/19", "club": "ac-carpi-1909", "apps": 22, "goals": 2 },
+      { "season": "2019/20", "club": "ac-chievoverona-1929", "apps": 15, "goals": 2 },
+      { "season": "2020/21", "club": "ac-chievoverona-1929", "apps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q28968512" }
+  ]
+}

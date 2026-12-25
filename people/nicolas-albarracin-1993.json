@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Nicolás Albarracín" },
+  "born": "1993",
+  "nationality": "URU",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 2015,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 61,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "Montevideo Wanderers Fútbol Club", "apps": 1, "goals": 0 },
+      { "season": "2011/12", "clubName": "Montevideo Wanderers Fútbol Club" },
+      { "season": "2012/13", "club": "spezia-calcio-1906", "apps": 3, "goals": 0 },
+      { "season": "2013/14", "club": "spezia-calcio-1906" },
+      { "season": "2014/15", "clubName": "Montevideo Wanderers Fútbol Club", "apps": 25, "goals": 3 },
+      { "season": "2015/16", "clubName": "Club Atlético Peñarol" },
+      { "season": "2017/18", "clubName": "Deportivo Cali" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q15061931" }
+  ]
+}

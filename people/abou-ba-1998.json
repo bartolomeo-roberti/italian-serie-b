@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Abou Ba" },
+  "born": "1998",
+  "nationality": "FRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2021,
+    "mainClub": "us-alessandria-calcio-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "cosenza-calcio-1914", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912", "apps": 26, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q41789604" }
+  ]
+}

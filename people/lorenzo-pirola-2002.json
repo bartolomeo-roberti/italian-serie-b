@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Lorenzo Pirola" },
+  "born": "2002",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2024,
+    "mainClub": "ac-monza-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "ac-monza-1912", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "ac-monza-1912", "apps": 10, "goals": 0 },
+      { "season": "2024/25", "clubName": "Olympiacos F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q67387532" }
+  ]
+}

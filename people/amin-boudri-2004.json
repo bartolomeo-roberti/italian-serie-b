@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Amin Boudri" },
+  "born": "2004",
+  "nationality": "SWE",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "venezia-1907" },
+      { "season": "2024/25", "clubName": "GAIS", "apps": 26, "goals": 6 },
+      { "season": "2026/27", "clubName": "Los Angeles FC" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q124328865" }
+  ]
+}

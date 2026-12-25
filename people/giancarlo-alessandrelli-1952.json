@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Giancarlo Alessandrelli" },
+  "born": "1952",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1973,
+    "mainClub": "s-s-arezzo-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 118,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1971/72", "club": "juventus-1897" },
+      { "season": "1972/73", "club": "ternana-calcio-1925", "apps": 15, "goals": 0 },
+      { "season": "1973/74", "club": "s-s-arezzo-1923", "apps": 32, "conceded": 30 },
+      { "season": "1974/75", "club": "a-c-reggiana-1919-1919", "apps": 3, "conceded": 3 },
+      { "season": "1975/76", "club": "juventus-1897" },
+      { "season": "1976/77", "club": "juventus-1897" },
+      { "season": "1977/78", "club": "juventus-1897" },
+      { "season": "1978/79", "club": "juventus-1897", "apps": 1, "goals": 0 },
+      { "season": "1979/80", "club": "atalanta-1907", "apps": 14, "goals": 0 },
+      { "season": "1980/81", "clubName": "A.S.D. Sanremese" },
+      { "season": "1981/82", "club": "atalanta-1907" },
+      { "season": "1982/83", "clubName": "San Frediano Rondinella S.S." },
+      { "season": "1983/84", "club": "acf-fiorentina-1926" },
+      { "season": "1985/86", "clubName": "San Frediano Rondinella S.S." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q870189" }
+  ]
+}

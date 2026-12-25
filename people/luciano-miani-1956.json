@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Luciano Miani" },
+  "born": "1956",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "cagliari-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "us-cremonese-1903", "apps": 36, "goals": 1 },
+      { "season": "1976/77", "club": "ternana-calcio-1925", "apps": 13, "goals": 0 },
+      { "season": "1977/78", "club": "pisa-sc-1909", "apps": 24, "goals": 0 },
+      { "season": "1978/79", "clubName": "Vicenza Calcio" },
+      { "season": "1979/80", "club": "lr-vicenza-1902", "apps": 32, "goals": 1 },
+      { "season": "1980/81", "club": "udinese-1896", "apps": 26, "goals": 2 },
+      { "season": "1981/82", "club": "acf-fiorentina-1926", "apps": 22, "goals": 4 },
+      { "season": "1982/83", "club": "acf-fiorentina-1926", "apps": 5, "goals": 1 },
+      { "season": "1983/84", "club": "acf-fiorentina-1926", "apps": 9, "goals": 0 },
+      { "season": "1984/85", "club": "s-s-arezzo-1923", "apps": 23, "goals": 0 },
+      { "season": "1985/86", "club": "cagliari-1920", "apps": 18, "goals": 0 },
+      { "season": "1986/87", "club": "cagliari-1920", "apps": 29, "goals": 0 },
+      { "season": "1987/88", "club": "us-alessandria-calcio-1912-1912", "apps": 6, "goals": 0 },
+      { "season": "1988/89", "clubName": "Vicenza Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3265214" }
+  ]
+}

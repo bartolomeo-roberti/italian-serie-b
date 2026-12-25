@@ -1,0 +1,34 @@
+{
+  "name": "U.C. AlbinoLeffe",
+  "shortName": "ALB",
+  "country": "ITA",
+  "founded": "1998",
+  "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-bend", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#379bff",
+        "pattern": "plain",
+        "trim": "#1f4169",
+        "shorts": "#1f4169",
+        "socks": "#72aefc",
+        "description": "sky blue, dark teal trim; dark teal shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffff00",
+        "description": "red; red shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q752483" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Lombardy" }
+  }
+}

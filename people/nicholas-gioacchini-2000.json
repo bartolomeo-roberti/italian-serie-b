@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Nicholas Gioacchini" },
+  "born": "2000",
+  "nationality": "USA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2022,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2019/20", "clubName": "Stade Malherbe Caen" },
+      { "season": "2022/23", "clubName": "Orlando City SC" },
+      { "season": "2023/24", "club": "como-1907", "apps": 9, "goals": 0 },
+      { "season": "2024/25", "clubName": "FC Cincinnati" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q72433894" }
+  ]
+}

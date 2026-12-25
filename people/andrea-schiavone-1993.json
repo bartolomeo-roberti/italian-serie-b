@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Andrea Schiavone" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "juventus-1897" },
+      { "season": "2013/14", "club": "siena-fc-1904", "apps": 21, "goals": 2 },
+      { "season": "2014/15", "club": "modena-f-c-1912", "apps": 35, "goals": 2 },
+      { "season": "2015/16", "club": "us-livorno-1915-1915", "apps": 35, "goals": 0 },
+      { "season": "2016/17", "club": "ac-cesena", "apps": 30, "goals": 1 },
+      { "season": "2017/18", "club": "ac-cesena", "apps": 34, "goals": 4 },
+      { "season": "2018/19", "club": "venezia-1907", "apps": 23, "goals": 0 },
+      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 27, "goals": 0 },
+      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 15, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16235819" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Siena FC",
+  "shortName": "SIE",
+  "country": "ITA",
+  "founded": "1904",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "black, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#afafaf",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and lilac vertical stripes; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2756" }
+  ],
+  "extensions": {
+    "serieB": { "area": "centre", "region": "Tuscany" }
+  }
+}

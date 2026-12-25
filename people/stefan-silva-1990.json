@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Stefan Silva" },
+  "born": "1990",
+  "nationality": "SWE",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2017,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 61,
+        "strength": 80,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 42,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 42,
+        "concentration": 42,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 42,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 23,
+        "gameReading": 23,
+        "tacticalDiscipline": 42,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 80,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 23,
+        "ambition": 213,
+        "bigGameTemperament": 23
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "palermo-1900" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18245780" }
+  ]
+}

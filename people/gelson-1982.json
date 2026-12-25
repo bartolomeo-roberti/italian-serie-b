@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Gelson" },
+  "born": "1982",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2006,
+    "mainClub": "pistoiese-fc-1921",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 23,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2000/01", "clubName": "San Frediano Rondinella S.S." },
+      { "season": "2001/02", "club": "pistoiese-fc-1921" },
+      { "season": "2003/04", "club": "pistoiese-fc-1921" },
+      { "season": "2004/05", "clubName": "AC Bellinzona" },
+      { "season": "2005/06", "clubName": "FC Thun", "apps": 28, "goals": 5 },
+      { "season": "2006/07", "clubName": "FC Chiasso", "apps": 28, "goals": 11 },
+      { "season": "2007/08", "clubName": "FC Schaffhausen" },
+      { "season": "2008/09", "clubName": "APEP F.C." },
+      { "season": "2008/09", "clubName": "FC Locarno" },
+      { "season": "2009/10", "clubName": "APEP F.C." },
+      { "season": "2010/11", "clubName": "Ethnikos Achna FC", "apps": 26, "goals": 7 },
+      { "season": "2011/12", "clubName": "Aris Limassol F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3100301" }
+  ]
+}

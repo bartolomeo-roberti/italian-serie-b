@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Conor McCormack" },
+  "born": "1990",
+  "nationality": "IRL",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2014,
+    "mainClub": "us-triestina-calcio-1918-1918",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 42,
+        "balance": 61,
+        "strength": 42,
+        "stamina": 80,
+        "elevation": 23,
+        "reactions": 61,
+        "flexibility": 42,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 61,
+        "stability": 42,
+        "concentration": 42,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 42,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 42,
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 42,
+        "ambition": 61,
+        "bigGameTemperament": 23
+      }
+    },
+    "career": [
+      { "season": "2008/09", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "2009/10", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "2011/12", "clubName": "Shamrock Rovers F.C." },
+      { "season": "2012/13", "clubName": "Shamrock Rovers F.C." },
+      { "season": "2014/15", "clubName": "St Patrick's Athletic F.C." },
+      { "season": "2015/16", "clubName": "Derry City F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3687121" }
+  ]
+}

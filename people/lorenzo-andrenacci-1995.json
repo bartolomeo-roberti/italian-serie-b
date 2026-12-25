@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Lorenzo Andrenacci" },
+  "born": "1995",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2021,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 80,
+        "aerialCommand": 23,
+        "oneOnOnes": 61,
+        "gkPositioning": 61,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "brescia-1911" },
+      { "season": "2017/18", "club": "brescia-1911" },
+      { "season": "2018/19", "club": "brescia-1911", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "brescia-1911", "apps": 1, "conceded": 1 },
+      { "season": "2021/22", "club": "brescia-1911", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "brescia-1911", "apps": 22, "conceded": 33 },
+      { "season": "2023/24", "club": "brescia-1911", "apps": 9, "conceded": 9 },
+      { "season": "2024/25", "club": "brescia-1911", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q43402254" }
+  ]
+}

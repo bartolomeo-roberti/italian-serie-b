@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Giovanni Sulcis" },
+  "born": "1975",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2000,
+    "mainClub": "cagliari-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "cagliari-1920" },
+      { "season": "1996/97", "clubName": "S.E.F. Torres 1903" },
+      { "season": "1997/98", "club": "cagliari-1920" },
+      { "season": "1998/99", "club": "ac-chievoverona-1929", "apps": 7, "goals": 0 },
+      { "season": "1999/00", "club": "cagliari-1920", "apps": 10, "goals": 1 },
+      { "season": "2000/01", "club": "cagliari-1920", "apps": 30, "goals": 2 },
+      { "season": "2001/02", "club": "cagliari-1920", "apps": 21, "goals": 2 },
+      { "season": "2002/03", "club": "cagliari-1920" },
+      { "season": "2003/04", "club": "a-c-perugia-calcio-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3768192" }
+  ]
+}

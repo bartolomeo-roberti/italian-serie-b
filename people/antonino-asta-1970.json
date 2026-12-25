@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Antonino Asta" },
+  "born": "1970",
+  "nationality": "ITA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1998,
+    "mainClub": "torino",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 213,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "ac-monza-1912", "apps": 33, "goals": 6 },
+      { "season": "1996/97", "club": "ac-monza-1912", "apps": 27, "goals": 1 },
+      { "season": "1997/98", "club": "torino", "apps": 28, "goals": 0 },
+      { "season": "1998/99", "club": "torino", "apps": 33, "goals": 3 },
+      { "season": "1999/00", "club": "ssc-napoli-1926", "apps": 15, "goals": 2 },
+      { "season": "2000/01", "club": "torino", "apps": 31, "goals": 4 },
+      { "season": "2001/02", "club": "torino", "apps": 25, "goals": 0 },
+      { "season": "2002/03", "club": "palermo-1900", "apps": 24, "goals": 3 },
+      { "season": "2003/04", "club": "palermo-1900", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q599157" }
+  ]
+}

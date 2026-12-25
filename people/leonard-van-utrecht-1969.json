@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Leonard van Utrecht" },
+  "born": "1969",
+  "nationality": "NED",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1993,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 175,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1992/93", "clubName": "Excelsior Rotterdam", "apps": 31, "goals": 8 },
+      { "season": "1993/94", "clubName": "Excelsior Rotterdam", "apps": 32, "goals": 4 },
+      { "season": "1994/95", "clubName": "SC Cambuur" },
+      { "season": "1995/96", "club": "calcio-padova-1910" },
+      { "season": "1996/97", "club": "calcio-padova-1910" },
+      { "season": "1997/98", "clubName": "SC Cambuur" },
+      { "season": "1998/99", "clubName": "SC Cambuur" },
+      { "season": "1999/00", "clubName": "SC Cambuur" },
+      { "season": "2000/01", "clubName": "SC Cambuur" },
+      { "season": "2001/02", "clubName": "ADO Den Haag", "apps": 22, "goals": 2 },
+      { "season": "2002/03", "clubName": "VV Noordwijk" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q366416" }
+  ]
+}

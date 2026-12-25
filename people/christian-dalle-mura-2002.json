@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Christian Dalle Mura" },
+  "born": "2002",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2023,
+    "mainClub": "spal-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "as-reggina-1914-1914" },
+      { "season": "2021/22", "club": "us-cremonese-1903" },
+      { "season": "2021/22", "club": "pordenone-fc-1920", "apps": 17, "goals": 0 },
+      { "season": "2022/23", "club": "spal-1907", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 12, "goals": 0 },
+      { "season": "2024/25", "club": "cosenza-calcio-1914", "apps": 14 },
+      { "season": "2025/26", "club": "ss-juve-stabia-1907", "apps": 11, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q84266676" }
+  ]
+}

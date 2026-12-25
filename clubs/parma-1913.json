@@ -1,0 +1,36 @@
+{
+  "name": "Parma",
+  "fullName": "Parma Calcio 1913",
+  "shortName": "PAR",
+  "country": "ITA",
+  "founded": "1913",
+  "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
+  "crest": { "partition": "plain", "charge": "lilium" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#0063b0",
+        "pattern": "hoops",
+        "patternColour": "#ffd900",
+        "trim": "#ffcf00",
+        "shorts": "#ffcf00",
+        "socks": "#ffcf00",
+        "description": "teal and yellow hoops, yellow trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2693" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+  }
+}

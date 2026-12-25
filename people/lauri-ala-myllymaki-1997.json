@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Lauri Ala-Myllymäki" },
+  "born": "1997",
+  "nationality": "FIN",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2020,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 118,
+        "strength": 42,
+        "stamina": 118,
+        "elevation": 42,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 61,
+        "ambition": 213,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "FC Ilves" },
+      { "season": "2020/21", "club": "venezia-1907" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18814890" }
+  ]
+}

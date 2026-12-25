@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Eric Lanini" },
+  "born": "1994",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2014,
+    "mainClub": "virtus-entella-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "juventus-1897" },
+      { "season": "2013/14", "clubName": "A.C. Prato" },
+      { "season": "2014/15", "club": "virtus-entella-1914", "apps": 18, "goals": 3 },
+      { "season": "2015/16", "club": "como-1907" },
+      { "season": "2015/16", "club": "asd-lanciano-calcio-1920" },
+      { "season": "2016/17", "club": "como-1907" },
+      { "season": "2023/24", "club": "a-c-reggiana-1919-1919", "apps": 8, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20306037" }
+  ]
+}

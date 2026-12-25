@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Lorenzo Frison" },
+  "born": "1955",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1978,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 156,
+        "aerialCommand": 137,
+        "oneOnOnes": 156,
+        "gkPositioning": 156,
+        "distribution": 42,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1972/73", "club": "torino" },
+      { "season": "1973/74", "club": "torino" },
+      { "season": "1974/75", "clubName": "Suzzara Calcio 2000" },
+      { "season": "1975/76", "club": "palermo-1900" },
+      { "season": "1976/77", "club": "palermo-1900", "apps": 7, "conceded": 10 },
+      { "season": "1977/78", "club": "palermo-1900", "apps": 23, "conceded": 19 },
+      { "season": "1978/79", "club": "palermo-1900", "apps": 26, "conceded": 22 },
+      { "season": "1979/80", "club": "palermo-1900", "apps": 25, "conceded": 18 },
+      { "season": "1980/81", "club": "palermo-1900", "apps": 22, "conceded": 17 },
+      { "season": "1981/82", "club": "pescara-1936", "apps": 15, "conceded": 18 },
+      { "season": "1982/83", "clubName": "Alma Juventus Fano 1906", "apps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3836952" }
+  ]
+}

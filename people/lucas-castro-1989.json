@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Lucas Castro" },
+  "born": "1989",
+  "nationality": "ARG",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2013,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "Club de Gimnasia y Esgrima La Plata" },
+      { "season": "2009/10", "clubName": "Club de Gimnasia y Esgrima La Plata", "apps": 33, "goals": 2 },
+      { "season": "2010/11", "clubName": "Club de Gimnasia y Esgrima La Plata", "apps": 29, "goals": 3 },
+      { "season": "2011/12", "clubName": "Racing Club", "apps": 29, "goals": 5 },
+      { "season": "2012/13", "club": "catania-1908", "apps": 36, "goals": 4 },
+      { "season": "2013/14", "club": "catania-1908", "apps": 29, "goals": 3 },
+      { "season": "2014/15", "club": "catania-1908", "apps": 25, "goals": 6 },
+      { "season": "2015/16", "club": "ac-chievoverona-1929", "apps": 34, "goals": 3 },
+      { "season": "2020/21", "club": "spal-1907", "apps": 11, "goals": 3 },
+      { "season": "2023/24", "clubName": "Club Atlético Huracán" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1279869" }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Diogo Pinto" },
+  "born": "1999",
+  "nationality": "POR",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2026,
+    "mainClub": "ascoli-calcio-1898-fc-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 99,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 61,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 80,
+        "determination": 99,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2026/27", "clubName": "FC Dinamo Bucharest" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q66817588" }
+  ]
+}

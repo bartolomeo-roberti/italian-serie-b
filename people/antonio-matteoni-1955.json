@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Antonio Matteoni" },
+  "born": "1955",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1980,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1971/72", "clubName": "Valdinievole Montecatini" },
+      { "season": "1972/73", "club": "lucchese-1905-1905" },
+      { "season": "1973/74", "club": "lucchese-1905-1905" },
+      { "season": "1974/75", "club": "lucchese-1905-1905" },
+      { "season": "1975/76", "club": "modena-f-c-1912", "apps": 35, "goals": 0 },
+      { "season": "1976/77", "club": "genoa-cfc-1893", "apps": 24, "goals": 0 },
+      { "season": "1977/78", "club": "a-c-perugia-calcio-1905", "apps": 10, "goals": 1 },
+      { "season": "1978/79", "club": "brescia-1911", "apps": 21, "goals": 1 },
+      { "season": "1979/80", "club": "parma-1913", "apps": 27, "goals": 0 },
+      { "season": "1980/81", "club": "parma-1913", "apps": 29, "goals": 1 },
+      { "season": "1981/82", "club": "parma-1913", "apps": 14, "goals": 0 },
+      { "season": "1982/83", "clubName": "Forlì F.C." },
+      { "season": "1983/84", "club": "us-massese-1919-1919", "apps": 21, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3619863" }
+  ]
+}

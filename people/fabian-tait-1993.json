@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Fabian Tait" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "fc-sudtirol-1974",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 34, "goals": 3 },
+      { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 34, "goals": 4 },
+      { "season": "2024/25", "club": "fc-sudtirol-1974", "apps": 10, "goals": 1 },
+      { "season": "2025/26", "club": "fc-sudtirol-1974", "apps": 34, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q109443186" }
+  ]
+}

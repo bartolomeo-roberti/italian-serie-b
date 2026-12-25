@@ -1,0 +1,41 @@
+# Decisions
+
+## DEC-1: Only clubs that played Serie B have a file
+**Status:** Active
+**Context:** the game draws its leagues from clubs that are some player's `mainClub`, and a career row may name a club the almanac does not hold.
+**Decision:** a club file exists for every club that played at least one Serie B season from 1970-71 to 2025-26. Every other club (Serie A clubs never in B, foreign clubs, lower series) appears in careers as a `clubName` row and has no file.
+**Consequence:** such clubs can never be drawn into the game. A club that did play B, such as one that spent a single season there, becomes playable only if a player has it as `mainClub`, which M3 reports and the user can review.
+**Principle:** P2
+
+## DEC-2: Appearances and goals fill only rows with a complete record
+**Status:** Active
+**Context:** only about half of the club-season pages on Wikipedia carry a statistics table.
+**Decision:** league appearances and goals are filled for existing career rows that Wikipedia gives no figures for, only where club and season match a complete season record, and nothing else is filled this way (no identity, position, rating, honour or club). The raw pages stay in the ignored `out/` folder, and no `sources` entry, `README.md` or manifest field names where a figure came from.
+**Consequence:** a figure cannot be traced to its page from the published files alone.
+**Principle:** P1
+
+## DEC-3: Licence CC-BY-SA-4.0
+**Status:** Active
+**Context:** the descriptions and structure come from Wikipedia (CC BY-SA 4.0) and Wikidata (CC0).
+**Decision:** the almanac's data is published under CC-BY-SA-4.0.
+**Consequence:** anyone who reuses the data must share it alike and credit the almanac.
+
+## DEC-4: The scale is declared in the manifest description
+**Status:** Active
+**Context:** the format holds no scale field and the game reads stature as an absolute value; football-reborn does not read the description.
+**Decision:** the manifest `description` states what each star level means in Serie B, and the almanac holds the players its world needs, because generated players copy official-scale profiles. DEC-6 narrows what "its world" is.
+**Consequence:** a game cannot adjust for the scale, so a player who is not in this almanac is rated on another one.
+**Principle:** P3
+
+## DEC-5: The area lives in `extensions.serieB.area` until format 1.2
+**Status:** Active
+**Context:** the game assigns an area from the club's country by a fixed table, so every Italian club falls in one area; an optional `club.area` and manifest `areas` are item G357 of the game's plan, waiting for the owner's approval there, with no date.
+**Decision:** each club's intended area is kept under `extensions.serieB`, and nothing in `open-football-almanac` is edited. When format 1.2 exists, a new milestone moves it to `club.area`.
+**Consequence:** until then the game puts every club of this almanac in one area and generates the others.
+
+## DEC-6: The target is the game's need for two leagues, and the second league is generated
+**Status:** Active
+**Context:** the game's session confirmed on 2026-12-25 that areas come from a fixed table of countries, so every Italian club falls in one area; the smallest world has two leagues, one takes 20 of these clubs and the other is generated with invented clubs. Players are drawn into both leagues as clones. The game needs, at stature 128 or more, 204 goalkeepers, 528 defenders, 535 midfielders and 387 forwards for that world, and refuses the whole almanac if one person lacks a sub-attribute.
+**Decision:** the almanac aims at those four counts, and the manifest does not claim that it fills a world alone.
+**Consequence:** a new career on this almanac plays one Serie B league against a generated one until format 1.2 lets an author define areas (DEC-5).
+**Principle:** P3

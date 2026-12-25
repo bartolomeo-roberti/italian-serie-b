@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Corrado Nastasio" },
+  "born": "1946",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1968,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1963/64", "clubName": "G.S.D. Rosignano Sei Rose" },
+      { "season": "1964/65", "club": "a-c-reggiana-1919-1919", "apps": 8, "goals": 0 },
+      { "season": "1965/66", "club": "us-livorno-1915-1915", "apps": 3, "goals": 0 },
+      { "season": "1966/67", "club": "us-livorno-1915-1915", "apps": 19, "goals": 3 },
+      { "season": "1967/68", "club": "us-livorno-1915-1915", "apps": 34, "goals": 4 },
+      { "season": "1968/69", "club": "atalanta-1907", "apps": 29, "goals": 5 },
+      { "season": "1969/70", "club": "cagliari-1920", "apps": 2, "goals": 0 },
+      { "season": "1970/71", "club": "cagliari-1920", "apps": 5, "goals": 1 },
+      { "season": "1971/72", "club": "modena-f-c-1912", "apps": 18, "goals": 0 },
+      { "season": "1972/73", "club": "lucchese-1905-1905" },
+      { "season": "1973/74", "club": "novara-calcio-1908", "apps": 23, "goals": 0 },
+      { "season": "1974/75", "club": "novara-calcio-1908" },
+      { "season": "1975/76", "club": "lecce-1908", "apps": 33, "goals": 3 },
+      { "season": "1976/77", "club": "brindisi-fc-1912", "apps": 31, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3694284" }
+  ]
+}

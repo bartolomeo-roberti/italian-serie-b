@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Paolo Bartolomei" },
+  "born": "1989",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2019,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2016/17", "club": "as-cittadella-1973", "apps": 33, "goals": 1 },
+      { "season": "2017/18", "club": "as-cittadella-1973", "apps": 31, "goals": 3 },
+      { "season": "2018/19", "club": "spezia-calcio-1906", "apps": 32, "goals": 4 },
+      { "season": "2019/20", "club": "spezia-calcio-1906", "apps": 35, "goals": 2 },
+      { "season": "2020/21", "club": "us-cremonese-1903", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "us-cremonese-1903", "apps": 17, "goals": 0 },
+      { "season": "2022/23", "club": "a-c-perugia-calcio-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q28973931" }
+  ]
+}

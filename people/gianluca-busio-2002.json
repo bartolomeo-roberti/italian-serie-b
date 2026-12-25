@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Gianluca Busio" },
+  "born": "2002",
+  "nationality": "USA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2023,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 194,
+        "elevation": 80,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2018/19", "clubName": "Sporting Kansas City", "apps": 22, "goals": 3 },
+      { "season": "2019/20", "clubName": "Sporting Kansas City" },
+      { "season": "2020/21", "clubName": "Sporting Kansas City" },
+      { "season": "2022/23", "club": "venezia-1907", "apps": 28, "goals": 0 },
+      { "season": "2023/24", "club": "venezia-1907", "apps": 37, "goals": 7 },
+      { "season": "2025/26", "club": "venezia-1907", "apps": 37, "goals": 7 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q51455020" }
+  ]
+}

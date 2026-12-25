@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Riad Bajić" },
+  "born": "1994",
+  "nationality": "BIH",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2020,
+    "mainClub": "ascoli-calcio-1898-fc-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "FK Željezničar Sarajevo", "apps": 18, "goals": 3 },
+      { "season": "2014/15", "clubName": "FK Željezničar Sarajevo", "apps": 28, "goals": 15 },
+      { "season": "2015/16", "clubName": "Konyaspor", "apps": 32, "goals": 5 },
+      { "season": "2019/20", "clubName": "Konyaspor", "apps": 27, "goals": 4 },
+      { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898", "apps": 34, "goals": 12 },
+      { "season": "2021/22", "club": "brescia-1911", "apps": 29, "goals": 3 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20873906" }
+  ]
+}

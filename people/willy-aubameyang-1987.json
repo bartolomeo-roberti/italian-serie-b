@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Willy Aubameyang" },
+  "born": "1987",
+  "nationality": "GAB",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2008,
+    "mainClub": "u-s-avellino-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 61,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 80,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 156,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "milan-1899" },
+      { "season": "2008/09", "club": "u-s-avellino-1912-1912", "apps": 30, "goals": 1 },
+      { "season": "2009/10", "clubName": "K.A.S. Eupen" },
+      { "season": "2009/10", "club": "milan-1899" },
+      { "season": "2010/11", "club": "milan-1899" },
+      { "season": "2010/11", "club": "ac-monza-1912" },
+      { "season": "2011/12", "clubName": "Kilmarnock F.C." },
+      { "season": "2011/12", "clubName": "Sapins FC" },
+      { "season": "2013/14", "clubName": "AS Saint-Étienne" },
+      { "season": "2013/14", "clubName": "Borussia Dortmund" },
+      { "season": "2014/15", "clubName": "FC Kray", "apps": 17, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q440409" }
+  ]
+}

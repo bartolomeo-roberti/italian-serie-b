@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Marius Adamonis" },
+  "born": "1997",
+  "nationality": "LTU",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2024,
+    "mainClub": "fc-sudtirol-1974",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 80,
+        "oneOnOnes": 118,
+        "gkPositioning": 99,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "u-s-salernitana-1919-1919", "apps": 7, "goals": 0 },
+      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "club": "fc-sudtirol-1974" },
+      { "season": "2025/26", "club": "fc-sudtirol-1974", "apps": 34, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q43288861" }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Paolo Faragò" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2015,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "novara-calcio-1908", "apps": 16, "goals": 2 },
+      { "season": "2013/14", "club": "novara-calcio-1908", "apps": 35, "goals": 4 },
+      { "season": "2015/16", "club": "novara-calcio-1908", "apps": 34, "goals": 9 },
+      { "season": "2016/17", "club": "novara-calcio-1908" },
+      { "season": "2021/22", "club": "lecce-1908", "apps": 8, "goals": 1 },
+      { "season": "2022/23", "club": "cagliari-1920", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "club": "como-1907", "apps": 17, "goals": 0 },
+      { "season": "2023/24", "club": "como-1907" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16977516" }
+  ]
+}

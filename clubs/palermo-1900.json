@@ -1,0 +1,27 @@
+{
+  "name": "Palermo",
+  "fullName": "Palermo Football Club",
+  "shortName": "PAL",
+  "country": "ITA",
+  "founded": "1900",
+  "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#f7c7c7",
+        "pattern": "plain",
+        "trim": "#f7c7c7",
+        "shorts": "#ffb8ca",
+        "socks": "#ffb8ca",
+        "description": "cream; pink shorts, pink socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2674" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Sicily" }
+  }
+}

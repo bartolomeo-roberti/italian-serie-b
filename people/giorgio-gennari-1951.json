@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Giorgio Gennari" },
+  "born": "1951",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1972,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1968/69", "club": "bologna-1909" },
+      { "season": "1969/70", "club": "bologna-1909" },
+      { "season": "1970/71", "club": "acf-fiorentina-1926", "apps": 10, "goals": 1 },
+      { "season": "1971/72", "club": "modena-f-c-1912", "apps": 5, "goals": 0 },
+      { "season": "1972/73", "club": "calcio-padova-1910", "apps": 22, "goals": 1 },
+      { "season": "1973/74", "clubName": "Marsala Football Club" },
+      { "season": "1974/75", "club": "s-c-ravenna-sport-1913", "apps": 25, "goals": 0 },
+      { "season": "1975/76", "club": "s-c-ravenna-sport-1913", "apps": 24, "goals": 0 },
+      { "season": "1976/77", "club": "s-c-ravenna-sport-1913" },
+      { "season": "1977/78", "club": "fidelis-andria-2018-1920" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3765485" }
+  ]
+}

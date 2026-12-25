@@ -1,0 +1,2 @@
+id	when	expect	file
+SEC-001	every sources entry of every file in clubs/ and people/	it is a wikidata entry with a Q-number reference or a wikipedia entry whose reference is a https URL on en.wikipedia.org or it.wikipedia.org, and no entry has another type	clubs/*;people/*

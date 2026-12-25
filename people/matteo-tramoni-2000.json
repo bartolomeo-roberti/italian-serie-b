@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Mattéo Tramoni" },
+  "born": "2000",
+  "nationality": "FRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2024,
+    "mainClub": "pisa-sc-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2017/18", "clubName": "A.C. Ajaccio" },
+      { "season": "2021/22", "club": "brescia-1911", "apps": 38, "goals": 7 },
+      { "season": "2022/23", "club": "pisa-sc-1909", "apps": 21, "goals": 3 },
+      { "season": "2023/24", "club": "pisa-sc-1909", "apps": 7, "goals": 3 },
+      { "season": "2024/25", "club": "pisa-sc-1909", "apps": 26, "goals": 13 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q41464806" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "SSC Bari",
+  "fullName": "Società Sportiva Calcio Bari",
+  "shortName": "SSC",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ec0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ec0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#e91111",
+        "socks": "#e91111",
+        "description": "red, white trim; red shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6641" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Apulia" }
+  }
+}

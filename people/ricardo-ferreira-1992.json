@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Ricardo Ferreira" },
+  "born": "1992",
+  "nationality": "POR",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2015,
+    "mainClub": "empoli-fc-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "empoli-fc-1920", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "clubName": "S.C. Olhanense" },
+      { "season": "2014/15", "clubName": "S.C. Olhanense" },
+      { "season": "2014/15", "clubName": "F.C. Paços de Ferreira" },
+      { "season": "2015/16", "clubName": "S.C. Braga" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7322637" }
+  ]
+}

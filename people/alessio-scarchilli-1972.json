@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Alessio Scarchilli" },
+  "born": "1972",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2000,
+    "mainClub": "torino",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "AS Roma" },
+      { "season": "1992/93", "club": "lecce-1908", "apps": 32, "goals": 3 },
+      { "season": "1993/94", "clubName": "AS Roma", "apps": 19, "goals": 0 },
+      { "season": "1994/95", "club": "udinese-1896", "apps": 33, "goals": 5 },
+      { "season": "1995/96", "clubName": "AS Roma", "apps": 7, "goals": 0 },
+      { "season": "1996/97", "club": "torino", "apps": 36, "goals": 6 },
+      { "season": "1997/98", "club": "torino" },
+      { "season": "1997/98", "club": "u-c-sampdoria-1946", "apps": 21, "goals": 1 },
+      { "season": "1998/99", "club": "torino", "apps": 35, "goals": 3 },
+      { "season": "1999/00", "club": "torino", "apps": 14, "goals": 2 },
+      { "season": "2000/01", "club": "torino", "apps": 3, "goals": 0 },
+      { "season": "2001/02", "club": "torino", "apps": 19, "goals": 2 },
+      { "season": "2002/03", "club": "torino", "apps": 13, "goals": 0 },
+      { "season": "2003/04", "clubName": "R.A.E.C. Mons" },
+      { "season": "2004/05", "clubName": "S.S. Teramo Calcio" },
+      { "season": "2005/06", "clubName": "U.S. Viterbese 1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3610577" }
+  ]
+}

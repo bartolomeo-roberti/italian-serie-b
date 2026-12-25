@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Fabio Gerli" },
+  "born": "1996",
+  "nationality": "ITA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 194,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "virtus-entella-1914" },
+      { "season": "2015/16", "club": "virtus-entella-1914" },
+      { "season": "2016/17", "club": "virtus-entella-1914" },
+      { "season": "2022/23", "club": "modena-f-c-1912", "apps": 35, "goals": 2 },
+      { "season": "2023/24", "club": "modena-f-c-1912", "apps": 24, "goals": 1 },
+      { "season": "2024/25", "club": "modena-f-c-1912", "apps": 35, "goals": 1 },
+      { "season": "2025/26", "club": "modena-f-c-1912", "apps": 33, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q28363845" }
+  ]
+}

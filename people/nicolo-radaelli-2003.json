@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Nicolò Radaelli" },
+  "born": "2003",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2025,
+    "mainClub": "mantova-1911-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 213,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2024/25", "club": "mantova-1911-1911", "apps": 20, "goals": 3 },
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 8, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q138391343" }
+  ]
+}

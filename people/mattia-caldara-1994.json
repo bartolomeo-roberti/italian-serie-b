@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Mattia Caldara" },
+  "born": "1994",
+  "nationality": "ITA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2015,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 61,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "atalanta-1907" },
+      { "season": "2014/15", "club": "fc-trapani-1905-1905", "apps": 21, "goals": 2 },
+      { "season": "2015/16", "club": "ac-cesena", "apps": 27, "goals": 3 },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 31, "goals": 1 },
+      { "season": "2022/23", "club": "spezia-calcio-1906", "apps": 20, "goals": 0 },
+      { "season": "2024/25", "club": "modena-f-c-1912", "apps": 26, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17150744" }
+  ]
+}

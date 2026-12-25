@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Emmanuel Gigliotti" },
+  "born": "1987",
+  "nationality": "ARG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2015,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Club Atlético General Lamadrid" },
+      { "season": "2007/08", "clubName": "Argentinos Juniors" },
+      { "season": "2009/10", "clubName": "Atlético Tucumán", "apps": 28, "goals": 5 },
+      { "season": "2010/11", "club": "novara-calcio-1908", "apps": 7, "goals": 1 },
+      { "season": "2011/12", "club": "novara-calcio-1908" },
+      { "season": "2012/13", "club": "novara-calcio-1908" },
+      { "season": "2012/13", "clubName": "Club Atlético Colón" },
+      { "season": "2015/16", "clubName": "Chongqing Liangjiang Athletic F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3723827" }
+  ]
+}

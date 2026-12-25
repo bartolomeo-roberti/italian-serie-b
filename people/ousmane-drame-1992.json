@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Ousmane Dramé" },
+  "born": "1992",
+  "nationality": "FRA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2012,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 175,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "calcio-padova-1910" },
+      { "season": "2011/12", "club": "calcio-padova-1910", "apps": 23, "goals": 1 },
+      { "season": "2012/13", "club": "calcio-padova-1910" },
+      { "season": "2013/14", "club": "venezia-1907" },
+      { "season": "2013/14", "club": "calcio-padova-1910" },
+      { "season": "2013/14", "club": "lecce-1908" },
+      { "season": "2014/15", "clubName": "Sporting CP" },
+      { "season": "2014/15", "clubName": "Sporting CP B", "apps": 33, "goals": 4 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7111354" }
+  ]
+}

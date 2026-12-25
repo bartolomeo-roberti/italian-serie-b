@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Michele Fornasier" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2017,
+    "mainClub": "pescara-1936",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "u-c-sampdoria-1946", "apps": 10, "goals": 0 },
+      { "season": "2014/15", "club": "u-c-sampdoria-1946" },
+      { "season": "2015/16", "club": "pescara-1936", "apps": 31, "goals": 2 },
+      { "season": "2017/18", "club": "pescara-1936", "apps": 15, "goals": 0 },
+      { "season": "2018/19", "club": "venezia-1907", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "club": "fc-trapani-1905-1905", "apps": 20, "goals": 0 },
+      { "season": "2020/21", "club": "us-cremonese-1903", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q15769088" }
+  ]
+}

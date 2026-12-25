@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Marko Bakić" },
+  "born": "1993",
+  "nationality": "MNE",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2014,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "FK Mogren" },
+      { "season": "2011/12", "clubName": "FK Mogren" },
+      { "season": "2012/13", "club": "torino", "apps": 1, "goals": 0 },
+      { "season": "2013/14", "club": "acf-fiorentina-1926", "apps": 3, "goals": 0 },
+      { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 21, "goals": 1 },
+      { "season": "2015/16", "club": "acf-fiorentina-1926" },
+      { "season": "2016/17", "clubName": "C.F. Os Belenenses" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1467743" }
+  ]
+}

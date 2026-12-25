@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Gilberto Bonini" },
+  "born": "1957",
+  "nationality": "ITA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1979,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "calcio-lecco-1912-1912" },
+      { "season": "1974/75", "club": "calcio-lecco-1912-1912" },
+      { "season": "1975/76", "club": "calcio-lecco-1912-1912", "apps": 27, "goals": 0 },
+      { "season": "1976/77", "club": "calcio-lecco-1912-1912", "apps": 37, "goals": 1 },
+      { "season": "1977/78", "club": "us-cremonese-1903", "apps": 25, "goals": 0 },
+      { "season": "1978/79", "club": "ternana-calcio-1925", "apps": 27, "goals": 1 },
+      { "season": "1979/80", "club": "calcio-lecco-1912-1912", "apps": 22, "goals": 1 },
+      { "season": "1980/81", "club": "calcio-lecco-1912-1912" },
+      { "season": "1981/82", "club": "calcio-lecco-1912-1912", "apps": 33, "goals": 1 },
+      { "season": "1982/83", "club": "calcio-lecco-1912-1912", "apps": 25, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3764218" }
+  ]
+}

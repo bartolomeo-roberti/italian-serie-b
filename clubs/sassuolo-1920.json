@@ -1,0 +1,36 @@
+{
+  "name": "Sassuolo",
+  "fullName": "Unione Sportiva Sassuolo Calcio",
+  "shortName": "SAS",
+  "country": "ITA",
+  "founded": "1920",
+  "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "taurus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#007a31",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#00a746",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "green and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ededed",
+        "pattern": "plain",
+        "trim": "#03ab5d",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, green trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8603" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Alessandro Bellemo" },
+  "born": "1995",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "calcio-padova-1910", "apps": 2, "goals": 0 },
+      { "season": "2014/15", "club": "calcio-padova-1910" },
+      { "season": "2021/22", "club": "como-1907", "apps": 37, "goals": 5 },
+      { "season": "2022/23", "club": "como-1907", "apps": 31, "goals": 1 },
+      { "season": "2023/24", "club": "como-1907", "apps": 36, "goals": 3 },
+      { "season": "2024/25", "club": "u-c-sampdoria-1946", "apps": 22, "goals": 1 },
+      { "season": "2025/26", "club": "u-c-sampdoria-1946" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16908934" }
+  ]
+}

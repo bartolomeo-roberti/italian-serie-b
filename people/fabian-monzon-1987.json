@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Fabián Monzón" },
+  "born": "1987",
+  "nationality": "ARG",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 118,
+    "primeYear": 2012,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 80,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "Real Betis Balompié", "apps": 13, "goals": 2 },
+      { "season": "2011/12", "clubName": "OGC Nice", "apps": 34, "goals": 8 },
+      { "season": "2012/13", "clubName": "Olympique Lyonnais" },
+      { "season": "2013/14", "clubName": "Fluminense F.C." },
+      { "season": "2013/14", "club": "catania-1908", "apps": 22, "goals": 2 },
+      { "season": "2014/15", "club": "catania-1908" },
+      { "season": "2016/17", "clubName": "Club Universidad de Chile", "apps": 20, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q440097" }
+  ]
+}

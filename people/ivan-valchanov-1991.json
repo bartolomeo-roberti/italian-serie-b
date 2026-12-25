@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Ivan Valchanov" },
+  "born": "1991",
+  "nationality": "BUL",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2016,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 42,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 23,
+        "workRate": 80,
+        "leadership": 23,
+        "flair": 42,
+        "determination": 61,
+        "aggression": 42,
+        "bravery": 42,
+        "stability": 23,
+        "concentration": 42,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 23,
+        "marking": 7,
+        "offTheBall": 42,
+        "anticipation": 23,
+        "vision": 23,
+        "decisions": 23,
+        "communication": 23,
+        "gameReading": 23,
+        "tacticalDiscipline": 42,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 42,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 42,
+        "sportsmanship": 42,
+        "roleLearning": 23,
+        "consistency": 7,
+        "ambition": 61,
+        "bigGameTemperament": 7
+      }
+    },
+    "career": [
+      { "season": "2009/10", "clubName": "FC Chavdar Etropole" },
+      { "season": "2010/11", "clubName": "FC Chavdar Etropole" },
+      { "season": "2011/12", "clubName": "FC Chavdar Etropole" },
+      { "season": "2012/13", "club": "novara-calcio-1908" },
+      { "season": "2013/14", "clubName": "Lyubimetz 2007" },
+      { "season": "2014/15", "clubName": "PFC Slavia Sofia" },
+      { "season": "2016/17", "clubName": "PFC Cherno More Varna" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3804788" }
+  ]
+}

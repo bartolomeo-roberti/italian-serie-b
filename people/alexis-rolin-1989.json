@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Alexis Rolín" },
+  "born": "1989",
+  "nationality": "URU",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "Club Nacional de Football", "apps": 27, "goals": 3 },
+      { "season": "2012/13", "club": "catania-1908", "apps": 11, "goals": 0 },
+      { "season": "2013/14", "club": "catania-1908", "apps": 25, "goals": 0 },
+      { "season": "2014/15", "club": "catania-1908" },
+      { "season": "2016/17", "clubName": "Club Olimpia" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q786864" }
+  ]
+}

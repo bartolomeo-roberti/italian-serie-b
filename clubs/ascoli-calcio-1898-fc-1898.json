@@ -1,0 +1,36 @@
+{
+  "name": "Ascoli Calcio 1898 FC",
+  "fullName": "Ascoli Calcio 1898 Football Club",
+  "shortName": "ASC",
+  "country": "ITA",
+  "founded": "1898",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes, black trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue; blue shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q6630" }
+  ],
+  "extensions": {
+    "serieB": { "area": "centre", "region": "Marche" }
+  }
+}

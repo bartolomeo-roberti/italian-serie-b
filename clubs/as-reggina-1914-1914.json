@@ -1,0 +1,35 @@
+{
+  "name": "AS Reggina 1914",
+  "fullName": "Associazione Sportiva Reggina 1914",
+  "shortName": "ASR",
+  "country": "ITA",
+  "founded": "1914",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "fulmen" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8d0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#8d0000",
+        "socks": "#600000",
+        "description": "dark red, white trim; dark red shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#800000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, dark red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8476" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Calabria" }
+  }
+}

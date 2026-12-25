@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Antony Iannarilli" },
+  "born": "1990",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2022,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 7,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 80,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 118,
+        "oneOnOnes": 137,
+        "gkPositioning": 137,
+        "distribution": 99,
+        "sweeping": 61,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "ternana-calcio-1925", "apps": 36, "goals": 0 },
+      { "season": "2022/23", "club": "ternana-calcio-1925", "apps": 38, "goals": 0 },
+      { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 32, "conceded": 48 },
+      { "season": "2025/26", "club": "u-s-avellino-1912-1912", "apps": 13, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q106885947" }
+  ]
+}

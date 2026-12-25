@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Matej Rodin" },
+  "born": "1996",
+  "nationality": "CRO",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2023,
+    "mainClub": "a-c-perugia-calcio-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 61,
+        "balance": 99,
+        "strength": 213,
+        "stamina": 99,
+        "elevation": 213,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 137,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2023/24", "clubName": "KV Oostende" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q59656118" }
+  ]
+}

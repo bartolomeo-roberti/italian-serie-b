@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Simone Benedettini" },
+  "born": "1997",
+  "nationality": "SMR",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2015,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "modena-f-c-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q28674518" }
+  ]
+}

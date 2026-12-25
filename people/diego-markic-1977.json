@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Diego Markic" },
+  "born": "1977",
+  "nationality": "ARG",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2002,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1996/97", "clubName": "Argentinos Juniors" },
+      { "season": "1997/98", "clubName": "Argentinos Juniors" },
+      { "season": "1998/99", "clubName": "Argentinos Juniors" },
+      { "season": "1999/00", "club": "ssc-bari-1908", "apps": 18, "goals": 0 },
+      { "season": "2000/01", "club": "ssc-bari-1908", "apps": 8, "goals": 0 },
+      { "season": "2001/02", "club": "ssc-bari-1908", "apps": 12, "goals": 1 },
+      { "season": "2002/03", "club": "ssc-bari-1908", "apps": 22, "goals": 0 },
+      { "season": "2003/04", "club": "ssc-bari-1908", "apps": 22, "goals": 1 },
+      { "season": "2004/05", "clubName": "Club Atlético Colón" },
+      { "season": "2005/06", "clubName": "Quilmes Atlético Club" },
+      { "season": "2006/07", "clubName": "Quilmes Atlético Club" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q19206088" }
+  ]
+}

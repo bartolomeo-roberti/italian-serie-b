@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Riccardo Gagno" },
+  "born": "1997",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 80,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 118,
+        "oneOnOnes": 137,
+        "gkPositioning": 137,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "brescia-1911" },
+      { "season": "2022/23", "club": "modena-f-c-1912", "apps": 37, "conceded": 52 },
+      { "season": "2023/24", "club": "modena-f-c-1912", "apps": 22, "conceded": 24 },
+      { "season": "2024/25", "club": "modena-f-c-1912", "apps": 37, "conceded": 47 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q43374472" }
+  ]
+}

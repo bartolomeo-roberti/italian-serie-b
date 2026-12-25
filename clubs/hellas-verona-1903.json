@@ -1,0 +1,35 @@
+{
+  "name": "Hellas Verona",
+  "fullName": "Hellas Verona Football Club",
+  "shortName": "VRN",
+  "country": "ITA",
+  "founded": "1903",
+  "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
+  "crest": { "partition": "quarterly", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#203664",
+        "pattern": "plain",
+        "trim": "#f3f300",
+        "shorts": "#203664",
+        "socks": "#203664",
+        "description": "dark blue, yellow trim; dark blue shorts, dark blue socks"
+      },
+      "away": {
+        "shirt": "#ffdc00",
+        "pattern": "plain",
+        "trim": "#203664",
+        "shorts": "#ffdc00",
+        "socks": "#ffdc00",
+        "description": "yellow, dark blue trim; yellow shorts, yellow socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8639" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Veneto" }
+  }
+}

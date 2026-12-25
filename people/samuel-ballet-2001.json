@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Samuel Ballet" },
+  "born": "2001",
+  "nationality": "SUI",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 2023,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "como-1907", "apps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q87137355" }
+  ]
+}

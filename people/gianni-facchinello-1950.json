@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Gianni Facchinello" },
+  "born": "1950",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1970,
+    "mainClub": "ac-monza-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 99,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 118,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 42,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1969/70", "club": "torino" },
+      { "season": "1970/71", "club": "ac-monza-1912", "apps": 24, "goals": 3 },
+      { "season": "1971/72", "club": "a-c-perugia-calcio-1905", "apps": 12, "goals": 0 },
+      { "season": "1972/73", "clubName": "Unione Sportiva Rovereto" },
+      { "season": "1973/74", "club": "mantova-1911-1911", "apps": 27, "goals": 1 },
+      { "season": "1974/75", "club": "pescara-1936", "apps": 13, "goals": 0 },
+      { "season": "1975/76", "club": "sorrento-calcio-1945-1945", "apps": 27, "goals": 0 },
+      { "season": "1976/77", "club": "sorrento-calcio-1945-1945", "apps": 30, "goals": 4 },
+      { "season": "1977/78", "club": "us-alessandria-calcio-1912-1912", "apps": 16, "goals": 2 },
+      { "season": "1978/79", "clubName": "City Rende Football Club" },
+      { "season": "1979/80", "club": "a-c-r-messina-1900", "apps": 21, "goals": 1 },
+      { "season": "1980/81", "clubName": "Nuova Squinzano ASD" },
+      { "season": "1984/85", "clubName": "Unione Sportiva Antonio Toma Maglie" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3763505" }
+  ]
+}

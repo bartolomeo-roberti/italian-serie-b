@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Christian Capone" },
+  "born": "1999",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2018,
+    "mainClub": "pescara-1936",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "pescara-1936", "apps": 24, "goals": 6 },
+      { "season": "2018/19", "club": "pescara-1936", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "club": "a-c-perugia-calcio-1905", "apps": 20, "goals": 2 },
+      { "season": "2020/21", "club": "pescara-1936", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "ternana-calcio-1925", "apps": 17, "goals": 1 },
+      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 4, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q29024888" }
+  ]
+}

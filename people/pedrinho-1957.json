@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Pedrinho" },
+  "born": "1957",
+  "nationality": "BRA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1984,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1977/78", "clubName": "Sociedade Esportiva Palmeiras" },
+      { "season": "1978/79", "clubName": "Sociedade Esportiva Palmeiras" },
+      { "season": "1979/80", "clubName": "Sociedade Esportiva Palmeiras" },
+      { "season": "1980/81", "clubName": "Sociedade Esportiva Palmeiras" },
+      { "season": "1981/82", "clubName": "CR Vasco da Gama" },
+      { "season": "1982/83", "clubName": "CR Vasco da Gama" },
+      { "season": "1983/84", "club": "catania-1908", "apps": 27, "goals": 3 },
+      { "season": "1984/85", "club": "catania-1908", "apps": 35, "goals": 7 },
+      { "season": "1985/86", "club": "catania-1908", "apps": 26, "goals": 0 },
+      { "season": "1986/87", "clubName": "CR Vasco da Gama" },
+      { "season": "1987/88", "clubName": "Bangu Atlético Clube" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1533867" }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Stefano Marini" },
+  "born": "1968",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1992,
+    "mainClub": "pisa-sc-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1986/87", "clubName": "Montevarchi Calcio Aquila 1902" },
+      { "season": "1987/88", "clubName": "Montevarchi Calcio Aquila 1902" },
+      { "season": "1988/89", "clubName": "Montevarchi Calcio Aquila 1902" },
+      { "season": "1989/90", "clubName": "Montevarchi Calcio Aquila 1902" },
+      { "season": "1990/91", "club": "pisa-sc-1909", "apps": 12, "goals": 0 },
+      { "season": "1991/92", "club": "pisa-sc-1909", "apps": 11, "goals": 0 },
+      { "season": "1992/93", "club": "as-reggina-1914-1914", "apps": 29, "goals": 0 },
+      { "season": "1995/96", "clubName": "F.C. Ponsacco 1920 S.S.D." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3972580" }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Hrustic", "given": "Ajdin", "family": "Hrustic", "full": "Ajdin Hrustic" },
+  "born": "1996",
+  "nationality": "AUS",
+  "appearance": {
+    "height": 183,
+    "hairStyle": "curls",
+    "hairColour": "dark-brown",
+    "beardStyle": "goatee",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "u-s-salernitana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 194,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 21, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q29109911" }
+  ]
+}

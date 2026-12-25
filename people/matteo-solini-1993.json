@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Matteo Solini" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2023,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "ac-chievoverona-1929" },
+      { "season": "2012/13", "clubName": "F.C. Castiglione" },
+      { "season": "2013/14", "club": "a-c-reggiana-1919-1919", "apps": 20, "goals": 1 },
+      { "season": "2014/15", "clubName": "Real Vicenza" },
+      { "season": "2015/16", "clubName": "A.C. Renate" },
+      { "season": "2021/22", "club": "como-1907", "apps": 30, "goals": 1 },
+      { "season": "2022/23", "club": "como-1907", "apps": 8, "goals": 0 },
+      { "season": "2023/24", "club": "como-1907", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "club": "mantova-1911-1911", "apps": 21, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16235853" }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Antonio Porcino" },
+  "born": "1995",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 2019,
+    "mainClub": "us-livorno-1915-1915",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 80,
+        "vision": 99,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 175,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "as-reggina-1914-1914" },
+      { "season": "2018/19", "club": "us-livorno-1915-1915", "apps": 1, "goals": 1 },
+      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q56043552" }
+  ]
+}

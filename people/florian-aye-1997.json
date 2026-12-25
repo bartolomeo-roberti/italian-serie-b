@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Florian Ayé" },
+  "born": "1997",
+  "nationality": "FRA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2021,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2015/16", "clubName": "AJ Auxerre", "apps": 8, "goals": 1 },
+      { "season": "2020/21", "club": "brescia-1911", "apps": 37, "goals": 16 },
+      { "season": "2021/22", "club": "brescia-1911", "apps": 19, "goals": 4 },
+      { "season": "2022/23", "club": "brescia-1911", "apps": 37, "goals": 8 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q21004899" }
+  ]
+}

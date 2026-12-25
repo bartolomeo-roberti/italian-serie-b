@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Žan Benedičič" },
+  "born": "1995",
+  "nationality": "SVN",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 80,
+    "primeYear": 2015,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "milan-1899" },
+      { "season": "2014/15", "clubName": "Leeds United F.C." },
+      { "season": "2014/15", "club": "milan-1899" },
+      { "season": "2015/16", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2015/16", "club": "como-1907", "apps": 9, "goals": 0 },
+      { "season": "2016/17", "club": "ascoli-calcio-1898-fc-1898" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16977444" }
+  ]
+}

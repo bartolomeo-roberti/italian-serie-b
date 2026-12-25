@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Georgios Katidis" },
+  "born": "1993",
+  "nationality": "GRE",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2012,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 61,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 42,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 156,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "Aris Thessaloniki F.C." },
+      { "season": "2010/11", "clubName": "Aris Thessaloniki F.C." },
+      { "season": "2011/12", "clubName": "Aris Thessaloniki F.C." },
+      { "season": "2011/12", "clubName": "Aris Thessaloniki F.C." },
+      { "season": "2012/13", "clubName": "AEK Athens F.C." },
+      { "season": "2013/14", "club": "novara-calcio-1908", "apps": 10, "goals": 0 },
+      { "season": "2015/16", "clubName": "Levadiakos F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2758625" }
+  ]
+}

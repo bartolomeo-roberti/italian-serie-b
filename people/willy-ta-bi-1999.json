@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Willy Ta Bi" },
+  "born": "1999",
+  "nationality": "CIV",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2018,
+    "mainClub": "pescara-1936",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 99,
+        "reactions": 99,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2015/16", "clubName": "Moossou FC" },
+      { "season": "2016/17", "clubName": "Moossou FC" },
+      { "season": "2017/18", "clubName": "ASEC Mimosas" },
+      { "season": "2018/19", "clubName": "ASEC Mimosas" },
+      { "season": "2019/20", "club": "pescara-1936" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q82553690" }
+  ]
+}

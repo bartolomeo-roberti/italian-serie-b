@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Andrea Mei" },
+  "born": "1989",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2010,
+    "mainClub": "piacenza-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 61,
+        "determination": 99,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 99,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "f-c-crotone-1923", "apps": 0, "goals": 0 },
+      { "season": "2010/11", "club": "piacenza-1919", "apps": 14, "goals": 0 },
+      { "season": "2011/12", "clubName": "Inter Milan" },
+      { "season": "2011/12", "clubName": "VVV-Venlo", "apps": 11, "goals": 0 },
+      { "season": "2012/13", "clubName": "Inter Milan" },
+      { "season": "2014/15", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "2015/16", "clubName": "Alma Juventus Fano 1906", "apps": 14, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2014617" }
+  ]
+}

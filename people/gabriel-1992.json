@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Gabriel" },
+  "born": "1992",
+  "nationality": "BRA",
+  "appearance": { "height": 193 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2021,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 80,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 156,
+        "aerialCommand": 137,
+        "oneOnOnes": 156,
+        "gkPositioning": 156,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "Cruzeiro E.C." },
+      { "season": "2011/12", "clubName": "Cruzeiro E.C." },
+      { "season": "2012/13", "club": "milan-1899" },
+      { "season": "2013/14", "club": "milan-1899", "apps": 7, "goals": 0 },
+      { "season": "2014/15", "club": "ac-carpi-1909", "apps": 39, "conceded": 23 },
+      { "season": "2015/16", "club": "ssc-napoli-1926", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "club": "empoli-fc-1920", "apps": 16, "conceded": 14 },
+      { "season": "2018/19", "club": "a-c-perugia-calcio-1905", "apps": 36, "goals": 0 },
+      { "season": "2019/20", "club": "lecce-1908", "apps": 34, "goals": 0 },
+      { "season": "2020/21", "club": "lecce-1908", "apps": 38, "conceded": 47 },
+      { "season": "2021/22", "club": "lecce-1908", "apps": 31, "conceded": 22 },
+      { "season": "2022/23", "clubName": "Coritiba F.C." },
+      { "season": "2023/24", "clubName": "Coritiba F.C." },
+      { "season": "2024/25", "clubName": "Esporte Clube Juventude" },
+      { "season": "2025/26", "clubName": "E.C. Vitória" },
+      { "season": "2025/26", "clubName": "E.C. Vitória" },
+      { "season": "2025/26", "clubName": "Sport Club do Recife" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q961889" }
+  ]
+}

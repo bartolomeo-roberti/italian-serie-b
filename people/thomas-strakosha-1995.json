@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Thomas Strakosha" },
+  "born": "1995",
+  "nationality": "ALB",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 2018,
+    "mainClub": "u-s-salernitana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 250,
+        "shotStopping": 250,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
+        "gkPositioning": 232,
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 213
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "lazio-1900" },
+      { "season": "2014/15", "club": "lazio-1900" },
+      { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 10, "conceded": 15 },
+      { "season": "2016/17", "club": "lazio-1900", "apps": 21, "goals": 0 },
+      { "season": "2017/18", "club": "lazio-1900", "apps": 38, "goals": 0 },
+      { "season": "2018/19", "club": "lazio-1900", "apps": 35, "goals": 0 },
+      { "season": "2019/20", "club": "lazio-1900", "apps": 38, "goals": 0 },
+      { "season": "2020/21", "club": "lazio-1900", "apps": 9, "goals": 0 },
+      { "season": "2021/22", "club": "lazio-1900", "apps": 23, "goals": 0 },
+      { "season": "2022/23", "clubName": "Brentford F.C." },
+      { "season": "2023/24", "clubName": "Brentford F.C." },
+      { "season": "2024/25", "clubName": "AEK Athens F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17399584" }
+  ]
+}

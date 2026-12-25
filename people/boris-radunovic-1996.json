@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Boris Radunović" },
+  "born": "1996",
+  "nationality": "SRB",
+  "appearance": { "height": 194 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2022,
+    "mainClub": "cagliari-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 156,
+        "distribution": 99,
+        "sweeping": 118,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "FK Rad" },
+      { "season": "2014/15", "clubName": "FK Rad", "apps": 21, "goals": 0 },
+      { "season": "2015/16", "club": "atalanta-1907", "apps": 1, "goals": 0 },
+      { "season": "2016/17", "club": "u-s-avellino-1912-1912", "apps": 31, "conceded": 35 },
+      { "season": "2017/18", "club": "u-s-salernitana-1919-1919", "apps": 36, "goals": 0 },
+      { "season": "2018/19", "club": "us-cremonese-1903", "apps": 10, "goals": 0 },
+      { "season": "2022/23", "club": "cagliari-1920", "apps": 38, "conceded": 34 },
+      { "season": "2024/25", "club": "ssc-bari-1908", "apps": 37, "conceded": 37 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16239746" }
+  ]
+}

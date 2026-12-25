@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Vito De Lorentis" },
+  "born": "1955",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1976,
+    "mainClub": "varese-calcio-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "varese-calcio-1910", "apps": 5, "goals": 0 },
+      { "season": "1975/76", "club": "varese-calcio-1910", "apps": 32, "goals": 7 },
+      { "season": "1976/77", "club": "varese-calcio-1910", "apps": 31, "goals": 7 },
+      { "season": "1977/78", "club": "varese-calcio-1910", "apps": 27, "goals": 3 },
+      { "season": "1978/79", "club": "ternana-calcio-1925", "apps": 28, "goals": 1 },
+      { "season": "1979/80", "club": "matera-1933-1933", "apps": 20, "goals": 0 },
+      { "season": "1980/81", "clubName": "Giulianova Calcio", "apps": 25, "goals": 0 },
+      { "season": "1981/82", "clubName": "A.C. Legnano" },
+      { "season": "1982/83", "clubName": "A.C. Legnano" },
+      { "season": "1983/84", "clubName": "A.C. Legnano" },
+      { "season": "1984/85", "club": "novara-calcio-1908", "apps": 14, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4015062" }
+  ]
+}

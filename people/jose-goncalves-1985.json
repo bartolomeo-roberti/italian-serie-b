@@ -1,0 +1,110 @@
+{
+  "name": { "known": "José Gonçalves" },
+  "born": "1985",
+  "nationality": "POR",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2013,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2002/03", "clubName": "FC Basel" },
+      { "season": "2003/04", "clubName": "FC Basel" },
+      { "season": "2004/05", "club": "venezia-1907" },
+      { "season": "2005/06", "clubName": "FC Thun" },
+      { "season": "2005/06", "club": "venezia-1907" },
+      { "season": "2005/06", "clubName": "FC Thun" },
+      { "season": "2006/07", "clubName": "Heart of Midlothian F.C." },
+      { "season": "2007/08", "clubName": "Heart of Midlothian F.C." },
+      { "season": "2008/09", "clubName": "1. FC Nürnberg" },
+      { "season": "2008/09", "clubName": "Heart of Midlothian F.C." },
+      { "season": "2009/10", "clubName": "Heart of Midlothian F.C." },
+      { "season": "2011/12", "clubName": "FC St. Gallen" },
+      { "season": "2011/12", "clubName": "FC Sion", "apps": 5, "goals": 0 },
+      { "season": "2012/13", "clubName": "FC Sion" },
+      { "season": "2013/14", "clubName": "FC Sion" },
+      { "season": "2013/14", "clubName": "New England Revolution", "apps": 27, "goals": 1 },
+      { "season": "2014/15", "clubName": "New England Revolution", "apps": 29, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q677949" }
+  ]
+}

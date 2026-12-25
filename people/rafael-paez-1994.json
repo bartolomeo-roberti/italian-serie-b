@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Rafael Páez" },
+  "born": "1994",
+  "nationality": "ESP",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 2014,
+    "mainClub": "bologna-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "bologna-1909", "apps": 8, "goals": 0 },
+      { "season": "2015/16", "clubName": "AD Alcorcón", "apps": 8, "goals": 1 },
+      { "season": "2015/16", "clubName": "SD Eibar" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17612716" }
+  ]
+}

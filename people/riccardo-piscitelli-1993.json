@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Riccardo Piscitelli" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2013,
+    "mainClub": "benevento-calcio-1929",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 175,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 118,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "milan-1899" },
+      { "season": "2012/13", "club": "carrarese-calcio-1908-1908", "apps": 23, "goals": 0 },
+      { "season": "2013/14", "club": "benevento-calcio-1929", "apps": 3, "goals": 0 },
+      { "season": "2014/15", "club": "benevento-calcio-1929", "apps": 14, "goals": 0 },
+      { "season": "2015/16", "club": "benevento-calcio-1929", "apps": 7, "goals": 0 },
+      { "season": "2016/17", "club": "benevento-calcio-1929" },
+      { "season": "2017/18", "club": "benevento-calcio-1929" },
+      { "season": "2018/19", "club": "ac-carpi-1909" },
+      { "season": "2019/20", "clubName": "FC Dinamo Bucharest" },
+      { "season": "2020/21", "clubName": "C.D. Nacional" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7322926" }
+  ]
+}

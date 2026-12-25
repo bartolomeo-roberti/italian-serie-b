@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Nikita Contini" },
+  "born": "1996",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2019,
+    "mainClub": "virtus-entella-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 80,
+        "oneOnOnes": 118,
+        "gkPositioning": 99,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012/13", "club": "ssc-napoli-1926" },
+      { "season": "2015/16", "club": "spal-1907", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "club": "virtus-entella-1914", "apps": 32, "conceded": 44 },
+      { "season": "2021/22", "club": "f-c-crotone-1923", "apps": 7, "conceded": 9 },
+      { "season": "2021/22", "club": "lr-vicenza-1902" },
+      { "season": "2022/23", "club": "as-reggina-1914-1914", "apps": 8 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20740730" }
+  ]
+}

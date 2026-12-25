@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Balogh", "given": "Botond", "family": "Balogh", "full": "Botond Balogh" },
+  "born": "2002",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 189,
+    "hairStyle": "curls",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2023,
+    "mainClub": "parma-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 61,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "parma-1913", "apps": 3, "goals": 0 },
+      { "season": "2021/22", "club": "parma-1913", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "club": "parma-1913", "apps": 14, "goals": 0 },
+      { "season": "2023/24", "club": "parma-1913", "apps": 17, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q99519622" }
+  ]
+}

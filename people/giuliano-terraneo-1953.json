@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Giuliano Terraneo" },
+  "born": "1953",
+  "nationality": "ITA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1980,
+    "mainClub": "ac-monza-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 175,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 23,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 194,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 194
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1972/73", "clubName": "U.S.D. 1913 Seregno Calcio" },
+      { "season": "1973/74", "club": "ac-monza-1912" },
+      { "season": "1974/75", "club": "ac-monza-1912", "apps": 2, "goals": 0 },
+      { "season": "1975/76", "club": "ac-monza-1912", "apps": 21, "goals": 0 },
+      { "season": "1976/77", "club": "ac-monza-1912", "apps": 38, "conceded": 27 },
+      { "season": "1977/78", "club": "torino", "apps": 16, "goals": 0 },
+      { "season": "1978/79", "club": "torino", "apps": 29, "goals": 0 },
+      { "season": "1979/80", "club": "torino", "apps": 30, "goals": 0 },
+      { "season": "1980/81", "club": "torino", "apps": 30, "goals": 0 },
+      { "season": "1981/82", "club": "torino", "apps": 28, "goals": 0 },
+      { "season": "1982/83", "club": "torino", "apps": 30, "goals": 0 },
+      { "season": "1983/84", "club": "torino", "apps": 30, "goals": 0 },
+      { "season": "1984/85", "club": "milan-1899", "apps": 30, "goals": 0 },
+      { "season": "1985/86", "club": "milan-1899", "apps": 30, "goals": 0 },
+      { "season": "1986/87", "club": "lazio-1900", "apps": 38, "conceded": 28 },
+      { "season": "1987/88", "club": "lecce-1908", "apps": 23, "conceded": 13 },
+      { "season": "1988/89", "club": "lecce-1908", "apps": 34, "goals": 0 },
+      { "season": "1989/90", "club": "lecce-1908", "apps": 34, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3769441" }
+  ]
+}

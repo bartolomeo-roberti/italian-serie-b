@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Federico Frigerio" },
+  "born": "1958",
+  "nationality": "ITA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1983,
+    "mainClub": "calcio-foggia-1920-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "brescia-1911" },
+      { "season": "1978/79", "club": "ac-carpi-1909" },
+      { "season": "1979/80", "clubName": "U.S. Pergolettese 1932" },
+      { "season": "1980/81", "club": "calcio-foggia-1920-1920", "apps": 3, "goals": 0 },
+      { "season": "1981/82", "club": "calcio-foggia-1920-1920", "apps": 37, "goals": 2 },
+      { "season": "1982/83", "club": "pistoiese-fc-1921", "apps": 24, "goals": 1 },
+      { "season": "1983/84", "club": "taranto-sport-1927", "apps": 32, "goals": 2 },
+      { "season": "1984/85", "club": "taranto-sport-1927", "apps": 34, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3741722" }
+  ]
+}

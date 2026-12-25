@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Rubinho" },
+  "born": "1982",
+  "nationality": "BRA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2007,
+    "mainClub": "genoa-cfc-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 156,
+        "oneOnOnes": 194,
+        "gkPositioning": 175,
+        "distribution": 137,
+        "sweeping": 118,
+        "penaltySaving": 156
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2001/02", "clubName": "S.C. Corinthians Paulista" },
+      { "season": "2002/03", "clubName": "S.C. Corinthians Paulista" },
+      { "season": "2003/04", "clubName": "S.C. Corinthians Paulista" },
+      { "season": "2004/05", "clubName": "S.C. Corinthians Paulista" },
+      { "season": "2006/07", "club": "genoa-cfc-1893", "apps": 29, "goals": 0 },
+      { "season": "2007/08", "club": "genoa-cfc-1893", "apps": 29, "goals": 0 },
+      { "season": "2008/09", "club": "genoa-cfc-1893", "apps": 37, "goals": 0 },
+      { "season": "2009/10", "club": "palermo-1900" },
+      { "season": "2010/11", "club": "torino", "apps": 26, "conceded": 27 },
+      { "season": "2012/13", "club": "juventus-1897", "apps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q642934" }
+  ]
+}

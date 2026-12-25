@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Alessio Badari" },
+  "born": "1946",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1973,
+    "mainClub": "parma-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 99,
+        "strength": 213,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 80,
+        "flexibility": 61,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 80,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1963/64", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1964/65", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1965/66", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1966/67", "club": "a-c-reggiana-1919-1919", "apps": 10, "goals": 0 },
+      { "season": "1967/68", "club": "cagliari-1920" },
+      { "season": "1968/69", "club": "ac-monza-1912" },
+      { "season": "1968/69", "club": "varese-calcio-1910", "apps": 5, "goals": 0 },
+      { "season": "1973/74", "club": "modena-f-c-1912", "apps": 19, "goals": 0 },
+      { "season": "1974/75", "club": "parma-1913", "apps": 8, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q988161" }
+  ]
+}

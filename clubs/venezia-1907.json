@@ -1,0 +1,35 @@
+{
+  "name": "Venezia",
+  "fullName": "Venezia FC",
+  "shortName": "VNZ",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
+  "crest": { "partition": "per-bend", "charge": "serpens" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ff7e00",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black, orange trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ece3da",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ece3da",
+        "socks": "#ece3da",
+        "description": "cream, black trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q501245" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Veneto" }
+  }
+}

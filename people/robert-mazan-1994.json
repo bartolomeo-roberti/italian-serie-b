@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Róbert Mazáň" },
+  "born": "1994",
+  "nationality": "SVK",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 99,
+    "primeYear": 2018,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 137,
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 156,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 156,
+        "leadership": 61,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "FK AS Trenčín" },
+      { "season": "2011/12", "clubName": "FK AS Trenčín" },
+      { "season": "2012/13", "clubName": "FK AS Trenčín", "apps": 30, "goals": 0 },
+      { "season": "2014/15", "clubName": "FK Senica" },
+      { "season": "2015/16", "clubName": "Podbeskidzie Bielsko-Biała" },
+      { "season": "2015/16", "clubName": "MŠK Žilina", "apps": 17, "goals": 0 },
+      { "season": "2018/19", "club": "venezia-1907", "apps": 14, "goals": 6 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7386491" }
+  ]
+}

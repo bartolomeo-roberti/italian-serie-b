@@ -1,0 +1,34 @@
+{
+  "name": "AC Cesena",
+  "fullName": "Associazione Calcio Cesena",
+  "shortName": "ACC",
+  "country": "ITA",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#ffffff",
+        "description": "white; black shorts, white socks"
+      },
+      "away": {
+        "shirt": "#000000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#000000",
+        "description": "black, white trim; white shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q16848949" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+  }
+}

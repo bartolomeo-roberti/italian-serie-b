@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Karim Zedadka" },
+  "born": "2000",
+  "nationality": "FRA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2024,
+    "mainClub": "fc-sudtirol-1974",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2024/25", "club": "fc-sudtirol-1974", "apps": 18, "goals": 1 },
+      { "season": "2025/26", "club": "fc-sudtirol-1974", "apps": 29, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q103188799" }
+  ]
+}

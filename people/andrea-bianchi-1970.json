@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Andrea Bianchi" },
+  "born": "1970",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1994,
+    "mainClub": "cosenza-calcio-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 137,
+        "offTheBall": 61,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1988/89", "clubName": "AS Roma" },
+      { "season": "1989/90", "club": "udinese-1896", "apps": 5, "goals": 0 },
+      { "season": "1990/91", "club": "cosenza-calcio-1914", "apps": 15, "goals": 0 },
+      { "season": "1991/92", "club": "cosenza-calcio-1914" },
+      { "season": "1992/93", "club": "us-triestina-calcio-1918-1918", "apps": 20, "goals": 0 },
+      { "season": "1993/94", "club": "fidelis-andria-2018-1920", "apps": 29, "goals": 1 },
+      { "season": "1994/95", "club": "palermo-1900", "apps": 16, "goals": 1 },
+      { "season": "1995/96", "club": "siena-fc-1904", "apps": 27, "goals": 1 },
+      { "season": "1996/97", "club": "spal-1907", "apps": 16, "goals": 0 },
+      { "season": "1997/98", "club": "casertana-fc-1908" },
+      { "season": "1998/99", "clubName": "FC Rieti 1936" },
+      { "season": "1999/00", "clubName": "U.S. Poggibonsi" },
+      { "season": "1999/00", "club": "us-sambenedettese-1923" },
+      { "season": "2000/01", "clubName": "Q4005167" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1443644" }
+  ]
+}

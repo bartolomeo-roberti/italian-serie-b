@@ -1,0 +1,35 @@
+{
+  "name": "Calcio Foggia 1920",
+  "shortName": "FOG",
+  "country": "ITA",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
+  "crest": { "partition": "per-fess", "charge": "spica" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f7f7f7",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q139399" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Apulia" }
+  }
+}

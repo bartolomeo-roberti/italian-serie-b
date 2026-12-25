@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Salvatore Elia" },
+  "born": "1999",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2025,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 175,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "ss-juve-stabia-1907", "apps": 20, "goals": 1 },
+      { "season": "2021/22", "club": "benevento-calcio-1929", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "club": "palermo-1900", "apps": 10, "goals": 3 },
+      { "season": "2023/24", "club": "spezia-calcio-1906" },
+      { "season": "2024/25", "club": "spezia-calcio-1906", "apps": 31, "goals": 2 },
+      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 33, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q56690558" }
+  ]
+}

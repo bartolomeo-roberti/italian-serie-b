@@ -1,0 +1,102 @@
+{
+  "name": { "known": "José Cafaro" },
+  "born": "1948",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1977,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 23,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 137,
+        "gkPositioning": 118,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1967/68", "clubName": "Club Atlético Atlanta" },
+      { "season": "1969/70", "clubName": "Club Atlético Atlanta" },
+      { "season": "1973/74", "club": "milan-1899" },
+      { "season": "1974/75", "club": "ss-barletta-1922-1922" },
+      { "season": "1975/76", "club": "brescia-1911", "apps": 25, "conceded": 25 },
+      { "season": "1976/77", "club": "brescia-1911", "apps": 27, "conceded": 34 },
+      { "season": "1977/78", "club": "cavese-1919-1919", "apps": 38, "goals": 0 },
+      { "season": "1978/79", "club": "cavese-1919-1919", "apps": 32, "goals": 0 },
+      { "season": "1979/80", "clubName": "Talleres de Córdoba" },
+      { "season": "1984/85", "clubName": "Club El Porvenir" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1489925" }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Agustín Olivera" },
+  "born": "1992",
+  "nationality": "URU",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2014,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 99,
+        "elevation": 42,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 194,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "Centro Atlético Fénix" },
+      { "season": "2014/15", "clubName": "Centro Atlético Fénix" },
+      { "season": "2015/16", "club": "modena-f-c-1912" },
+      { "season": "2016/17", "club": "unione-sportiva-catanzaro-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17352941" }
+  ]
+}

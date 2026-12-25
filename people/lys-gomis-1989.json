@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Lys Gomis" },
+  "born": "1989",
+  "nationality": "SEN",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2014,
+    "mainClub": "torino",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 99,
+        "distribution": 42,
+        "sweeping": 61,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2007/08", "club": "torino" },
+      { "season": "2008/09", "club": "spal-1907" },
+      { "season": "2009/10", "club": "torino" },
+      { "season": "2010/11", "club": "calcio-foggia-1920-1920" },
+      { "season": "2010/11", "clubName": "Casale FBC" },
+      { "season": "2011/12", "club": "torino", "apps": 1, "goals": 0 },
+      { "season": "2012/13", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2013/14", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2014/15", "club": "fc-trapani-1905-1905", "apps": 30, "goals": 0 },
+      { "season": "2015/16", "club": "frosinone-calcio-1928" },
+      { "season": "2016/17", "clubName": "ACS Poli Timișoara" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6710078" }
+  ]
+}

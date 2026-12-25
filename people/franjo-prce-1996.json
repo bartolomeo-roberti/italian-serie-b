@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Franjo Prce" },
+  "born": "1996",
+  "nationality": "CRO",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 61,
+    "primeYear": 2025,
+    "mainClub": "u-s-salernitana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 61,
+        "anticipation": 99,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "u-s-salernitana-1919-1919" },
+      { "season": "2016/17", "club": "brescia-1911" },
+      { "season": "2025/26", "clubName": "FC Petrolul Ploiești", "apps": 14, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q26585472" }
+  ]
+}

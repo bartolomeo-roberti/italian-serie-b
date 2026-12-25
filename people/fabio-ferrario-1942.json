@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Fabio Ferrario" },
+  "born": "1942",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1968,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1962/63", "clubName": "Sondrio Calcio" },
+      { "season": "1963/64", "clubName": "Sondrio Calcio" },
+      { "season": "1964/65", "club": "empoli-fc-1920" },
+      { "season": "1965/66", "club": "as-reggina-1914-1914", "apps": 23, "goals": 6 },
+      { "season": "1966/67", "club": "as-reggina-1914-1914", "apps": 30, "goals": 7 },
+      { "season": "1967/68", "club": "as-reggina-1914-1914", "apps": 26, "goals": 7 },
+      { "season": "1968/69", "club": "as-reggina-1914-1914", "apps": 14, "goals": 2 },
+      { "season": "1969/70", "club": "acf-fiorentina-1926", "apps": 1, "goals": 0 },
+      { "season": "1970/71", "club": "calcio-foggia-1920-1920", "apps": 1, "goals": 0 },
+      { "season": "1971/72", "club": "palermo-1900", "apps": 18, "goals": 3 },
+      { "season": "1972/73", "club": "lucchese-1905-1905", "apps": 23, "goals": 11 },
+      { "season": "1973/74", "club": "lucchese-1905-1905", "apps": 34, "goals": 12 },
+      { "season": "1974/75", "club": "lucchese-1905-1905", "apps": 26, "goals": 6 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3737703" }
+  ]
+}

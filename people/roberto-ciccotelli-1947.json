@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Roberto Ciccotelli" },
+  "born": "1947",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1975,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "ssc-ancona-1905" },
+      { "season": "1968/69", "clubName": "Pol. Alghero" },
+      { "season": "1969/70", "clubName": "Giulianova Calcio" },
+      { "season": "1970/71", "clubName": "Giulianova Calcio" },
+      { "season": "1971/72", "clubName": "Giulianova Calcio", "apps": 36, "goals": 11 },
+      { "season": "1972/73", "clubName": "Giulianova Calcio", "apps": 33, "goals": 5 },
+      { "season": "1973/74", "clubName": "Giulianova Calcio", "apps": 38, "goals": 11 },
+      { "season": "1974/75", "clubName": "Giulianova Calcio", "apps": 37, "goals": 10 },
+      { "season": "1975/76", "club": "a-c-perugia-calcio-1905", "apps": 13, "goals": 3 },
+      { "season": "1976/77", "club": "a-c-perugia-calcio-1905", "apps": 18, "goals": 3 },
+      { "season": "1977/78", "club": "ternana-calcio-1925", "apps": 18, "goals": 2 },
+      { "season": "1978/79", "club": "u-s-salernitana-1919-1919", "apps": 21, "goals": 1 },
+      { "season": "1979/80", "clubName": "Giulianova Calcio", "apps": 13, "goals": 4 },
+      { "season": "1980/81", "clubName": "Giulianova Calcio", "apps": 17, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1614712" }
+  ]
+}

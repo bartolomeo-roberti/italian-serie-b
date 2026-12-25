@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Giuseppe Unere" },
+  "born": "1946",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1971,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1962/63", "clubName": "Asti Calcio Football Club S.r.l." },
+      { "season": "1965/66", "club": "torino" },
+      { "season": "1966/67", "club": "ssc-ancona-1905", "apps": 27, "goals": 5 },
+      { "season": "1967/68", "club": "catania-1908", "apps": 25, "goals": 1 },
+      { "season": "1968/69", "club": "torino", "apps": 1, "goals": 0 },
+      { "season": "1969/70", "club": "piacenza-1919", "apps": 26, "goals": 2 },
+      { "season": "1970/71", "club": "us-livorno-1915-1915", "apps": 31, "goals": 2 },
+      { "season": "1971/72", "club": "novara-calcio-1908", "apps": 33, "goals": 3 },
+      { "season": "1972/73", "club": "taranto-sport-1927", "apps": 15, "goals": 0 },
+      { "season": "1973/74", "club": "us-alessandria-calcio-1912-1912", "apps": 18, "goals": 0 },
+      { "season": "1974/75", "club": "us-alessandria-calcio-1912-1912", "apps": 13, "goals": 1 },
+      { "season": "1975/76", "clubName": "U.S.D. Novese" },
+      { "season": "1976/77", "clubName": "Asti Calcio Football Club S.r.l." },
+      { "season": "1977/78", "clubName": "Asti Calcio Football Club S.r.l." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3771565" }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Roko Jureškin" },
+  "born": "2000",
+  "nationality": "CRO",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 2023,
+    "mainClub": "pisa-sc-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 61,
+        "strength": 42,
+        "stamina": 80,
+        "elevation": 42,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 80,
+        "leadership": 42,
+        "flair": 42,
+        "determination": 61,
+        "aggression": 42,
+        "bravery": 42,
+        "stability": 42,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 42,
+        "vision": 61,
+        "decisions": 42,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 61,
+        "versatility": 61,
+        "adaptability": 42,
+        "injuryResistance": 61,
+        "sportsmanship": 61,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 61,
+        "bigGameTemperament": 23
+      }
+    },
+    "career": [
+      { "season": "2022/23", "club": "benevento-calcio-1929" },
+      { "season": "2022/23", "club": "pisa-sc-1909", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "pisa-sc-1909" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q66490991" }
+  ]
+}

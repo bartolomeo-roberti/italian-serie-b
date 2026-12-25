@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Gaspar Iñíguez" },
+  "born": "1994",
+  "nationality": "ARG",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2015,
+    "mainClub": "ascoli-calcio-1898-fc-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "Argentinos Juniors" },
+      { "season": "2012/13", "clubName": "Argentinos Juniors" },
+      { "season": "2013/14", "clubName": "Argentinos Juniors" },
+      { "season": "2014/15", "clubName": "Argentinos Juniors" },
+      { "season": "2015/16", "club": "ac-carpi-1909" },
+      { "season": "2015/16", "club": "udinese-1896" },
+      { "season": "2015/16", "clubName": "Granada CF" },
+      { "season": "2016/17", "club": "udinese-1896" },
+      { "season": "2018/19", "club": "ascoli-calcio-1898-fc-1898" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3758619" }
+  ]
+}

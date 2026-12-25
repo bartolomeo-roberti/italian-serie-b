@@ -1,0 +1,35 @@
+{
+  "name": "Como",
+  "fullName": "Como 1907",
+  "shortName": "COM",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "plain", "charge": "piscis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#215aae",
+        "pattern": "plain",
+        "trim": "#215aae",
+        "shorts": "#ffffff",
+        "socks": "#215aae",
+        "description": "royal blue; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#000055",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1120838" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Lombardy" }
+  }
+}

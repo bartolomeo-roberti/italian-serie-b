@@ -1,0 +1,36 @@
+{
+  "name": "Atalanta",
+  "fullName": "Atalanta Bergamasca Calcio",
+  "shortName": "ATA",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-pale", "charge": "mons" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0060f0",
+        "pattern": "stripes",
+        "patternColour": "#151515",
+        "trim": "#000000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "blue and black vertical stripes, black trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#000000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, black trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1886" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Lombardy" }
+  }
+}

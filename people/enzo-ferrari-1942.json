@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Enzo Ferrari" },
+  "born": "1942",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1968,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1961/62", "clubName": "S.S.D. Calcio San Donà" },
+      { "season": "1962/63", "clubName": "S.S.D. Calcio San Donà" },
+      { "season": "1963/64", "clubName": "Forlì F.C." },
+      { "season": "1964/65", "club": "s-s-arezzo-1923", "apps": 21, "goals": 3 },
+      { "season": "1965/66", "club": "s-s-arezzo-1923", "apps": 21, "goals": 7 },
+      { "season": "1966/67", "club": "s-s-arezzo-1923", "apps": 38, "goals": 10 },
+      { "season": "1967/68", "club": "genoa-cfc-1893", "apps": 37, "goals": 13 },
+      { "season": "1968/69", "club": "palermo-1900", "apps": 27, "goals": 5 },
+      { "season": "1969/70", "club": "palermo-1900", "apps": 24, "goals": 3 },
+      { "season": "1970/71", "club": "palermo-1900", "apps": 26, "goals": 2 },
+      { "season": "1971/72", "club": "palermo-1900", "apps": 35, "goals": 12 },
+      { "season": "1972/73", "club": "ac-monza-1912", "apps": 25, "goals": 4 },
+      { "season": "1973/74", "club": "us-livorno-1915-1915", "apps": 26, "goals": 2 },
+      { "season": "1974/75", "club": "udinese-1896", "apps": 30, "goals": 4 },
+      { "season": "1975/76", "club": "udinese-1896", "apps": 28, "goals": 5 },
+      { "season": "1976/77", "clubName": "Clodiense S.S.D." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3726522" }
+  ]
+}

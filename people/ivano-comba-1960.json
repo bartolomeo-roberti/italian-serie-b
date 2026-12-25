@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Ivano Comba" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1985,
+    "mainClub": "piacenza-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "juventus-1897" },
+      { "season": "1979/80", "club": "ternana-calcio-1925", "apps": 1, "goals": 0 },
+      { "season": "1980/81", "club": "spezia-calcio-1906", "apps": 27, "goals": 1 },
+      { "season": "1981/82", "clubName": "A.S.D. Sant'Angelo" },
+      { "season": "1982/83", "club": "piacenza-1919" },
+      { "season": "1983/84", "club": "piacenza-1919", "apps": 32, "goals": 0 },
+      { "season": "1984/85", "club": "piacenza-1919", "apps": 19, "goals": 1 },
+      { "season": "1985/86", "club": "piacenza-1919", "apps": 23, "goals": 0 },
+      { "season": "1986/87", "club": "piacenza-1919", "apps": 28, "goals": 0 },
+      { "season": "1987/88", "club": "piacenza-1919", "apps": 31, "goals": 0 },
+      { "season": "1988/89", "club": "spal-1907", "apps": 23, "goals": 0 },
+      { "season": "1989/90", "clubName": "San Frediano Rondinella S.S." },
+      { "season": "1990/91", "clubName": "S.S. Formia Calcio" },
+      { "season": "1991/92", "clubName": "S.S. Formia Calcio" },
+      { "season": "1992/93", "clubName": "Pinerolo Football Club" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q19884105" }
+  ]
+}

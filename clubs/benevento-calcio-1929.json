@@ -1,0 +1,36 @@
+{
+  "name": "Benevento Calcio",
+  "fullName": "Benevento Football Club",
+  "shortName": "BEN",
+  "country": "ITA",
+  "founded": "1929",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#ffe500",
+        "trim": "#ff0000",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "red and yellow vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fbfbfb",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q652516" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Campania" }
+  }
+}

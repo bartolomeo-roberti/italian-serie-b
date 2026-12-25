@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Gianluca Pacchiarotti" },
+  "born": "1963",
+  "nationality": "ITA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1984,
+    "mainClub": "pescara-1936",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "pescara-1936" },
+      { "season": "1978/79", "club": "pescara-1936" },
+      { "season": "1979/80", "club": "pescara-1936" },
+      { "season": "1980/81", "club": "pescara-1936", "apps": 1, "goals": 0 },
+      { "season": "1981/82", "club": "pescara-1936", "apps": 3, "conceded": 8 },
+      { "season": "1982/83", "club": "pescara-1936", "apps": 2, "goals": 0 },
+      { "season": "1983/84", "club": "pescara-1936" },
+      { "season": "1984/85", "club": "pescara-1936", "apps": 5, "conceded": 3 },
+      { "season": "1985/86", "club": "casertana-fc-1908", "apps": 2, "goals": 0 },
+      { "season": "1986/87", "clubName": "Schalke 04" },
+      { "season": "1987/88", "clubName": "A.S.D. Termoli Calcio 1920" },
+      { "season": "1988/89", "clubName": "A.S.D. Termoli Calcio 1920" },
+      { "season": "1989/90", "clubName": "A.S.D. Termoli Calcio 1920" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3763276" }
+  ]
+}

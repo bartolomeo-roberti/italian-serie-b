@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Alessandro Plizzari" },
+  "born": "2000",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2020,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 80,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2017/18", "club": "ternana-calcio-1925", "apps": 19, "goals": 0 },
+      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 0, "goals": 0 },
+      { "season": "2020/21", "club": "as-reggina-1914-1914", "apps": 10, "goals": 0 },
+      { "season": "2021/22", "club": "lecce-1908", "apps": 3, "conceded": 3 },
+      { "season": "2025/26", "club": "venezia-1907", "apps": 9, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q30228749" }
+  ]
+}

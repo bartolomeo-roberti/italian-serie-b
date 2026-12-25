@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Antonio Annibale" },
+  "born": "1940",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1966,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 137,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 118,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1959/60", "clubName": "Inter Milan", "apps": 3, "goals": 0 },
+      { "season": "1960/61", "clubName": "Inter Milan", "apps": 1, "goals": 0 },
+      { "season": "1961/62", "clubName": "AC Cesena", "apps": 34, "goals": 0 },
+      { "season": "1962/63", "clubName": "AC Cesena", "apps": 24, "goals": 0 },
+      { "season": "1963/64", "club": "calcio-lecco-1912-1912", "apps": 6, "goals": 0 },
+      { "season": "1964/65", "clubName": "AC Cesena", "apps": 34, "goals": 0 },
+      { "season": "1965/66", "clubName": "AC Cesena", "apps": 33, "goals": 0 },
+      { "season": "1966/67", "clubName": "AC Cesena", "apps": 31, "goals": 0 },
+      { "season": "1967/68", "club": "pisa-sc-1909", "apps": 32, "goals": 0 },
+      { "season": "1968/69", "club": "pisa-sc-1909", "apps": 29, "goals": 0 },
+      { "season": "1969/70", "club": "pisa-sc-1909", "apps": 15, "goals": 0 },
+      { "season": "1970/71", "club": "ac-cesena", "apps": 32, "conceded": 23 },
+      { "season": "1971/72", "club": "ac-cesena", "apps": 9, "conceded": 5 },
+      { "season": "1972/73", "club": "rimini-fc-1912", "apps": 10, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q981575" }
+  ]
+}

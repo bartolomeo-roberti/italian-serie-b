@@ -1,0 +1,34 @@
+{
+  "name": "Torino",
+  "fullName": "Torino Football Club",
+  "shortName": "TOR",
+  "country": "ITA",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-pale", "charge": "gladius" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#691b25",
+        "pattern": "plain",
+        "trim": "#641923",
+        "shorts": "#ffffff",
+        "socks": "#65001b",
+        "description": "maroon; white shorts, maroon socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#641923",
+        "shorts": "#65001b",
+        "socks": "#691b25",
+        "description": "white, maroon trim; maroon shorts, maroon socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2768" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Piedmont" }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Anej Lovrečič" },
+  "born": "1987",
+  "nationality": "SVN",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "left",
+    "stature": 42,
+    "primeYear": 2012,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 137,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 42,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 80,
+        "leadership": 99,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 80,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "FC Koper", "apps": 12, "goals": 0 },
+      { "season": "2006/07", "clubName": "FC Koper", "apps": 22, "goals": 2 },
+      { "season": "2007/08", "club": "lecce-1908", "apps": 1, "goals": 0 },
+      { "season": "2008/09", "clubName": "NK Celje", "apps": 13, "goals": 3 },
+      { "season": "2009/10", "clubName": "NK Celje", "apps": 28, "goals": 8 },
+      { "season": "2010/11", "clubName": "NK Olimpija Ljubljana", "apps": 29, "goals": 6 },
+      { "season": "2011/12", "clubName": "NK Olimpija Ljubljana", "apps": 23, "goals": 5 },
+      { "season": "2012/13", "clubName": "NK Olimpija Ljubljana", "apps": 26, "goals": 5 },
+      { "season": "2013/14", "clubName": "FC Vaslui" },
+      { "season": "2014/15", "clubName": "FK Vardar" },
+      { "season": "2014/15", "clubName": "NK Celje" },
+      { "season": "2015/16", "clubName": "FK Voždovac" },
+      { "season": "2015/16", "clubName": "Ayia Napa F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3616587" }
+  ]
+}

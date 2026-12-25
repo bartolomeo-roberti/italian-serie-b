@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Fatmir Hysenbelliu" },
+  "born": "1992",
+  "nationality": "ALB",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2014,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 23,
+        "longShots": 61,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 137,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 42,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 137,
+        "determination": 99,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 213,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "ssc-bari-1908" },
+      { "season": "2012/13", "club": "ssc-bari-1908" },
+      { "season": "2013/14", "clubName": "K.F. Tirana" },
+      { "season": "2013/14", "clubName": "K.F. Tirana" },
+      { "season": "2014/15", "clubName": "Partizani Tirana" },
+      { "season": "2014/15", "clubName": "KF Teuta Durrës" },
+      { "season": "2015/16", "clubName": "KS Dinamo Tirana" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3740127" }
+  ]
+}

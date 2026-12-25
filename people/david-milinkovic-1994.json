@@ -1,0 +1,97 @@
+{
+  "name": { "known": "David Milinković" },
+  "born": "1994",
+  "nationality": "FRA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "left",
+    "stature": 42,
+    "primeYear": 2020,
+    "mainClub": "ternana-calcio-1925",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 156,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 175,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 23,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "ternana-calcio-1925" },
+      { "season": "2015/16", "club": "u-s-salernitana-1919-1919" },
+      { "season": "2015/16", "club": "asd-lanciano-calcio-1920" },
+      { "season": "2020/21", "clubName": "Vancouver Whitecaps FC" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q27049180" }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Ivan Kelava" },
+  "born": "1988",
+  "nationality": "CRO",
+  "appearance": { "height": 195 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2012,
+    "mainClub": "ac-carpi-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 118,
+        "oneOnOnes": 80,
+        "gkPositioning": 99,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "GNK Dinamo Zagreb" },
+      { "season": "2007/08", "clubName": "GNK Dinamo Zagreb", "apps": 7, "goals": 0 },
+      { "season": "2008/09", "clubName": "GNK Dinamo Zagreb", "apps": 10, "goals": 0 },
+      { "season": "2009/10", "clubName": "GNK Dinamo Zagreb" },
+      { "season": "2009/10", "clubName": "NK Lokomotiva" },
+      { "season": "2010/11", "clubName": "GNK Dinamo Zagreb" },
+      { "season": "2011/12", "clubName": "GNK Dinamo Zagreb", "apps": 27, "goals": 0 },
+      { "season": "2012/13", "clubName": "GNK Dinamo Zagreb", "apps": 33, "goals": 0 },
+      { "season": "2013/14", "club": "udinese-1896", "apps": 10, "goals": 0 },
+      { "season": "2014/15", "club": "ac-carpi-1909", "apps": 1, "conceded": 2 },
+      { "season": "2015/16", "clubName": "FC Spartak Trnava" },
+      { "season": "2015/16", "clubName": "Granada CF" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q222808" }
+  ]
+}

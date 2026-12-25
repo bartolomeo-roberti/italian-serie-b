@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Ivan Piccoli" },
+  "born": "1981",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2006,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1998/99", "clubName": "AC Cesena" },
+      { "season": "1999/00", "club": "ac-cesena" },
+      { "season": "2000/01", "clubName": "AC Cesena" },
+      { "season": "2001/02", "clubName": "AC Cesena" },
+      { "season": "2002/03", "clubName": "AC Cesena", "apps": 19, "goals": 4 },
+      { "season": "2002/03", "clubName": "Faenza Calcio" },
+      { "season": "2003/04", "clubName": "AC Cesena", "apps": 25, "goals": 2 },
+      { "season": "2004/05", "club": "ac-cesena", "apps": 33, "goals": 3 },
+      { "season": "2005/06", "club": "ac-cesena", "apps": 33, "goals": 2 },
+      { "season": "2006/07", "club": "ac-cesena", "apps": 18, "goals": 1 },
+      { "season": "2007/08", "club": "ac-cesena", "apps": 10, "goals": 0 },
+      { "season": "2008/09", "club": "ssc-ancona-1905", "apps": 1, "goals": 0 },
+      { "season": "2009/10", "club": "ssc-ancona-1905", "apps": 15, "goals": 0 },
+      { "season": "2010/11", "clubName": "Alma Juventus Fano 1906" },
+      { "season": "2011/12", "clubName": "Alma Juventus Fano 1906", "apps": 23, "goals": 6 },
+      { "season": "2013/14", "clubName": "Santarcangelo Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3804751" }
+  ]
+}

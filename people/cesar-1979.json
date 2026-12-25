@@ -1,0 +1,108 @@
+{
+  "name": { "known": "César" },
+  "born": "1979",
+  "nationality": "BRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2009,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2000/01", "clubName": "Fluminense F.C." },
+      { "season": "2001/02", "clubName": "Fluminense F.C." },
+      { "season": "2002/03", "clubName": "Fluminense F.C." },
+      { "season": "2004/05", "club": "catania-1908" },
+      { "season": "2005/06", "club": "catania-1908", "apps": 29, "goals": 2 },
+      { "season": "2006/07", "club": "catania-1908", "apps": 8, "goals": 0 },
+      { "season": "2007/08", "club": "ac-chievoverona-1929", "apps": 36, "goals": 4 },
+      { "season": "2008/09", "club": "ac-chievoverona-1929" },
+      { "season": "2009/10", "club": "calcio-padova-1910", "apps": 38, "goals": 0 },
+      { "season": "2010/11", "club": "calcio-padova-1910", "apps": 40, "goals": 0 },
+      { "season": "2011/12", "club": "ss-juve-stabia-1907" },
+      { "season": "2012/13", "club": "us-cremonese-1903" },
+      { "season": "2012/13", "club": "virtus-entella-1914", "apps": 29, "goals": 1 },
+      { "season": "2013/14", "club": "virtus-entella-1914", "apps": 29, "goals": 3 },
+      { "season": "2014/15", "club": "virtus-entella-1914", "apps": 30, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q646471" }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Mirko Pigliacelli" },
+  "born": "1993",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2022,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 23,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 194,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 156,
+        "aerialCommand": 99,
+        "oneOnOnes": 175,
+        "gkPositioning": 137,
+        "distribution": 156,
+        "sweeping": 118,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "AS Roma" },
+      { "season": "2012/13", "club": "sassuolo-1920", "apps": 1, "goals": 0 },
+      { "season": "2013/14", "club": "pescara-1936" },
+      { "season": "2013/14", "club": "as-reggina-1914-1914", "apps": 21, "goals": 0 },
+      { "season": "2014/15", "club": "frosinone-calcio-1928", "apps": 17, "goals": 0 },
+      { "season": "2015/16", "club": "fc-pro-vercelli-1892-1892", "apps": 39, "conceded": 46 },
+      { "season": "2016/17", "club": "fc-trapani-1905-1905" },
+      { "season": "2017/18", "club": "pescara-1936" },
+      { "season": "2017/18", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "2018/19", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "2018/19", "clubName": "CS Universitatea Craiova", "apps": 26, "goals": 1 },
+      { "season": "2019/20", "clubName": "CS Universitatea Craiova", "apps": 20, "goals": 0 },
+      { "season": "2020/21", "clubName": "CS Universitatea Craiova", "apps": 30, "goals": 0 },
+      { "season": "2021/22", "clubName": "CS Universitatea Craiova", "apps": 26, "goals": 0 },
+      { "season": "2022/23", "club": "palermo-1900", "apps": 38, "conceded": 49 },
+      { "season": "2023/24", "club": "palermo-1900", "apps": 36, "conceded": 51 },
+      { "season": "2024/25", "club": "unione-sportiva-catanzaro-1927", "apps": 25, "conceded": 26 },
+      { "season": "2025/26", "club": "unione-sportiva-catanzaro-1927", "apps": 10, "conceded": 10 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18637876" }
+  ]
+}

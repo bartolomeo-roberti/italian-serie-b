@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Andrea Nalini" },
+  "born": "1990",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2018,
+    "mainClub": "f-c-crotone-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 213,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "club": "f-c-crotone-1923", "apps": 7, "goals": 1 },
+      { "season": "2019/20", "club": "f-c-crotone-1923", "apps": 6, "goals": 0 },
+      { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 4, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q27881240" }
+  ]
+}

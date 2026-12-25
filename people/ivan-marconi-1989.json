@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Ivan Marconi" },
+  "born": "1989",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2018,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "A.C. Lumezzane" },
+      { "season": "2008/09", "club": "u-c-sampdoria-1946" },
+      { "season": "2009/10", "club": "as-gubbio-1910-1913", "apps": 26, "goals": 0 },
+      { "season": "2010/11", "clubName": "Savona F.B.C." },
+      { "season": "2011/12", "clubName": "Savona F.B.C." },
+      { "season": "2012/13", "clubName": "Savona F.B.C." },
+      { "season": "2013/14", "clubName": "Savona F.B.C." },
+      { "season": "2014/15", "clubName": "Savona F.B.C." },
+      { "season": "2015/16", "club": "us-cremonese-1903", "apps": 25, "goals": 0 },
+      { "season": "2017/18", "club": "us-cremonese-1903", "apps": 24, "goals": 0 },
+      { "season": "2018/19", "club": "us-cremonese-1903" },
+      { "season": "2022/23", "club": "palermo-1900", "apps": 29, "goals": 3 },
+      { "season": "2023/24", "club": "palermo-1900", "apps": 10, "goals": 0 },
+      { "season": "2025/26", "club": "virtus-entella-1914", "apps": 12, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6096881" }
+  ]
+}

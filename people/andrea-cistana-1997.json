@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Andrea Cistana" },
+  "born": "1997",
+  "nationality": "ITA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2021,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "brescia-1911", "apps": 30, "goals": 0 },
+      { "season": "2020/21", "club": "brescia-1911", "apps": 13, "goals": 1 },
+      { "season": "2021/22", "club": "brescia-1911", "apps": 37, "goals": 4 },
+      { "season": "2022/23", "club": "brescia-1911", "apps": 17, "goals": 2 },
+      { "season": "2023/24", "club": "brescia-1911", "apps": 22, "goals": 0 },
+      { "season": "2024/25", "club": "brescia-1911", "apps": 22, "goals": 1 },
+      { "season": "2025/26", "club": "ssc-bari-1908", "apps": 17, "goals": 0 },
+      { "season": "2025/26", "club": "spezia-calcio-1906" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q58009245" }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Haris Škoro" },
+  "born": "1962",
+  "nationality": "YUG",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1988,
+    "mainClub": "torino",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 232,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 118,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1982/83", "clubName": "FK Željezničar Sarajevo" },
+      { "season": "1983/84", "clubName": "FK Željezničar Sarajevo" },
+      { "season": "1984/85", "clubName": "FK Željezničar Sarajevo" },
+      { "season": "1985/86", "clubName": "FK Željezničar Sarajevo" },
+      { "season": "1986/87", "clubName": "FK Željezničar Sarajevo" },
+      { "season": "1987/88", "clubName": "GNK Dinamo Zagreb" },
+      { "season": "1988/89", "club": "torino", "apps": 32, "goals": 7 },
+      { "season": "1989/90", "club": "torino", "apps": 32, "goals": 8 },
+      { "season": "1990/91", "club": "torino", "apps": 23, "goals": 2 },
+      { "season": "1991/92", "clubName": "FC Zürich", "apps": 15, "goals": 3 },
+      { "season": "1992/93", "clubName": "FC Zürich", "apps": 31, "goals": 4 },
+      { "season": "1993/94", "clubName": "FC Zürich" },
+      { "season": "1994/95", "clubName": "FC Zürich" },
+      { "season": "1995/96", "clubName": "FC Baden" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1451200" }
+  ]
+}

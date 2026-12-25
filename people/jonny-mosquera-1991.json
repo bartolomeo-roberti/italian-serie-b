@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Jonny Mosquera" },
+  "born": "1991",
+  "nationality": "COL",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2014,
+    "mainClub": "us-livorno-1915-1915",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2009/10", "clubName": "Envigado Fútbol Club", "apps": 11, "goals": 0 },
+      { "season": "2010/11", "clubName": "Envigado Fútbol Club", "apps": 18, "goals": 0 },
+      { "season": "2011/12", "clubName": "Envigado Fútbol Club", "apps": 32, "goals": 1 },
+      { "season": "2012/13", "clubName": "Envigado Fútbol Club" },
+      { "season": "2013/14", "club": "us-livorno-1915-1915", "apps": 7, "goals": 0 },
+      { "season": "2014/15", "club": "us-livorno-1915-1915", "apps": 14, "goals": 0 },
+      { "season": "2015/16", "clubName": "Envigado Fútbol Club", "apps": 15, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5934128" }
+  ]
+}

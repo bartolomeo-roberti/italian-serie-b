@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Federico Mattiello" },
+  "born": "1995",
+  "nationality": "ITA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 42,
+    "primeYear": 2015,
+    "mainClub": "us-alessandria-calcio-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 42,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "juventus-1897" },
+      { "season": "2015/16", "club": "ac-chievoverona-1929", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16236889" }
+  ]
+}

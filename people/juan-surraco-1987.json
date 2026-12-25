@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Juan Surraco" },
+  "born": "1987",
+  "nationality": "URU",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "RMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "ssc-ancona-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 213,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2005/06", "clubName": "Central Español" },
+      { "season": "2006/07", "club": "udinese-1896" },
+      { "season": "2006/07", "clubName": "Central Español" },
+      { "season": "2007/08", "club": "a-c-r-messina-1900", "apps": 24, "goals": 0 },
+      { "season": "2008/09", "club": "ssc-ancona-1905", "apps": 33, "goals": 2 },
+      { "season": "2009/10", "club": "ssc-ancona-1905", "apps": 38, "goals": 3 },
+      { "season": "2010/11", "club": "us-livorno-1915-1915", "apps": 25, "goals": 5 },
+      { "season": "2011/12", "club": "torino", "apps": 23, "goals": 1 },
+      { "season": "2012/13", "club": "modena-f-c-1912", "apps": 27, "goals": 1 },
+      { "season": "2013/14", "club": "as-cittadella-1973" },
+      { "season": "2014/15", "club": "us-livorno-1915-1915" },
+      { "season": "2015/16", "clubName": "El Tanque Sisley" },
+      { "season": "2015/16", "club": "lecce-1908", "apps": 28, "goals": 6 },
+      { "season": "2016/17", "club": "ternana-calcio-1925" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q958533" }
+  ]
+}

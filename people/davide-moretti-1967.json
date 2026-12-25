@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Davide Moretti" },
+  "born": "1967",
+  "nationality": "ITA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1994,
+    "mainClub": "bologna-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "bologna-1909" },
+      { "season": "1985/86", "club": "bologna-1909" },
+      { "season": "1986/87", "club": "bologna-1909" },
+      { "season": "1987/88", "clubName": "A.S.D. Boca Pietri" },
+      { "season": "1988/89", "clubName": "Forlì F.C." },
+      { "season": "1989/90", "club": "pisa-sc-1909", "apps": 17, "goals": 0 },
+      { "season": "1990/91", "club": "pisa-sc-1909", "apps": 5, "goals": 0 },
+      { "season": "1991/92", "club": "ac-monza-1912", "apps": 6, "goals": 0 },
+      { "season": "1992/93", "club": "casertana-fc-1908", "apps": 26, "goals": 2 },
+      { "season": "1993/94", "clubName": "A.S.D. Stuoie Baracca Lugo" },
+      { "season": "1994/95", "club": "rimini-fc-1912", "apps": 29, "goals": 4 },
+      { "season": "1995/96", "club": "rimini-fc-1912", "apps": 18, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3703587" }
+  ]
+}

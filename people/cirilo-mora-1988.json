@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Cirilo Mora" },
+  "born": "1988",
+  "nationality": "PAR",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2008,
+    "mainClub": "lr-vicenza-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 42,
+        "strength": 42,
+        "stamina": 61,
+        "elevation": 42,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 61,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 42,
+        "vision": 61,
+        "decisions": 42,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 42,
+        "sportsmanship": 61,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 213,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2004/05", "clubName": "Tacuary Football Club" },
+      { "season": "2008/09", "clubName": "Tacuary Football Club" },
+      { "season": "2009/10", "club": "lr-vicenza-1902" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3678140" }
+  ]
+}

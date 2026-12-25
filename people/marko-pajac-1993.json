@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Marko Pajač" },
+  "born": "1993",
+  "nationality": "CRO",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "LMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2021,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "NK Varteks" },
+      { "season": "2012/13", "clubName": "NK Lokomotiva" },
+      { "season": "2012/13", "clubName": "NK Radnik Sesvete" },
+      { "season": "2013/14", "clubName": "NK Lokomotiva" },
+      { "season": "2014/15", "clubName": "Videoton FC Fehérvár" },
+      { "season": "2015/16", "clubName": "NK Celje" },
+      { "season": "2016/17", "club": "benevento-calcio-1929", "apps": 16, "goals": 1 },
+      { "season": "2017/18", "club": "a-c-perugia-calcio-1905", "apps": 36, "goals": 0 },
+      { "season": "2020/21", "club": "brescia-1911", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "club": "brescia-1911", "apps": 36, "goals": 2 },
+      { "season": "2022/23", "club": "genoa-cfc-1893", "apps": 10, "goals": 0 },
+      { "season": "2023/24", "club": "a-c-reggiana-1919-1919", "apps": 13, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6771220" }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Jaume Cuéllar" },
+  "born": "2001",
+  "nationality": "ESP",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "left",
+    "stature": 23,
+    "primeYear": 2020,
+    "mainClub": "spal-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 99,
+        "flexibility": 137,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 213,
+        "determination": 99,
+        "aggression": 61,
+        "bravery": 61,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 80,
+        "anticipation": 61,
+        "vision": 80,
+        "decisions": 61,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 80,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 42,
+        "ambition": 118,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2020/21", "club": "spal-1907", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q97657125" }
+  ]
+}

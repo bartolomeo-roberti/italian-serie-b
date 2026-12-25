@@ -1,0 +1,35 @@
+{
+  "name": "Lazio",
+  "fullName": "Società Sportiva Lazio",
+  "shortName": "LAZ",
+  "country": "ITA",
+  "founded": "1900",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#8dbeff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "sky blue, white trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ededed",
+        "shorts": "#242d4e",
+        "socks": "#ffffff",
+        "description": "white; navy shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2609" }
+  ],
+  "extensions": {
+    "serieB": { "area": "centre", "region": "Lazio" }
+  }
+}

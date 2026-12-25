@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Fabrizio Lucchi" },
+  "born": "1957",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1980,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1976/77", "clubName": "AC Cesena" },
+      { "season": "1977/78", "club": "ac-cesena", "apps": 3, "goals": 0 },
+      { "season": "1978/79", "club": "ac-cesena", "apps": 1, "goals": 0 },
+      { "season": "1979/80", "clubName": "AC Cesena" },
+      { "season": "1980/81", "club": "ac-cesena", "apps": 29, "goals": 2 },
+      { "season": "1981/82", "clubName": "AC Cesena", "apps": 27, "goals": 1 },
+      { "season": "1982/83", "club": "ssc-bari-1908", "apps": 20, "goals": 0 },
+      { "season": "1985/86", "club": "varese-calcio-1910" },
+      { "season": "1985/86", "club": "brindisi-fc-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3738059" }
+  ]
+}

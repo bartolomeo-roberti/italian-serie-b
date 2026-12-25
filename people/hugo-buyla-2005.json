@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Hugo Buyla" },
+  "born": "2005",
+  "nationality": "ESP",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2023,
+    "mainClub": "u-c-sampdoria-1946",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 156,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2021/22", "clubName": "Atalanta B.C. Youth Sector" },
+      { "season": "2023/24", "club": "u-c-sampdoria-1946" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q123169680" }
+  ]
+}

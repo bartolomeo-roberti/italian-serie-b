@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Carlos Aurellio" },
+  "born": "1976",
+  "nationality": "ARG",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1998,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 80,
+        "strength": 213,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 213,
+        "leadership": 42,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 80,
+        "offTheBall": 23,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 61,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 99,
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 42,
+        "ambition": 61,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1996/97", "clubName": "Club de Gimnasia y Esgrima La Plata" },
+      { "season": "1997/98", "clubName": "Club de Gimnasia y Esgrima La Plata" },
+      { "season": "1998/99", "clubName": "Club de Gimnasia y Esgrima La Plata" },
+      { "season": "1999/00", "club": "brescia-1911" },
+      { "season": "2000/01", "club": "cosenza-calcio-1914" },
+      { "season": "2001/02", "clubName": "Livingston F.C." },
+      { "season": "2002/03", "club": "spal-1907" },
+      { "season": "2003/04", "club": "spal-1907" },
+      { "season": "2004/05", "club": "spal-1907" },
+      { "season": "2006/07", "clubName": "A.S.D. SanGiovanniValdarno" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3660021" }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Massimo Mauti" },
+  "born": "1960",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1982,
+    "mainClub": "varese-calcio-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1976/77", "clubName": "Gruppo Sportivo Calcio Banco di Roma" },
+      { "season": "1977/78", "club": "varese-calcio-1910" },
+      { "season": "1978/79", "club": "cosenza-calcio-1914" },
+      { "season": "1979/80", "club": "varese-calcio-1910", "apps": 4, "goals": 0 },
+      { "season": "1980/81", "club": "varese-calcio-1910", "apps": 34, "goals": 5 },
+      { "season": "1981/82", "club": "varese-calcio-1910", "apps": 30, "goals": 5 },
+      { "season": "1982/83", "club": "a-c-perugia-calcio-1905", "apps": 20, "goals": 1 },
+      { "season": "1983/84", "club": "a-c-perugia-calcio-1905", "apps": 31, "goals": 2 },
+      { "season": "1984/85", "club": "genoa-cfc-1893", "apps": 31, "goals": 1 },
+      { "season": "1985/86", "club": "genoa-cfc-1893", "apps": 22, "goals": 2 },
+      { "season": "1986/87", "club": "campobasso-fc-1919", "apps": 19, "goals": 0 },
+      { "season": "1987/88", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "1988/89", "clubName": "L'Aquila Calcio 1927" },
+      { "season": "1989/90", "clubName": "L'Aquila Calcio 1927" },
+      { "season": "1990/91", "club": "f-c-crotone-1923", "apps": 23, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3851350" }
+  ]
+}

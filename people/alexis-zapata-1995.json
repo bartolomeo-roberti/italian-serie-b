@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Alexis Zapata" },
+  "born": "1995",
+  "nationality": "COL",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CAM",
+    "foot": "left",
+    "stature": 99,
+    "primeYear": 2015,
+    "mainClub": "a-c-perugia-calcio-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "Envigado Fútbol Club" },
+      { "season": "2014/15", "club": "udinese-1896", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "sassuolo-1920" },
+      { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 22, "goals": 3 },
+      { "season": "2016/17", "club": "a-c-perugia-calcio-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16528538" }
+  ]
+}

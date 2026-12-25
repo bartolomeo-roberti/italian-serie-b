@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Federico Andrada" },
+  "born": "1994",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 2013,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 80,
+        "leadership": 42,
+        "flair": 213,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 23,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 61,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 80,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "Club Atlético River Plate" },
+      { "season": "2013/14", "clubName": "Club Atlético River Plate" },
+      { "season": "2014/15", "clubName": "FC Metz" },
+      { "season": "2017/18", "club": "ssc-bari-1908", "apps": 3, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5857497" }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Gilbert Perrucconi" },
+  "born": "1941",
+  "nationality": "ITA",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1968,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1961/62", "clubName": "Aurora Pro Patria 1919" },
+      { "season": "1962/63", "clubName": "ASD FBC Saronno 1910" },
+      { "season": "1963/64", "clubName": "Aurora Pro Patria 1919" },
+      { "season": "1964/65", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1965/66", "club": "a-c-reggiana-1919-1919", "apps": 37, "goals": 2 },
+      { "season": "1966/67", "club": "palermo-1900", "apps": 17, "goals": 2 },
+      { "season": "1967/68", "club": "palermo-1900", "apps": 36, "goals": 10 },
+      { "season": "1968/69", "club": "palermo-1900", "apps": 8, "goals": 0 },
+      { "season": "1969/70", "club": "as-reggina-1914-1914", "apps": 35, "goals": 6 },
+      { "season": "1970/71", "club": "palermo-1900", "apps": 22, "goals": 1 },
+      { "season": "1971/72", "club": "as-reggina-1914-1914", "apps": 21, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3764202" }
+  ]
+}

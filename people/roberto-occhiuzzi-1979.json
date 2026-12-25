@@ -1,0 +1,93 @@
+{
+  "name": { "known": "Roberto Occhiuzzi" },
+  "born": "1979",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1998,
+    "mainClub": "cosenza-calcio-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 42,
+        "strength": 42,
+        "stamina": 80,
+        "elevation": 42,
+        "reactions": 42,
+        "flexibility": 42,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 23,
+        "workRate": 61,
+        "leadership": 23,
+        "flair": 42,
+        "determination": 61,
+        "aggression": 42,
+        "bravery": 42,
+        "stability": 23,
+        "concentration": 23,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 23,
+        "vision": 23,
+        "decisions": 23,
+        "communication": 23,
+        "gameReading": 23,
+        "tacticalDiscipline": 42,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 42,
+        "professionalism": 42,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 23,
+        "sportsmanship": 42,
+        "roleLearning": 23,
+        "consistency": 7,
+        "ambition": 42,
+        "bigGameTemperament": 7
+      }
+    },
+    "career": [
+      { "season": "1998/99", "club": "cosenza-calcio-1914" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q96473907" }
+  ]
+}

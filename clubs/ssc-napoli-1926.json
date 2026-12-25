@@ -1,0 +1,35 @@
+{
+  "name": "SSC Napoli",
+  "fullName": "Società Sportiva Calcio Napoli",
+  "shortName": "SSN",
+  "country": "ITA",
+  "founded": "1926",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-saltire", "charge": "delphinus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#5f8ee6",
+        "pattern": "plain",
+        "trim": "#5f8ee6",
+        "shorts": "#ffffff",
+        "socks": "#5f8ee6",
+        "description": "sky blue; white shorts, sky blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#0297de",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, turquoise trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2641" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Campania" }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Mauro Morello" },
+  "born": "1977",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2000,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 42,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 80,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 80,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 61,
+        "shotStopping": 61,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "calcio-padova-1910" },
+      { "season": "1996/97", "club": "calcio-padova-1910" },
+      { "season": "1997/98", "clubName": "A.S.D. Casacastalda" },
+      { "season": "1998/99", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "1999/00", "club": "calcio-padova-1910" },
+      { "season": "2000/01", "club": "calcio-padova-1910" },
+      { "season": "2011/12", "clubName": "A.S.D. Union ArzignanoChiampo" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3852876" }
+  ]
+}

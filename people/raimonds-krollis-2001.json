@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Raimonds Krollis" },
+  "born": "2001",
+  "nationality": "LVA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2023,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 99,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 61,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "spezia-calcio-1906" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q98930966" }
+  ]
+}

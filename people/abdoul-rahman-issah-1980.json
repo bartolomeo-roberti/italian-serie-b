@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Abdoul Rahman Issah" },
+  "born": "1980",
+  "nationality": "GHA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2000,
+    "mainClub": "a-c-r-messina-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 137,
+        "offTheBall": 42,
+        "anticipation": 99,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1999/00", "clubName": "De Graafschap" },
+      { "season": "2000/01", "clubName": "AC Bellinzona" },
+      { "season": "2001/02", "club": "a-c-r-messina-1900" },
+      { "season": "2002/03", "clubName": "AC Bellinzona" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2084844" }
+  ]
+}

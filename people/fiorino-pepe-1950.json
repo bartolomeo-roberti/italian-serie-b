@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Fiorino Pepe" },
+  "born": "1950",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1971,
+    "mainClub": "ac-monza-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1969/70", "club": "ac-monza-1912" },
+      { "season": "1970/71", "club": "ac-monza-1912", "apps": 32, "goals": 2 },
+      { "season": "1971/72", "club": "ac-monza-1912", "apps": 29, "goals": 1 },
+      { "season": "1972/73", "club": "ac-monza-1912", "apps": 36, "goals": 5 },
+      { "season": "1973/74", "club": "palermo-1900", "apps": 21, "goals": 3 },
+      { "season": "1974/75", "club": "palermo-1900", "apps": 36, "goals": 0 },
+      { "season": "1975/76", "club": "palermo-1900", "apps": 19, "goals": 0 },
+      { "season": "1976/77", "clubName": "AC Cesena", "apps": 14, "goals": 3 },
+      { "season": "1977/78", "club": "ac-cesena", "apps": 4, "goals": 0 },
+      { "season": "1978/79", "club": "spal-1907" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3745922" }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Radoslav Tsonev" },
+  "born": "1995",
+  "nationality": "BUL",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2014,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 80,
+        "strength": 61,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 80,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 213,
+        "versatility": 99,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "PFC Levski Sofia" },
+      { "season": "2011/12", "clubName": "PFC Levski Sofia" },
+      { "season": "2011/12", "clubName": "PFC Levski Sofia" },
+      { "season": "2012/13", "clubName": "PFC Levski Sofia" },
+      { "season": "2013/14", "clubName": "POFC Botev Vratsa" },
+      { "season": "2013/14", "clubName": "PFC Levski Sofia" },
+      { "season": "2014/15", "clubName": "PFC Levski Sofia" },
+      { "season": "2015/16", "clubName": "PFC Levski Sofia" },
+      { "season": "2018/19", "club": "lecce-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q7281599" }
+  ]
+}

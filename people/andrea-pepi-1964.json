@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Andrea Pepi" },
+  "born": "1964",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1992,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1983/84", "clubName": "S.S.D. Calcio Castelfiorentino" },
+      { "season": "1984/85", "clubName": "S.S.D. Calcio Castelfiorentino" },
+      { "season": "1985/86", "club": "atalanta-1907" },
+      { "season": "1986/87", "club": "virtus-entella-1914", "apps": 31, "goals": 2 },
+      { "season": "1987/88", "club": "siena-fc-1904", "apps": 33, "goals": 2 },
+      { "season": "1988/89", "club": "siena-fc-1904", "apps": 15, "goals": 1 },
+      { "season": "1989/90", "club": "siena-fc-1904", "apps": 33, "goals": 2 },
+      { "season": "1990/91", "club": "siena-fc-1904", "apps": 33, "goals": 0 },
+      { "season": "1991/92", "club": "ac-cesena", "apps": 32, "goals": 0 },
+      { "season": "1992/93", "club": "ac-cesena", "apps": 30, "goals": 0 },
+      { "season": "1993/94", "club": "ac-cesena", "apps": 16, "goals": 0 },
+      { "season": "1994/95", "club": "siena-fc-1904", "apps": 31, "goals": 0 },
+      { "season": "1995/96", "club": "siena-fc-1904", "apps": 23, "goals": 0 },
+      { "season": "1996/97", "club": "siena-fc-1904", "apps": 27, "goals": 0 },
+      { "season": "1997/98", "club": "siena-fc-1904", "apps": 24, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3615927" }
+  ]
+}

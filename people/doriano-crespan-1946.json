@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Doriano Crespan" },
+  "born": "1946",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1968,
+    "mainClub": "calcio-foggia-1920-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 80,
+        "aerialCommand": 42,
+        "oneOnOnes": 61,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1967/68", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "1968/69", "club": "cosenza-calcio-1914", "apps": 36, "goals": 0 },
+      { "season": "1969/70", "club": "calcio-foggia-1920-1920", "apps": 2, "goals": 0 },
+      { "season": "1970/71", "club": "calcio-foggia-1920-1920", "apps": 2, "goals": 0 },
+      { "season": "1971/72", "club": "calcio-foggia-1920-1920", "apps": 8, "conceded": 4 },
+      { "season": "1973/74", "clubName": "A.C. Prato" },
+      { "season": "1974/75", "clubName": "A.S.D. Manfredonia Calcio 1932" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3714241" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "A.C. Perugia Calcio",
+  "fullName": "Associazione Calcio Perugia",
+  "shortName": "ACP",
+  "country": "ITA",
+  "founded": "1905",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#fe0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ff0000",
+        "description": "red, white trim; white shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#fe0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q16344" }
+  ],
+  "extensions": {
+    "serieB": { "area": "centre", "region": "Umbria" }
+  }
+}

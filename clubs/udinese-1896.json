@@ -1,0 +1,36 @@
+{
+  "name": "Udinese",
+  "fullName": "Udinese Calcio",
+  "shortName": "UDI",
+  "country": "ITA",
+  "founded": "1896",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "quarterly", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#f3f3f3",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white and black vertical stripes; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#000066",
+        "pattern": "plain",
+        "trim": "#000061",
+        "shorts": "#000066",
+        "socks": "#000066",
+        "description": "navy; navy shorts, navy socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2798" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Friuli Venezia Giulia" }
+  }
+}

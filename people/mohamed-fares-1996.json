@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Mohamed Farès" },
+  "born": "1996",
+  "nationality": "ALG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "LFW",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 194,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "hellas-verona-1903" },
+      { "season": "2015/16", "club": "hellas-verona-1903", "apps": 11, "goals": 0 },
+      { "season": "2016/17", "club": "hellas-verona-1903", "apps": 14, "goals": 0 },
+      { "season": "2017/18", "club": "hellas-verona-1903", "apps": 30, "goals": 0 },
+      { "season": "2018/19", "club": "spal-1907", "apps": 35, "goals": 3 },
+      { "season": "2019/20", "club": "spal-1907", "apps": 8, "goals": 0 },
+      { "season": "2020/21", "club": "lazio-1900" },
+      { "season": "2023/24", "club": "brescia-1911", "apps": 16, "goals": 0 },
+      { "season": "2024/25", "clubName": "Panserraikos F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18719399" }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Luigi Simoni" },
+  "born": "1965",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1989,
+    "mainClub": "pisa-sc-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 23,
+        "determination": 175,
+        "aggression": 80,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 137,
+        "oneOnOnes": 156,
+        "gkPositioning": 137,
+        "distribution": 99,
+        "sweeping": 99,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1984/85", "club": "cosenza-calcio-1914" },
+      { "season": "1985/86", "club": "cosenza-calcio-1914", "apps": 19, "goals": 0 },
+      { "season": "1986/87", "club": "cosenza-calcio-1914", "apps": 29, "goals": 0 },
+      { "season": "1987/88", "club": "cosenza-calcio-1914", "apps": 34, "goals": 0 },
+      { "season": "1988/89", "club": "cosenza-calcio-1914", "apps": 34, "conceded": 26 },
+      { "season": "1989/90", "club": "pisa-sc-1909", "apps": 37, "conceded": 21 },
+      { "season": "1990/91", "club": "pisa-sc-1909", "apps": 29, "goals": 0 },
+      { "season": "1992/93", "club": "taranto-sport-1927", "apps": 27, "goals": 0 },
+      { "season": "1993/94", "clubName": "A.S.D. Centese 1913" },
+      { "season": "1994/95", "club": "torino", "apps": 6, "goals": 0 },
+      { "season": "1995/96", "club": "piacenza-1919", "apps": 3, "goals": 0 },
+      { "season": "1996/97", "club": "as-reggina-1914-1914", "apps": 3, "conceded": 8 },
+      { "season": "1997/98", "club": "ssd-virtus-ciseranobergamo-1909-1909", "apps": 31, "goals": 0 },
+      { "season": "1998/99", "club": "mantova-1911-1911", "apps": 34, "goals": 0 },
+      { "season": "1999/00", "clubName": "S.S.D. Castel San Pietro Terme Calcio" },
+      { "season": "2000/01", "club": "s-s-arezzo-1923" },
+      { "season": "2001/02", "club": "s-s-arezzo-1923" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3840164" }
+  ]
+}

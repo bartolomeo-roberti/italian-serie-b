@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Dario Marigo" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1986,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 61,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 156,
+        "parrying": 137,
+        "aerialCommand": 99,
+        "oneOnOnes": 137,
+        "gkPositioning": 118,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1977/78", "club": "milan-1899" },
+      { "season": "1978/79", "club": "milan-1899" },
+      { "season": "1979/80", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1980/81", "club": "lazio-1900", "apps": 14, "conceded": 10 },
+      { "season": "1981/82", "club": "lazio-1900", "apps": 16, "conceded": 9 },
+      { "season": "1982/83", "club": "a-c-perugia-calcio-1905", "apps": 15, "conceded": 16 },
+      { "season": "1983/84", "club": "lazio-1900" },
+      { "season": "1983/84", "clubName": "Società Sportiva Calcio Campania" },
+      { "season": "1984/85", "club": "catania-1908", "apps": 34, "conceded": 29 },
+      { "season": "1985/86", "club": "catania-1908", "apps": 22, "conceded": 28 },
+      { "season": "1986/87", "club": "catania-1908" },
+      { "season": "1987/88", "club": "catania-1908", "apps": 34, "goals": 0 },
+      { "season": "1988/89", "club": "cavese-1919-1919", "apps": 17, "goals": 0 },
+      { "season": "1989/90", "club": "cavese-1919-1919", "apps": 31, "goals": 0 },
+      { "season": "1990/91", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1991/92", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1992/93", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1994/95", "club": "calcio-lecco-1912-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3702620" }
+  ]
+}

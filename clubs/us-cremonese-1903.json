@@ -1,0 +1,35 @@
+{
+  "name": "US Cremonese",
+  "shortName": "CRM",
+  "country": "ITA",
+  "founded": "1903",
+  "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "stripes",
+        "patternColour": "#b4b4b4",
+        "trim": "#464646",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red and light grey vertical stripes, dark grey trim; black shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#d4d4d4",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, light grey trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q759482" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Lombardy" }
+  }
+}

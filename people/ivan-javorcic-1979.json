@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Ivan Javorčić" },
+  "born": "1979",
+  "nationality": "CRO",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2001,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1995/96", "clubName": "RNK Split" },
+      { "season": "1995/96", "clubName": "HNK Hajduk Split" },
+      { "season": "1996/97", "club": "brescia-1911" },
+      { "season": "1997/98", "club": "brescia-1911", "apps": 13, "goals": 1 },
+      { "season": "1997/98", "clubName": "NK Mosor" },
+      { "season": "1998/99", "club": "brescia-1911", "apps": 13, "goals": 0 },
+      { "season": "1999/00", "club": "brescia-1911", "apps": 23, "goals": 0 },
+      { "season": "2000/01", "club": "f-c-crotone-1923" },
+      { "season": "2001/02", "club": "f-c-crotone-1923" },
+      { "season": "2001/02", "club": "treviso-f-b-c-1993-1909", "apps": 8, "goals": 0 },
+      { "season": "2002/03", "club": "atalanta-1907" },
+      { "season": "2003/04", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "2004/05", "club": "s-s-arezzo-1923" },
+      { "season": "2005/06", "club": "s-s-arezzo-1923" },
+      { "season": "2006/07", "clubName": "A.S. Pizzighettone" },
+      { "season": "2008/09", "club": "feralpisalo-2009" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3804721" }
+  ]
+}

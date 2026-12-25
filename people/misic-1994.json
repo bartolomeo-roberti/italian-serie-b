@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Mišić", "given": "Josip", "family": "Mišić", "full": "Josip Mišić" },
+  "born": "1994",
+  "nationality": "CRO",
+  "appearance": {
+    "height": 187,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2020,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "NK Osijek", "apps": 11, "goals": 1 },
+      { "season": "2013/14", "clubName": "NK Osijek", "apps": 28, "goals": 1 },
+      { "season": "2014/15", "clubName": "NK Osijek" },
+      { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 8, "goals": 0 },
+      { "season": "2018/19", "clubName": "Sporting CP" },
+      { "season": "2019/20", "clubName": "PAOK FC" },
+      { "season": "2020/21", "clubName": "Sporting CP" },
+      { "season": "2020/21", "clubName": "GNK Dinamo Zagreb" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6290914" }
+  ]
+}

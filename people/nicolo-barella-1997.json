@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Nicolò Barella", "given": "Nicolò", "family": "Barella", "full": "Nicolò Barella" },
+  "born": "1997",
+  "nationality": "ITA",
+  "appearance": {
+    "height": 172,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "He has a compact and energetic build, perfect for covering ground. His posture is often low and dynamic, reflecting his tireless work rate."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 250,
+    "primeYear": 2020,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 99,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 232,
+        "elevation": 99,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 194,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
+      }
+    },
+    "career": [
+      { "season": "2014/15", "club": "cagliari-1920", "apps": 3, "goals": 0 },
+      { "season": "2015/16", "club": "cagliari-1920", "apps": 5, "goals": 0 },
+      { "season": "2015/16", "club": "como-1907", "apps": 16, "goals": 0 },
+      { "season": "2016/17", "club": "como-1907" },
+      { "season": "2016/17", "club": "cagliari-1920", "apps": 28, "goals": 0 },
+      { "season": "2017/18", "club": "cagliari-1920", "apps": 34, "goals": 6 },
+      { "season": "2018/19", "club": "cagliari-1920", "apps": 35, "goals": 1 },
+      { "season": "2019/20", "clubName": "Inter Milan", "apps": 27, "goals": 1 },
+      { "season": "2019/20", "club": "cagliari-1920" },
+      { "season": "2020/21", "clubName": "Inter Milan", "apps": 36, "goals": 3 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20090225" }
+  ]
+}

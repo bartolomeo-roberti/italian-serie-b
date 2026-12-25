@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Fabrizio Caligara" },
+  "born": "2000",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "left",
+    "stature": 137,
+    "primeYear": 2023,
+    "mainClub": "ascoli-calcio-1898-fc-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 213,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2019/20", "club": "venezia-1907", "apps": 16, "goals": 1 },
+      { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898", "apps": 15, "goals": 0 },
+      { "season": "2021/22", "club": "ascoli-calcio-1898-fc-1898", "apps": 31, "goals": 3 },
+      { "season": "2022/23", "club": "ascoli-calcio-1898-fc-1898", "apps": 33, "goals": 2 },
+      { "season": "2023/24", "club": "ascoli-calcio-1898-fc-1898", "apps": 26, "goals": 5 },
+      { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 7, "goals": 0 },
+      { "season": "2024/25", "club": "sassuolo-1920", "apps": 7, "goals": 0 },
+      { "season": "2025/26", "club": "pescara-1936", "apps": 28, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q39962715" }
+  ]
+}

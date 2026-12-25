@@ -1,0 +1,93 @@
+{
+  "name": { "known": "Francesco Tomei" },
+  "born": "1972",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1995,
+    "mainClub": "ssc-ancona-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 118,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 156,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 118,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 80,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 42,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1995/96", "club": "ssc-ancona-1905", "apps": 5, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q112111701" }
+  ]
+}

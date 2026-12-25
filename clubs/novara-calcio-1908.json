@@ -1,0 +1,34 @@
+{
+  "name": "Novara Calcio",
+  "shortName": "NOV",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "leo" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#1f77c1",
+        "pattern": "plain",
+        "trim": "#1f77c1",
+        "shorts": "#ffffff",
+        "socks": "#1f77c1",
+        "description": "teal; white shorts, teal socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#1f77c1",
+        "socks": "#ffffff",
+        "description": "white; teal shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q8416" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Piedmont" }
+  }
+}

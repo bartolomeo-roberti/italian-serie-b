@@ -1,0 +1,36 @@
+{
+  "name": "Juventus",
+  "fullName": "Juventus Football Club",
+  "shortName": "JUV",
+  "country": "ITA",
+  "founded": "1897",
+  "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-bend", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#000000",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and black vertical stripes; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#ffa8c6",
+        "pattern": "plain",
+        "trim": "#ffa8c6",
+        "shorts": "#000000",
+        "socks": "#ffa8c6",
+        "description": "pink; black shorts, pink socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1422" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Piedmont" }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "U.C. Sampdoria",
+  "fullName": "Unione Calcio Sampdoria",
+  "shortName": "UCS",
+  "country": "ITA",
+  "founded": "1946",
+  "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#2234a4",
+        "description": "blue, white trim; white shorts, royal blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#0000ff",
+        "description": "white; white shorts, blue socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1457" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Liguria" }
+  }
+}

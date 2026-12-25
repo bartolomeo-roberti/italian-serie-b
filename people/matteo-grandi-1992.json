@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Matteo Grandi" },
+  "born": "1992",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2021,
+    "mainClub": "lr-vicenza-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 42,
+        "oneOnOnes": 99,
+        "gkPositioning": 99,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "ac-cesena" },
+      { "season": "2016/17", "club": "latina-calcio-1932-1945" },
+      { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 15, "conceded": 20 },
+      { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 25, "goals": 0 },
+      { "season": "2023/24", "club": "venezia-1907" },
+      { "season": "2025/26", "club": "venezia-1907", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q29001672" }
+  ]
+}

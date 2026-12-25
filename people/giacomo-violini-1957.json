@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Giacomo Violini" },
+  "born": "1957",
+  "nationality": "ITA",
+  "appearance": { "height": 184 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1981,
+    "mainClub": "us-cremonese-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 118,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 80,
+        "aerialCommand": 118,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1976/77", "club": "brescia-1911" },
+      { "season": "1977/78", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1978/79", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1979/80", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1980/81", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1981/82", "club": "treviso-f-b-c-1993-1909", "apps": 33, "goals": 1 },
+      { "season": "1982/83", "club": "palermo-1900", "apps": 6, "conceded": 5 },
+      { "season": "1983/84", "club": "palermo-1900" },
+      { "season": "1984/85", "club": "palermo-1900" },
+      { "season": "1985/86", "club": "us-cremonese-1903", "apps": 1, "conceded": 2 },
+      { "season": "1986/87", "club": "us-cremonese-1903" },
+      { "season": "1987/88", "club": "us-cremonese-1903", "apps": 1, "conceded": 2 },
+      { "season": "1988/89", "club": "us-cremonese-1903" },
+      { "season": "1989/90", "club": "us-cremonese-1903", "apps": 8, "goals": 0 },
+      { "season": "1990/91", "club": "us-cremonese-1903" },
+      { "season": "1991/92", "club": "us-cremonese-1903" },
+      { "season": "1992/93", "club": "us-cremonese-1903" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3762313" }
+  ]
+}

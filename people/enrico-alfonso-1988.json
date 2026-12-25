@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Enrico Alfonso" },
+  "born": "1988",
+  "nationality": "ITA",
+  "appearance": { "height": 191 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "as-cittadella-1973",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 137,
+        "parrying": 156,
+        "aerialCommand": 118,
+        "oneOnOnes": 175,
+        "gkPositioning": 137,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2005/06", "club": "ac-chievoverona-1929" },
+      { "season": "2006/07", "clubName": "A.S. Pizzighettone" },
+      { "season": "2007/08", "club": "ac-chievoverona-1929" },
+      { "season": "2008/09", "club": "pisa-sc-1909", "apps": 9, "goals": 0 },
+      { "season": "2009/10", "club": "modena-f-c-1912", "apps": 6, "goals": 0 },
+      { "season": "2010/11", "club": "modena-f-c-1912", "apps": 31, "goals": 0 },
+      { "season": "2011/12", "club": "us-cremonese-1903", "apps": 28, "goals": 0 },
+      { "season": "2012/13", "club": "us-cremonese-1903", "apps": 12, "goals": 0 },
+      { "season": "2013/14", "clubName": "Vicenza Calcio" },
+      { "season": "2014/15", "clubName": "A.S. Pro Piacenza 1919" },
+      { "season": "2015/16", "club": "as-cittadella-1973", "apps": 32, "goals": 0 },
+      { "season": "2016/17", "club": "as-cittadella-1973", "apps": 41, "goals": 0 },
+      { "season": "2017/18", "club": "as-cittadella-1973", "apps": 31, "goals": 0 },
+      { "season": "2018/19", "club": "brescia-1911", "apps": 30, "goals": 0 },
+      { "season": "2020/21", "club": "us-cremonese-1903", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "us-cremonese-1903", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "spal-1907", "apps": 11, "conceded": 19 },
+      { "season": "2022/23", "club": "spal-1907", "apps": 35, "conceded": 43 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q870513" }
+  ]
+}

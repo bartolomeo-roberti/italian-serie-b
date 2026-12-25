@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Marco Calonaci" },
+  "born": "1960",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1983,
+    "mainClub": "pistoiese-fc-1921",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1978/79", "club": "pistoiese-fc-1921" },
+      { "season": "1979/80", "club": "pistoiese-fc-1921", "apps": 1, "goals": 0 },
+      { "season": "1980/81", "club": "pistoiese-fc-1921", "apps": 6, "goals": 0 },
+      { "season": "1981/82", "club": "u-s-salernitana-1919-1919", "apps": 4, "goals": 0 },
+      { "season": "1982/83", "club": "calcio-foggia-1920-1920", "apps": 24, "goals": 1 },
+      { "season": "1983/84", "club": "pistoiese-fc-1921" },
+      { "season": "1983/84", "clubName": "San Frediano Rondinella S.S." },
+      { "season": "1984/85", "club": "pistoiese-fc-1921", "apps": 8, "goals": 0 },
+      { "season": "1985/86", "club": "pistoiese-fc-1921", "apps": 10, "goals": 1 },
+      { "season": "1987/88", "clubName": "Cuoiovaldarno R.F.C." },
+      { "season": "1988/89", "club": "s-s-arezzo-1923", "apps": 33, "goals": 5 },
+      { "season": "1989/90", "clubName": "Casale FBC" },
+      { "season": "1990/91", "clubName": "Viareggio Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1491913" }
+  ]
+}

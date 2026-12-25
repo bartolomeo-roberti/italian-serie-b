@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Giuseppe De Luca" },
+  "born": "1991",
+  "nationality": "ITA",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2019,
+    "mainClub": "virtus-entella-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "varese-calcio-1910", "apps": 9, "goals": 1 },
+      { "season": "2011/12", "club": "varese-calcio-1910", "apps": 34, "goals": 10 },
+      { "season": "2012/13", "club": "varese-calcio-1910", "apps": 1, "goals": 0 },
+      { "season": "2013/14", "club": "atalanta-1907", "apps": 17, "goals": 4 },
+      { "season": "2014/15", "club": "ssc-bari-1908", "apps": 38, "goals": 8 },
+      { "season": "2015/16", "club": "ssc-bari-1908", "apps": 32, "goals": 7 },
+      { "season": "2016/17", "club": "ssc-bari-1908", "apps": 19, "goals": 2 },
+      { "season": "2016/17", "club": "lr-vicenza-1902" },
+      { "season": "2017/18", "club": "virtus-entella-1914", "apps": 35, "goals": 7 },
+      { "season": "2019/20", "club": "virtus-entella-1914", "apps": 34, "goals": 10 },
+      { "season": "2020/21", "club": "virtus-entella-1914", "apps": 28, "goals": 3 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q653385" }
+  ]
+}

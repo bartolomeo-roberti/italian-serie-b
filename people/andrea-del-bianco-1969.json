@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Andrea Del Bianco" },
+  "born": "1969",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1994,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 194,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1987/88", "clubName": "AC Cesena" },
+      { "season": "1988/89", "clubName": "AC Cesena" },
+      { "season": "1989/90", "clubName": "AC Cesena" },
+      { "season": "1990/91", "clubName": "AC Cesena" },
+      { "season": "1991/92", "club": "ac-cesena" },
+      { "season": "1992/93", "club": "casertana-fc-1908", "apps": 12, "goals": 0 },
+      { "season": "1992/93", "clubName": "AC Cesena" },
+      { "season": "1993/94", "club": "ac-cesena" },
+      { "season": "1994/95", "club": "ac-cesena" },
+      { "season": "1995/96", "clubName": "Montevarchi Calcio Aquila 1902" },
+      { "season": "1996/97", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1997/98", "clubName": "AC Cesena" },
+      { "season": "1997/98", "clubName": "Montevarchi Calcio Aquila 1902" },
+      { "season": "1998/99", "club": "pisa-sc-1909", "apps": 12, "goals": 1 },
+      { "season": "1999/00", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "2000/01", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "2001/02", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "2002/03", "clubName": "San Marino Calcio", "apps": 18, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3615672" }
+  ]
+}

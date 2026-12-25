@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Marco Mancosu" },
+  "born": "1988",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 2020,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2006/07", "club": "cagliari-1920" },
+      { "season": "2007/08", "club": "cagliari-1920", "apps": 10, "goals": 0 },
+      { "season": "2008/09", "club": "rimini-fc-1912" },
+      { "season": "2009/10", "club": "empoli-fc-1920", "apps": 7, "goals": 0 },
+      { "season": "2010/11", "clubName": "US Siracusa", "apps": 32, "goals": 3 },
+      { "season": "2011/12", "club": "cagliari-1920" },
+      { "season": "2011/12", "clubName": "US Siracusa", "apps": 34, "goals": 8 },
+      { "season": "2012/13", "club": "benevento-calcio-1929", "apps": 29, "goals": 8 },
+      { "season": "2013/14", "club": "benevento-calcio-1929", "apps": 30, "goals": 7 },
+      { "season": "2014/15", "club": "casertana-fc-1908", "apps": 31, "goals": 6 },
+      { "season": "2018/19", "club": "lecce-1908", "apps": 35, "goals": 13 },
+      { "season": "2020/21", "club": "lecce-1908", "apps": 21, "goals": 8 },
+      { "season": "2021/22", "club": "spal-1907", "apps": 34, "goals": 6 },
+      { "season": "2022/23", "club": "cagliari-1920", "apps": 23, "goals": 5 },
+      { "season": "2022/23", "club": "spal-1907", "apps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3846249" }
+  ]
+}

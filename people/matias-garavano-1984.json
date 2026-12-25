@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Matías Garavano" },
+  "born": "1984",
+  "nationality": "ARG",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2009,
+    "mainClub": "gallipoli-calcio",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 118,
+        "parrying": 99,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 61,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Deportes Puerto Montt" },
+      { "season": "2007/08", "clubName": "Rampla Juniors Football Club", "apps": 17, "goals": 0 },
+      { "season": "2008/09", "clubName": "Juventud de Las Piedras" },
+      { "season": "2009/10", "club": "gallipoli-calcio", "apps": 10, "conceded": 14 },
+      { "season": "2010/11", "clubName": "AD Cerro de Reyes" },
+      { "season": "2011/12", "clubName": "CD Atlético Baleares" },
+      { "season": "2011/12", "clubName": "Nacional Potosí" },
+      { "season": "2012/13", "clubName": "Nacional Potosí" },
+      { "season": "2012/13", "clubName": "Nacional Potosí" },
+      { "season": "2013/14", "clubName": "Boca Unidos", "apps": 2, "goals": 0 },
+      { "season": "2014/15", "clubName": "Boca Unidos" },
+      { "season": "2015/16", "clubName": "Club Atlético Los Andes" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3852357" }
+  ]
+}

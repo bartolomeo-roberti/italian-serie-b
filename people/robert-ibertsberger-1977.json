@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Robert Ibertsberger" },
+  "born": "1977",
+  "nationality": "AUT",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 61,
+    "primeYear": 1998,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1996/97", "clubName": "FC Red Bull Salzburg", "apps": 19, "goals": 3 },
+      { "season": "1997/98", "clubName": "FC Red Bull Salzburg" },
+      { "season": "1998/99", "clubName": "FC Red Bull Salzburg", "apps": 31, "goals": 0 },
+      { "season": "2000/01", "club": "venezia-1907" },
+      { "season": "2001/02", "clubName": "FC Tirol Innsbruck" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q872440" }
+  ]
+}

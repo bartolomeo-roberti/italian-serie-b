@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Livio Ferraro" },
+  "born": "1944",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "RFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1968,
+    "mainClub": "taranto-sport-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 175,
+        "strength": 80,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1964/65", "clubName": "A.C.D. Trissino-Valdagno" },
+      { "season": "1965/66", "clubName": "A.C.D. Trissino-Valdagno" },
+      { "season": "1966/67", "club": "palermo-1900", "apps": 13, "goals": 2 },
+      { "season": "1967/68", "club": "taranto-sport-1927", "apps": 32, "goals": 3 },
+      { "season": "1968/69", "club": "taranto-sport-1927", "apps": 27, "goals": 6 },
+      { "season": "1969/70", "club": "taranto-sport-1927", "apps": 26, "goals": 4 },
+      { "season": "1970/71", "club": "ssd-citta-di-acireale-1946-1946", "apps": 30, "goals": 1 },
+      { "season": "1971/72", "club": "taranto-sport-1927", "apps": 16, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20173226" }
+  ]
+}

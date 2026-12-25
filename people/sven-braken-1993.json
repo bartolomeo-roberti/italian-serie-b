@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Sven Braken" },
+  "born": "1993",
+  "nationality": "NED",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2014,
+    "mainClub": "us-livorno-1915-1915",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 80,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "MVV Maastricht", "apps": 5, "goals": 0 },
+      { "season": "2012/13", "clubName": "MVV Maastricht", "apps": 21, "goals": 3 },
+      { "season": "2013/14", "clubName": "MVV Maastricht", "apps": 32, "goals": 7 },
+      { "season": "2014/15", "clubName": "MVV Maastricht", "apps": 34, "goals": 7 },
+      { "season": "2015/16", "clubName": "Almere City FC", "apps": 10, "goals": 5 },
+      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2189523" }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Juan Carlos Docabo" },
+  "born": "1970",
+  "nationality": "ARG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2003,
+    "mainClub": "a-c-perugia-calcio-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 80,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 61,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1991/92", "clubName": "Club Atlético Vélez Sarsfield" },
+      { "season": "1991/92", "clubName": "Junior de Barranquilla" },
+      { "season": "1992/93", "clubName": "Club Atlético Vélez Sarsfield" },
+      { "season": "1993/94", "clubName": "Club Atlético Vélez Sarsfield" },
+      { "season": "1994/95", "clubName": "Club Atlético Vélez Sarsfield" },
+      { "season": "1995/96", "clubName": "Deportes Temuco", "apps": 2, "goals": 0 },
+      { "season": "1996/97", "clubName": "Deportes Temuco" },
+      { "season": "1997/98", "club": "a-c-perugia-calcio-1905", "apps": 3, "goals": 0 },
+      { "season": "1998/99", "club": "a-c-perugia-calcio-1905", "apps": 1, "goals": 0 },
+      { "season": "1999/00", "clubName": "U.S. Viterbese 1908" },
+      { "season": "2002/03", "clubName": "Estudiantes de La Plata", "apps": 23, "goals": 0 },
+      { "season": "2003/04", "clubName": "Estudiantes de La Plata", "apps": 30, "goals": 0 },
+      { "season": "2004/05", "clubName": "Estudiantes de La Plata" },
+      { "season": "2005/06", "clubName": "Club Atlético Banfield" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3810793" }
+  ]
+}

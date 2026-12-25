@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Filipe" },
+  "born": "1987",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2012,
+    "mainClub": "varese-calcio-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "AS Roma", "apps": 4, "goals": 0 },
+      { "season": "2009/10", "club": "siena-fc-1904" },
+      { "season": "2010/11", "club": "como-1907", "apps": 26, "goals": 2 },
+      { "season": "2010/11", "club": "siena-fc-1904" },
+      { "season": "2011/12", "club": "varese-calcio-1910", "apps": 14, "goals": 0 },
+      { "season": "2012/13", "club": "varese-calcio-1910", "apps": 30, "goals": 1 },
+      { "season": "2013/14", "club": "a-c-perugia-calcio-1905", "apps": 27, "goals": 1 },
+      { "season": "2014/15", "club": "lecce-1908", "apps": 21, "goals": 0 },
+      { "season": "2015/16", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2016/17", "clubName": "Partizani Tirana" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2288127" }
+  ]
+}

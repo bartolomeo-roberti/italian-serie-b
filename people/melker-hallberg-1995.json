@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Melker Hallberg" },
+  "born": "1995",
+  "nationality": "SWE",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2016,
+    "mainClub": "ascoli-calcio-1898-fc-1898",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "Kalmar FF", "apps": 29, "goals": 4 },
+      { "season": "2013/14", "clubName": "Kalmar FF" },
+      { "season": "2014/15", "club": "udinese-1896", "apps": 4, "goals": 0 },
+      { "season": "2015/16", "clubName": "Vålerenga Fotball" },
+      { "season": "2016/17", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2017/18", "clubName": "Kalmar FF" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5245079" }
+  ]
+}

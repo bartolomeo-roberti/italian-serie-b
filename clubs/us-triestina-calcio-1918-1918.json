@@ -1,0 +1,34 @@
+{
+  "name": "US Triestina Calcio 1918",
+  "shortName": "TNA",
+  "country": "ITA",
+  "founded": "1918",
+  "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-chevron", "charge": "sol" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ff0000",
+        "socks": "#ff0000",
+        "description": "red, white trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#f8f8f8",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, red trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13381" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Friuli Venezia Giulia" }
+  }
+}

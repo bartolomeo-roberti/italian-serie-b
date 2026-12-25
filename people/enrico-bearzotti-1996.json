@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Enrico Bearzotti" },
+  "born": "1996",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2018,
+    "mainClub": "cosenza-calcio-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 99,
+        "strength": 61,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 175,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 42,
+        "ambition": 213,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2018/19", "club": "cosenza-calcio-1914", "apps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q44185936" }
+  ]
+}

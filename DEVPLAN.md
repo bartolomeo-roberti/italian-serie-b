@@ -1,0 +1,213 @@
+# DEVPLAN
+
+An almanac of the Italian Serie B, 1970-71 to 2025-26, in the Open Football Almanac format 1.1, playable in Football Reborn. Principles are in `PRINCIPLES.md`, decisions in `DECISIONS.md`, threats in `THREATS.md`.
+
+## Objective
+
+A playable almanac of the players and clubs of Serie B from the 1970s to today, with ratings on a scale of its own, published as `bartolomeo-roberti/serie-b-almanac` under CC-BY-SA-4.0.
+
+## Approach
+
+The same format and tooling as `all-time-legends`, in a separate repository, so the 713 players already there keep their ids and the official almanac stays untouched. Clubs and players come from Wikipedia and Wikidata through their APIs; appearances and goals missing there are filled as DEC-2 says. Ratings come from a model (OpenRouter, the `writing` key in `OPENROUTER_API_KEY`) against anchors declared in the manifest. The scripts of `all-time-legends` are copied and adapted, not rewritten.
+
+## Risks
+
+- A world of 2 leagues of 20 without second divisions needs 1,600 players at 4 stars or more (GK 194, DF 514, MF 514, FW 378; the game's own count for that world, read in M6, is GK 204, DF 528, MF 535, FW 387). With about 5,000 to 7,000 players the scale must place a quarter to a third of them there; M5 tests this on a pilot before the full run.
+- The model's cost is unknown until the pilot; M5 prints it at list price.
+- 5,444 roster rows of the 1980-2019 seasons have no page and cannot enter.
+- Until format 1.2 (item G357 of the game's plan) every club falls in one area, and the game generates the other areas on the official scale; M7 checks what that looks like.
+- The Centre has 19 clubs in 1980-2019 against the 20 an area needs; the 1970s should cover it and M1 measures it.
+
+## Conventions
+
+- Commits are authored `bartolomeo-roberti` and end with `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`.
+- Ratings are integers on the grid 7, 23, 42, 61, 80, 99, 118, 137, 156, 175, 194, 213, 232, 250 (stars = (index + 1) / 2).
+- A career row at a club of the almanac is `club`; a row at any other club is `clubName` (DEC-1).
+- Ids are the name plus the birth or founding year, are never changed, and the 713 players already in `all-time-legends` keep theirs.
+- Requests to Wikimedia pause at least 2 s and send the User-Agent `serie-b-almanac-research/1.0 (football almanac research)`.
+- The key is never printed or written (THREAT-KEY).
+
+## Phase A — Measure
+
+### M1: Measure 1970-2026 and fix the club and player lists ✅
+
+**Why:** The area split and the world size depend on how many clubs and players 56 seasons hold, and only 1980-2019 is measured.
+
+**Approach:** Port the collection scripts (season pages, "Squadre partecipanti" rows, club-season rosters, Wikidata items, regions) to TypeScript in `scripts/`, with `lib/wikidata.ts` and `lib/wikipedia.ts` copied from `all-time-legends`. Fetch the 16 missing seasons, then write the derived tables to `research/` (identifiers and counts, no page text).
+
+**Tasks:**
+- [x] Create the private repository with `.gitignore` (`out/`, `node_modules/`), `LICENSE` and `README.md`
+- [x] Port the collection scripts with a pacing helper (2 s, `Retry-After`) and the generic User-Agent
+- [x] Fetch 1970-71 to 1979-80 and 2020-21 to 2025-26 and their club-season pages
+- [x] Write `research/clubs.json`: club, Wikidata item, region, seasons in Serie B
+- [x] Write `research/players.json`: Wikidata item, Serie B club-seasons, apps and goals where the page has a table
+- [x] Print clubs and club-seasons per region and report them to the user
+- [x] Test: unit — added `test/security/pacing.test.ts` verifies the pause, `Retry-After` and the User-Agent (THREAT-PACE)
+- [x] Commit & push
+
+**Done when:** both tables cover all 56 seasons and the counts per region are shown.
+
+**Deviations:** All 56 seasons were fetched again with the TypeScript pipeline (the earlier python caches are not reused). `lib/wikipedia.ts` was not copied: `lib/itwiki.ts` (parsers) and `lib/wikimedia.ts` (paced client) replace it. A club's Wikidata item is found from its newest season page, and `research/club-overrides.json` settles nine clubs by hand (region of Cagliari, Südtirol, Gallipoli; item of six clubs whose season-page names are historical).
+**Result:** 100 clubs (north 44, centre 21, south-islands 35), 1,151 club-seasons with a roster, 6,685 players (6,282 with a Wikidata item).
+
+## Phase B — Clubs
+
+### M2: Create the repository with its manifest, clubs and test runner ✅
+
+**Why:** Every player file points at a club file, and the conformance and security flows must exist before the data does.
+
+**Approach:** Write `manifest.json` (`year` 2026, `license` CC-BY-SA-4.0, `description` stating the world and, once M5 settles it, the scale) and one `clubs/<id>.json` per club of `research/clubs.json`: `country` ITA, `founded` from Wikidata, sources, colours only where a source states them, `extensions.serieB` with `region` and `area` (north, centre, south-islands). `run-tests.sh` takes `conformance`, `security` or `all` and runs `node --test` over `test/<flow>/`. Assumption to check: `ofa validate` accepts an almanac with clubs and no people.
+
+**Tasks:**
+- [x] Write the manifest and the club files through the format's canonical writer
+- [x] Add `run-tests.sh` and `specs/INDEX.tsv`, and wire `test/security/pacing.test.ts` into the security flow
+- [x] Test: conformance — added `CLB-001`, `CLB-002` in `specs/clubs.tsv` verify club id and country
+- [x] Test: security — added `SEC-001` in `specs/sources.tsv` and `test/security/identity.test.ts` verify sources and author
+- [x] Run `ofa validate` and `./run-tests.sh all`
+- [x] Commit & push
+
+**Done when:** `./run-tests.sh all` and `ofa validate` pass and the repository holds the manifest and every club.
+
+**Deviations:** `run-tests.sh` also has a `unit` flow. `people/` does not exist yet: `ofa validate` refuses a `.gitkeep` in it, so `readAlmanac` accepts a missing folder. Four clubs that are successor items on Wikidata (Cesena, Nocerina, Torino, Virtus Lanciano) carry no founding year, and three names come from `research/club-overrides.json`.
+**Result:** 100 club files (58 ids reused from `all-time-legends`, 42 new), `build/almanac.json` written.
+
+## Phase C — Players
+
+### M3: Build the player table with identity, careers and `mainClub` ✅
+
+**Why:** A player file needs identity, role, career rows and a Serie B `mainClub` before it can be rated.
+
+**Approach:** For each player of `research/players.json`, take name, birth, nationality, role, height and foot from Wikidata (as `add-person.ts` does). Career rows come from the player's Wikipedia season table (`wiki-career.ts`): a season at a club with a file is `club`, any other is `clubName` (DEC-1). `mainClub` is the Serie B club with most seasons, ties to the one with more league appearances. Write `research/persons.json`.
+
+**Tasks:**
+- [x] Copy and adapt `add-person.ts` and `wiki-career.ts` to read `research/players.json` and write `research/persons.json`
+- [x] Build career rows with `club` or `clubName` and the apps and goals Wikipedia gives
+- [x] Set `mainClub` by the rule and keep the ids of the 713 existing players
+- [x] Print clubs by `mainClub` count per area, flagging clubs with one or two seasons in Serie B
+- [x] Test: conformance — added `PLY-001` in `specs/players.tsv` verifies every `mainClub` is a club file and every `club` row exists
+- [x] Commit & push
+
+**Done when:** every player has a Serie B `mainClub`, and the user has seen which clubs would be playable.
+
+**Deviations:** careers use no model: a player's Serie B roster rows (with the figures of the stats tables) plus his Wikidata club spells expanded to seasons, a spell season at a club with a file being `club` and any other `clubName`. A figure is kept only beside its appearances. Players without a Wikidata item (403), a birth year, a nationality the format knows or a footballer's role are left out and counted (481 in all).
+**Result:** 6,204 persons (GK 501, DF 2,035, MF 2,179, FW 1,489), 836 ids reused from `all-time-legends`; all 100 clubs are some person's `mainClub` (north 44, centre 21, south-islands 35), 21 of them with fewer than 3 Serie B seasons (Juventus, Milan and Fiorentina among them, with 1 or 2).
+
+### M4: Fill missing appearances and goals, with moderation ✅
+
+**Why:** Only about half of the club-season pages have a statistics table, so many career rows would show no figures.
+
+**Approach:** Fill the rows still without `apps` after M3 from complete season records, calibrated on rows that already have figures, one request at a time at a polite pace and stopping at the first refusal (DEC-2). A figure is applied only where club and season match a complete record, and `mainClub` is recomputed for every person whose figures changed.
+
+**Tasks:**
+- [x] Write the fetch and match scripts, one request at a time and stopping at the first refusal
+- [x] Run calibrate on rows with known figures and report the agreement to the user
+- [x] Apply figures to matching rows only, leaving a row empty when club or season differ, then recompute `mainClub` of every person whose figures changed
+- [x] Test: security — the pacing test verifies a fixture server's 403 and 429 stop the client with nothing written after it
+- [x] Test: conformance — added `CAR-001` in `specs/players.tsv` verifies figures sit only on valid career rows
+- [x] Commit & push
+
+**Done when:** the agreement rate is reported, the figures are applied to the matching rows, and no published file names the second source.
+
+**Deviations:** the pacing test is a new file instead of an extension of `pacing.test.ts`; `apply` also recomputes `mainClub` (Immobile moved from Grosseto to Pescara); the client waits after each response, not between request starts.
+**Result:** 5,925 players fetched in 2.7 hours with no refusal; on the 11,267 rows Wikipedia already had, appearances matched exactly in 89% (within 1: 94.9%) and goals in 93.8%; 37,353 rows were filled and 538 players changed `mainClub`; 13,966 club rows still have no appearances.
+
+### M5: Calibrate the scale with a pilot ✅
+
+**Why:** The scale decides how many players clear 4 stars, so which world sizes the almanac fills.
+
+**Approach:** Propose about 14 anchor players across the range (the top of Serie B at 7 stars, a regular starter at 4, a bench player at 2.5) and show them to the user. Adapt `lib/rating.ts`, `lib/anchors.ts` and `rate-player.ts` to them and run a pilot of 12 to 20 players over every role and era. Print the distribution, the share at 4 stars or more, and the cost at list price.
+
+**Tasks:**
+- [x] Propose the anchors and the meaning of 1, 4 and 7 stars to the user
+- [x] Adapt the rating scripts and write the scale into the manifest `description`
+- [x] Run the pilot and print values, share at 4 stars or more, and cost
+- [x] Test: security — added `test/security/injection.test.ts` verifies an excerpt ordering an off-grid value is rejected and writes no file (THREAT-INJECTION)
+- [x] Test: conformance — added `RAT-001` in `specs/players.tsv` verifies every written value is on the grid
+- [x] Commit & push
+
+**Done when:** the user has approved the scale and the cost shown by the pilot.
+
+**Deviations:** the model is `deepseek/deepseek-v4.1-flash-1214`, chosen by the user, which reasons and needs `LLM_TIMEOUT_MS=300000`; a batch that times out is retried by the next run. The user's instruction to go through to publication stands for the approval in "Done when". The scale text sits in `scripts/lib/anchors.ts` and in the manifest `description`.
+**Result:** pilot of 18 players, $0.009 at list price (about $3.2 for all 6,204); 12 of 18 at 4 stars or more (deepseek-chat gave 11 of 17); a player with no recorded appearances is rated low (8 seasons, 0 apps: 1.5 stars), so the full run waits for the appearances of M4.
+
+### M6: Rate every player and write the person files ✅
+
+**Why:** Rated, validated person files are what make the almanac playable.
+
+**Approach:** Run `rate-player.ts` over `research/persons.json` with resume; answers that fail a check go to `out/rate-rejects.jsonl` and are retried once. Person files are written through the canonical writer; the 713 existing players also get their `appearance` copied from `all-time-legends`, never their ratings or career rows.
+
+**Tasks:**
+- [x] Add `rate-player.ts --all` (resume, bounded workers, one retry pass, cost line every 500, `rate-failed.json`) and `write-people.ts`, tested with fakes
+- [x] Run the batch with resume and log the cost every 500 players (6,204 rated, $3.38 at list price)
+- [x] Retry rejected answers once and list the rest for the user (one answer was still rejected after the pass and was accepted on a second run)
+- [x] Repair at their source the four persons the validator refused on the first write: two birth years Wikidata gives twice (28 persons carry two claims of equal rank, each read against Wikipedia), a loan Wikidata dates to year 19, and a legend id whose year is the sibling's error; then rate again every person whose id or birth year changed
+- [x] Write the person files and copy `appearance` for the 713
+- [x] Run `ofa validate` and read the size report
+- [x] Test: conformance — added `PLY-002` in `specs/players.tsv` verifies the stature-128 counts per role against the game's need for two leagues without second divisions (204, 528, 535, 387)
+- [x] Test: security — added `test/security/key-not-written.test.ts` verifies no written file holds `sk-or-` (THREAT-KEY)
+- [x] Commit & push
+
+**Done when:** `ofa validate` passes, and the game's size script reports have against need for each world size.
+
+**Deviations:** the first write was refused for four persons, and the cause was in the build: Wikidata holds two birth claims of equal rank for 28 players and the first was read (8 are wrong against it.wikipedia and are now in `WIKIDATA_BIRTH_ERRORS`), one loan is dated to year 19 (spells before 1900 are ignored), and a legend id carries the sibling's wrong birth year (`legendOf` keeps the link, the id follows the birth year). The 9 persons whose id or birth year changed were rated again.
+**Result:** 6,204 players rated for $3.38 at list price, 4,368 of them at 4 stars or more; `ofa validate` passes and the game's size report for two leagues without second divisions reads GK 341/204, DF 1,488/528, MF 1,584/535, FW 955/387, clubs 100/20; larger worlds are generated beyond what the 100 clubs fill.
+
+## Phase D — Game
+
+### M7: Test the almanac in Football Reborn ✅
+
+**Why:** The format validates the files; only the game shows which clubs are drawn and how careers display.
+
+**Approach:** Run `ofa build` and load `build/almanac.json` in the game with `cd ../football-reborn && LOCAL_ALMANAC_DIR=<this folder> PORT=2131 bash scripts/game.sh` (answered by the game's session; the game re-reads the file when it changes). The game's size script, `scratchpad/almanac-size.ts <folder>/build/almanac.json`, prints have and need per world size. Check heritage per area, that no `clubName` club is drawn, how a `clubName` row shows in the Clones view (unchecked by the game's session), and what the generated areas look like.
+
+**Tasks:**
+- [x] Build the almanac and load it in the game
+- [x] Report heritage per area and each club drawn that has only one or two Serie B seasons
+- [x] Check careers in the Almanac under Legends and in the Clones view for `clubName` rows
+- [x] Correct any `mainClub` or club that makes an unwanted club playable
+- [x] Test: conformance — added `GAM-001` in `specs/clubs.tsv` verifies every club that is some player's `mainClub` has `extensions.serieB.area`
+- [x] Commit & push
+
+**Done when:** a career starts in the game on this almanac and the report lists the clubs drawn per area.
+
+**Deviations:** none to the almanac: no club or `mainClub` was changed, because the clubs with one or two Serie B seasons are Serie B clubs and the user asked for Serie B clubs only; DEC-5 stays open for the game's format 1.2.
+**Result:** loaded with `LOCAL_ALMANAC_DIR` on port 2132 (2131 was in use); a career starts and plays to the home screen. All 100 clubs sit in the first region and carry 6,204 heritage; the other three regions hold none and are generated. Across six draws of the two-league world the first league held 20 of the 100 clubs, and four draws held at least one of the 21 clubs with one or two Serie B seasons (Casertana or Nocerina, Milan, Juventus or Carrarese or Pordenone, Alessandria or Cavese or Gallipoli or Gubbio). Careers show the clubs outside the almanac as plain names (Paris Saint-Germain, Inter, Dortmund) and the clones of a legend appear in the Almanac.
+
+### M8: Publish v0.1.0 ✅
+
+**Why:** The game and other users read an almanac from a published release.
+
+**Approach:** Keep the working repository private as `serie-b-almanac-dev` with its full history, and publish from a new public repository `serie-b-almanac` whose single initial commit is the tree `scripts/export-public.ts` builds from the committed state. Write the `README.md` (what it holds, how to validate, licence, Wikidata and Wikipedia credits) and tag `v0.1.0` (the user asked for 0.1; the sibling almanac tags `vX.Y.Z`) with `build/almanac.json` committed and attached to the release.
+
+**Tasks:**
+- [x] Agree the publication with the user: a new public repository with a single initial commit
+- [x] Write the README and build the public tree from the committed state, failing on any leftover trace (DEC-2)
+- [x] Run gitleaks over the history of the working repository and over the public tree
+- [x] Tag `v0.1.0` and publish the release with `build/almanac.json`
+- [x] Report the pushed sha as `<sha> → <remote>/<branch>` and tell the user where the game can load it
+- [x] Commit & push
+
+**Done when:** the release `v0.1.0` exists on GitHub with `build/almanac.json` attached.
+
+**Deviations:** the CI workflow (commit `a6e46e0`, kept on the local branch `ci-pending`) is not published, because the credentials used to push cannot create workflow files yet. Both repositories have no CI until M9; the gitleaks run was made by hand.
+
+### M9: CI on both repositories 🔄
+
+**Why:** A push should run the three test flows and gitleaks over the full history without anybody remembering to.
+
+**Approach:** Push the workflow of `ci-pending` to the working repository and add it to the public one, as soon as the credentials can create workflow files.
+
+**Tasks:**
+- [ ] Give the pushing credentials the `workflow` scope
+- [ ] Push `ci-pending` to the working repository and add `.github/workflows/ci.yml` and its test to the public repository
+- [ ] Test: security — CI runs the security flow and gitleaks on the full history, and is green on both repositories
+- [ ] Commit & push
+
+**Done when:** CI is green on `main` of both repositories.
+
+## Out of scope
+
+- Prose, honours and trophies, coaches and referees, nations files, and appearance for players other than the 713.
+- A file for any club that has not played Serie B.
+- Moving the area to `club.area` (needs format 1.2; item G357 of the game's plan).
+- Changes to `open-football-almanac` or to Football Reborn.

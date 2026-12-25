@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Moreno Rutten" },
+  "born": "1993",
+  "nationality": "NED",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2014,
+    "mainClub": "f-c-crotone-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 99,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 99,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 99,
+        "strength": 61,
+        "stamina": 213,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 80,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 99,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "FC Den Bosch", "apps": 30, "goals": 1 },
+      { "season": "2013/14", "clubName": "FC Den Bosch", "apps": 33, "goals": 0 },
+      { "season": "2014/15", "clubName": "FC Den Bosch", "apps": 29, "goals": 0 },
+      { "season": "2015/16", "clubName": "VVV-Venlo", "apps": 30, "goals": 0 },
+      { "season": "2019/20", "club": "f-c-crotone-1923", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2106077" }
+  ]
+}

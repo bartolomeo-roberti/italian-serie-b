@@ -1,0 +1,35 @@
+{
+  "name": "A.C. Reggiana 1919",
+  "fullName": "Associazione Calcio Reggiana 1919",
+  "shortName": "REG",
+  "country": "ITA",
+  "founded": "1919",
+  "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "equus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#4f0e14",
+        "pattern": "plain",
+        "trim": "#0000ff",
+        "shorts": "#000020",
+        "socks": "#7c0201",
+        "description": "maroon, blue trim; black shorts, dark red socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ff0000",
+        "shorts": "#ff0000",
+        "socks": "#ffffff",
+        "description": "white, red trim; red shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q289707" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Marco Armellino" },
+  "born": "1989",
+  "nationality": "ITA",
+  "appearance": { "height": 186 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2022,
+    "mainClub": "as-reggina-1914-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2008/09", "clubName": "Vico Equense Calcio 1958" },
+      { "season": "2009/10", "clubName": "Vico Equense Calcio 1958", "apps": 28, "goals": 1 },
+      { "season": "2010/11", "club": "sorrento-calcio-1945-1945", "apps": 23, "goals": 0 },
+      { "season": "2011/12", "club": "as-reggina-1914-1914" },
+      { "season": "2012/13", "club": "as-reggina-1914-1914", "apps": 28, "goals": 0 },
+      { "season": "2013/14", "club": "as-reggina-1914-1914" },
+      { "season": "2013/14", "club": "us-cremonese-1903", "apps": 24, "goals": 3 },
+      { "season": "2014/15", "club": "as-reggina-1914-1914", "apps": 35, "goals": 3 },
+      { "season": "2015/16", "club": "matera-1933-1933", "apps": 31, "goals": 4 },
+      { "season": "2018/19", "club": "lecce-1908", "apps": 8, "goals": 1 },
+      { "season": "2020/21", "club": "ac-monza-1912", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "modena-f-c-1912", "apps": 28, "goals": 2 },
+      { "season": "2025/26", "club": "u-s-avellino-1912-1912", "apps": 6, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16150416" }
+  ]
+}

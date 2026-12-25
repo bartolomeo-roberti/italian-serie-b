@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Stefano D'Aversa" },
+  "born": "1956",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1976,
+    "mainClub": "lr-vicenza-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 99,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1975/76", "club": "lr-vicenza-1902", "apps": 24, "goals": 4 },
+      { "season": "1976/77", "club": "lr-vicenza-1902", "apps": 8, "goals": 0 },
+      { "season": "1978/79", "club": "pescara-1936" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q26273927" }
+  ]
+}

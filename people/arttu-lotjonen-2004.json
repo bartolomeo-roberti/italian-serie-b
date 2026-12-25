@@ -1,0 +1,93 @@
+{
+  "name": { "known": "Arttu Lötjönen" },
+  "born": "2004",
+  "nationality": "FIN",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2023,
+    "mainClub": "u-c-sampdoria-1946",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 61,
+        "flexibility": 99,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 80,
+        "leadership": 23,
+        "flair": 23,
+        "determination": 61,
+        "aggression": 61,
+        "bravery": 61,
+        "stability": 42,
+        "concentration": 42,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 61,
+        "offTheBall": 23,
+        "anticipation": 42,
+        "vision": 23,
+        "decisions": 42,
+        "communication": 23,
+        "gameReading": 42,
+        "tacticalDiscipline": 42,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 61,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 61,
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 23,
+        "ambition": 61,
+        "bigGameTemperament": 23
+      }
+    },
+    "career": [
+      { "season": "2023/24", "club": "u-c-sampdoria-1946" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q123004316" }
+  ]
+}

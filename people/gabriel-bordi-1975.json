@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Gabriel Bordi" },
+  "born": "1975",
+  "nationality": "ARG",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2000,
+    "mainClub": "ssc-napoli-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1993/94", "clubName": "Racing de Córdoba" },
+      { "season": "1994/95", "clubName": "Racing de Córdoba" },
+      { "season": "1995/96", "clubName": "Racing de Córdoba" },
+      { "season": "1996/97", "clubName": "Instituto Atlético Central Córdoba" },
+      { "season": "1999/00", "club": "ssc-napoli-1926", "apps": 2, "goals": 0 },
+      { "season": "2000/01", "clubName": "Quilmes Atlético Club" },
+      { "season": "2001/02", "clubName": "Defensor Sporting Club" },
+      { "season": "2001/02", "clubName": "Polideportivo Ejido" },
+      { "season": "2002/03", "clubName": "S.C. Braga" },
+      { "season": "2006/07", "clubName": "Granada CF" },
+      { "season": "2007/08", "clubName": "Granada CF" },
+      { "season": "2008/09", "clubName": "Granada 74 CF" },
+      { "season": "2010/11", "clubName": "Racing de Córdoba" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3756462" }
+  ]
+}

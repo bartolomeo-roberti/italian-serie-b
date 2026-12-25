@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Lucas Finazzi" },
+  "born": "1990",
+  "nationality": "BRA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2013,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "ac-chievoverona-1929" },
+      { "season": "2010/11", "clubName": "A.C. Lumezzane" },
+      { "season": "2011/12", "club": "ac-chievoverona-1929" },
+      { "season": "2011/12", "clubName": "A.C. Lumezzane" },
+      { "season": "2012/13", "club": "brescia-1911", "apps": 22, "goals": 0 },
+      { "season": "2013/14", "club": "brescia-1911", "apps": 21, "goals": 0 },
+      { "season": "2014/15", "club": "us-grosseto-1912-1912" },
+      { "season": "2015/16", "club": "us-cremonese-1903" },
+      { "season": "2015/16", "clubName": "U.S. Pro Melfi" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6696154" }
+  ]
+}

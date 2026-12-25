@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Josip Posavec" },
+  "born": "1996",
+  "nationality": "CRO",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2017,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 118,
+        "parrying": 137,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 99,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2013/14", "clubName": "NK Inter Zaprešić" },
+      { "season": "2014/15", "clubName": "NK Inter Zaprešić" },
+      { "season": "2015/16", "clubName": "NK Inter Zaprešić" },
+      { "season": "2016/17", "club": "palermo-1900", "apps": 29, "goals": 0 },
+      { "season": "2017/18", "club": "palermo-1900", "apps": 19, "conceded": 19 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q21066365" }
+  ]
+}

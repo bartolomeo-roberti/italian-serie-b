@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Abel Gigli" },
+  "born": "1990",
+  "nationality": "SOM",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2014,
+    "mainClub": "f-c-crotone-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 213,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "parma-1913" },
+      { "season": "2010/11", "clubName": "Atletico Roma F.C." },
+      { "season": "2010/11", "clubName": "Viareggio Calcio" },
+      { "season": "2011/12", "club": "parma-1913" },
+      { "season": "2011/12", "clubName": "S.S. Racing Club Fondi" },
+      { "season": "2012/13", "club": "parma-1913" },
+      { "season": "2012/13", "clubName": "S.S. Chieti Calcio" },
+      { "season": "2013/14", "club": "parma-1913" },
+      { "season": "2013/14", "clubName": "ND Gorica", "apps": 17, "goals": 0 },
+      { "season": "2014/15", "club": "f-c-crotone-1923", "apps": 16, "goals": 1 },
+      { "season": "2015/16", "clubName": "NK Maribor" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4666562" }
+  ]
+}

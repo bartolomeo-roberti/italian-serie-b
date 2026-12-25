@@ -1,0 +1,36 @@
+{
+  "name": "Lecce",
+  "fullName": "Unione Sportiva Lecce",
+  "shortName": "LCE",
+  "country": "ITA",
+  "founded": "1908",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-saltire", "charge": "quercus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffff00",
+        "pattern": "stripes",
+        "patternColour": "#ff0000",
+        "trim": "#000055",
+        "shorts": "#000055",
+        "socks": "#000055",
+        "description": "yellow and red vertical stripes, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white, yellow trim; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13391" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Apulia" }
+  }
+}

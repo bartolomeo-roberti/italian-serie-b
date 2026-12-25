@@ -1,0 +1,93 @@
+{
+  "name": { "known": "Gaëtan Laura" },
+  "born": "1995",
+  "nationality": "COD",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2021,
+    "mainClub": "cosenza-calcio-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 80,
+        "flexibility": 118,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 80,
+        "stability": 61,
+        "concentration": 42,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 23,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 42,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 61,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 42,
+        "ambition": 137,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "2021/22", "club": "cosenza-calcio-1914" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q98562829" }
+  ]
+}

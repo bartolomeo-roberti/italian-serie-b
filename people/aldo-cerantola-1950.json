@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Aldo Cerantola" },
+  "born": "1950",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1980,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1968/69", "clubName": "A.S.D. Giorgione Calcio 2000" },
+      { "season": "1969/70", "clubName": "A.S.D. Giorgione Calcio 2000" },
+      { "season": "1970/71", "clubName": "A.S.D. Giorgione Calcio 2000" },
+      { "season": "1971/72", "clubName": "L'Aquila Calcio 1927" },
+      { "season": "1971/72", "clubName": "A.C. Belluno 1905" },
+      { "season": "1972/73", "club": "como-1907", "apps": 27, "goals": 1 },
+      { "season": "1973/74", "club": "palermo-1900", "apps": 23, "goals": 0 },
+      { "season": "1974/75", "club": "palermo-1900", "apps": 7, "goals": 0 },
+      { "season": "1975/76", "club": "palermo-1900", "apps": 23, "goals": 0 },
+      { "season": "1976/77", "club": "palermo-1900", "apps": 38, "goals": 0 },
+      { "season": "1977/78", "club": "palermo-1900", "apps": 20, "goals": 0 },
+      { "season": "1978/79", "club": "palermo-1900", "apps": 8, "goals": 0 },
+      { "season": "1979/80", "club": "varese-calcio-1910", "apps": 33, "goals": 0 },
+      { "season": "1980/81", "club": "varese-calcio-1910", "apps": 37, "goals": 1 },
+      { "season": "1981/82", "club": "varese-calcio-1910", "apps": 37, "goals": 0 },
+      { "season": "1982/83", "club": "varese-calcio-1910", "apps": 36, "goals": 1 },
+      { "season": "1983/84", "club": "varese-calcio-1910", "apps": 10, "goals": 0 },
+      { "season": "1984/85", "club": "calcio-foggia-1920-1920", "apps": 30, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1612741" }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Adrián Calello" },
+  "born": "1987",
+  "nationality": "ARG",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2010,
+    "mainClub": "siena-fc-1904",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2006/07", "clubName": "Club Atlético Independiente" },
+      { "season": "2007/08", "clubName": "Club Atlético Independiente" },
+      { "season": "2009/10", "clubName": "GNK Dinamo Zagreb", "apps": 20, "goals": 0 },
+      { "season": "2010/11", "clubName": "GNK Dinamo Zagreb", "apps": 18, "goals": 2 },
+      { "season": "2011/12", "clubName": "GNK Dinamo Zagreb", "apps": 19, "goals": 1 },
+      { "season": "2013/14", "club": "siena-fc-1904" },
+      { "season": "2013/14", "club": "ac-chievoverona-1929", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "club": "catania-1908" },
+      { "season": "2015/16", "clubName": "Quilmes Atlético Club" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q377864" }
+  ]
+}

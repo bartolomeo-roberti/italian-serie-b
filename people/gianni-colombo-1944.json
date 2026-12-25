@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Gianni Colombo" },
+  "born": "1944",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1969,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 7,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 80,
+        "oneOnOnes": 99,
+        "gkPositioning": 80,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1967/68", "club": "ssc-bari-1908" },
+      { "season": "1968/69", "club": "ssc-bari-1908", "apps": 1, "goals": 0 },
+      { "season": "1969/70", "club": "ssc-bari-1908" },
+      { "season": "1970/71", "club": "ssc-bari-1908", "apps": 4, "goals": 0 },
+      { "season": "1971/72", "club": "ssc-bari-1908", "apps": 20, "conceded": 18 },
+      { "season": "1972/73", "club": "ssc-bari-1908", "apps": 31, "goals": 0 },
+      { "season": "1973/74", "clubName": "SS Turris Calcio" },
+      { "season": "1974/75", "clubName": "SS Turris Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1872172" }
+  ]
+}

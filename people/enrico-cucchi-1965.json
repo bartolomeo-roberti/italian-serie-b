@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Enrico Cucchi" },
+  "born": "1965",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 1988,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 175,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1981/82", "clubName": "Savona F.B.C." },
+      { "season": "1982/83", "clubName": "Inter Milan" },
+      { "season": "1983/84", "clubName": "Inter Milan" },
+      { "season": "1984/85", "clubName": "Inter Milan", "apps": 7, "goals": 0 },
+      { "season": "1985/86", "clubName": "Inter Milan", "apps": 22, "goals": 1 },
+      { "season": "1986/87", "clubName": "Inter Milan", "apps": 13, "goals": 0 },
+      { "season": "1987/88", "clubName": "Inter Milan" },
+      { "season": "1987/88", "club": "empoli-fc-1920", "apps": 26, "goals": 8 },
+      { "season": "1988/89", "clubName": "Inter Milan" },
+      { "season": "1988/89", "club": "acf-fiorentina-1926", "apps": 32, "goals": 4 },
+      { "season": "1989/90", "clubName": "Inter Milan", "apps": 19, "goals": 0 },
+      { "season": "1990/91", "club": "ssc-bari-1908", "apps": 20, "goals": 2 },
+      { "season": "1991/92", "club": "ssc-bari-1908", "apps": 24, "goals": 1 },
+      { "season": "1992/93", "club": "ssc-bari-1908", "apps": 23, "goals": 3 },
+      { "season": "1993/94", "club": "s-c-ravenna-sport-1913", "apps": 5, "goals": 0 },
+      { "season": "1994/95", "club": "s-c-ravenna-sport-1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q611292" }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Carlos García" },
+  "born": "1979",
+  "nationality": "URU",
+  "appearance": { "height": 192 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2006,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 99,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2000/01", "clubName": "Liverpool F.C. (Montevideo)" },
+      { "season": "2001/02", "clubName": "Liverpool F.C. (Montevideo)" },
+      { "season": "2002/03", "clubName": "Liverpool F.C. (Montevideo)" },
+      { "season": "2003/04", "clubName": "Liverpool F.C. (Montevideo)" },
+      { "season": "2004/05", "club": "venezia-1907" },
+      { "season": "2005/06", "clubName": "Liverpool F.C. (Montevideo)" },
+      { "season": "2006/07", "clubName": "Club Atlético Peñarol" },
+      { "season": "2007/08", "clubName": "UD Vecindario" },
+      { "season": "2007/08", "clubName": "Liverpool F.C. (Montevideo)" },
+      { "season": "2008/09", "clubName": "Alki Larnaca F.C." },
+      { "season": "2009/10", "clubName": "APEP F.C." },
+      { "season": "2010/11", "clubName": "APEP F.C." },
+      { "season": "2011/12", "clubName": "Nea Salamis Famagusta FC" },
+      { "season": "2012/13", "clubName": "Racing Club de Montevideo" },
+      { "season": "2013/14", "clubName": "Guangdong Sunray Cave F.C." },
+      { "season": "2015/16", "clubName": "C.A. Progreso" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q5041760" }
+  ]
+}

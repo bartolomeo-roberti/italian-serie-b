@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Milton" },
+  "born": "1961",
+  "nationality": "BRA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1994,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 194,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1987/88", "clubName": "Coritiba F.C." },
+      { "season": "1988/89", "club": "como-1907" },
+      { "season": "1989/90", "club": "como-1907", "apps": 26, "goals": 3 },
+      { "season": "1990/91", "clubName": "FC Chiasso" },
+      { "season": "1991/92", "clubName": "FC Zürich" },
+      { "season": "1992/93", "clubName": "FC Zürich" },
+      { "season": "1993/94", "clubName": "FC Sion" },
+      { "season": "1994/95", "clubName": "FC Sion" },
+      { "season": "1995/96", "clubName": "FC St. Gallen" },
+      { "season": "1996/97", "clubName": "FC Sion" },
+      { "season": "1997/98", "clubName": "FC Sion" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3858092" }
+  ]
+}

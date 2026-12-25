@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Roberto Dore" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1984,
+    "mainClub": "associazione-calcio-riunite-messina-1947",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 118,
+        "distribution": 61,
+        "sweeping": 61,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1979/80", "club": "cagliari-1920" },
+      { "season": "1980/81", "club": "cagliari-1920" },
+      { "season": "1981/82", "club": "cagliari-1920", "apps": 1, "goals": 0 },
+      { "season": "1982/83", "clubName": "Aurora Pro Patria 1919" },
+      { "season": "1983/84", "club": "parma-1913" },
+      { "season": "1984/85", "club": "parma-1913", "apps": 27, "conceded": 28 },
+      { "season": "1985/86", "club": "cagliari-1920", "apps": 3, "conceded": 2 },
+      { "season": "1986/87", "club": "cagliari-1920", "apps": 19, "conceded": 22 },
+      { "season": "1987/88", "club": "venezia-1907", "apps": 34, "goals": 0 },
+      { "season": "1988/89", "club": "associazione-calcio-riunite-messina-1947", "apps": 4, "conceded": 6 },
+      { "season": "1989/90", "club": "associazione-calcio-riunite-messina-1947" },
+      { "season": "1990/91", "club": "associazione-calcio-riunite-messina-1947", "apps": 1, "conceded": 5 },
+      { "season": "1991/92", "club": "ternana-calcio-1925", "apps": 1, "goals": 0 },
+      { "season": "1992/93", "club": "ternana-calcio-1925", "apps": 5, "conceded": 7 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3938780" }
+  ]
+}

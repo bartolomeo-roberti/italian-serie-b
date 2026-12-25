@@ -1,0 +1,36 @@
+{
+  "name": "SPAL",
+  "fullName": "SPAL Ferrara",
+  "shortName": "SAV",
+  "country": "ITA",
+  "founded": "1907",
+  "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
+  "crest": { "partition": "bordure", "charge": "stella" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "stripes",
+        "patternColour": "#0a94cd",
+        "trim": "#0a94cd",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white and turquoise vertical stripes, turquoise trim; white shorts, white socks"
+      },
+      "away": {
+        "shirt": "#212127",
+        "pattern": "plain",
+        "trim": "#00a2e8",
+        "shorts": "#1a1a20",
+        "socks": "#1a1a20",
+        "description": "black, turquoise trim; black shorts, black socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q13385" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Sydney van Hooijdonk" },
+  "born": "2000",
+  "nationality": "NED",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2024,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 175,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 80,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 23,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2024/25", "club": "ac-cesena", "apps": 13, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q56394977" }
+  ]
+}

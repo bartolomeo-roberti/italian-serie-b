@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Andrea Fulignati" },
+  "born": "1994",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2023,
+    "mainClub": "a-c-perugia-calcio-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 156,
+        "aerialCommand": 137,
+        "oneOnOnes": 175,
+        "gkPositioning": 156,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "palermo-1900", "apps": 0, "goals": 0 },
+      { "season": "2015/16", "club": "fc-trapani-1905-1905", "apps": 3, "goals": 0 },
+      { "season": "2017/18", "club": "ac-cesena", "apps": 36, "conceded": 48 },
+      { "season": "2019/20", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2021/22", "club": "a-c-perugia-calcio-1905", "apps": 0, "goals": 0 },
+      { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927", "apps": 37, "conceded": 55 },
+      { "season": "2024/25", "club": "us-cremonese-1903", "apps": 23, "conceded": 24 },
+      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 38, "conceded": 54 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18637370" }
+  ]
+}

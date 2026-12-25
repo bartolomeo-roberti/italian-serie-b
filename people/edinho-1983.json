@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Edinho" },
+  "born": "1983",
+  "nationality": "BRA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2007,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2001/02", "clubName": "Boavista Sport Club" },
+      { "season": "2003/04", "clubName": "S.C. Internacional" },
+      { "season": "2004/05", "clubName": "S.C. Internacional" },
+      { "season": "2005/06", "clubName": "S.C. Internacional" },
+      { "season": "2006/07", "clubName": "S.C. Internacional" },
+      { "season": "2007/08", "clubName": "S.C. Internacional" },
+      { "season": "2009/10", "club": "lecce-1908", "apps": 17, "goals": 0 },
+      { "season": "2010/11", "clubName": "Sociedade Esportiva Palmeiras" },
+      { "season": "2011/12", "clubName": "Fluminense F.C." },
+      { "season": "2012/13", "clubName": "Fluminense F.C." },
+      { "season": "2014/15", "clubName": "Grêmio FBPA" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2569552" }
+  ]
+}

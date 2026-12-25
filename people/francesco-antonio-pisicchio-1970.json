@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Francesco Antonio Pisicchio" },
+  "born": "1970",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1992,
+    "mainClub": "cagliari-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1987/88", "clubName": "Unione Sportiva Dilettantistica Audace Cerignola" },
+      { "season": "1988/89", "club": "ssc-bari-1908", "apps": 8, "goals": 0 },
+      { "season": "1989/90", "club": "cagliari-1920", "apps": 19, "goals": 0 },
+      { "season": "1990/91", "club": "u-s-salernitana-1919-1919", "apps": 17, "goals": 2 },
+      { "season": "1991/92", "club": "taranto-sport-1927" },
+      { "season": "1992/93", "club": "siena-fc-1904", "apps": 22, "goals": 1 },
+      { "season": "1993/94", "clubName": "A.S. Bisceglie Calcio 1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3749557" }
+  ]
+}

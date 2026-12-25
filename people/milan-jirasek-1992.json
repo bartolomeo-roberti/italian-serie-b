@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Milan Jirásek" },
+  "born": "1992",
+  "nationality": "CZE",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2012,
+    "mainClub": "sassuolo-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2009/10", "club": "sassuolo-1920" },
+      { "season": "2010/11", "clubName": "Inter Milan" },
+      { "season": "2010/11", "club": "sassuolo-1920" },
+      { "season": "2011/12", "clubName": "AC Sparta Prague" },
+      { "season": "2012/13", "clubName": "AC Sparta Prague" },
+      { "season": "2013/14", "clubName": "FK Senica" },
+      { "season": "2014/15", "clubName": "FK Teplice" },
+      { "season": "2015/16", "clubName": "FC Baník Ostrava" },
+      { "season": "2015/16", "clubName": "Bohemians 1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3558435" }
+  ]
+}

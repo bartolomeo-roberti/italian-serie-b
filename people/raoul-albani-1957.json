@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Raoul Albani" },
+  "born": "1957",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1981,
+    "mainClub": "lazio-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 61,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 42,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 23,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1980/81", "club": "lazio-1900", "apps": 7, "goals": 2 },
+      { "season": "1981/82", "club": "latina-calcio-1932-1945", "apps": 24, "goals": 4 },
+      { "season": "1982/83", "club": "frosinone-calcio-1928", "apps": 19, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q869466" }
+  ]
+}

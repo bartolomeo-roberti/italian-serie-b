@@ -1,0 +1,36 @@
+{
+  "name": "Genoa CFC",
+  "fullName": "Genoa Cricket and Football Club",
+  "shortName": "GEO",
+  "country": "ITA",
+  "founded": "1893",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "bordure", "charge": "turris" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c8102e",
+        "pattern": "halves",
+        "patternColour": "#0a3a8c",
+        "trim": "#ffffff",
+        "shorts": "#0a3a8c",
+        "socks": "#0a3a8c",
+        "description": "red and blue halves, white trim; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#f2e8dc",
+        "pattern": "plain",
+        "trim": "#ae1919",
+        "shorts": "#f2e8dc",
+        "socks": "#f2e8dc",
+        "description": "cream, dark red trim; cream shorts, cream socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2074" }
+  ],
+  "extensions": {
+    "serieB": { "area": "north", "region": "Liguria" }
+  }
+}

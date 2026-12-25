@@ -1,0 +1,116 @@
+{
+  "name": { "known": "Serena", "given": "Aldo", "family": "Serena", "full": "Aldo Serena" },
+  "born": "1960",
+  "nationality": "ITA",
+  "appearance": {
+    "height": 183,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "none",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1988,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 232,
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 232,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1977/78", "clubName": "Calcio Montebelluna 1919" },
+      { "season": "1978/79", "clubName": "Inter Milan", "apps": 2, "goals": 1 },
+      { "season": "1979/80", "club": "como-1907", "apps": 18, "goals": 2 },
+      { "season": "1980/81", "club": "ssc-bari-1908", "apps": 35, "goals": 9 },
+      { "season": "1981/82", "clubName": "Inter Milan", "apps": 21, "goals": 2 },
+      { "season": "1982/83", "club": "milan-1899", "apps": 20, "goals": 8 },
+      { "season": "1983/84", "clubName": "Inter Milan", "apps": 28, "goals": 7 },
+      { "season": "1984/85", "club": "torino", "apps": 29, "goals": 9 },
+      { "season": "1985/86", "club": "juventus-1897", "apps": 25, "goals": 11 },
+      { "season": "1985/86", "clubName": "Inter Milan" },
+      { "season": "1986/87", "club": "juventus-1897", "apps": 26, "goals": 10 },
+      { "season": "1987/88", "clubName": "Inter Milan", "apps": 22, "goals": 6 },
+      { "season": "1988/89", "clubName": "Inter Milan", "apps": 32, "goals": 22 },
+      { "season": "1989/90", "clubName": "Inter Milan", "apps": 30, "goals": 9 },
+      { "season": "1990/91", "clubName": "Inter Milan", "apps": 30, "goals": 8 },
+      { "season": "1991/92", "club": "milan-1899", "apps": 8, "goals": 0 },
+      { "season": "1992/93", "club": "milan-1899", "apps": 1, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q461581" }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Cagliari",
+  "fullName": "Cagliari Calcio",
+  "shortName": "CAG",
+  "country": "ITA",
+  "founded": "1920",
+  "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
+  "crest": { "partition": "per-fess", "charge": "cervus" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ae0c21",
+        "pattern": "halves",
+        "patternColour": "#022249",
+        "trim": "#022249",
+        "shorts": "#022249",
+        "socks": "#022249",
+        "description": "dark red and navy halves, navy trim; navy shorts, navy socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#f3f3f3",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q1900" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Sardinia" }
+  }
+}

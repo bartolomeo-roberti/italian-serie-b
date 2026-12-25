@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Jon Errasti" },
+  "born": "1988",
+  "nationality": "ESP",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2014,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2007/08", "clubName": "Real Sociedad B" },
+      { "season": "2008/09", "clubName": "Real Sociedad B", "apps": 27, "goals": 0 },
+      { "season": "2008/09", "clubName": "Zarautz KE" },
+      { "season": "2009/10", "clubName": "Real Sociedad B" },
+      { "season": "2010/11", "clubName": "Real Sociedad B", "apps": 31, "goals": 0 },
+      { "season": "2011/12", "clubName": "Real Sociedad B", "apps": 33, "goals": 2 },
+      { "season": "2012/13", "clubName": "SD Eibar", "apps": 34, "goals": 0 },
+      { "season": "2013/14", "clubName": "SD Eibar", "apps": 32, "goals": 0 },
+      { "season": "2014/15", "clubName": "SD Eibar", "apps": 25, "goals": 0 },
+      { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 24, "goals": 2 },
+      { "season": "2016/17", "club": "spezia-calcio-1906", "apps": 18, "goals": 0 },
+      { "season": "2017/18", "clubName": "AD Alcorcón", "apps": 29, "goals": 0 },
+      { "season": "2019/20", "clubName": "Elana Toruń" },
+      { "season": "2019/20", "clubName": "UD Logroñés", "apps": 19, "goals": 0 },
+      { "season": "2020/21", "clubName": "UD Logroñés" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q12260515" }
+  ]
+}

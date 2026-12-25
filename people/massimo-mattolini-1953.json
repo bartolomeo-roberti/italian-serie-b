@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Massimo Mattolini" },
+  "born": "1953",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1977,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 80,
+        "oneOnOnes": 99,
+        "gkPositioning": 156,
+        "distribution": 42,
+        "sweeping": 23,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "a-c-perugia-calcio-1905", "apps": 14, "conceded": 12 },
+      { "season": "1974/75", "club": "acf-fiorentina-1926", "apps": 6, "goals": 0 },
+      { "season": "1975/76", "club": "acf-fiorentina-1926", "apps": 3, "goals": 0 },
+      { "season": "1976/77", "club": "acf-fiorentina-1926", "apps": 29, "goals": 0 },
+      { "season": "1977/78", "club": "ssc-napoli-1926", "apps": 29, "goals": 0 },
+      { "season": "1978/79", "club": "unione-sportiva-catanzaro-1927", "apps": 30, "goals": 0 },
+      { "season": "1979/80", "club": "unione-sportiva-catanzaro-1927", "apps": 25, "goals": 0 },
+      { "season": "1980/81", "club": "unione-sportiva-catanzaro-1927", "apps": 3, "goals": 0 },
+      { "season": "1981/82", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "1982/83", "club": "calcio-foggia-1920-1920", "apps": 18, "conceded": 17 },
+      { "season": "1983/84", "club": "calcio-padova-1910" },
+      { "season": "1984/85", "club": "calcio-padova-1910", "apps": 4, "conceded": 5 },
+      { "season": "1985/86", "club": "us-sambenedettese-1923", "apps": 2, "goals": 0 },
+      { "season": "1986/87", "club": "catania-1908", "apps": 6, "conceded": 10 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q763225" }
+  ]
+}

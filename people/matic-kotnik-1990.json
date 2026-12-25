@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Matic Kotnik" },
+  "born": "1990",
+  "nationality": "SVN",
+  "appearance": { "height": 190 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2011,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 99,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 213,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2011/12", "clubName": "NK Celje", "apps": 14, "goals": 0 },
+      { "season": "2011/12", "clubName": "ND Dravinja" },
+      { "season": "2020/21", "club": "brescia-1911", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6787427" }
+  ]
+}

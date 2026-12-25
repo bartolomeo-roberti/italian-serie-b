@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Renato Cipollini" },
+  "born": "1945",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1975,
+    "mainClub": "atalanta-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 80,
+        "longPassing": 99,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 194,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 194,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 175,
+        "shotStopping": 175,
+        "handling": 156,
+        "parrying": 156,
+        "aerialCommand": 156,
+        "oneOnOnes": 156,
+        "gkPositioning": 175,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 137
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1964/65", "club": "acf-fiorentina-1926" },
+      { "season": "1965/66", "club": "empoli-fc-1920", "apps": 14, "goals": 0 },
+      { "season": "1966/67", "club": "spal-1907" },
+      { "season": "1967/68", "club": "spal-1907", "apps": 20, "goals": 0 },
+      { "season": "1968/69", "club": "spal-1907", "apps": 26, "goals": 0 },
+      { "season": "1969/70", "club": "spal-1907", "apps": 38, "goals": 0 },
+      { "season": "1970/71", "club": "brescia-1911", "apps": 15, "conceded": 11 },
+      { "season": "1971/72", "club": "como-1907", "apps": 33, "conceded": 22 },
+      { "season": "1972/73", "club": "como-1907", "apps": 36, "conceded": 31 },
+      { "season": "1973/74", "club": "atalanta-1907", "apps": 37, "goals": 0 },
+      { "season": "1974/75", "club": "atalanta-1907", "apps": 37, "goals": 0 },
+      { "season": "1975/76", "club": "atalanta-1907", "apps": 33, "goals": 0 },
+      { "season": "1976/77", "club": "atalanta-1907", "apps": 13, "goals": 0 },
+      { "season": "1977/78", "clubName": "Inter Milan" },
+      { "season": "1978/79", "clubName": "Inter Milan" },
+      { "season": "1979/80", "clubName": "Inter Milan" },
+      { "season": "1980/81", "clubName": "Inter Milan", "apps": 1, "goals": 0 },
+      { "season": "1981/82", "clubName": "Inter Milan", "apps": 5, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1615631" }
+  ]
+}

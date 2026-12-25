@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Jaime González" },
+  "born": "1977",
+  "nationality": "CHI",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1999,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 80,
+        "flexibility": 99,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 80,
+        "leadership": 23,
+        "flair": 61,
+        "determination": 80,
+        "aggression": 61,
+        "bravery": 61,
+        "stability": 61,
+        "concentration": 42,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 80,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 42,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 61,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 42,
+        "ambition": 80,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1999/00", "clubName": "Club Social y Deportivo Colo-Colo" },
+      { "season": "2000/01", "club": "ssc-bari-1908" },
+      { "season": "2001/02", "club": "ssc-bari-1908" },
+      { "season": "2006/07", "clubName": "Club Deportivo Huachipato" },
+      { "season": "2007/08", "clubName": "Club Deportivo Huachipato" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6123771" }
+  ]
+}

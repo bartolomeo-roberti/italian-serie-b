@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Donkor", "given": "Isaac", "family": "Donkor", "full": "Isaac Donkor" },
+  "born": "1995",
+  "nationality": "GHA",
+  "appearance": { "height": 180, "hairStyle": "curls", "hairColour": "black", "beardStyle": "full", "skinTone": "dark" },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 2017,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2012/13", "clubName": "Inter Milan" },
+      { "season": "2013/14", "clubName": "Inter Milan" },
+      { "season": "2014/15", "clubName": "Inter Milan", "apps": 2, "goals": 0 },
+      { "season": "2015/16", "club": "ssc-bari-1908", "apps": 0, "goals": 0 },
+      { "season": "2016/17", "club": "u-s-avellino-1912-1912", "apps": 7, "goals": 0 },
+      { "season": "2017/18", "club": "ac-cesena", "apps": 29, "goals": 1 },
+      { "season": "2018/19", "clubName": "CS Universitatea Craiova", "apps": 18, "goals": 0 },
+      { "season": "2019/20", "clubName": "SK Sturm Graz" },
+      { "season": "2020/21", "clubName": "Adanaspor", "apps": 34, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1027292" }
+  ]
+}

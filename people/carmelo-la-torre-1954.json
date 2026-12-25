@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Carmelo La Torre" },
+  "born": "1954",
+  "nationality": "ITA",
+  "appearance": { "height": 171 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1977,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1973/74", "club": "ternana-calcio-1925" },
+      { "season": "1974/75", "club": "ternana-calcio-1925" },
+      { "season": "1975/76", "clubName": "Asti Calcio Football Club S.r.l." },
+      { "season": "1976/77", "clubName": "Asti Calcio Football Club S.r.l." },
+      { "season": "1977/78", "club": "ternana-calcio-1925", "apps": 32, "goals": 5 },
+      { "season": "1978/79", "club": "ssc-bari-1908", "apps": 33, "goals": 3 },
+      { "season": "1979/80", "club": "ssc-bari-1908", "apps": 28, "goals": 1 },
+      { "season": "1980/81", "club": "ssc-bari-1908", "apps": 11, "goals": 0 },
+      { "season": "1981/82", "club": "ssc-bari-1908", "apps": 14, "goals": 0 },
+      { "season": "1982/83", "club": "rimini-fc-1912", "apps": 14, "goals": 0 },
+      { "season": "1983/84", "clubName": "City Rende Football Club" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3660244" }
+  ]
+}

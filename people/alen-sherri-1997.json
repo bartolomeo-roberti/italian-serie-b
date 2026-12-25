@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Alen Sherri" },
+  "born": "1997",
+  "nationality": "ALB",
+  "appearance": { "height": 197 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2025,
+    "mainClub": "frosinone-calcio-1928",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 80,
+        "aerialCommand": 42,
+        "oneOnOnes": 61,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2014/15", "clubName": "KS Vllaznia Shkodër" },
+      { "season": "2025/26", "club": "frosinone-calcio-1928" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20641475" }
+  ]
+}

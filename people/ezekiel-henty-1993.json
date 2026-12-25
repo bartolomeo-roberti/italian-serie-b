@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Ezekiel Henty" },
+  "born": "1993",
+  "nationality": "NGA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 2015,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 80,
+        "leadership": 42,
+        "flair": 99,
+        "determination": 99,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 99,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 42,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2013/14", "club": "spezia-calcio-1906" },
+      { "season": "2014/15", "club": "milan-1899" },
+      { "season": "2014/15", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2014/15", "clubName": "ND Gorica" },
+      { "season": "2015/16", "clubName": "NK Olimpija Ljubljana" },
+      { "season": "2016/17", "clubName": "FC Lokomotiv Moscow" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16235357" }
+  ]
+}

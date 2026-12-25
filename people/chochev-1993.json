@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Chochev", "given": "Ivaylo", "family": "Chochev", "full": "Ivaylo Lyudmilov Chochev" },
+  "born": "1993",
+  "nationality": "BUL",
+  "appearance": {
+    "height": 188,
+    "hairStyle": "crop",
+    "hairColour": "dark-brown",
+    "beardStyle": "stubble",
+    "skinTone": "light"
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2017,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "FC Chavdar Etropole" },
+      { "season": "2011/12", "clubName": "FC Chavdar Etropole" },
+      { "season": "2013/14", "clubName": "PFC CSKA Sofia" },
+      { "season": "2014/15", "club": "palermo-1900", "apps": 18, "goals": 3 },
+      { "season": "2017/18", "club": "palermo-1900", "apps": 29, "goals": 5 },
+      { "season": "2018/19", "club": "palermo-1900", "apps": 12, "goals": 1 },
+      { "season": "2019/20", "club": "pescara-1936" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q10554763" }
+  ]
+}

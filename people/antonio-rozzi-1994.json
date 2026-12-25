@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Antonio Rozzi" },
+  "born": "1994",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 2013,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 61,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 23,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 156,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2011/12", "club": "lazio-1900" },
+      { "season": "2012/13", "club": "lazio-1900" },
+      { "season": "2012/13", "club": "lazio-1900" },
+      { "season": "2013/14", "clubName": "Real Madrid Castilla" },
+      { "season": "2014/15", "club": "ssc-bari-1908", "apps": 9, "goals": 0 },
+      { "season": "2014/15", "club": "virtus-entella-1914" },
+      { "season": "2015/16", "club": "asd-lanciano-calcio-1920" },
+      { "season": "2016/17", "club": "siena-fc-1904" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2072768" }
+  ]
+}

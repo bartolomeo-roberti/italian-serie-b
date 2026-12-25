@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Manuel Giandonato" },
+  "born": "1991",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2012,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2010/11", "club": "juventus-1897", "apps": 2, "goals": 0 },
+      { "season": "2011/12", "club": "juventus-1897" },
+      { "season": "2011/12", "club": "lecce-1908", "apps": 8, "goals": 0 },
+      { "season": "2012/13", "club": "ac-cesena", "apps": 13, "goals": 0 },
+      { "season": "2012/13", "club": "lr-vicenza-1902", "apps": 13, "goals": 1 },
+      { "season": "2013/14", "clubName": "AC Cesena" },
+      { "season": "2014/15", "club": "parma-1913" },
+      { "season": "2014/15", "club": "ss-juve-stabia-1907" },
+      { "season": "2014/15", "club": "u-s-salernitana-1919-1919" },
+      { "season": "2015/16", "club": "asd-lanciano-calcio-1920" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2441992" }
+  ]
+}

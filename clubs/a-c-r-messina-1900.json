@@ -1,0 +1,34 @@
+{
+  "name": "A.C.R. Messina",
+  "shortName": "MEA",
+  "country": "ITA",
+  "founded": "1900",
+  "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
+  "crest": { "partition": "per-bend", "charge": "corona" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "white; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff0000",
+        "pattern": "plain",
+        "trim": "#ffff00",
+        "shorts": "#000000",
+        "socks": "#ff0000",
+        "description": "red, yellow trim; black shorts, red socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q29390" }
+  ],
+  "extensions": {
+    "serieB": { "area": "south-islands", "region": "Sicily" }
+  }
+}

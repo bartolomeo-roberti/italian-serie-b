@@ -1,0 +1,36 @@
+{
+  "name": "Pisa SC",
+  "fullName": "Pisa Sporting Club",
+  "shortName": "PAE",
+  "country": "ITA",
+  "founded": "1909",
+  "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
+  "crest": { "partition": "per-pale", "charge": "navis" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#000000",
+        "pattern": "stripes",
+        "patternColour": "#0000dd",
+        "trim": "#ffffff",
+        "shorts": "#000000",
+        "socks": "#000000",
+        "description": "black and blue vertical stripes, white trim; black shorts, black socks"
+      },
+      "away": {
+        "shirt": "#ff6600",
+        "pattern": "plain",
+        "trim": "#0000f3",
+        "shorts": "#ffcc00",
+        "socks": "#ff6000",
+        "description": "orange, blue trim; yellow shorts, orange socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q289613" }
+  ],
+  "extensions": {
+    "serieB": { "area": "centre", "region": "Tuscany" }
+  }
+}

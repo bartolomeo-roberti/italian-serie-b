@@ -1,0 +1,35 @@
+{
+  "name": "ACF Fiorentina",
+  "fullName": "Associazione Calcio Fiorentina",
+  "shortName": "ACF",
+  "country": "ITA",
+  "founded": "1926",
+  "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
+  "crest": { "partition": "per-fess", "charge": "rosa" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#6a2c91",
+        "pattern": "plain",
+        "trim": "#f3f1ea",
+        "shorts": "#f3f1ea",
+        "socks": "#6a2c91",
+        "description": "viola, white trim; white shorts, viola socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "plain",
+        "trim": "#ffffff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2052" }
+  ],
+  "extensions": {
+    "serieB": { "area": "centre", "region": "Tuscany" }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Marcello Giglio" },
+  "born": "1961",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1980,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 156,
+        "strength": 61,
+        "stamina": 118,
+        "elevation": 61,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1980/81", "club": "hellas-verona-1903", "apps": 3, "goals": 0 },
+      { "season": "1981/82", "club": "varese-calcio-1910", "apps": 0, "goals": 0 },
+      { "season": "1984/85", "club": "bologna-1909" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q106977651" }
+  ]
+}

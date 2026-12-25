@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Ludovico Moresi" },
+  "born": "1980",
+  "nationality": "ITA",
+  "appearance": { "height": 185 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 2006,
+    "mainClub": "u-s-avellino-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "2000/01", "clubName": "FC Lugano" },
+      { "season": "2001/02", "clubName": "FC Lugano" },
+      { "season": "2002/03", "clubName": "FC Lugano", "apps": 20, "goals": 2 },
+      { "season": "2003/04", "clubName": "Lanciano Calcio 1920" },
+      { "season": "2004/05", "clubName": "Lanciano Calcio 1920" },
+      { "season": "2005/06", "clubName": "Lanciano Calcio 1920" },
+      { "season": "2006/07", "club": "u-s-avellino-1912-1912", "apps": 17, "goals": 0 },
+      { "season": "2007/08", "club": "u-s-avellino-1912-1912" },
+      { "season": "2008/09", "clubName": "AC Bellinzona" },
+      { "season": "2008/09", "clubName": "FC Lugano", "apps": 17, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q6698995" }
+  ]
+}

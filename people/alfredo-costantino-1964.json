@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Alfredo Costantino" },
+  "born": "1964",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1987,
+    "mainClub": "unione-sportiva-catanzaro-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1983/84", "clubName": "Forlì F.C." },
+      { "season": "1985/86", "club": "unione-sportiva-catanzaro-1927", "apps": 4, "goals": 0 },
+      { "season": "1986/87", "club": "unione-sportiva-catanzaro-1927", "apps": 7, "goals": 1 },
+      { "season": "1987/88", "club": "unione-sportiva-catanzaro-1927", "apps": 33, "goals": 0 },
+      { "season": "1988/89", "club": "unione-sportiva-catanzaro-1927", "apps": 15, "goals": 0 },
+      { "season": "1989/90", "club": "us-sambenedettese-1923", "apps": 10, "goals": 0 },
+      { "season": "1990/91", "club": "asd-licata-calcio-1931", "apps": 21, "goals": 0 },
+      { "season": "1991/92", "club": "unione-sportiva-catanzaro-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17280964" }
+  ]
+}

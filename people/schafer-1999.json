@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Schäfer", "given": "András", "family": "Schäfer", "full": "András Schäfer" },
+  "born": "1999",
+  "nationality": "HUN",
+  "appearance": {
+    "height": 178,
+    "build": "lean",
+    "hairStyle": "crop",
+    "hairColour": "brown",
+    "beardStyle": "none",
+    "skinTone": "light",
+    "features": "Wiry and energetic, he moves with a quick, almost restless gait. His posture is often slightly hunched forward, ready to spring into action."
+  },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 2021,
+    "mainClub": "ac-chievoverona-1929",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "2016/17", "clubName": "MTK Budapest FC" },
+      { "season": "2017/18", "clubName": "MTK Budapest FC", "apps": 28, "goals": 4 },
+      { "season": "2018/19", "clubName": "MTK Budapest FC" },
+      { "season": "2019/20", "club": "ac-chievoverona-1929" },
+      { "season": "2020/21", "clubName": "FC DAC 1904 Dunajská Streda" },
+      { "season": "2020/21", "clubName": "FC DAC 1904 Dunajská Streda" },
+      { "season": "2021/22", "clubName": "FC DAC 1904 Dunajská Streda" },
+      { "season": "2022/23", "clubName": "1. FC Union Berlin", "apps": 16, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q56249797" }
+  ]
+}

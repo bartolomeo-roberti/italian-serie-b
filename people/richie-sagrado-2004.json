@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Richie Sagrado" },
+  "born": "2004",
+  "nationality": "BEL",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 2025,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 156,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 156,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 99,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 61,
+        "ambition": 156,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "2025/26", "club": "venezia-1907", "apps": 0, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q105955048" }
+  ]
+}

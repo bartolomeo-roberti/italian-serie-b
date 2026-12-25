@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Luca Caldirola" },
+  "born": "1991",
+  "nationality": "ITA",
+  "appearance": { "height": 189 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2015,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "Inter Milan" },
+      { "season": "2010/11", "clubName": "SBV Vitesse" },
+      { "season": "2011/12", "club": "brescia-1911" },
+      { "season": "2012/13", "club": "brescia-1911", "apps": 18, "goals": 0 },
+      { "season": "2012/13", "club": "ac-cesena", "apps": 18, "goals": 0 },
+      { "season": "2013/14", "club": "brescia-1911" },
+      { "season": "2013/14", "clubName": "SV Werder Bremen", "apps": 33, "goals": 0 },
+      { "season": "2014/15", "clubName": "SV Werder Bremen", "apps": 7, "goals": 1 },
+      { "season": "2015/16", "clubName": "SV Darmstadt 98", "apps": 34, "goals": 0 },
+      { "season": "2018/19", "club": "benevento-calcio-1929" },
+      { "season": "2019/20", "club": "benevento-calcio-1929", "apps": 33, "goals": 3 },
+      { "season": "2021/22", "club": "ac-monza-1912", "apps": 24, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q949582" }
+  ]
+}

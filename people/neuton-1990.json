@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Neuton" },
+  "born": "1990",
+  "nationality": "BRA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 61,
+    "primeYear": 2011,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 99,
+        "offTheBall": 80,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "2010/11", "clubName": "Grêmio FBPA" },
+      { "season": "2011/12", "club": "udinese-1896", "apps": 4, "goals": 0 },
+      { "season": "2012/13", "clubName": "Watford F.C." },
+      { "season": "2013/14", "club": "novara-calcio-1908" },
+      { "season": "2014/15", "clubName": "Associação Chapecoense de Futebol" },
+      { "season": "2015/16", "clubName": "Granada CF" },
+      { "season": "2016/17", "clubName": "Albacete Balompié" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q10720" }
+  ]
+}
