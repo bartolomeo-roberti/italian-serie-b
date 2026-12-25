@@ -1,7 +1,7 @@
 // Registry of the spec checks: each stable spec id maps to one runner over the almanac on disk.
 // The conformance adapter uses it to execute rows, and the security test runs SEC-001 through it.
 import type { Doc } from '../../scripts/lib/almanac.ts'
-import { checkClubId, checkClubCountryArea, checkMainClubAreas } from './clubs.ts'
+import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from './clubs.ts'
 import { checkCareerFigures, checkPerson, checkRatings, checkStatureCounts } from './players.ts'
 import { checkSourceEntry } from './sources.ts'
 
@@ -25,6 +25,7 @@ export const CHECKS: Record<string, CheckRunner> = {
       checkClubCountryArea(club).map((problem) => `clubs/${id}.json: ${problem}`),
     ),
   'GAM-001': (almanac) => checkMainClubAreas(almanac.people, almanac.clubs),
+  'MAN-001': (almanac) => checkManifestAreas(almanac.manifest),
   'PLY-001': (almanac) => {
     const clubIds = new Set(almanac.clubs.keys())
     const peopleFailures = sorted(almanac.people).flatMap(([id, doc]) =>

@@ -2,6 +2,7 @@
   "name": "Unione Sportiva Catanzaro",
   "shortName": "UNE",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1927",
   "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
   "crest": { "partition": "plain", "charge": "mons" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q501372" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Calabria" }
+    "serieB": { "region": "Calabria" }
   }
 }

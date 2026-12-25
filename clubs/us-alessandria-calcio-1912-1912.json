@@ -2,6 +2,7 @@
   "name": "US Alessandria Calcio 1912",
   "shortName": "ALE",
   "country": "ITA",
+  "area": "north",
   "founded": "1912",
   "colours": { "primary": "#a59c8c", "secondary": "#efe6d4" },
   "crest": { "partition": "chief", "charge": "hasta" },
@@ -29,6 +30,6 @@
     { "type": "wikidata", "reference": "Q16348" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Piedmont" }
+    "serieB": { "region": "Piedmont" }
   }
 }

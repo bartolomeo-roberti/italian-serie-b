@@ -3,6 +3,7 @@
   "fullName": "Benevento Football Club",
   "shortName": "BEN",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1929",
   "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
   "crest": { "partition": "per-saltire", "charge": "gladius" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q652516" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Campania" }
+    "serieB": { "region": "Campania" }
   }
 }

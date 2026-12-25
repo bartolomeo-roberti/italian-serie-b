@@ -28,7 +28,7 @@
 **Principle:** P3
 
 ## DEC-5: The area lives in `extensions.serieB.area` until format 1.2
-**Status:** Active
+**Status:** Superseded by DEC-8
 **Context:** the game assigns an area from the club's country by a fixed table, so every Italian club falls in one area; an optional `club.area` and manifest `areas` are item G357 of the game's plan, waiting for the owner's approval there, with no date.
 **Decision:** each club's intended area is kept under `extensions.serieB`, and nothing in `open-football-almanac` is edited. When format 1.2 exists, a new milestone moves it to `club.area`.
 **Consequence:** until then the game puts every club of this almanac in one area and generates the others.
@@ -45,4 +45,11 @@
 **Context:** DEC-4 put the whole scale in the manifest `description`, on the belief that the game does not read it. Game 0.8.2 shows it in full on the row of the chosen almanac, where it fills most of a phone's screen.
 **Decision:** the `description` says in two sentences what the almanac is and that its stars are relative to Serie B, with the two levels a player needs most (7 the best the league has had, 4 a regular starter); the whole ladder, for a player and for a skill, is in the README.
 **Consequence:** a reader of the built file alone no longer finds the whole ladder; the README of the tag carries it. DEC-4's rule that a game cannot adjust for the scale still holds.
+**Principle:** P3
+
+## DEC-8: Three areas of the format 1.2, one league each
+**Status:** Active
+**Context:** format 1.2 lets an almanac declare 2 to 4 areas and name one on each club, and Football Reborn 0.8.3 draws one league from each area. The clubs fall in north 44, centre 21 and south-islands 35 by their `mainClub` count, so each area holds the 20 clubs of a league with one division.
+**Decision:** the manifest declares the areas `north` (Northern League), `centre` (Central League) and `south-islands` (Southern and Island League), every club names its area in `club.area`, and `extensions.serieB.area` goes. Every club stays playable. DEC-5 and the consequence of DEC-6 about one league and generated ones end with this.
+**Consequence:** a world of up to three leagues with one division each is filled from this almanac; a league with a second division needs more clubs than the centre (21) and the south-islands (35) hold, so only the north fills one and the game invents the missing clubs elsewhere.
 **Principle:** P3

@@ -2,6 +2,7 @@
   "name": "Novara Calcio",
   "shortName": "NOV",
   "country": "ITA",
+  "area": "north",
   "founded": "1908",
   "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
   "crest": { "partition": "per-bend", "charge": "leo" },
@@ -29,6 +30,6 @@
     { "type": "wikidata", "reference": "Q8416" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Piedmont" }
+    "serieB": { "region": "Piedmont" }
   }
 }

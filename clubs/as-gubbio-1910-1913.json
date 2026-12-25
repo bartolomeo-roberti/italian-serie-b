@@ -2,12 +2,13 @@
   "name": "AS Gubbio 1910",
   "fullName": "A.S. Gubbio 1910",
   "country": "ITA",
+  "area": "centre",
   "founded": "1913",
   "sources": [
     { "type": "wikidata", "reference": "Q298314" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AS_Gubbio_1910" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Umbria" }
+    "serieB": { "region": "Umbria" }
   }
 }

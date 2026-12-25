@@ -3,6 +3,7 @@
   "fullName": "Associazione Calcio Milan",
   "shortName": "MLN",
   "country": "ITA",
+  "area": "north",
   "founded": "1899",
   "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
   "crest": { "partition": "per-pale", "charge": "fulmen" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q1543" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Lombardy" }
+    "serieB": { "region": "Lombardy" }
   }
 }

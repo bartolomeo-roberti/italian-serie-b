@@ -3,6 +3,7 @@
   "fullName": "Parma Calcio 1913",
   "shortName": "PAR",
   "country": "ITA",
+  "area": "north",
   "founded": "1913",
   "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
   "crest": { "partition": "plain", "charge": "lilium" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q2693" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+    "serieB": { "region": "Emilia-Romagna" }
   }
 }

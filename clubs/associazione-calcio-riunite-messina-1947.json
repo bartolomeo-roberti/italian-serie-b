@@ -1,11 +1,12 @@
 {
   "name": "Associazione Calcio Riunite Messina",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1947",
   "sources": [
     { "type": "wikidata", "reference": "Q3626292" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Sicily" }
+    "serieB": { "region": "Sicily" }
   }
 }

@@ -3,6 +3,7 @@
   "fullName": "Hellas Verona Football Club",
   "shortName": "VRN",
   "country": "ITA",
+  "area": "north",
   "founded": "1903",
   "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
   "crest": { "partition": "quarterly", "charge": "leo" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q8639" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Veneto" }
+    "serieB": { "region": "Veneto" }
   }
 }

@@ -1,12 +1,13 @@
 {
   "name": "Sorrento Calcio 1945",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1945",
   "sources": [
     { "type": "wikidata", "reference": "Q1508747" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Sorrento_Calcio_1945" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Campania" }
+    "serieB": { "region": "Campania" }
   }
 }

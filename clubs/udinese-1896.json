@@ -3,6 +3,7 @@
   "fullName": "Udinese Calcio",
   "shortName": "UDI",
   "country": "ITA",
+  "area": "north",
   "founded": "1896",
   "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
   "crest": { "partition": "quarterly", "charge": "turris" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q2798" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Friuli Venezia Giulia" }
+    "serieB": { "region": "Friuli Venezia Giulia" }
   }
 }

@@ -1,12 +1,13 @@
 {
   "name": "Campobasso FC",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1919",
   "sources": [
     { "type": "wikidata", "reference": "Q3394275" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Campobasso_FC" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Molise" }
+    "serieB": { "region": "Molise" }
   }
 }

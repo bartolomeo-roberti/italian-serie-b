@@ -1,10 +1,11 @@
 {
   "name": "Gallipoli Calcio",
   "country": "ITA",
+  "area": "south-islands",
   "sources": [
     { "type": "wikidata", "reference": "Q142183854" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Apulia" }
+    "serieB": { "region": "Apulia" }
   }
 }

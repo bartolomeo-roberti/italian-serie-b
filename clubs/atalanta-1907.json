@@ -3,6 +3,7 @@
   "fullName": "Atalanta Bergamasca Calcio",
   "shortName": "ATA",
   "country": "ITA",
+  "area": "north",
   "founded": "1907",
   "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
   "crest": { "partition": "per-pale", "charge": "mons" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q1886" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Lombardy" }
+    "serieB": { "region": "Lombardy" }
   }
 }

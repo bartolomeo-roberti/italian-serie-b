@@ -3,6 +3,7 @@
   "fullName": "Torino Football Club",
   "shortName": "TOR",
   "country": "ITA",
+  "area": "north",
   "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
   "crest": { "partition": "per-pale", "charge": "gladius" },
   "kits": [
@@ -29,6 +30,6 @@
     { "type": "wikidata", "reference": "Q2768" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Piedmont" }
+    "serieB": { "region": "Piedmont" }
   }
 }

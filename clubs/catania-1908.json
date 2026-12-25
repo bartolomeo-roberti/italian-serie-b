@@ -3,6 +3,7 @@
   "fullName": "Calcio Catania",
   "shortName": "CAT",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1908",
   "colours": { "primary": "#dc3a2c", "secondary": "#7fbcdc" },
   "crest": { "partition": "quarterly", "charge": "aquila" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q2018" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Sicily" }
+    "serieB": { "region": "Sicily" }
   }
 }

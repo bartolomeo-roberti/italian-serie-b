@@ -3,6 +3,7 @@
   "fullName": "Genoa Cricket and Football Club",
   "shortName": "GEO",
   "country": "ITA",
+  "area": "north",
   "founded": "1893",
   "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
   "crest": { "partition": "bordure", "charge": "turris" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q2074" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Liguria" }
+    "serieB": { "region": "Liguria" }
   }
 }

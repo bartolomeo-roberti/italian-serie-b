@@ -3,6 +3,7 @@
   "fullName": "Empoli Football Club",
   "shortName": "EMP",
   "country": "ITA",
+  "area": "centre",
   "founded": "1920",
   "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
   "crest": { "partition": "quarterly", "charge": "arbor" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q6703" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Tuscany" }
+    "serieB": { "region": "Tuscany" }
   }
 }

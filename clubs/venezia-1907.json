@@ -3,6 +3,7 @@
   "fullName": "Venezia FC",
   "shortName": "VNZ",
   "country": "ITA",
+  "area": "north",
   "founded": "1907",
   "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
   "crest": { "partition": "per-bend", "charge": "serpens" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q501245" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Veneto" }
+    "serieB": { "region": "Veneto" }
   }
 }

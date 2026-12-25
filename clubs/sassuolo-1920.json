@@ -3,6 +3,7 @@
   "fullName": "Unione Sportiva Sassuolo Calcio",
   "shortName": "SAS",
   "country": "ITA",
+  "area": "north",
   "founded": "1920",
   "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
   "crest": { "partition": "per-pale", "charge": "taurus" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q8603" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+    "serieB": { "region": "Emilia-Romagna" }
   }
 }

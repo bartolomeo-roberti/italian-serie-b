@@ -3,6 +3,7 @@
   "fullName": "Ascoli Calcio 1898 Football Club",
   "shortName": "ASC",
   "country": "ITA",
+  "area": "centre",
   "founded": "1898",
   "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
   "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q6630" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Marche" }
+    "serieB": { "region": "Marche" }
   }
 }

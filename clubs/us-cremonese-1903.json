@@ -2,6 +2,7 @@
   "name": "US Cremonese",
   "shortName": "CRM",
   "country": "ITA",
+  "area": "north",
   "founded": "1903",
   "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
   "crest": { "partition": "per-bend", "charge": "leo" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q759482" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Lombardy" }
+    "serieB": { "region": "Lombardy" }
   }
 }

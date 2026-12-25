@@ -222,6 +222,25 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 **Result:** the manifest description went from 966 to 256 characters; the built file differs from v0.1.0 only in the manifest and the fingerprint.
 
+### M11: Release v0.2.0 in format 1.2 with three leagues ✅
+
+**Why:** Game 0.8.3 reads the areas of format 1.2, so a world of up to three leagues can be filled from this almanac's own clubs instead of one league and generated ones (DEC-5, DEC-8).
+
+**Approach:** Declare three areas in the manifest (North, Centre, South and Islands), write each club's `area` from the existing `extensions.serieB.area` through `scripts/make-clubs.ts`, let `ofa migrate` raise `formatVersion` to 1.2, and rebuild. The checks read `club.area`, and `run-tests.sh` takes the format's repository from `OFA_DIR` because the checkout beside this one is still at 1.1. Publish `v0.2.0` from the public repository as one more commit, with the steps of M8.
+
+**Tasks:**
+- [x] Write DEC-8 and this plan
+- [x] Source: `make-clubs.ts` writes `area`; CLB-002, GAM-001 and a manifest row read it; `run-tests.sh` honours `OFA_DIR`
+- [x] Data: manifest `areas`, regenerate the club files, migrate to 1.2, rebuild
+- [x] Test: the three flows green; the size report counts the clubs of each area; a new career in game 0.8.3 draws three leagues of this almanac's clubs
+- [x] Update the README
+- [x] Commit & push the working repository
+- [x] Add one commit to the public repository, scan it, tag `v0.2.0` and publish the release with `almanac.json`
+
+**Done when:** `v0.2.0` is the latest release and the game draws its leagues from the three areas.
+
+**Result:** the manifest declares three areas and every one of the 100 clubs names one (44 north, 21 centre, 35 south-islands); `extensions.serieB` keeps only `region`. In game 0.8.3 a new career offers 3 leagues with one division, 60 clubs, no invented club or player, and draws the Northern, Central and Southern and Island League with 20 clubs each from their areas. A league with a second division is filled alone only by the north.
+
 ## Out of scope
 
 - Prose, honours and trophies, coaches and referees, nations files, and appearance for players other than the 713.

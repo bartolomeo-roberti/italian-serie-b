@@ -3,6 +3,7 @@
   "fullName": "Pisa Sporting Club",
   "shortName": "PAE",
   "country": "ITA",
+  "area": "centre",
   "founded": "1909",
   "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
   "crest": { "partition": "per-pale", "charge": "navis" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q289613" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Tuscany" }
+    "serieB": { "region": "Tuscany" }
   }
 }

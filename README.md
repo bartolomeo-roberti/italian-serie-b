@@ -1,6 +1,6 @@
 # Serie B Almanac
 
-The Italian Serie B from the 1970-71 season to 2025-26 as an almanac in the [Open Football Almanac](https://github.com/football-reborn/open-football-almanac) format 1.1, made to be played in Football Reborn.
+The Italian Serie B from the 1970-71 season to 2025-26 as an almanac in the [Open Football Almanac](https://github.com/football-reborn/open-football-almanac) format 1.2, made to be played in Football Reborn.
 
 - 100 clubs, every one of which played at least one Serie B season in that span.
 - 6,204 players: everyone with a Wikidata item who appears in a Serie B squad of those 56 seasons. 4,368 of them rate four stars or more (stature 128 or higher), which is the level the game counts when it fills a world with players.
@@ -33,12 +33,12 @@ LOCAL_ALMANAC_DIR=<this folder> bash scripts/game.sh
 
 The game then offers it on the first page of a new career as a local DNA bank.
 
-One league of 20 clubs is drawn from the 100. Until the format has an area per club (`club.area`, planned for 1.2), the game puts all of them in one area and generates the other leagues of the world with invented clubs and players. Each club's intended area (north, centre or south-islands) is kept under `extensions.serieB.area` for that day.
+Football Reborn 0.8.3 or later draws one league from each of the three areas of this almanac: the Northern League (44 clubs), the Central League (21) and the Southern and Island League (35). A world of up to three leagues with one division each is filled from the almanac alone. A league with a second division needs more clubs than the centre and the south hold, so the game invents the missing clubs and players there. A game that does not read format 1.2 ignores the areas, puts every club in one league and generates the others.
 
 ## Layout
 
-- `manifest.json`: name, year, licence, authors and a two-sentence description.
-- `clubs/<id>.json`: one file a club. The id is the name followed by the founding year.
+- `manifest.json`: name, year, licence, authors, a two-sentence description and the three areas.
+- `clubs/<id>.json`: one file a club. The id is the name followed by the founding year, and `area` names the league the club plays in.
 - `people/<id>.json`: one file a player. The id is the known name followed by the birth year.
 - `build/almanac.json`: the file the game downloads, 23 MB. It is written by `build`, never by hand, and committed with the change that produced it.
 - `research/`: the tables the almanac is built from, as identifiers, years and counts.
@@ -48,7 +48,7 @@ One league of 20 clubs is drawn from the 100. Until the format has an area per c
 
 ## Validate and build
 
-You need Node.js 22.18 or later and a clone of the format's repository, `football-reborn/open-football-almanac`, beside this folder (the scripts also accept `OFA_DIR`):
+You need Node.js 22.18 or later and a clone of the format's repository, `football-reborn/open-football-almanac`, at format 1.2 or later, beside this folder (`run-tests.sh` and the scripts also accept `OFA_DIR`):
 
 ```
 node ../open-football-almanac/src/cli.ts validate .

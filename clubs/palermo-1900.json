@@ -3,6 +3,7 @@
   "fullName": "Palermo Football Club",
   "shortName": "PAL",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1900",
   "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
   "crest": { "partition": "per-chevron", "charge": "sol" },
@@ -22,6 +23,6 @@
     { "type": "wikidata", "reference": "Q2674" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Sicily" }
+    "serieB": { "region": "Sicily" }
   }
 }

@@ -1,4 +1,4 @@
 id	when	expect	file
 CLB-001	every file in clubs/	its id is the slug of its name followed by its founding year, or the slug alone when no year is known, with an optional -2 clash suffix	clubs/*
-CLB-002	every file in clubs/	country is ITA and extensions.serieB.area is north, centre or south-islands	clubs/*
-GAM-001	every person file in people/ names a player.mainClub	that club file exists in clubs/ and its extensions.serieB.area is north, centre or south-islands, the field that keeps the club's intended area until format 1.2 moves it to club.area (DEC-5)	people/*;clubs/*
+CLB-002	every file in clubs/	country is ITA and area is north, centre or south-islands	clubs/*
+GAM-001	every person file in people/ names a player.mainClub	that club file exists in clubs/ and its area is north, centre or south-islands, the field the game reads to draw one league from each area (DEC-8)	people/*;clubs/*

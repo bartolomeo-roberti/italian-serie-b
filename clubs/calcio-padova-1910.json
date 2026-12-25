@@ -2,6 +2,7 @@
   "name": "Calcio Padova",
   "shortName": "PDV",
   "country": "ITA",
+  "area": "north",
   "founded": "1910",
   "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
   "crest": { "partition": "per-bend", "charge": "turris" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q8428" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Veneto" }
+    "serieB": { "region": "Veneto" }
   }
 }

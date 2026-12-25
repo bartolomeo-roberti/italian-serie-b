@@ -2,6 +2,7 @@
   "name": "U.S. Salernitana 1919",
   "shortName": "SLR",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1919",
   "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
   "crest": { "partition": "per-fess", "charge": "flamma" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q847587" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Campania" }
+    "serieB": { "region": "Campania" }
   }
 }

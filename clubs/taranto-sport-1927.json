@@ -1,12 +1,13 @@
 {
   "name": "Taranto Sport",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1927",
   "sources": [
     { "type": "wikidata", "reference": "Q29400" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SS_Taranto_2025" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Apulia" }
+    "serieB": { "region": "Apulia" }
   }
 }

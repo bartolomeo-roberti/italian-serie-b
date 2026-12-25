@@ -1,12 +1,13 @@
 {
   "name": "Virtus Entella",
   "country": "ITA",
+  "area": "north",
   "founded": "1914",
   "sources": [
     { "type": "wikidata", "reference": "Q2276413" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Virtus_Entella" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Liguria" }
+    "serieB": { "region": "Liguria" }
   }
 }

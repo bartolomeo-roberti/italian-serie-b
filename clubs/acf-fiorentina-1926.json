@@ -3,6 +3,7 @@
   "fullName": "Associazione Calcio Fiorentina",
   "shortName": "ACF",
   "country": "ITA",
+  "area": "centre",
   "founded": "1926",
   "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
   "crest": { "partition": "per-fess", "charge": "rosa" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q2052" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Tuscany" }
+    "serieB": { "region": "Tuscany" }
   }
 }

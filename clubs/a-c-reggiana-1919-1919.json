@@ -3,6 +3,7 @@
   "fullName": "Associazione Calcio Reggiana 1919",
   "shortName": "REG",
   "country": "ITA",
+  "area": "north",
   "founded": "1919",
   "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
   "crest": { "partition": "bordure", "charge": "equus" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q289707" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+    "serieB": { "region": "Emilia-Romagna" }
   }
 }

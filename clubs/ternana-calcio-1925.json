@@ -2,6 +2,7 @@
   "name": "Ternana Calcio",
   "shortName": "TEA",
   "country": "ITA",
+  "area": "centre",
   "founded": "1925",
   "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
   "crest": { "partition": "chief", "charge": "gladius" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q8623" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Umbria" }
+    "serieB": { "region": "Umbria" }
   }
 }

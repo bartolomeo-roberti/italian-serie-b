@@ -2,6 +2,7 @@
   "name": "Siena FC",
   "shortName": "SIE",
   "country": "ITA",
+  "area": "centre",
   "founded": "1904",
   "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
   "crest": { "partition": "per-bend-sinister", "charge": "turris" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q2756" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Tuscany" }
+    "serieB": { "region": "Tuscany" }
   }
 }

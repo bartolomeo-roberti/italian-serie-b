@@ -2,12 +2,13 @@
   "name": "SS Juve Stabia",
   "fullName": "S.S. Juve Stabia",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1907",
   "sources": [
     { "type": "wikidata", "reference": "Q6748" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SS_Juve_Stabia" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Campania" }
+    "serieB": { "region": "Campania" }
   }
 }

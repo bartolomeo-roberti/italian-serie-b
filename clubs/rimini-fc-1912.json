@@ -3,6 +3,7 @@
   "fullName": "Associazione Calcio Rimini 1912",
   "shortName": "RIM",
   "country": "ITA",
+  "area": "north",
   "founded": "1912",
   "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
   "crest": { "partition": "per-bend", "charge": "hasta" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q289713" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+    "serieB": { "region": "Emilia-Romagna" }
   }
 }

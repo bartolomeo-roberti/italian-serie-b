@@ -2,6 +2,7 @@
   "name": "Treviso F.B.C. 1993",
   "shortName": "TRE",
   "country": "ITA",
+  "area": "north",
   "founded": "1909",
   "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
   "crest": { "partition": "per-chevron", "charge": "rota" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q611222" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Veneto" }
+    "serieB": { "region": "Veneto" }
   }
 }

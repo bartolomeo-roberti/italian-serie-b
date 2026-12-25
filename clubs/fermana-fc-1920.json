@@ -2,12 +2,13 @@
   "name": "Fermana FC",
   "fullName": "U.S. Fermana",
   "country": "ITA",
+  "area": "centre",
   "founded": "1920",
   "sources": [
     { "type": "wikidata", "reference": "Q2095117" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Fermana_FC" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Marche" }
+    "serieB": { "region": "Marche" }
   }
 }

@@ -2,12 +2,13 @@
   "name": "FC Südtirol",
   "fullName": "F.C. Südtirol",
   "country": "ITA",
+  "area": "north",
   "founded": "1974",
   "sources": [
     { "type": "wikidata", "reference": "Q1387710" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/FC_S%C3%BCdtirol" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Trentino-Alto Adige" }
+    "serieB": { "region": "Trentino-Alto Adige" }
   }
 }

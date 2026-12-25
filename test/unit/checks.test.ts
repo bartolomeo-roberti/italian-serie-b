@@ -3,7 +3,7 @@
 // person whose mainClub or career club is missing, or a row holding both club and clubName.
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { checkClubId, checkClubCountryArea, checkMainClubAreas } from '../checks/clubs.ts'
+import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from '../checks/clubs.ts'
 import { checkCareerFigures, checkPerson, checkRatings, checkStatureCounts } from '../checks/players.ts'
 import { checkSourceEntry } from '../checks/sources.ts'
 import { SUBATTRIBUTES } from '../../scripts/lib/dna.ts'
@@ -20,22 +20,22 @@ test('CLB-001 accepts the slug and year, and the slug alone when no year is know
 })
 
 test('CLB-002 rejects a club outside Italy or with an unknown area', () => {
-  const foreign = { name: 'Away FC', country: 'FRA', extensions: { serieB: { area: 'north' } } }
+  const foreign = { name: 'Away FC', country: 'FRA', area: 'north' }
   assert.ok(checkClubCountryArea(foreign).length > 0, 'expected the country check to fail')
-  const badArea = { name: 'Home FC', country: 'ITA', extensions: { serieB: { area: 'west' } } }
+  const badArea = { name: 'Home FC', country: 'ITA', area: 'west' }
   assert.ok(checkClubCountryArea(badArea).length > 0, 'expected the area check to fail')
-  const good = { name: 'Home FC', country: 'ITA', extensions: { serieB: { area: 'centre' } } }
+  const good = { name: 'Home FC', country: 'ITA', area: 'centre' }
   assert.deepEqual(checkClubCountryArea(good), [])
 })
 
 test('GAM-001 accepts a person whose club has an area', () => {
-  const clubs = new Map([['right-fc-1900', { extensions: { serieB: { area: 'north' } } }]])
+  const clubs = new Map([['right-fc-1900', { area: 'north' }]])
   const people = new Map([['a-1990', { player: { mainClub: 'right-fc-1900' } }]])
   assert.deepEqual(checkMainClubAreas(people, clubs), [])
 })
 
 test('GAM-001 rejects a person naming a club that is not in clubs', () => {
-  const clubs = new Map([['right-fc-1900', { extensions: { serieB: { area: 'north' } } }]])
+  const clubs = new Map([['right-fc-1900', { area: 'north' }]])
   const people = new Map([['a-1990', { player: { mainClub: 'missing-club' } }]])
   const failures = checkMainClubAreas(people, clubs)
   assert.equal(failures.length, 1)
@@ -44,9 +44,37 @@ test('GAM-001 rejects a person naming a club that is not in clubs', () => {
 })
 
 test('GAM-001 rejects a person whose club has no area', () => {
-  const clubs = new Map([['right-fc-1900', { extensions: {} }]])
+  const clubs = new Map([['right-fc-1900', {}]])
   const people = new Map([['a-1990', { player: { mainClub: 'right-fc-1900' } }]])
   assert.ok(checkMainClubAreas(people, clubs).length > 0, 'expected the area check to fail')
+})
+
+const manifestAreas = [
+  { id: 'north', name: 'Northern League' },
+  { id: 'centre', name: 'Central League' },
+  { id: 'south-islands', name: 'Southern and Island League' },
+]
+
+test('MAN-001 accepts the three areas at 1.2', () => {
+  assert.deepEqual(checkManifestAreas({ formatVersion: '1.2', areas: manifestAreas }), [])
+})
+
+test('MAN-001 rejects version 1.1', () => {
+  assert.ok(checkManifestAreas({ formatVersion: '1.1', areas: manifestAreas }).length > 0)
+})
+
+test('MAN-001 rejects a missing areas list', () => {
+  assert.ok(checkManifestAreas({ formatVersion: '1.2' }).length > 0)
+})
+
+test('MAN-001 rejects a wrong area name', () => {
+  const areas = manifestAreas.map((area) => (area.id === 'centre' ? { ...area, name: 'Central' } : area))
+  assert.ok(checkManifestAreas({ formatVersion: '1.2', areas }).length > 0)
+})
+
+test('MAN-001 rejects a fourth area', () => {
+  const areas = [...manifestAreas, { id: 'west', name: 'Western League' }]
+  assert.ok(checkManifestAreas({ formatVersion: '1.2', areas }).length > 0)
 })
 
 test('SEC-001 rejects a source of a type other than wikidata and wikipedia', () => {

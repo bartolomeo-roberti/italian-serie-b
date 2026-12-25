@@ -62,7 +62,8 @@ function fromLegend(entry: LegendClub, club: ResearchClub, successor: boolean): 
     if (field === 'founded' && successor) continue
     if (entry.doc[field] !== undefined) doc[field] = entry.doc[field]
   }
-  doc.extensions = { serieB: { region: club.region, area: club.area } }
+  doc.area = club.area
+  doc.extensions = { serieB: { region: club.region } }
   return doc
 }
 
@@ -80,9 +81,10 @@ function buildNew(club: ResearchClub, year: number | null, successor: boolean): 
     name,
     ...(club.label && club.label !== name ? { fullName: club.label } : {}),
     country: 'ITA',
+    area: club.area,
     ...(year !== null && !successor ? { founded: String(year) } : {}),
     sources,
-    extensions: { serieB: { region: club.region, area: club.area } },
+    extensions: { serieB: { region: club.region } },
   }
 }
 

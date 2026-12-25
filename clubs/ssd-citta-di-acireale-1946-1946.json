@@ -2,12 +2,13 @@
   "name": "SSD Città di Acireale 1946",
   "fullName": "Acireale Football Club",
   "country": "ITA",
+  "area": "south-islands",
   "founded": "1946",
   "sources": [
     { "type": "wikidata", "reference": "Q1052365" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SSD_Citt%C3%A0_di_Acireale_1946" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Sicily" }
+    "serieB": { "region": "Sicily" }
   }
 }

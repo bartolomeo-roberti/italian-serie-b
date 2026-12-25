@@ -2,11 +2,12 @@
   "name": "ASD Lanciano Calcio 1920",
   "fullName": "Società Sportiva Virtus Lanciano 1924",
   "country": "ITA",
+  "area": "south-islands",
   "sources": [
     { "type": "wikidata", "reference": "Q99970434" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Lanciano_Calcio_1920" }
   ],
   "extensions": {
-    "serieB": { "area": "south-islands", "region": "Abruzzo" }
+    "serieB": { "region": "Abruzzo" }
   }
 }

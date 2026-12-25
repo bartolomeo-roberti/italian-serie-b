@@ -1,12 +1,13 @@
 {
   "name": "Mantova 1911",
   "country": "ITA",
+  "area": "north",
   "founded": "1911",
   "sources": [
     { "type": "wikidata", "reference": "Q430993" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Mantova_1911" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Lombardy" }
+    "serieB": { "region": "Lombardy" }
   }
 }

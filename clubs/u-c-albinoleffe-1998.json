@@ -2,6 +2,7 @@
   "name": "U.C. AlbinoLeffe",
   "shortName": "ALB",
   "country": "ITA",
+  "area": "north",
   "founded": "1998",
   "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
   "crest": { "partition": "per-bend", "charge": "mons" },
@@ -29,6 +30,6 @@
     { "type": "wikidata", "reference": "Q752483" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Lombardy" }
+    "serieB": { "region": "Lombardy" }
   }
 }

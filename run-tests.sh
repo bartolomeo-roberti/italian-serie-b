@@ -2,11 +2,12 @@
 # Runs the almanac's test flows: conformance (spec adapter then ofa validate), security and unit.
 # Usage: ./run-tests.sh [conformance|security|unit|all]; no argument or "all" runs all three.
 # Prints == flow: <name> == before each flow and a pass/fail summary line after it; exits non-zero on failure.
+# OFA_DIR overrides the format repository folder (default: ../open-football-almanac).
 set -u
 cd "$(dirname "$0")"
 
 run_conformance() {
-  node --test test/conformance/*.test.ts && node ../open-football-almanac/src/cli.ts validate .
+  node --test test/conformance/*.test.ts && node "${OFA_DIR:-../open-football-almanac}/src/cli.ts" validate .
 }
 
 run_security() {

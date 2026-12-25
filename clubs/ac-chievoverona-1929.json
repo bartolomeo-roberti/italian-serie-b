@@ -3,6 +3,7 @@
   "fullName": "Associazione Calcio ChievoVerona",
   "shortName": "CHV",
   "country": "ITA",
+  "area": "north",
   "founded": "1929",
   "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
   "crest": { "partition": "chief", "charge": "falco" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q2037" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Veneto" }
+    "serieB": { "region": "Veneto" }
   }
 }

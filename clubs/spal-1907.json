@@ -3,6 +3,7 @@
   "fullName": "SPAL Ferrara",
   "shortName": "SAV",
   "country": "ITA",
+  "area": "north",
   "founded": "1907",
   "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
   "crest": { "partition": "bordure", "charge": "stella" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q13385" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+    "serieB": { "region": "Emilia-Romagna" }
   }
 }

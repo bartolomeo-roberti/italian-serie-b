@@ -1,12 +1,13 @@
 {
   "name": "LR Vicenza",
   "country": "ITA",
+  "area": "north",
   "founded": "1902",
   "sources": [
     { "type": "wikidata", "reference": "Q56542463" },
     { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/LR_Vicenza" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Veneto" }
+    "serieB": { "region": "Veneto" }
   }
 }

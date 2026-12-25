@@ -3,6 +3,7 @@
   "fullName": "Unione Calcio Sampdoria",
   "shortName": "UCS",
   "country": "ITA",
+  "area": "north",
   "founded": "1946",
   "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
   "crest": { "partition": "per-chevron", "charge": "navis" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q1457" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Liguria" }
+    "serieB": { "region": "Liguria" }
   }
 }

@@ -3,6 +3,7 @@
   "fullName": "Società Sportiva Lazio",
   "shortName": "LAZ",
   "country": "ITA",
+  "area": "centre",
   "founded": "1900",
   "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
   "crest": { "partition": "per-fess", "charge": "delphinus" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q2609" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Lazio" }
+    "serieB": { "region": "Lazio" }
   }
 }

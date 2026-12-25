@@ -1,15 +1,20 @@
 {
-  "formatVersion": "1.1",
-  "fingerprint": "sha256:31bf112aebf6266f0efad14907ba77397a8145319a46955be5907a8973b22487",
+  "formatVersion": "1.2",
+  "fingerprint": "sha256:3488f504393ac5467abd4bd2039ccf75f2661d328d2f3e1b68f91ce04a65c066",
   "manifest": {
-    "formatVersion": "1.1",
+    "formatVersion": "1.2",
     "kind": "almanac",
     "name": "Serie B Almanac",
     "description": "The Italian Serie B from 1970-71 to 2025-26: every club played in it, and the clubs of a career outside it are names only. Stars are relative to Serie B (7 is the best the league has had, 4 a regular starter), so they do not compare with another almanac's.",
     "year": 2026,
     "license": "CC-BY-SA-4.0",
     "authors": ["bartolomeo-roberti"],
-    "language": "en"
+    "language": "en",
+    "areas": [
+      { "id": "north", "name": "Northern League" },
+      { "id": "centre", "name": "Central League" },
+      { "id": "south-islands", "name": "Southern and Island League" }
+    ]
   },
   "people": {
     "aaron-connolly-2000": {
@@ -669278,6 +669283,7 @@
       "fullName": "Associazione Calcio Perugia",
       "shortName": "ACP",
       "country": "ITA",
+      "area": "centre",
       "founded": "1905",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "leo" },
@@ -669309,6 +669315,7 @@
       "name": "A.C.R. Messina",
       "shortName": "MEA",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1900",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend", "charge": "corona" },
@@ -669341,6 +669348,7 @@
       "fullName": "Associazione Calcio Reggiana 1919",
       "shortName": "REG",
       "country": "ITA",
+      "area": "north",
       "founded": "1919",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "bordure", "charge": "equus" },
@@ -669372,6 +669380,7 @@
       "name": "AC Carpi",
       "fullName": "A.C. Carpi",
       "country": "ITA",
+      "area": "north",
       "founded": "1909",
       "sources": [
         { "type": "wikidata", "reference": "Q610621" },
@@ -669383,6 +669392,7 @@
       "fullName": "Associazione Calcio Cesena",
       "shortName": "ACC",
       "country": "ITA",
+      "area": "north",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "turris" },
       "kits": [
@@ -669414,6 +669424,7 @@
       "fullName": "Associazione Calcio ChievoVerona",
       "shortName": "CHV",
       "country": "ITA",
+      "area": "north",
       "founded": "1929",
       "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
       "crest": { "partition": "chief", "charge": "falco" },
@@ -669444,6 +669455,7 @@
     "ac-monza-1912": {
       "name": "AC Monza",
       "country": "ITA",
+      "area": "north",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q289482" },
@@ -669454,6 +669466,7 @@
       "name": "ACD Castel di Sangro Cep 1953",
       "fullName": "A.S.D. Castel di Sangro Calcio",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1953",
       "sources": [
         { "type": "wikidata", "reference": "Q297431" },
@@ -669465,6 +669478,7 @@
       "fullName": "Associazione Calcio Fiorentina",
       "shortName": "ACF",
       "country": "ITA",
+      "area": "centre",
       "founded": "1926",
       "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "rosa" },
@@ -669496,6 +669510,7 @@
       "name": "AS Cittadella",
       "fullName": "Associazione Sportiva Cittadella",
       "country": "ITA",
+      "area": "north",
       "founded": "1973",
       "sources": [
         { "type": "wikidata", "reference": "Q6673" },
@@ -669506,6 +669521,7 @@
       "name": "AS Gubbio 1910",
       "fullName": "A.S. Gubbio 1910",
       "country": "ITA",
+      "area": "centre",
       "founded": "1913",
       "sources": [
         { "type": "wikidata", "reference": "Q298314" },
@@ -669517,6 +669533,7 @@
       "fullName": "Associazione Sportiva Reggina 1914",
       "shortName": "ASR",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1914",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "fulmen" },
@@ -669549,6 +669566,7 @@
       "fullName": "Ascoli Calcio 1898 Football Club",
       "shortName": "ASC",
       "country": "ITA",
+      "area": "centre",
       "founded": "1898",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
@@ -669581,6 +669599,7 @@
       "name": "ASD Lanciano Calcio 1920",
       "fullName": "Società Sportiva Virtus Lanciano 1924",
       "country": "ITA",
+      "area": "south-islands",
       "sources": [
         { "type": "wikidata", "reference": "Q99970434" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Lanciano_Calcio_1920" }
@@ -669590,6 +669609,7 @@
       "name": "ASD Licata Calcio",
       "fullName": "S.S.D. Licata 1931",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1931",
       "sources": [
         { "type": "wikidata", "reference": "Q1082282" },
@@ -669600,6 +669620,7 @@
       "name": "ASD Nocerina 1910",
       "fullName": "A.S.D. Nocerina 1910",
       "country": "ITA",
+      "area": "south-islands",
       "sources": [
         { "type": "wikidata", "reference": "Q56387165" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Nocerina_1910" }
@@ -669608,6 +669629,7 @@
     "associazione-calcio-riunite-messina-1947": {
       "name": "Associazione Calcio Riunite Messina",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1947",
       "sources": [
         { "type": "wikidata", "reference": "Q3626292" }
@@ -669618,6 +669640,7 @@
       "fullName": "Atalanta Bergamasca Calcio",
       "shortName": "ATA",
       "country": "ITA",
+      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
       "crest": { "partition": "per-pale", "charge": "mons" },
@@ -669651,6 +669674,7 @@
       "fullName": "Benevento Football Club",
       "shortName": "BEN",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1929",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-saltire", "charge": "gladius" },
@@ -669684,6 +669708,7 @@
       "fullName": "Bologna Football Club 1909",
       "shortName": "BOL",
       "country": "ITA",
+      "area": "north",
       "founded": "1909",
       "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
       "crest": { "partition": "chief", "charge": "corona" },
@@ -669717,6 +669742,7 @@
       "fullName": "Brescia Calcio",
       "shortName": "BRC",
       "country": "ITA",
+      "area": "north",
       "founded": "1911",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "leo" },
@@ -669748,6 +669774,7 @@
       "name": "Brindisi FC",
       "fullName": "F.B. Brindisi 1912",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q2247329" },
@@ -669759,6 +669786,7 @@
       "fullName": "Cagliari Calcio",
       "shortName": "CAG",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1920",
       "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
       "crest": { "partition": "per-fess", "charge": "cervus" },
@@ -669791,6 +669819,7 @@
       "name": "Calcio Foggia 1920",
       "shortName": "FOG",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1920",
       "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
       "crest": { "partition": "per-fess", "charge": "spica" },
@@ -669822,6 +669851,7 @@
     "calcio-lecco-1912-1912": {
       "name": "Calcio Lecco 1912",
       "country": "ITA",
+      "area": "north",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q944876" },
@@ -669832,6 +669862,7 @@
       "name": "Calcio Padova",
       "shortName": "PDV",
       "country": "ITA",
+      "area": "north",
       "founded": "1910",
       "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend", "charge": "turris" },
@@ -669863,6 +669894,7 @@
     "campobasso-fc-1919": {
       "name": "Campobasso FC",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1919",
       "sources": [
         { "type": "wikidata", "reference": "Q3394275" },
@@ -669873,6 +669905,7 @@
       "name": "Carrarese Calcio 1908",
       "fullName": "Carrarese Calcio",
       "country": "ITA",
+      "area": "centre",
       "founded": "1908",
       "sources": [
         { "type": "wikidata", "reference": "Q650365" },
@@ -669883,6 +669916,7 @@
       "name": "Casertana FC",
       "fullName": "A.S.D. Casertana Calcio",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1908",
       "sources": [
         { "type": "wikidata", "reference": "Q1886341" },
@@ -669894,6 +669928,7 @@
       "fullName": "Calcio Catania",
       "shortName": "CAT",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1908",
       "colours": { "primary": "#dc3a2c", "secondary": "#7fbcdc" },
       "crest": { "partition": "quarterly", "charge": "aquila" },
@@ -669925,6 +669960,7 @@
     "cavese-1919-1919": {
       "name": "Cavese 1919",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1919",
       "sources": [
         { "type": "wikidata", "reference": "Q1520422" },
@@ -669936,6 +669972,7 @@
       "fullName": "Como 1907",
       "shortName": "COM",
       "country": "ITA",
+      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "plain", "charge": "piscis" },
@@ -669968,6 +670005,7 @@
       "fullName": "Cosenza Calcio Srl",
       "shortName": "CSN",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1914",
       "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
       "crest": { "partition": "chief", "charge": "aper" },
@@ -670001,6 +670039,7 @@
       "fullName": "Empoli Football Club",
       "shortName": "EMP",
       "country": "ITA",
+      "area": "centre",
       "founded": "1920",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "quarterly", "charge": "arbor" },
@@ -670033,6 +670072,7 @@
       "fullName": "Football Club Crotone",
       "shortName": "CRO",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1923",
       "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-saltire", "charge": "delphinus" },
@@ -670065,6 +670105,7 @@
       "name": "FC Pro Vercelli 1892",
       "fullName": "F.C. Pro Vercelli 1892",
       "country": "ITA",
+      "area": "north",
       "founded": "1892",
       "sources": [
         { "type": "wikidata", "reference": "Q8455" },
@@ -670075,6 +670116,7 @@
       "name": "FC Südtirol",
       "fullName": "F.C. Südtirol",
       "country": "ITA",
+      "area": "north",
       "founded": "1974",
       "sources": [
         { "type": "wikidata", "reference": "Q1387710" },
@@ -670085,6 +670127,7 @@
       "name": "FC Trapani 1905",
       "fullName": "F.C. Trapani 1905",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1905",
       "sources": [
         { "type": "wikidata", "reference": "Q2114224" },
@@ -670094,6 +670137,7 @@
     "feralpisalo-2009": {
       "name": "Feralpisalò",
       "country": "ITA",
+      "area": "north",
       "founded": "2009",
       "sources": [
         { "type": "wikidata", "reference": "Q31821" },
@@ -670104,6 +670148,7 @@
       "name": "Fermana FC",
       "fullName": "U.S. Fermana",
       "country": "ITA",
+      "area": "centre",
       "founded": "1920",
       "sources": [
         { "type": "wikidata", "reference": "Q2095117" },
@@ -670113,6 +670158,7 @@
     "fidelis-andria-2018-1920": {
       "name": "Fidelis Andria 2018",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1920",
       "sources": [
         { "type": "wikidata", "reference": "Q287695" },
@@ -670122,6 +670168,7 @@
     "frosinone-calcio-1928": {
       "name": "Frosinone Calcio",
       "country": "ITA",
+      "area": "centre",
       "founded": "1928",
       "sources": [
         { "type": "wikidata", "reference": "Q845043" },
@@ -670131,6 +670178,7 @@
     "gallipoli-calcio": {
       "name": "Gallipoli Calcio",
       "country": "ITA",
+      "area": "south-islands",
       "sources": [
         { "type": "wikidata", "reference": "Q142183854" }
       ]
@@ -670140,6 +670188,7 @@
       "fullName": "Genoa Cricket and Football Club",
       "shortName": "GEO",
       "country": "ITA",
+      "area": "north",
       "founded": "1893",
       "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
       "crest": { "partition": "bordure", "charge": "turris" },
@@ -670173,6 +670222,7 @@
       "fullName": "Hellas Verona Football Club",
       "shortName": "VRN",
       "country": "ITA",
+      "area": "north",
       "founded": "1903",
       "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
       "crest": { "partition": "quarterly", "charge": "leo" },
@@ -670205,6 +670255,7 @@
       "fullName": "Juventus Football Club",
       "shortName": "JUV",
       "country": "ITA",
+      "area": "north",
       "founded": "1897",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend", "charge": "sol" },
@@ -670236,6 +670287,7 @@
     "latina-calcio-1932-1945": {
       "name": "Latina Calcio 1932",
       "country": "ITA",
+      "area": "centre",
       "founded": "1945",
       "sources": [
         { "type": "wikidata", "reference": "Q2118510" },
@@ -670247,6 +670299,7 @@
       "fullName": "Società Sportiva Lazio",
       "shortName": "LAZ",
       "country": "ITA",
+      "area": "centre",
       "founded": "1900",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "delphinus" },
@@ -670279,6 +670332,7 @@
       "fullName": "Unione Sportiva Lecce",
       "shortName": "LCE",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1908",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-saltire", "charge": "quercus" },
@@ -670310,6 +670364,7 @@
     "lr-vicenza-1902": {
       "name": "LR Vicenza",
       "country": "ITA",
+      "area": "north",
       "founded": "1902",
       "sources": [
         { "type": "wikidata", "reference": "Q56542463" },
@@ -670321,6 +670376,7 @@
       "fullName": "Associazione Sportiva Lucchese-Libertas",
       "shortName": "LUC",
       "country": "ITA",
+      "area": "centre",
       "founded": "1905",
       "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
       "crest": { "partition": "per-bend-sinister", "charge": "porta" },
@@ -670352,6 +670408,7 @@
     "mantova-1911-1911": {
       "name": "Mantova 1911",
       "country": "ITA",
+      "area": "north",
       "founded": "1911",
       "sources": [
         { "type": "wikidata", "reference": "Q430993" },
@@ -670362,6 +670419,7 @@
       "name": "Matera 1933",
       "fullName": "FC Matera",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1933",
       "sources": [
         { "type": "wikidata", "reference": "Q1082290" },
@@ -670373,6 +670431,7 @@
       "fullName": "Associazione Calcio Milan",
       "shortName": "MLN",
       "country": "ITA",
+      "area": "north",
       "founded": "1899",
       "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
       "crest": { "partition": "per-pale", "charge": "fulmen" },
@@ -670404,6 +670463,7 @@
     "modena-f-c-1912": {
       "name": "Modena F.C.",
       "country": "ITA",
+      "area": "north",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q8408" },
@@ -670414,6 +670474,7 @@
       "name": "Novara Calcio",
       "shortName": "NOV",
       "country": "ITA",
+      "area": "north",
       "founded": "1908",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend", "charge": "leo" },
@@ -670446,6 +670507,7 @@
       "fullName": "Palermo Football Club",
       "shortName": "PAL",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1900",
       "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
       "crest": { "partition": "per-chevron", "charge": "sol" },
@@ -670470,6 +670532,7 @@
       "fullName": "Parma Calcio 1913",
       "shortName": "PAR",
       "country": "ITA",
+      "area": "north",
       "founded": "1913",
       "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
       "crest": { "partition": "plain", "charge": "lilium" },
@@ -670503,6 +670566,7 @@
       "fullName": "Delfino Pescara 1936",
       "shortName": "PES",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1936",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "piscis" },
@@ -670536,6 +670600,7 @@
       "fullName": "Piacenza Calcio 1919",
       "shortName": "PIA",
       "country": "ITA",
+      "area": "north",
       "founded": "1919",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "spica" },
@@ -670568,6 +670633,7 @@
       "fullName": "Pisa Sporting Club",
       "shortName": "PAE",
       "country": "ITA",
+      "area": "centre",
       "founded": "1909",
       "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
       "crest": { "partition": "per-pale", "charge": "navis" },
@@ -670601,6 +670667,7 @@
       "fullName": "Associazione Sportiva Dilettantistica Pistoiese",
       "shortName": "PIS",
       "country": "ITA",
+      "area": "centre",
       "founded": "1921",
       "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
       "crest": { "partition": "chief", "charge": "gladius" },
@@ -670631,6 +670698,7 @@
     "pordenone-fc-1920": {
       "name": "Pordenone FC",
       "country": "ITA",
+      "area": "north",
       "founded": "1920",
       "sources": [
         { "type": "wikidata", "reference": "Q257078" },
@@ -670641,6 +670709,7 @@
       "name": "Portogruaro Calcio ASD",
       "fullName": "Calcio Portogruaro Summaga",
       "country": "ITA",
+      "area": "north",
       "founded": "1990",
       "sources": [
         { "type": "wikidata", "reference": "Q913041" },
@@ -670652,6 +670721,7 @@
       "fullName": "Associazione Calcio Rimini 1912",
       "shortName": "RIM",
       "country": "ITA",
+      "area": "north",
       "founded": "1912",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend", "charge": "hasta" },
@@ -670684,6 +670754,7 @@
       "name": "S.C. Ravenna Sport",
       "shortName": "RAV",
       "country": "ITA",
+      "area": "north",
       "founded": "1913",
       "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
       "crest": { "partition": "quarterly", "charge": "clavis" },
@@ -670715,6 +670786,7 @@
       "name": "S.S. Arezzo",
       "shortName": "ARE",
       "country": "ITA",
+      "area": "centre",
       "founded": "1923",
       "colours": { "primary": "#88282e", "secondary": "#1b1712" },
       "crest": { "partition": "quarterly", "charge": "stella" },
@@ -670747,6 +670819,7 @@
       "fullName": "Unione Sportiva Sassuolo Calcio",
       "shortName": "SAS",
       "country": "ITA",
+      "area": "north",
       "founded": "1920",
       "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
       "crest": { "partition": "per-pale", "charge": "taurus" },
@@ -670779,6 +670852,7 @@
       "name": "Siena FC",
       "shortName": "SIE",
       "country": "ITA",
+      "area": "centre",
       "founded": "1904",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "turris" },
@@ -670810,6 +670884,7 @@
     "sorrento-calcio-1945-1945": {
       "name": "Sorrento Calcio 1945",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1945",
       "sources": [
         { "type": "wikidata", "reference": "Q1508747" },
@@ -670821,6 +670896,7 @@
       "fullName": "SPAL Ferrara",
       "shortName": "SAV",
       "country": "ITA",
+      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "bordure", "charge": "stella" },
@@ -670852,6 +670928,7 @@
     "spezia-calcio-1906": {
       "name": "Spezia Calcio",
       "country": "ITA",
+      "area": "north",
       "founded": "1906",
       "sources": [
         { "type": "wikidata", "reference": "Q8615" },
@@ -670862,6 +670939,7 @@
       "name": "SS Barletta 1922",
       "fullName": "A.S.D. Barletta 1922",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1922",
       "sources": [
         { "type": "wikidata", "reference": "Q2095185" },
@@ -670872,6 +670950,7 @@
       "name": "SS Juve Stabia",
       "fullName": "S.S. Juve Stabia",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1907",
       "sources": [
         { "type": "wikidata", "reference": "Q6748" },
@@ -670883,6 +670962,7 @@
       "fullName": "Società Sportiva Calcio Ancona",
       "shortName": "ANC",
       "country": "ITA",
+      "area": "centre",
       "founded": "1905",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "navis" },
@@ -670915,6 +670995,7 @@
       "fullName": "Società Sportiva Calcio Bari",
       "shortName": "SSC",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1908",
       "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
@@ -670947,6 +671028,7 @@
       "fullName": "Società Sportiva Calcio Napoli",
       "shortName": "SSN",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1926",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "delphinus" },
@@ -670978,6 +671060,7 @@
       "name": "SSD Città di Acireale 1946",
       "fullName": "Acireale Football Club",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1946",
       "sources": [
         { "type": "wikidata", "reference": "Q1052365" },
@@ -670988,6 +671071,7 @@
       "name": "SSD Savoia 1908 FC",
       "fullName": "Savoia 1908 FC",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1908",
       "sources": [
         { "type": "wikidata", "reference": "Q2158769" },
@@ -670998,6 +671082,7 @@
       "name": "SSD Virtus CiseranoBergamo 1909",
       "fullName": "F.C. AlzanoCene 1909",
       "country": "ITA",
+      "area": "north",
       "founded": "1909",
       "sources": [
         { "type": "wikidata", "reference": "Q1153687" },
@@ -671007,6 +671092,7 @@
     "taranto-sport-1927": {
       "name": "Taranto Sport",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1927",
       "sources": [
         { "type": "wikidata", "reference": "Q29400" },
@@ -671017,6 +671103,7 @@
       "name": "Ternana Calcio",
       "shortName": "TEA",
       "country": "ITA",
+      "area": "centre",
       "founded": "1925",
       "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
       "crest": { "partition": "chief", "charge": "gladius" },
@@ -671050,6 +671137,7 @@
       "fullName": "Torino Football Club",
       "shortName": "TOR",
       "country": "ITA",
+      "area": "north",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-pale", "charge": "gladius" },
       "kits": [
@@ -671080,6 +671168,7 @@
       "name": "Treviso F.B.C. 1993",
       "shortName": "TRE",
       "country": "ITA",
+      "area": "north",
       "founded": "1909",
       "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
       "crest": { "partition": "per-chevron", "charge": "rota" },
@@ -671112,6 +671201,7 @@
       "name": "U.C. AlbinoLeffe",
       "shortName": "ALB",
       "country": "ITA",
+      "area": "north",
       "founded": "1998",
       "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
       "crest": { "partition": "per-bend", "charge": "mons" },
@@ -671144,6 +671234,7 @@
       "fullName": "Unione Calcio Sampdoria",
       "shortName": "UCS",
       "country": "ITA",
+      "area": "north",
       "founded": "1946",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "navis" },
@@ -671176,6 +671267,7 @@
       "fullName": "Unione Sportiva Avellino 1912",
       "shortName": "AVE",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1912",
       "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "mons" },
@@ -671207,6 +671299,7 @@
       "name": "U.S. Salernitana 1919",
       "shortName": "SLR",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1919",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "flamma" },
@@ -671240,6 +671333,7 @@
       "fullName": "Udinese Calcio",
       "shortName": "UDI",
       "country": "ITA",
+      "area": "north",
       "founded": "1896",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "quarterly", "charge": "turris" },
@@ -671272,6 +671366,7 @@
       "name": "Unione Sportiva Catanzaro",
       "shortName": "UNE",
       "country": "ITA",
+      "area": "south-islands",
       "founded": "1927",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "plain", "charge": "mons" },
@@ -671305,6 +671400,7 @@
       "name": "US Alessandria Calcio 1912",
       "shortName": "ALE",
       "country": "ITA",
+      "area": "north",
       "founded": "1912",
       "colours": { "primary": "#a59c8c", "secondary": "#efe6d4" },
       "crest": { "partition": "chief", "charge": "hasta" },
@@ -671336,6 +671432,7 @@
       "name": "US Cremonese",
       "shortName": "CRM",
       "country": "ITA",
+      "area": "north",
       "founded": "1903",
       "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend", "charge": "leo" },
@@ -671368,6 +671465,7 @@
       "name": "US Grosseto 1912",
       "fullName": "U.S. Grosseto 1912",
       "country": "ITA",
+      "area": "centre",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q6721" },
@@ -671379,6 +671477,7 @@
       "fullName": "Unione Sportiva Livorno 1915",
       "shortName": "LVR",
       "country": "ITA",
+      "area": "centre",
       "founded": "1915",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "ancora" },
@@ -671409,6 +671508,7 @@
     "us-massese-1919-1919": {
       "name": "US Massese 1919",
       "country": "ITA",
+      "area": "centre",
       "founded": "1919",
       "sources": [
         { "type": "wikidata", "reference": "Q1968424" },
@@ -671419,6 +671519,7 @@
       "name": "US Sambenedettese",
       "fullName": "S.S. Sambenedettese Calcio",
       "country": "ITA",
+      "area": "centre",
       "founded": "1923",
       "sources": [
         { "type": "wikidata", "reference": "Q1785447" },
@@ -671429,6 +671530,7 @@
       "name": "US Triestina Calcio 1918",
       "shortName": "TNA",
       "country": "ITA",
+      "area": "north",
       "founded": "1918",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "sol" },
@@ -671461,6 +671563,7 @@
       "fullName": "A.S.D. Città di Varese",
       "shortName": "VRS",
       "country": "ITA",
+      "area": "north",
       "founded": "1910",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "plain", "charge": "delphinus" },
@@ -671493,6 +671596,7 @@
       "fullName": "Venezia FC",
       "shortName": "VNZ",
       "country": "ITA",
+      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
       "crest": { "partition": "per-bend", "charge": "serpens" },
@@ -671523,6 +671627,7 @@
     "virtus-entella-1914": {
       "name": "Virtus Entella",
       "country": "ITA",
+      "area": "north",
       "founded": "1914",
       "sources": [
         { "type": "wikidata", "reference": "Q2276413" },

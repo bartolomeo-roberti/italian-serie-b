@@ -3,6 +3,7 @@
   "fullName": "Juventus Football Club",
   "shortName": "JUV",
   "country": "ITA",
+  "area": "north",
   "founded": "1897",
   "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
   "crest": { "partition": "per-bend", "charge": "sol" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q1422" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Piedmont" }
+    "serieB": { "region": "Piedmont" }
   }
 }

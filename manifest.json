@@ -1,10 +1,15 @@
 {
-  "formatVersion": "1.1",
+  "formatVersion": "1.2",
   "kind": "almanac",
   "name": "Serie B Almanac",
   "description": "The Italian Serie B from 1970-71 to 2025-26: every club played in it, and the clubs of a career outside it are names only. Stars are relative to Serie B (7 is the best the league has had, 4 a regular starter), so they do not compare with another almanac's.",
   "year": 2026,
   "license": "CC-BY-SA-4.0",
   "authors": ["bartolomeo-roberti"],
-  "language": "en"
+  "language": "en",
+  "areas": [
+    { "id": "north", "name": "Northern League" },
+    { "id": "centre", "name": "Central League" },
+    { "id": "south-islands", "name": "Southern and Island League" }
+  ]
 }

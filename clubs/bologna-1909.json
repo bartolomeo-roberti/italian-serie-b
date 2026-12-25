@@ -3,6 +3,7 @@
   "fullName": "Bologna Football Club 1909",
   "shortName": "BOL",
   "country": "ITA",
+  "area": "north",
   "founded": "1909",
   "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
   "crest": { "partition": "chief", "charge": "corona" },
@@ -31,6 +32,6 @@
     { "type": "wikidata", "reference": "Q1893" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+    "serieB": { "region": "Emilia-Romagna" }
   }
 }

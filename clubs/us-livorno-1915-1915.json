@@ -3,6 +3,7 @@
   "fullName": "Unione Sportiva Livorno 1915",
   "shortName": "LVR",
   "country": "ITA",
+  "area": "centre",
   "founded": "1915",
   "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
   "crest": { "partition": "per-saltire", "charge": "ancora" },
@@ -30,6 +31,6 @@
     { "type": "wikidata", "reference": "Q6767" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Tuscany" }
+    "serieB": { "region": "Tuscany" }
   }
 }

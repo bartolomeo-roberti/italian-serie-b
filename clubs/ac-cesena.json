@@ -3,6 +3,7 @@
   "fullName": "Associazione Calcio Cesena",
   "shortName": "ACC",
   "country": "ITA",
+  "area": "north",
   "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
   "crest": { "partition": "per-chevron", "charge": "turris" },
   "kits": [
@@ -29,6 +30,6 @@
     { "type": "wikidata", "reference": "Q16848949" }
   ],
   "extensions": {
-    "serieB": { "area": "north", "region": "Emilia-Romagna" }
+    "serieB": { "region": "Emilia-Romagna" }
   }
 }

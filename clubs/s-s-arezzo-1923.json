@@ -2,6 +2,7 @@
   "name": "S.S. Arezzo",
   "shortName": "ARE",
   "country": "ITA",
+  "area": "centre",
   "founded": "1923",
   "colours": { "primary": "#88282e", "secondary": "#1b1712" },
   "crest": { "partition": "quarterly", "charge": "stella" },
@@ -29,6 +30,6 @@
     { "type": "wikidata", "reference": "Q297430" }
   ],
   "extensions": {
-    "serieB": { "area": "centre", "region": "Tuscany" }
+    "serieB": { "region": "Tuscany" }
   }
 }
