@@ -67,3 +67,11 @@
 **Decision:** the `description` says in two sentences which seasons, clubs, leagues and players the almanac holds and how careers name clubs outside it, and says nothing about the stars; the whole scale stays in the README.
 **Consequence:** a reader of the built file alone no longer learns that its stars are relative to Serie B, so DEC-4's rule that a game cannot adjust for the scale rests on the README of the tag alone.
 **Principle:** P3
+
+## DEC-11: Head coaches of the club-seasons are in the almanac
+**Status:** Active
+**Context:** the almanac held no coaches, so the game invents 165 of them for a world of three leagues with one division, and a career cannot meet Scoglio, Cagni or Mutti. The infobox of 1,584 of the 1,585 club-season pages on the Italian Wikipedia names the head coaches of the season in `allenatore1`, with the matchdays each held when there were several: 2,732 entries, 812 distinct linked coaches, 464 of whom are already players of the almanac.
+**Decision:** every head coach linked in `allenatore1` of a club-season of the almanac becomes a `coach` profile with a stature on the same grid as the players', and a spell for each run of consecutive seasons at one club. A coach who is also a player of the almanac gets the profile on that person's file; the others get a file of their own. A coach needs a Wikidata item, a birth year and a nationality, as a player does, and the ones that fail are counted in the README. Assistant coaches (`allenatore2`) and unlinked names are left out, and a spell that was not the whole season is not marked as a caretaker spell, because the page does not say which were.
+**Consequence:** the world-size page of the game stops inventing the coaches the almanac holds; stature is the only rating, because the sources say nothing about tempo, pressing or mentality, and the game measures `developing` and `motivating` from the spells; the README no longer says "no coaches" and the manifest description names the head coaches (DEC-10 still holds: it says only what the almanac holds).
+**Principle:** P3
+

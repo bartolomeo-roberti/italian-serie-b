@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { parseParticipants, parseRoster, parseStats, matchStats, clubPageCandidates } from '../../scripts/lib/itwiki.ts'
+import { parseParticipants, parseRoster, parseStats, matchStats, clubPageCandidates, parseCoaches, parseSeasonResult } from '../../scripts/lib/itwiki.ts'
 
 const FIX = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'fixtures')
 const read = (name: string) => fs.readFileSync(path.join(FIX, name), 'utf8')
@@ -242,4 +242,210 @@ test('clubPageCandidates lists the club pages newest season first, without the s
   ]
   assert.deepEqual(clubPageCandidates(rows), ['Brescia Calcio', 'Associazione Calcio Brescia'])
   assert.deepEqual(clubPageCandidates([{ year: 1999, page: null }]), [])
+})
+
+const coachInfobox = (field: string) =>
+  `{{Squadra di calcio\n| allenatore1 = ${field}\n| allenatore2 = {{Bandiera|ITA}} [[Someone Else]]\n}}`
+
+test('parseCoaches reads several coaches separated by br tags', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Giovanni Garbo]]  (1ª-11ª)<br/> {{Bandiera|HUN 1949-1956}} [[Jozsef Ging]]  (12ª-31ª)<br/> {{Bandiera|ITA}} [[Mario Nicolini (1912)|Mario Nicolini]]  (32ª-42ª)',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Giovanni Garbo', name: 'Giovanni Garbo', nation: 'ITA' },
+    { title: 'Jozsef Ging', name: 'Jozsef Ging', nation: 'HUN' },
+    { title: 'Mario Nicolini (1912)', name: 'Mario Nicolini', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches reads a change of coach after poi dalla', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Mario Magnozzi]] poi dalla 16ª {{Bandiera|HUN}} [[Stanislao Klein]]',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Mario Magnozzi', name: 'Mario Magnozzi', nation: 'ITA' },
+    { title: 'Stanislao Klein', name: 'Stanislao Klein', nation: 'HUN' },
+  ])
+})
+
+test('parseCoaches reads a comma before poi and a ref after the second coach', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Ilario Castagner]], poi<br/> {{Bandiera|ITA}} [[Roberto Clagluna]]<ref>dalla 20ª giornata – 7 febbraio 1982</ref>',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Ilario Castagner', name: 'Ilario Castagner', nation: 'ITA' },
+    { title: 'Roberto Clagluna', name: 'Roberto Clagluna', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches handles lowercase bandiera and a named ref before poi', () => {
+  const wikitext = coachInfobox(
+    '{{bandiera|ITA}} [[Pasquale Marino]],<ref name="Fino alla 26ª giornata">Fino alla 26ª giornata</ref> poi <br> {{bandiera|ITA}} [[Serse Cosmi]]',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Pasquale Marino', name: 'Pasquale Marino', nation: 'ITA' },
+    { title: 'Serse Cosmi', name: 'Serse Cosmi', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches removes a ref containing a nested template', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Bruno Tedino]]<ref>{{Cita news|url=http://x.it/a?b=1|titolo=T}}</ref>',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Bruno Tedino', name: 'Bruno Tedino', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches removes both paired and self-closing refs between coaches', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Marco Zaffaroni]]<ref name="Z1">Dalla 1ª alla 16ª giornata.</ref><br/>{{Bandiera|ITA}} [[Roberto Occhiuzzi]]<ref name="O1" />',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Marco Zaffaroni', name: 'Marco Zaffaroni', nation: 'ITA' },
+    { title: 'Roberto Occhiuzzi', name: 'Roberto Occhiuzzi', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches strips small tags and stops at ampersand and br', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Giuseppe Marchioro]] <small>(9ª-19ª)</small><br>{{Bandiera|ITA}} [[Giampiero Ceccarelli]] & <br>{{Bandiera|ITA}} [[Corrado Benedetti]] <small>(20ª-38ª)</small>',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Giuseppe Marchioro', name: 'Giuseppe Marchioro', nation: 'ITA' },
+    { title: 'Giampiero Ceccarelli', name: 'Giampiero Ceccarelli', nation: 'ITA' },
+    { title: 'Corrado Benedetti', name: 'Corrado Benedetti', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches handles e, a link with a disambiguated title and an unlinked name', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Ambrogio Alfonso]] e {{Bandiera|ITA}} [[Raffaele Costantino (1907)|Raffaele Costantino]] <small>(8ª-12ª)</small><br/>{{Bandiera|ITA}} Mario Sandron <small>(13ª-19ª)</small>',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Ambrogio Alfonso', name: 'Ambrogio Alfonso', nation: 'ITA' },
+    { title: 'Raffaele Costantino (1907)', name: 'Raffaele Costantino', nation: 'ITA' },
+    { title: null, name: 'Mario Sandron', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches reads an unlinked name and drops a trailing parenthesis', () => {
+  const wikitext = coachInfobox('{{Bandiera|ITA}} Pietro Pacciani (poeta)')
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: null, name: 'Pietro Pacciani', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches reads a link with a disambiguated target and a label', () => {
+  const wikitext = coachInfobox('{{Bandiera|ITA}} [[Luigi Cagni (allenatore)|Luigi Cagni]]')
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Luigi Cagni (allenatore)', name: 'Luigi Cagni', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches ignores allenatore2', () => {
+  const wikitext = coachInfobox('{{Bandiera|ITA}} [[Mario Rossi]]')
+  assert.equal(parseCoaches(wikitext).some((coach) => coach.name === 'Someone Else'), false)
+})
+
+test('parseCoaches returns an empty list when allenatore1 is absent or empty', () => {
+  assert.deepEqual(
+    parseCoaches('{{Squadra di calcio\n| allenatore2 = {{Bandiera|ITA}} [[Someone Else]]\n}}'),
+    [],
+  )
+  assert.deepEqual(parseCoaches(coachInfobox('')), [])
+})
+
+test('parseCoaches reads the nation as the first word of a year range', () => {
+  const wikitext = coachInfobox('{{Bandiera|HUN 1949-1956}} [[Jozsef Ging]]')
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Jozsef Ging', name: 'Jozsef Ging', nation: 'HUN' },
+  ])
+})
+
+test('parseCoaches returns an unlinked name once with a null title', () => {
+  const wikitext = coachInfobox('{{Bandiera|ITA}} Mario Sandron')
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: null, name: 'Mario Sandron', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches returns the same person only once at his first mention', () => {
+  const wikitext = coachInfobox(
+    '{{Bandiera|ITA}} [[Mario Rossi]]<br/>{{Bandiera|ITA}} [[Mario Rossi]]',
+  )
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Mario Rossi', name: 'Mario Rossi', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches reads flagless entries separated by poi, comma and dates', () => {
+  assert.deepEqual(
+    parseCoaches(coachInfobox('[[Tarcisio Burgnich]] poi a febbraio, [[Gustavo Giagnoni]]')),
+    [
+      { title: 'Tarcisio Burgnich', name: 'Tarcisio Burgnich', nation: null },
+      { title: 'Gustavo Giagnoni', name: 'Gustavo Giagnoni', nation: null },
+    ],
+  )
+  assert.deepEqual(parseCoaches(coachInfobox('[[Emiliano Mondonico]]')), [
+    { title: 'Emiliano Mondonico', name: 'Emiliano Mondonico', nation: null },
+  ])
+  assert.deepEqual(
+    parseCoaches(coachInfobox('[[Mario Colautti]] (1°-25°) poi [[Fernando Veneranda]] (26°-38°)')),
+    [
+      { title: 'Mario Colautti', name: 'Mario Colautti', nation: null },
+      { title: 'Fernando Veneranda', name: 'Fernando Veneranda', nation: null },
+    ],
+  )
+  const wikitext =
+    '{{Squadra di calcio\n|allenatore = {{Bandiera|ITA}} [[Elio Gustinetti]]\n|allenatore2 = {{Bandiera|ITA}} [[Someone Else]]\n}}'
+  assert.deepEqual(parseCoaches(wikitext), [
+    { title: 'Elio Gustinetti', name: 'Elio Gustinetti', nation: 'ITA' },
+  ])
+})
+
+test('parseCoaches drops a segment with no link and no flag', () => {
+  assert.deepEqual(parseCoaches(coachInfobox('[[Mario Rossi]] poi a febbraio')), [
+    { title: 'Mario Rossi', name: 'Mario Rossi', nation: null },
+  ])
+  assert.deepEqual(parseCoaches(coachInfobox('a febbraio')), [])
+})
+
+test('parseCoaches returns an empty list when only allenatore2 is present', () => {
+  assert.deepEqual(
+    parseCoaches('{{Squadra di calcio\n| allenatore2 = {{Bandiera|ITA}} [[Someone Else]]\n}}'),
+    [],
+  )
+})
+
+test('parseCoaches reads a pair joined by a hyphen as two coaches and ignores the links of a date', () => {
+  const pair = '{{Squadra di calcio\n| allenatore1 = {{Bandiera|ITA}} [[Pietro Carmignani|Carmignani]]-[[Silvano Flaborea|Flaborea]] (17ª-38ª)\n| allenatore2 = x\n}}'
+  assert.deepEqual(parseCoaches(pair), [
+    { title: 'Pietro Carmignani', name: 'Carmignani', nation: 'ITA' },
+    { title: 'Silvano Flaborea', name: 'Flaborea', nation: 'ITA' },
+  ])
+  const dated = '{{Squadra di calcio\n| allenatore1 = {{Bandiera|ITA}} [[Giorgio Ghezzi]] <small>(sino al 6 febbraio [[1967]])</small><br />{{Bandiera|ITA}} [[Paolo Tabanelli]] <small>(dal 6 febbraio [[1967]])</small>\n}}'
+  assert.deepEqual(parseCoaches(dated).map((e) => e.title), ['Giorgio Ghezzi', 'Paolo Tabanelli'])
+})
+
+const resultPage = (value: string) => `{{Squadra di calcio\n| campionato posizione = ${value}\n}}`
+
+test('parseSeasonResult reads the position and promotion or relegation of the six value shapes', () => {
+  assert.deepEqual(parseSeasonResult(resultPage('3º posto (promossa in Serie A)')), { position: 3, result: 'promoted' })
+  assert.deepEqual(parseSeasonResult(resultPage('3º (promossa in Serie A)')), { position: 3, result: 'promoted' })
+  assert.deepEqual(parseSeasonResult(resultPage('19º posto (retrocessa)')), { position: 19, result: 'relegated' })
+  assert.deepEqual(parseSeasonResult(resultPage('10º')), { position: 10, result: null })
+  assert.deepEqual(parseSeasonResult(resultPage("'''Vincitore'''")), { position: 1, result: null })
+  assert.deepEqual(parseSeasonResult(resultPage('Vincitore')), { position: 1, result: null })
+})
+
+test('parseSeasonResult returns nulls when the field is absent', () => {
+  assert.deepEqual(parseSeasonResult('{{Squadra di calcio\n| allenatore1 = x\n}}'), { position: null, result: null })
+})
+
+test('parseSeasonResult ignores a trailing ref', () => {
+  assert.deepEqual(
+    parseSeasonResult(resultPage('3º posto (promossa in Serie A)<ref name="F">fonte</ref>')),
+    { position: 3, result: 'promoted' },
+  )
 })

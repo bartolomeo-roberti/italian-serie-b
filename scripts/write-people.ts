@@ -1,7 +1,8 @@
-// Writes one people/<id>.json per rated person of research/persons.json through the format's canonical writer.
-// A legend (legend: true) copies its name and appearance from ../all-time-legends/people/<id>.json; its ratings,
-// stature, attributes, categories, career and honours are never copied from there. Persons without a rating or whose
-// mainClub is not a club file are skipped.
+// Writes one people/<id>.json per rated person of research/persons.json through the format's canonical writer, and
+// the coach profile of every rated coach of research/coaches.json: on the player's file when he is also a player, else
+// in a file of his own. A legend (legend: true) copies its name and appearance from ../all-time-legends/people/<id>.json;
+// its ratings, stature, attributes, categories, career and honours are never copied from there. Persons without a rating
+// or whose mainClub is not a club file are skipped.
 // Usage: node scripts/write-people.ts [--limit N]
 import fs from 'node:fs'
 import path from 'node:path'
@@ -13,12 +14,49 @@ const isObject = (value: unknown): value is Doc =>
 
 const CAREER_KEYS = ['season', 'club', 'clubName', 'apps', 'goals', 'conceded'] as const
 
+/** The format coach profile of a research coach: his rating's stature and his spells in the order given. */
+export function coachProfile(coach: Doc, rating: Doc, clubIds?: ReadonlySet<string>): Doc {
+  if (!isObject(coach)) throw new Error('coach is not an object')
+  const label = coach.id ?? coach.name?.known ?? '(no id)'
+  if (!isObject(rating)) throw new Error(`coach ${label}: rating is not an object`)
+  const spells = Array.isArray(coach.spells) ? coach.spells : []
+  if (spells.length === 0) throw new Error(`coach ${label}: has no spells`)
+  const copied = spells.map((spell: Doc, index: number) => {
+    if (!isObject(spell)) throw new Error(`coach ${label}: spells/${index} is not an object`)
+    if (clubIds && (typeof spell.team !== 'string' || !clubIds.has(spell.team))) {
+      throw new Error(`coach ${label}: spells/${index} names team ${JSON.stringify(spell.team)}, which is not a club file`)
+    }
+    if (typeof spell.from === 'number' && typeof spell.to === 'number' && spell.from > spell.to) {
+      throw new Error(`coach ${label}: spells/${index} ends in ${spell.to}, before it starts in ${spell.from}`)
+    }
+    return { team: spell.team, from: spell.from, to: spell.to }
+  })
+  return { stature: rating.stature, spells: copied }
+}
+
+/** Builds a format person document for a coach who is not a player: no player profile, only his coach profile. */
+export function coachOnlyDoc(coach: Doc, rating: Doc, clubIds?: ReadonlySet<string>): Doc {
+  if (!isObject(coach)) throw new Error('coach is not an object')
+  const label = coach.id ?? '(no id)'
+  const known = coach.name?.known
+  if (typeof known !== 'string' || !known) throw new Error(`coach ${label}: name.known is missing`)
+  const name: Doc = { known }
+  if (typeof coach.name.full === 'string') name.full = coach.name.full
+  const doc: Doc = { name, born: String(coach.born) }
+  if (coach.died !== undefined && coach.died !== null) doc.died = String(coach.died)
+  doc.nationality = coach.nationality
+  doc.coach = coachProfile(coach, rating, clubIds)
+  doc.sources = [{ type: 'wikidata', reference: coach.q }]
+  return doc
+}
+
 /** Builds one format person document from a research person, his rating and his sibling legend file when he is one. */
 export function personDoc(
   person: Doc,
   rating: Doc,
   legend?: Doc | null,
   clubIds?: ReadonlySet<string>,
+  coach?: Doc,
 ): Doc {
   if (!isObject(person)) throw new Error('person is not an object')
   if (!isObject(rating)) throw new Error(`person ${person.id ?? '(no id)'}: rating is not an object`)
@@ -77,6 +115,7 @@ export function personDoc(
   }
   if (appearance) doc.appearance = appearance
   doc.player = player
+  if (coach) doc.coach = coach
   if (typeof person.q === 'string') doc.sources = [{ type: 'wikidata', reference: person.q }]
   return doc
 }
@@ -115,6 +154,13 @@ async function run(): Promise<void> {
   for (const record of readJsonl(path.join(OUT, 'ratings.jsonl'))) {
     if (typeof record?.id === 'string') ratingsById.set(record.id, record)
   }
+  const coaches = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'coaches.json'), 'utf8')) as Doc[]
+  const coachRatingsById = new Map<string, Doc>()
+  for (const record of readJsonl(path.join(OUT, 'coach-ratings.jsonl'))) {
+    if (typeof record?.id === 'string') coachRatingsById.set(record.id, record)
+  }
+  const coachesById = new Map<string, Doc>()
+  for (const coach of coaches) if (typeof coach?.id === 'string') coachesById.set(coach.id, coach)
 
   const clubsDir = path.join(ROOT, 'clubs')
   const clubIds = new Set(
@@ -130,6 +176,11 @@ async function run(): Promise<void> {
   let withoutRating = 0
   let withoutClub = 0
   let missingLegend = 0
+  let coachProfilesOnPlayers = 0
+  let coachFiles = 0
+  let coachesWithoutRating = 0
+  let coachPlayersNotWritten = 0
+  const writtenPersonIds = new Set<string>()
   const changes: Change[] = []
 
   for (const person of persons) {
@@ -149,7 +200,27 @@ async function run(): Promise<void> {
       legendDoc = siblingId ? readSibling(siblingDir, siblingId) : null
       if (!legendDoc) missingLegend++
     }
-    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds) })
+    const coach = coachesById.get(person.id)
+    const coachRating = coachRatingsById.get(person.id)
+    const profile = coach && coach.player === true && coachRating ? coachProfile(coach, coachRating, clubIds) : undefined
+    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds, profile) })
+    writtenPersonIds.add(person.id)
+  }
+
+  for (const coach of coaches) {
+    const rating = coachRatingsById.get(coach.id)
+    if (!rating) {
+      coachesWithoutRating++
+      continue
+    }
+    if (coach.player === true) {
+      if (writtenPersonIds.has(coach.id)) coachProfilesOnPlayers++
+      else coachPlayersNotWritten++
+      continue
+    }
+    if (limit !== null && changes.length >= limit) continue
+    changes.push({ kind: 'person', id: coach.id, doc: coachOnlyDoc(coach, rating, clubIds) })
+    coachFiles++
   }
 
   const ok = await commit(changes)
@@ -157,6 +228,10 @@ async function run(): Promise<void> {
   console.log(`persons without a rating: ${withoutRating}`)
   console.log(`persons whose mainClub is not a club file: ${withoutClub}`)
   console.log(`legends whose sibling file was missing: ${missingLegend}`)
+  console.log(`coach profiles on player files: ${coachProfilesOnPlayers}`)
+  console.log(`coach files: ${coachFiles}`)
+  console.log(`coaches without a rating: ${coachesWithoutRating}`)
+  console.log(`coach players that were not written: ${coachPlayersNotWritten}`)
   if (!ok) process.exitCode = 1
 }
 

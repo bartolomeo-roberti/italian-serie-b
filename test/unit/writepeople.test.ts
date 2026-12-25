@@ -2,7 +2,7 @@
 // from the sibling file, a non-legend takes height only when valid, sources come from q, and a missing mainClub fails.
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { personDoc, siblingIdOf } from '../../scripts/write-people.ts'
+import { coachOnlyDoc, coachProfile, personDoc, siblingIdOf } from '../../scripts/write-people.ts'
 import type { Doc } from '../../scripts/lib/almanac.ts'
 
 function ratingOf(overrides: Doc = {}): Doc {
@@ -127,4 +127,128 @@ test('personDoc throws a descriptive error for an unknown mainClub', () => {
       return true
     },
   )
+})
+
+function coachOf(overrides: Doc = {}): Doc {
+  return {
+    id: 'abate-1986',
+    q: 'Q213007',
+    itwiki: 'Ignazio Abate',
+    name: { known: 'Ignazio Abate' },
+    born: 1986,
+    nationality: 'ITA',
+    player: true,
+    seasons: [],
+    spells: [
+      { team: 'milan-1899', from: 2011, to: 2013 },
+      { team: 'piacenza-1919', from: 2015, to: 2016 },
+    ],
+    ...overrides,
+  }
+}
+
+function coachRatingOf(overrides: Doc = {}): Doc {
+  return {
+    id: 'abate-1986',
+    model: 'fake-model',
+    at: '2026-01-01T00:00:00.000Z',
+    statureScore: 3.5,
+    stature: 118,
+    ...overrides,
+  }
+}
+
+test('coachProfile copies the stature and each spell as team, from and to in the order given', () => {
+  const coach = coachOf({
+    spells: [
+      { team: 'piacenza-1919', from: 2015, to: 2016, caretaker: true },
+      { team: 'milan-1899', from: 2011, to: 2013 },
+    ],
+  })
+  const profile = coachProfile(coach, coachRatingOf(), new Set(['milan-1899', 'piacenza-1919']))
+  assert.deepEqual(profile, {
+    stature: 118,
+    spells: [
+      { team: 'piacenza-1919', from: 2015, to: 2016 },
+      { team: 'milan-1899', from: 2011, to: 2013 },
+    ],
+  })
+})
+
+test('coachProfile throws a descriptive error for a missing club, a reversed spell or no spells', () => {
+  const clubIds = new Set(['milan-1899'])
+  assert.throws(
+    () => coachProfile(coachOf({ spells: [{ team: 'missing-club', from: 2000, to: 2001 }] }), coachRatingOf(), clubIds),
+    (error: unknown) => {
+      assert.ok(error instanceof Error)
+      assert.match(error.message, /abate-1986/)
+      assert.match(error.message, /missing-club/)
+      assert.match(error.message, /club file/)
+      return true
+    },
+  )
+  assert.throws(
+    () => coachProfile(coachOf({ spells: [{ team: 'milan-1899', from: 2001, to: 2000 }] }), coachRatingOf(), clubIds),
+    (error: unknown) => {
+      assert.ok(error instanceof Error)
+      assert.match(error.message, /abate-1986/)
+      assert.match(error.message, /2001/)
+      assert.match(error.message, /2000/)
+      return true
+    },
+  )
+  for (const spells of [[], undefined]) {
+    assert.throws(
+      () => coachProfile(coachOf({ spells }), coachRatingOf(), clubIds),
+      (error: unknown) => {
+        assert.ok(error instanceof Error)
+        assert.match(error.message, /abate-1986/)
+        assert.match(error.message, /spells/)
+        return true
+      },
+    )
+  }
+})
+
+test('coachOnlyDoc builds a person document with the coach profile, no player, and died only when present', () => {
+  const spells = [{ team: 'milan-1899', from: 2011, to: 2013 }]
+  const withDied = coachOnlyDoc(
+    coachOf({ player: false, name: { known: 'Adelmo Capelli', full: 'Adelmo Capelli' }, born: 1937, died: 1999, spells }),
+    coachRatingOf({ stature: 80 }),
+    new Set(['milan-1899']),
+  )
+  assert.deepEqual(withDied, {
+    name: { known: 'Adelmo Capelli', full: 'Adelmo Capelli' },
+    born: '1937',
+    died: '1999',
+    nationality: 'ITA',
+    coach: { stature: 80, spells },
+    sources: [{ type: 'wikidata', reference: 'Q213007' }],
+  })
+  assert.ok(!('player' in withDied))
+
+  const withoutDied = coachOnlyDoc(
+    coachOf({ player: false, name: { known: 'Adelmo Capelli' }, born: 1937, spells }),
+    coachRatingOf({ stature: 80 }),
+    new Set(['milan-1899']),
+  )
+  assert.deepEqual(withoutDied, {
+    name: { known: 'Adelmo Capelli' },
+    born: '1937',
+    nationality: 'ITA',
+    coach: { stature: 80, spells },
+    sources: [{ type: 'wikidata', reference: 'Q213007' }],
+  })
+  assert.ok(!('died' in withoutDied))
+})
+
+test('personDoc adds the coach profile after player only when given', () => {
+  const coach = coachProfile(coachOf(), coachRatingOf(), new Set(['milan-1899', 'piacenza-1919']))
+  const withCoach = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']), coach)
+  assert.deepEqual(withCoach.coach, coach)
+  const keys = Object.keys(withCoach)
+  assert.equal(keys.indexOf('coach'), keys.indexOf('player') + 1)
+
+  const withoutCoach = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']))
+  assert.ok(!('coach' in withoutCoach))
 })

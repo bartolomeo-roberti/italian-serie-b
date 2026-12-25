@@ -1,5 +1,6 @@
 path	scope	rows
 specs/clubs.tsv	clubs/*;scripts/make-clubs.ts;people/*	3
 specs/players.tsv	people/*;research/persons.json;research/pilot-ratings.json;scripts/build-persons.ts;scripts/lib/career.ts;scripts/lib/rating.ts;scripts/rate-player.ts;scripts/write-people.ts	5
+specs/coaches.tsv	people/*;research/coaches.json;scripts/write-people.ts;scripts/build-coaches.ts	2
 specs/sources.tsv	clubs/*;people/*;scripts/*	1
 specs/manifest.tsv	manifest.json	1

@@ -2,6 +2,7 @@
 // The conformance adapter uses it to execute rows, and the security test runs SEC-001 through it.
 import type { Doc } from '../../scripts/lib/almanac.ts'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from './clubs.ts'
+import { checkCoachProfile, checkCoachFiles } from './coaches.ts'
 import {
   checkCareerFigures,
   checkMainClubInRange,
@@ -17,11 +18,16 @@ export interface AlmanacData {
   clubs: Map<string, Doc>
   researchPeople?: Doc[]
   researchPilotRatings?: Doc
+  researchCoaches?: Doc[]
 }
 
 export type CheckRunner = (almanac: AlmanacData) => string[]
 
 const sorted = (docs: Map<string, Doc>) => [...docs].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
+
+/** The people files that hold a player profile: a coach who never played has none, and the player rules do not apply to him. */
+const players = (people: Map<string, Doc>): Map<string, Doc> =>
+  new Map([...people].filter(([, doc]) => doc?.player && typeof doc.player === 'object' && !Array.isArray(doc.player)))
 
 export const CHECKS: Record<string, CheckRunner> = {
   'CLB-001': (almanac) =>
@@ -30,11 +36,11 @@ export const CHECKS: Record<string, CheckRunner> = {
     sorted(almanac.clubs).flatMap(([id, club]) =>
       checkClubCountryArea(club).map((problem) => `clubs/${id}.json: ${problem}`),
     ),
-  'GAM-001': (almanac) => checkMainClubAreas(almanac.people, almanac.clubs),
+  'GAM-001': (almanac) => checkMainClubAreas(players(almanac.people), almanac.clubs),
   'MAN-001': (almanac) => checkManifestAreas(almanac.manifest),
   'PLY-001': (almanac) => {
     const clubIds = new Set(almanac.clubs.keys())
-    const peopleFailures = sorted(almanac.people).flatMap(([id, doc]) =>
+    const peopleFailures = sorted(players(almanac.people)).flatMap(([id, doc]) =>
       checkPerson(doc, clubIds).map((problem) => `people/${id}.json: ${problem}`),
     )
     const researchFailures = (almanac.researchPeople ?? []).flatMap((doc, index) => {
@@ -44,7 +50,7 @@ export const CHECKS: Record<string, CheckRunner> = {
     return [...peopleFailures, ...researchFailures]
   },
   'CAR-001': (almanac) => {
-    const peopleFailures = sorted(almanac.people).flatMap(([id, doc]) =>
+    const peopleFailures = sorted(players(almanac.people)).flatMap(([id, doc]) =>
       checkCareerFigures(doc).map((problem) => `people/${id}.json: ${problem}`),
     )
     const researchFailures = (almanac.researchPeople ?? []).flatMap((doc, index) => {
@@ -54,7 +60,7 @@ export const CHECKS: Record<string, CheckRunner> = {
     return [...peopleFailures, ...researchFailures]
   },
   'CAR-002': (almanac) => {
-    const peopleFailures = sorted(almanac.people).flatMap(([id, doc]) =>
+    const peopleFailures = sorted(players(almanac.people)).flatMap(([id, doc]) =>
       checkMainClubInRange(doc).map((problem) => `people/${id}.json: ${problem}`),
     )
     const researchFailures = (almanac.researchPeople ?? []).flatMap((doc, index) => {
@@ -73,6 +79,13 @@ export const CHECKS: Record<string, CheckRunner> = {
     return [...peopleFailures, ...pilotFailures]
   },
   'PLY-002': (almanac) => checkStatureCounts(almanac.people),
+  'COA-001': (almanac) => {
+    const clubIds = new Set(almanac.clubs.keys())
+    return sorted(almanac.people).flatMap(([id, doc]) =>
+      checkCoachProfile(doc, clubIds).map((problem) => `people/${id}.json: ${problem}`),
+    )
+  },
+  'COA-002': (almanac) => checkCoachFiles(almanac.researchCoaches ?? [], almanac.people),
   'SEC-001': (almanac) =>
     [
       ...sorted(almanac.clubs).map(([id, doc]) => ['clubs', id, doc] as const),

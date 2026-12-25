@@ -1,19 +1,19 @@
 // Resumable measurement of Serie B from Italian Wikipedia and Wikidata: season participants, club-season rosters and
 // statistics, player items, club items and regions, then the two committed tables under research/.
 // Every request goes through the shared paced Wikimedia client; every step resumes from scripts/out/cache/it/.
-// Usage: node scripts/measure.ts <seasons|clubseasons|qids|clubs|tables|all> [--from 1970] [--to 2025]
+// Usage: node scripts/measure.ts <seasons|clubseasons|qids|clubs|tables|coaches|all> [--from 1970] [--to 2025]
 import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import { args, OUT, ROOT } from './lib/almanac.ts'
 import { wikimedia } from './lib/wikimedia.ts'
-import { parseParticipants, parseRoster, parseStats, matchStats, clubPageCandidates, type RosterEntry, type StatRow } from './lib/itwiki.ts'
+import { parseParticipants, parseRoster, parseStats, matchStats, clubPageCandidates, parseCoaches, parseSeasonResult, type RosterEntry, type StatRow } from './lib/itwiki.ts'
 import { macroRegion } from './lib/regions.ts'
 import { entities, type RawEntity } from './lib/wikidata.ts'
 
 const API = 'https://it.wikipedia.org/w/api.php'
 const CACHE = path.join(OUT, 'cache', 'it')
-const STEPS = ['seasons', 'clubseasons', 'qids', 'clubs', 'tables'] as const
+const STEPS = ['seasons', 'clubseasons', 'qids', 'clubs', 'tables', 'coaches'] as const
 type Step = (typeof STEPS)[number]
 
 const { flags, rest } = args()
@@ -22,7 +22,7 @@ const from = Number(flags.get('from') ?? 1970)
 const to = Number(flags.get('to') ?? 2025)
 
 if (!Number.isInteger(from) || !Number.isInteger(to) || from > to) {
-  console.error('Usage: node scripts/measure.ts <seasons|clubseasons|qids|clubs|tables|all> [--from 1970] [--to 2025]')
+  console.error('Usage: node scripts/measure.ts <seasons|clubseasons|qids|clubs|tables|coaches|all> [--from 1970] [--to 2025]')
   process.exit(2)
 }
 
@@ -621,12 +621,63 @@ async function stepTables(): Promise<void> {
   for (const problem of clubProblems) console.log(`  club problem: ${problem}`)
 }
 
+async function stepCoaches(): Promise<void> {
+  const cache = loadClubseasons()
+  const draft: Array<{
+    club: string
+    season: string
+    title: string | null
+    name: string
+    nation: string | null
+    shared: boolean
+    position: number | null
+    result: 'promoted' | 'relegated' | null
+  }> = []
+  for (const row of collectRows()) {
+    if (!row.page) continue
+    const content = cache.requested.get(row.page)?.content
+    if (!content) continue
+    const coaches = parseCoaches(content)
+    const seasonResult = parseSeasonResult(content)
+    for (const coach of coaches) {
+      draft.push({
+        club: row.key,
+        season: row.season,
+        title: coach.title,
+        name: coach.name,
+        nation: coach.nation,
+        shared: coaches.length > 1,
+        position: seasonResult.position,
+        result: seasonResult.result,
+      })
+    }
+  }
+  const titles = [...new Set(draft.map((entry) => entry.title).filter((t): t is string => t !== null))].sort()
+  const props = await resolvePageProps(titles, 'coachqids')
+  const entries = draft.map((entry) => {
+    const resolved = entry.title === null ? undefined : props.get(entry.title)
+    return {
+      ...entry,
+      title: entry.title === null ? null : resolved?.finalTitle ?? entry.title,
+      q: entry.title === null ? null : resolved?.q ?? null,
+    }
+  })
+  entries.sort((a, b) => a.season.localeCompare(b.season) || a.club.localeCompare(b.club))
+  const file = path.join(ROOT, 'research', 'coach-seasons.json')
+  fs.mkdirSync(path.dirname(file), { recursive: true })
+  fs.writeFileSync(file, `[\n${entries.map((entry) => JSON.stringify(entry)).join(',\n')}\n]\n`)
+  const withQ = titles.filter((t) => props.get(t)?.q).length
+  const withoutTitle = entries.filter((entry) => entry.title === null).length
+  console.log(`coaches: ${entries.length} rows, ${titles.length} distinct linked titles, ${withQ} resolve to a Wikidata id, ${withoutTitle} rows without a title`)
+}
+
 async function run(name: Step): Promise<void> {
   if (name === 'seasons') return stepSeasons()
   if (name === 'clubseasons') return stepClubseasons()
   if (name === 'qids') return stepQids()
   if (name === 'clubs') return stepClubs()
-  return stepTables()
+  if (name === 'tables') return stepTables()
+  return stepCoaches()
 }
 
 if (step === 'all') {
@@ -634,6 +685,6 @@ if (step === 'all') {
 } else if ((STEPS as readonly string[]).includes(step)) {
   await run(step as Step)
 } else {
-  console.error('Usage: node scripts/measure.ts <seasons|clubseasons|qids|clubs|tables|all> [--from 1970] [--to 2025]')
+  console.error('Usage: node scripts/measure.ts <seasons|clubseasons|qids|clubs|tables|coaches|all> [--from 1970] [--to 2025]')
   process.exit(2)
 }

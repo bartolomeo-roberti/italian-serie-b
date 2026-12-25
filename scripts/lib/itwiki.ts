@@ -12,6 +12,17 @@ export interface RosterEntry {
   nation: string | null
 }
 
+export interface CoachEntry {
+  title: string | null
+  name: string
+  nation: string | null
+}
+
+export interface SeasonResult {
+  position: number | null
+  result: 'promoted' | 'relegated' | null
+}
+
 export interface StatRow {
   title: string | null
   name: string
@@ -162,6 +173,141 @@ export function parseRoster(wikitext: string): RosterEntry[] {
   return roster
 }
 
+interface CoachSegment {
+  text: string
+  flag: boolean
+  nation: string | null
+}
+
+const FLAG_TEMPLATE = /^\{\{\s*bandiera\s*\|([^{}]*)\}\}/i
+const BR_TAG = /^<br\b[^>]*>/i
+const wordChar = (char: string | undefined) => char !== undefined && /[\p{L}\p{N}_]/u.test(char)
+
+/** Splits a coach field at separators outside links; a flag starts a new segment carrying its nation. */
+function coachSegments(value: string): CoachSegment[] {
+  const segments: CoachSegment[] = []
+  let text = ''
+  let flag = false
+  let nation: string | null = null
+  let links = 0
+  const flush = () => {
+    if (text.trim() || flag) segments.push({ text, flag, nation })
+    text = ''
+    flag = false
+    nation = null
+  }
+  for (let i = 0; i < value.length; ) {
+    if (value.startsWith('[[', i)) {
+      links++
+      text += '[['
+      i += 2
+      continue
+    }
+    if (value.startsWith(']]', i) && links > 0) {
+      links--
+      text += ']]'
+      i += 2
+      continue
+    }
+    if (links === 0) {
+      const br = BR_TAG.exec(value.slice(i))
+      if (br) {
+        flush()
+        i += br[0].length
+        continue
+      }
+      const flagMatch = FLAG_TEMPLATE.exec(value.slice(i))
+      if (flagMatch) {
+        flush()
+        const code = flagMatch[1].split('|')[0].trim().split(/\s+/)[0]
+        flag = true
+        nation = normalizeNation(code)
+        i += flagMatch[0].length
+        continue
+      }
+      const char = value[i]
+      if (char === ',' || char === '&') {
+        flush()
+        i++
+        continue
+      }
+      if (value.slice(i, i + 3).toLowerCase() === 'poi' && !wordChar(value[i - 1]) && !wordChar(value[i + 3])) {
+        flush()
+        i += 3
+        continue
+      }
+      if (char.toLowerCase() === 'e' && !wordChar(value[i - 1]) && !wordChar(value[i + 1])) {
+        let j = i + 1
+        while (j < value.length && /\s/.test(value[j])) j++
+        if (text.trim() && j < value.length && !/[,&<]/.test(value[j])) {
+          flush()
+          i++
+          continue
+        }
+      }
+    }
+    text += value[i]
+    i++
+  }
+  flush()
+  return segments
+}
+
+/** The text up to the first `(` that is not inside a link. */
+function beforeParenthesis(text: string): string {
+  let depth = 0
+  for (let i = 0; i < text.length; i++) {
+    if (text.startsWith('[[', i)) {
+      depth++
+      i++
+    } else if (text.startsWith(']]', i)) {
+      depth--
+      i++
+    } else if (text[i] === '(' && depth === 0) return text.slice(0, i)
+  }
+  return text
+}
+
+/** The head coaches of `allenatore1` (else `allenatore`) of a club-season infobox, in page order and without repeats. */
+export function parseCoaches(wikitext: string): CoachEntry[] {
+  const start = /^\|\s*allenatore1\s*=/m.exec(wikitext) ?? /^\|\s*allenatore\s*=/m.exec(wikitext)
+  if (!start) return []
+  const rest = wikitext.slice(start.index + start[0].length)
+  const nextParam = /^\|[^=\n]*=/m.exec(rest)
+  const close = /^\s*\}\}\s*$/m.exec(rest)
+  const stops = [nextParam?.index, close?.index].filter((n): n is number => n !== undefined)
+  const raw = stops.length ? rest.slice(0, Math.min(...stops)) : rest
+  const value = raw
+    .replace(/<ref\b[^>]*\/>/gi, '')
+    .replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, '')
+    .replace(/<\/?small\b[^>]*>/gi, '')
+  if (!value.trim()) return []
+
+  const coaches: CoachEntry[] = []
+  const seen = new Set<string>()
+  const add = (title: string | null, name: string, nation: string | null) => {
+    const key = fold(name)
+    if (!name || seen.has(key)) return
+    seen.add(key)
+    coaches.push({ title, name, nation })
+  }
+  for (const segment of coachSegments(value)) {
+    // A pair of coaches written `[[A]]-[[B]]` is two entries; a link after a parenthesis (a date, a role) is not a coach.
+    const links = [...beforeParenthesis(segment.text).matchAll(/\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g)]
+    if (links.length) {
+      for (const link of links) {
+        const title = link[1].trim().split('#')[0].trim()
+        if (/^\d+$/.test(title)) continue
+        add(title, (link[2] !== undefined ? link[2] : title).trim(), segment.nation)
+      }
+    } else if (segment.flag) {
+      const cut = /<br\s*\/?>|,| poi| e |&|\(/i.exec(segment.text)
+      add(null, (cut ? segment.text.slice(0, cut.index) : segment.text).trim(), segment.nation)
+    }
+  }
+  return coaches
+}
+
 function templateAt(wikitext: string, start: number): string | null {
   let depth = 0
   for (let i = start; i < wikitext.length - 1; i++) {
@@ -194,6 +340,20 @@ function parseSortname(content: string): { title: string | null; name: string } 
   const full = title ? title.replace(/\s*\(calciatore\)\s*$/i, '').trim() : ''
   const name = full || [positional[0], positional[1]].filter(Boolean).join(' ').trim()
   return { title, name }
+}
+
+/** The final league position and promotion or relegation from the infobox's `campionato posizione` field. */
+export function parseSeasonResult(wikitext: string): SeasonResult {
+  const match = /^\|\s*campionato posizione\s*=\s*([^\n]*)/mi.exec(wikitext)
+  if (!match) return { position: null, result: null }
+  const value = match[1]
+    .replace(/<ref\b[^>]*\/>/gi, '')
+    .replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, '')
+  const result = /promoss/i.test(value) ? 'promoted' : /retrocess/i.test(value) ? 'relegated' : null
+  const cleaned = value.replace(/['"\s]/g, '')
+  if (/^vincitore$/i.test(cleaned)) return { position: 1, result }
+  const number = /^(\d+)/.exec(cleaned)
+  return { position: number ? Number(number[1]) : null, result }
 }
 
 /** The rows of the `{{Statistiche dei giocatori ...}}` block, or null when it is not a Serie B table. */

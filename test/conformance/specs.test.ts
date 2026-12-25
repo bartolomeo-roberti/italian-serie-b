@@ -76,6 +76,10 @@ const researchPilotRatingsFile = path.join(ROOT, 'research', 'pilot-ratings.json
 const researchPilotRatings = fs.existsSync(researchPilotRatingsFile)
   ? (JSON.parse(fs.readFileSync(researchPilotRatingsFile, 'utf8')) as Doc)
   : undefined
+const researchCoachesFile = path.join(ROOT, 'research', 'coaches.json')
+const researchCoaches = fs.existsSync(researchCoachesFile)
+  ? (JSON.parse(fs.readFileSync(researchCoachesFile, 'utf8')) as Doc[])
+  : undefined
 const peopleDir = path.join(ROOT, 'people')
 const people = new Map<string, Doc>()
 if (fs.existsSync(peopleDir)) {
@@ -83,7 +87,7 @@ if (fs.existsSync(peopleDir)) {
     people.set(file.slice(0, -'.json'.length), JSON.parse(fs.readFileSync(path.join(peopleDir, file), 'utf8')) as Doc)
   }
 }
-const almanac = { ...readAlmanac(ROOT), people, researchPeople, researchPilotRatings }
+const almanac = { ...readAlmanac(ROOT), people, researchPeople, researchPilotRatings, researchCoaches }
 
 test('every area file named by specs/INDEX.tsv exists', () => {
   for (const entry of index) {

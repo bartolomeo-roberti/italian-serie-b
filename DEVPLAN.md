@@ -269,7 +269,7 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 **Done when:** `v0.3.0` is the latest release of `bartolomeo-roberti/italian-serie-b`, the old URL redirects to it, and the game draws its leagues from it.
 
-### M13: Release v0.3.1 with a description that only says what the almanac holds 🔄
+### M13: Release v0.3.1 with a description that only says what the almanac holds ✅
 
 **Why:** The description still tells that the stars are relative to Serie B and what 7 and 4 mean, which the owner finds obvious (DEC-10).
 
@@ -279,14 +279,50 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 - [x] Write DEC-10 and this plan, rewrite the manifest `description`, rebuild and validate
 - [x] Test: the three flows green on the working tree and on the exported public tree; gitleaks clean
 - [x] Commit & push the working repository
-- [ ] Add one commit to the public repository, tag `v0.3.1` and publish the release with `almanac.json`
-- [ ] Check the release as an anonymous download and in the game's world-size page
+- [x] Add one commit to the public repository, tag `v0.3.1` and publish the release with `almanac.json`
+- [x] Check the release as an anonymous download (the asset and `build/almanac.json` at the tag are identical, the manifest at the tag has the new description, the topic is kept)
 
 **Done when:** `v0.3.1` is the latest release of `bartolomeo-roberti/italian-serie-b` and its manifest description says only what the almanac holds.
 
+### M14: Release v0.4.0 with the head coaches ✅
+
+**Why:** The owner asked for the coaches: the almanac holds none, and Scoglio, Cagni and Mutti, who are in every page they managed, are missing (DEC-11).
+
+**Approach:** Read `allenatore1` of the 1,585 cached club-season pages with a pure parser, resolve the linked coaches on Wikidata with the machinery that resolves the players, build `research/coaches.json` with one spell per run of consecutive seasons at a club, rate each coach's stature with the same model and grid as the players, write the `coach` profiles (on the player's file when the person is also a player), add a conformance row, and publish v0.4.0 the way v0.3.1 was published.
+
+**Tasks:**
+- [x] Write DEC-11 and this plan
+- [x] Test and write `parseCoaches` in `scripts/lib/itwiki.ts` (matchday ranges, `poi`, `a seguire`, notes, flags, piped and unlinked names)
+- [x] `measure.ts coaches` resolves the linked coaches to Wikidata ids from the cache of the club-season pages; `build-coaches.ts` builds `research/coaches.json` with birth year, nationality and the spells
+- [x] `rate-coach.ts` rates the stature of every coach (grid values, one line per coach in `scripts/out/coach-ratings.jsonl`)
+- [x] `write-people.ts` writes the `coach` profiles; conformance row COA-001 with its spec rows and unit tests
+- [x] README (coach counts, no more "no coaches") and manifest description, rebuild, `ofa validate`, the three flows green
+- [x] Check in the game: a coach of the almanac can be chosen, and the world-size page no longer lists coaches among what the game invents
+- [x] Commit & push the working repository; export, add one commit to the public repository, gitleaks, release `v0.4.0` with `almanac.json`, verify the anonymous download
+
+**Result:** 784 head coaches, 469 of them also players (the `coach` profile sits on the player's file) and 315 with a file of their own, with 2,024 spells at clubs of the almanac; 40 names left out (33 with no page, 7 without a birth year, a nationality or a human item; listed in `research/coaches-excluded.json`). The stature came from `deepseek/deepseek-v4.1-flash-1214` for $0.07 at list price. The first scale put 46% of the coaches at 2 stars or less, against the game's own almanac, which keeps most coaches between 2.5 and 4.5; the floor of the scale was lifted to 2.5 and all 784 were rated again: 84% now sit between 2.5 and 4.5, 25 at 6.5 or more. In Football Reborn 0.8.3 Franco Scoglio (4.5 stars), Luigi Cagni (4.5) and Bortolo Mutti (4.5) can be chosen as the player's manager and a career started with Scoglio reaches the career screen without a console error.
+
+**Deviations:** `parseCoaches` was first written for entries that start with a flag template and missed 4% of the entries, the ones with no flag, and the pairs written `A-B`; both are read now (2,601 entries over 1,585 pages, 806 linked coaches). Checks PLY-001, CAR-001, CAR-002 and GAM-001 now skip a person with no player profile, since a coach who never played has no main club.
+
+**Done when:** `v0.4.0` is the latest release, Scoglio, Cagni and Mutti are coaches in it, and the three flows pass on the working tree and on the exported tree.
+
+### M15: Check the ratings of the stars and of the regulars, release v0.4.1
+
+**Why:** The owner doubts the stature given to the champions (Milito, Batistuta, Hagi) and to the regulars (Stroppa, Nappi, Francioso, Carparelli), and the game's balance run of v0.3.0 found goalkeepers too weak in their core skills, players with no recorded appearances rated low and the 1940s-1950s under-rated.
+
+**Approach:** Measure first where the evidence the model reads misleads it (the evidence line adds goals and appearances of every level into one "Serie B" total and carries neither the level of the club nor the caps of the national team), fix the evidence and the prompt, compare a sample of at least 40 named players before and after, and only then re-rate the changed ones with `rerate-changed.ts`.
+
+**Tasks:**
+- [ ] Measure: the stars of the named players against their evidence line, the share of players whose line counts lower-league goals, the 254 players with no appearances and the 1940s-1950s
+- [ ] Fix the evidence line and the prompt; compare a sample before and after
+- [ ] Re-rate the changed players, rebuild, validate, three flows
+- [ ] Release `v0.4.1`
+
+**Done when:** the named players are checked against evidence and the result is written in the plan.
+
 ## Out of scope
 
-- Prose, honours and trophies, coaches and referees, nations files, and appearance for players other than the 713.
+- Prose, honours and trophies, referees, nations files, and appearance for players other than the 713.
 - A file for any club that has not played Serie B.
 - Moving the area to `club.area` (needs format 1.2; item G357 of the game's plan).
 - Changes to `open-football-almanac` or to Football Reborn.

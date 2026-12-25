@@ -120,6 +120,18 @@
       { "season": "2008/09", "club": "torino", "apps": 12, "goals": 0 }
     ]
   },
+  "coach": {
+    "stature": 118,
+    "spells": [
+      { "team": "f-c-crotone-1923", "from": 2010, "to": 2011 },
+      { "team": "novara-calcio-1908", "from": 2017, "to": 2018 },
+      { "team": "brescia-1911", "from": 2018, "to": 2019 },
+      { "team": "lecce-1908", "from": 2020, "to": 2021 },
+      { "team": "brescia-1911", "from": 2021, "to": 2022 },
+      { "team": "palermo-1900", "from": 2022, "to": 2024 },
+      { "team": "us-cremonese-1903", "from": 2024, "to": 2025 }
+    ]
+  },
   "sources": [
     { "type": "wikidata", "reference": "Q511092" }
   ]

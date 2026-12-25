@@ -4,6 +4,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from '../checks/clubs.ts'
+import { checkCoachFiles, checkCoachProfile } from '../checks/coaches.ts'
 import {
   checkCareerFigures,
   checkMainClubInRange,
@@ -12,6 +13,7 @@ import {
   checkStatureCounts,
 } from '../checks/players.ts'
 import { checkSourceEntry } from '../checks/sources.ts'
+import { CHECKS } from '../checks/index.ts'
 import { SUBATTRIBUTES } from '../../scripts/lib/dna.ts'
 
 test('CLB-001 rejects a club whose id disagrees with its name', () => {
@@ -245,4 +247,100 @@ test('PLY-002 rejects a set short of one role target and names the role and coun
   const offGrid = checkStatureCounts(belowThreshold)
   assert.equal(offGrid.length, 1)
   assert.ok(offGrid[0].includes('goalkeeper'), offGrid[0])
+})
+
+function validCoachDoc(coach: Record<string, unknown> = {}): Record<string, unknown> {
+  return {
+    name: { known: 'Coach' },
+    born: '1940',
+    nationality: 'ITA',
+    coach: {
+      stature: 137,
+      spells: [
+        { team: 'right-fc-1900', from: 1990, to: 1993 },
+        { team: 'right-fc-1900', from: 2000, to: 2001 },
+      ],
+      ...coach,
+    },
+  }
+}
+
+test('COA-001 accepts a valid coach profile and a person without a coach profile', () => {
+  const clubIds = new Set(['right-fc-1900'])
+  assert.deepEqual(checkCoachProfile(validCoachDoc(), clubIds), [])
+  assert.deepEqual(checkCoachProfile({ name: { known: 'Player' }, player: {} }, clubIds), [])
+})
+
+test('COA-001 reports an off-grid stature and a coach with no spells', () => {
+  const clubIds = new Set(['right-fc-1900'])
+  const offGrid = checkCoachProfile(validCoachDoc({ stature: 100 }), clubIds)
+  assert.equal(offGrid.length, 1)
+  assert.ok(offGrid[0].includes('stature'), offGrid[0])
+
+  const noSpells = checkCoachProfile(validCoachDoc({ spells: [] }), clubIds)
+  assert.equal(noSpells.length, 1)
+  assert.ok(noSpells[0].includes('spells'), noSpells[0])
+})
+
+test('COA-001 reports a missing club, a reversed spell, a year outside 1948 to 2026 and a caretaker spell', () => {
+  const clubIds = new Set(['right-fc-1900'])
+  const missingClub = checkCoachProfile(
+    validCoachDoc({ spells: [{ team: 'missing-club', from: 1990, to: 1991 }] }),
+    clubIds,
+  )
+  assert.equal(missingClub.length, 1)
+  assert.ok(missingClub[0].includes('missing-club'), missingClub[0])
+
+  const reversed = checkCoachProfile(
+    validCoachDoc({ spells: [{ team: 'right-fc-1900', from: 2001, to: 2000 }] }),
+    clubIds,
+  )
+  assert.equal(reversed.length, 1)
+  assert.ok(reversed[0].includes('2001') && reversed[0].includes('2000'), reversed[0])
+
+  const early = checkCoachProfile(
+    validCoachDoc({ spells: [{ team: 'right-fc-1900', from: 1947, to: 1948 }] }),
+    clubIds,
+  )
+  assert.equal(early.length, 1)
+  assert.ok(early[0].includes('1947') && early[0].includes('1948 to 2026'), early[0])
+
+  const late = checkCoachProfile(
+    validCoachDoc({ spells: [{ team: 'right-fc-1900', from: 2026, to: 2027 }] }),
+    clubIds,
+  )
+  assert.equal(late.length, 1)
+  assert.ok(late[0].includes('2027') && late[0].includes('1948 to 2026'), late[0])
+
+  const caretaker = checkCoachProfile(
+    validCoachDoc({ spells: [{ team: 'right-fc-1900', from: 1990, to: 1991, caretaker: true }] }),
+    clubIds,
+  )
+  assert.equal(caretaker.length, 1)
+  assert.ok(caretaker[0].includes('caretaker'), caretaker[0])
+})
+
+test('COA-002 reports a missing people file and a file without a coach profile', () => {
+  const coaches = [{ id: 'a-1940' }, { id: 'b-1950' }, { id: 'c-1960' }]
+  const people = new Map([
+    ['a-1940', { coach: { stature: 137, spells: [] } }],
+    ['b-1950', { name: { known: 'No Coach' } }],
+  ])
+  const failures = checkCoachFiles(coaches, people)
+  assert.equal(failures.length, 2)
+  assert.ok(!failures.some((problem) => problem.includes('a-1940')), failures.join('\n'))
+  assert.ok(
+    failures.some((problem) => problem.includes('people/b-1950.json') && problem.includes('no coach profile')),
+    failures.join('\n'),
+  )
+  assert.ok(
+    failures.some((problem) => problem.includes('people/c-1960.json') && problem.includes('missing')),
+    failures.join('\n'),
+  )
+})
+
+test('the player checks skip a person who is a coach and never a player', () => {
+  const coach = { name: { known: 'A Coach' }, born: '1950', nationality: 'ITA', coach: { stature: 137, spells: [{ team: 'x', from: 1990, to: 1991 }] } }
+  const almanac = { manifest: {}, people: new Map([['a-coach-1950', coach]]), clubs: new Map() }
+  for (const id of ['PLY-001', 'CAR-001', 'CAR-002', 'GAM-001']) assert.deepEqual(CHECKS[id](almanac), [], id)
 })
