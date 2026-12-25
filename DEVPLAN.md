@@ -241,7 +241,7 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 **Result:** the manifest declares three areas and every one of the 100 clubs names one (44 north, 21 centre, 35 south-islands); `extensions.serieB` keeps only `region`. In game 0.8.3 a new career offers 3 leagues with one division, 60 clubs, no invented club or player, and draws the Northern, Central and Southern and Island League with 20 clubs each from their areas. A league with a second division is filled alone only by the north.
 
-### M12: Release v0.3.0 from 1948-49, named Italian Serie B 🔄
+### M12: Release v0.3.0 from 1948-49, named Italian Serie B ✅
 
 **Why:** 22 more seasons add about 2,250 players and 23 club names that have a page on the Italian Wikipedia, and the name should say the country (DEC-9).
 
@@ -259,13 +259,30 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 - [x] Rename: manifest `name` and `description`, README, repository names, remotes
 - [x] Test: the three flows green; a new career in game 0.8.3 draws three leagues of the almanac
 - [x] Commit & push the working repository
-- [ ] Add one commit to the public repository, scan it, tag `v0.3.0` and publish the release with `almanac.json`
+- [x] Add one commit to the public repository, scan it, tag `v0.3.0` and publish the release with `almanac.json`
 
 **Deviations:** the fetch of the 1,904 new pages of the second source was stopped after 14 because the source answered in about 13 s a page (a day's work at that pace, against 1.6 s when M4 ran); the figures applied are those of the 5,940 pages already cached, and the new persons keep the appearances of their Wikipedia tables, which cover 79-91% of the roster rows of 1948-1969. `persons.json` is rebuilt from scratch by `build-persons.ts`, so the figure-matching script's `apply` re-applies the cache after it.
 
 **Result:** 116 clubs (north 53, centre 24, south-islands 39) and 8,155 players, 5,365 of them at stature 128 or higher (GK 424, DF 1,741, MF 1,910, FW 1,290); 110,276 career rows. The 1,951 new players and the 1,269 whose evidence changed were rated again at a list price of $0.87; the three flows pass, with `CAR-002` on the real data. In game 0.8.3 a three-league world takes each league from its own area (7 seeds, no console error) and needs no invented club. `vigevano-calcio-1921` has no player with it as main club and was never drawn in those seeds.
 
+**Published:** public commit `48929d0` on `main` of `bartolomeo-roberti/italian-serie-b`, release `v0.3.0` with `almanac.json` (29,949,048 bytes, identical to `build/almanac.json` at the tag); the old address redirects, the topic `open-football-almanac` is kept, and the tags `v0.1.0` and `v0.2.0` are still reachable.
+
 **Done when:** `v0.3.0` is the latest release of `bartolomeo-roberti/italian-serie-b`, the old URL redirects to it, and the game draws its leagues from it.
+
+### M13: Release v0.3.1 with a description that only says what the almanac holds 🔄
+
+**Why:** The description still tells that the stars are relative to Serie B and what 7 and 4 mean, which the owner finds obvious (DEC-10).
+
+**Approach:** Rewrite the manifest `description` in two sentences about the seasons, clubs, leagues, players and careers, rebuild and validate, and publish v0.3.1 as a second commit on top of v0.3.0 with the same tests, scans and release steps as M12.
+
+**Tasks:**
+- [x] Write DEC-10 and this plan, rewrite the manifest `description`, rebuild and validate
+- [x] Test: the three flows green on the working tree and on the exported public tree; gitleaks clean
+- [x] Commit & push the working repository
+- [ ] Add one commit to the public repository, tag `v0.3.1` and publish the release with `almanac.json`
+- [ ] Check the release as an anonymous download and in the game's world-size page
+
+**Done when:** `v0.3.1` is the latest release of `bartolomeo-roberti/italian-serie-b` and its manifest description says only what the almanac holds.
 
 ## Out of scope
 

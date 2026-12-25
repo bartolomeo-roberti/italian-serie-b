@@ -41,7 +41,7 @@
 **Principle:** P3
 
 ## DEC-7: The manifest description is two sentences and the whole scale is in the README
-**Status:** Active
+**Status:** Superseded by DEC-10
 **Context:** DEC-4 put the whole scale in the manifest `description`, on the belief that the game does not read it. Game 0.8.2 shows it in full on the row of the chosen almanac, where it fills most of a phone's screen.
 **Decision:** the `description` says in two sentences what the almanac is and that its stars are relative to Serie B, with the two levels a player needs most (7 the best the league has had, 4 a regular starter); the whole ladder, for a player and for a skill, is in the README.
 **Consequence:** a reader of the built file alone no longer finds the whole ladder; the README of the tag carries it. DEC-4's rule that a game cannot adjust for the scale still holds.
@@ -61,3 +61,9 @@
 **Consequence:** the old repository name is never created again, so GitHub's redirects keep careers of the games that stored it working (the game's advice, 2026-12-25); the commits and tags of v0.1.0 to v0.2.0 stay reachable; the topic `open-football-almanac` stays. A career begun on v0.2.0 keeps showing "Serie B Almanac"; a new one shows the new name from v0.3.0. Players of the 1950s and 1960s are rated on the scale of the 1970s onwards, so "the best the league has had" now includes them.
 **Principle:** P3
 
+## DEC-10: The manifest description says only what the almanac holds
+**Status:** Active
+**Context:** DEC-7 kept in the `description` that the stars are relative to Serie B and what 7 and 4 mean; the owner finds that obvious for an almanac of one league, and the game shows the description in full on the row of the chosen almanac.
+**Decision:** the `description` says in two sentences which seasons, clubs, leagues and players the almanac holds and how careers name clubs outside it, and says nothing about the stars; the whole scale stays in the README.
+**Consequence:** a reader of the built file alone no longer learns that its stars are relative to Serie B, so DEC-4's rule that a game cannot adjust for the scale rests on the README of the tag alone.
+**Principle:** P3
