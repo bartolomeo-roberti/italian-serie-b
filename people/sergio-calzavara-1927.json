@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Sergio Calzavara" },
+  "born": "1927",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1950,
+    "mainClub": "associazione-calcio-riunite-messina-1947",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "ac-legnano-1913" },
+      { "season": "1948/49", "club": "ac-legnano-1913", "apps": 30, "goals": 0 },
+      { "season": "1950/51", "club": "associazione-calcio-riunite-messina-1947", "apps": 27, "goals": 0 },
+      { "season": "1951/52", "club": "associazione-calcio-riunite-messina-1947", "apps": 28, "goals": 1 },
+      { "season": "1953/54", "club": "associazione-calcio-riunite-messina-1947", "apps": 5, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1492321" }
+  ]
+}

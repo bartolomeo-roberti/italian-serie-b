@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Sergio Persia" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1947,
+    "mainClub": "parma-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 42,
+        "balance": 61,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 61,
+        "flexibility": 42,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 80,
+        "offTheBall": 23,
+        "anticipation": 42,
+        "vision": 23,
+        "decisions": 42,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 61,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 42,
+        "ambition": 61,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1944/45", "club": "spezia-calcio-1906" },
+      { "season": "1946/47", "club": "parma-1913" },
+      { "season": "1947/48", "club": "parma-1913" },
+      { "season": "1948/49", "club": "parma-1913" },
+      { "season": "1949/50", "club": "ssd-citta-di-acireale-1946-1946" },
+      { "season": "1950/51", "club": "ssd-citta-di-acireale-1946-1946" },
+      { "season": "1951/52", "club": "ssd-citta-di-acireale-1946-1946" },
+      { "season": "1952/53", "clubName": "A.S.D. Modica Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3956220" }
+  ]
+}

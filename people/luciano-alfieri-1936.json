@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Luciano Alfieri" },
+  "born": "1936",
+  "nationality": "ITA",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1962,
+    "mainClub": "calcio-lecco-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 80,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 80,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "milan-1899" },
+      { "season": "1956/57", "clubName": "AS Siracusa" },
+      { "season": "1957/58", "club": "milan-1899" },
+      { "season": "1958/59", "club": "milan-1899" },
+      { "season": "1959/60", "club": "milan-1899" },
+      { "season": "1960/61", "club": "milan-1899" },
+      { "season": "1961/62", "club": "milan-1899" },
+      { "season": "1962/63", "club": "calcio-lecco-1912-1912", "apps": 22, "conceded": 24 },
+      { "season": "1963/64", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "1964/65", "club": "milan-1899" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q870275" }
+  ]
+}

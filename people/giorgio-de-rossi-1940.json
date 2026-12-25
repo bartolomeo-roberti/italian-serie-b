@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Giorgio De Rossi" },
+  "born": "1940",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1969,
+    "mainClub": "fc-valdagno",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 118,
+        "parrying": 99,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1959/60", "club": "fc-valdagno" },
+      { "season": "1960/61", "club": "fc-valdagno" },
+      { "season": "1961/62", "club": "palermo-1900" },
+      { "season": "1962/63", "club": "fc-valdagno" },
+      { "season": "1963/64", "club": "fc-valdagno" },
+      { "season": "1964/65", "club": "fc-valdagno" },
+      { "season": "1965/66", "clubName": "S.S. Maceratese 1922" },
+      { "season": "1966/67", "club": "ac-prato-1908" },
+      { "season": "1967/68", "club": "ac-prato-1908" },
+      { "season": "1968/69", "club": "atalanta-1907" },
+      { "season": "1969/70", "club": "atalanta-1907", "apps": 36, "goals": 0 },
+      { "season": "1970/71", "club": "brindisi-fc-1912" },
+      { "season": "1971/72", "club": "brindisi-fc-1912" },
+      { "season": "1972/73", "club": "brindisi-fc-1912" },
+      { "season": "1973/74", "club": "piacenza-1919" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3765410" }
+  ]
+}

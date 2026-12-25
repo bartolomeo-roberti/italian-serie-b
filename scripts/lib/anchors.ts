@@ -1,5 +1,5 @@
 // The Serie B rating scale: the sub-attribute ladder and the stature scale (SS), relative to the players who have
-// played in Serie B since 1970-71. The text blocks are built from the structured arrays so the two cannot drift.
+// played in Serie B since 1948-49. The text blocks are built from the structured arrays so the two cannot drift.
 import { CATEGORY_GROUPS } from './dna.ts'
 
 interface StarLevel {
@@ -7,7 +7,7 @@ interface StarLevel {
   meaning: string
 }
 
-// ★ 0.5–7.0 in half-steps, relative to the players who have played in Serie B since 1970.
+// ★ 0.5–7.0 in half-steps, relative to the players who have played in Serie B since 1948.
 export const STAR_LADDER: StarLevel[] = [
   { star: 7.0, meaning: 'the best Serie B has had at this skill' },
   { star: 6.5, meaning: 'outstanding, the best of the league in his years' },
@@ -31,7 +31,7 @@ interface SsLevel {
   refs?: string
 }
 
-// Stature 1–7 in half-steps, prime-peak quality relative to everyone who has played in Serie B since 1970-71.
+// Stature 1–7 in half-steps, prime-peak quality relative to everyone who has played in Serie B since 1948-49.
 export const SS_SCALE: SsLevel[] = [
   {
     ss: 7.0,
@@ -94,13 +94,13 @@ function fmtSs(l: SsLevel): string {
 
 // Prompt-injectable ★ ladder. Built from STAR_LADDER so text and data cannot drift.
 export const STAR_LADDER_TEXT = [
-  'Sub-attribute ladder (one skill, one number, the same for everyone; relative to the players who have played in Serie B since 1970):',
+  'Sub-attribute ladder (one skill, one number, the same for everyone; relative to the players who have played in Serie B since 1948):',
   ...STAR_LADDER.map(fmtStar),
 ].join('\n')
 
 // Prompt-injectable stature scale. Built from SS_SCALE so text and data cannot drift.
 export const SS_SCALE_TEXT = [
-  'Stature (SS 1–7, half steps), prime-peak quality of a player as measured against everyone who has played in Serie B since 1970-71, role-aware (a 7 winger and a 7 centre-back have different profiles); judged on what he could do at his apex, not fame or club size. The ratings must use the whole range.',
+  'Stature (SS 1–7, half steps), prime-peak quality of a player as measured against everyone who has played in Serie B since 1948-49, role-aware (a 7 winger and a 7 centre-back have different profiles); judged on what he could do at his apex, not fame or club size. The ratings must use the whole range.',
   'Levels with their anchor players (each anchor is a real player of this almanac; the refs name role, name and the club or season that fits the level):',
   ...SS_SCALE.map(fmtSs),
 ].join('\n')

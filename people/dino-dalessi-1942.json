@@ -1,0 +1,110 @@
+{
+  "name": { "known": "Dino D'Alessi" },
+  "born": "1942",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1965,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1962/63", "clubName": "A.S.D. Mestrina 1929" },
+      { "season": "1963/64", "clubName": "A.S.D. Mestrina 1929" },
+      { "season": "1964/65", "club": "venezia-1907", "apps": 14, "goals": 0 },
+      { "season": "1965/66", "club": "venezia-1907", "apps": 35, "goals": 3 },
+      { "season": "1966/67", "club": "brescia-1911" },
+      { "season": "1967/68", "club": "brescia-1911" },
+      { "season": "1968/69", "club": "brescia-1911", "apps": 36, "goals": 2 },
+      { "season": "1969/70", "club": "brescia-1911" },
+      { "season": "1970/71", "club": "acf-fiorentina-1926" },
+      { "season": "1971/72", "club": "acf-fiorentina-1926" },
+      { "season": "1972/73", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1973/74", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1974/75", "club": "udinese-1896" },
+      { "season": "1975/76", "club": "udinese-1896" },
+      { "season": "1976/77", "club": "udinese-1896" },
+      { "season": "1977/78", "clubName": "UFM Monfalcone" },
+      { "season": "1978/79", "clubName": "UFM Monfalcone" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3707902" }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Dario Rizzoni" },
+  "born": "1926",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1951,
+    "mainClub": "siracusa-calcio-1924-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1946/47", "clubName": "Suzzara Calcio 2000" },
+      { "season": "1947/48", "clubName": "Suzzara Calcio 2000" },
+      { "season": "1948/49", "club": "us-cremonese-1903" },
+      { "season": "1950/51", "club": "torino" },
+      { "season": "1951/52", "club": "siracusa-calcio-1924-1924", "apps": 10, "goals": 2 },
+      { "season": "1952/53", "club": "siracusa-calcio-1924-1924", "apps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q15639829" }
+  ]
+}

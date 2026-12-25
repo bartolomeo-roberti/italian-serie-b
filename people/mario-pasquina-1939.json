@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Mario Pasquina" },
+  "born": "1939",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1966,
+    "mainClub": "us-alessandria-calcio-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1959/60", "clubName": "Trento Calcio 1921" },
+      { "season": "1960/61", "clubName": "Trento Calcio 1921" },
+      { "season": "1961/62", "club": "us-cremonese-1903" },
+      { "season": "1962/63", "club": "varese-calcio-1910" },
+      { "season": "1963/64", "club": "varese-calcio-1910", "apps": 28, "goals": 9 },
+      { "season": "1964/65", "club": "calcio-padova-1910", "apps": 21, "goals": 5 },
+      { "season": "1965/66", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 7 },
+      { "season": "1966/67", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 8 },
+      { "season": "1967/68", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1968/69", "club": "fc-valdagno" },
+      { "season": "1970/71", "clubName": "Associazione Calcio Audace" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3848922" }
+  ]
+}

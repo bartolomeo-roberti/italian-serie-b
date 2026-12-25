@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Maide Capacci" },
+  "born": "1926",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1951,
+    "mainClub": "atletico-piombino-1921",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 42,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 61,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 99,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "latina-calcio-1932-1945" },
+      { "season": "1948/49", "club": "us-grosseto-1912-1912" },
+      { "season": "1949/50", "club": "latina-calcio-1932-1945" },
+      { "season": "1950/51", "club": "ssc-ancona-1905" },
+      { "season": "1951/52", "club": "atletico-piombino-1921", "apps": 6, "goals": 0 },
+      { "season": "1952/53", "club": "atletico-piombino-1921" },
+      { "season": "1953/54", "club": "cagliari-1920" },
+      { "season": "1957/58", "clubName": "Tuscania Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20220133" }
+  ]
+}

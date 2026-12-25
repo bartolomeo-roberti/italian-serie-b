@@ -13,24 +13,24 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
-        "heading": 137,
+        "crossing": 137,
+        "heading": 175,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -41,23 +41,23 @@
         "leadership": 137,
         "flair": 80,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
@@ -99,7 +99,7 @@
       { "season": "2013/14", "club": "unione-sportiva-catanzaro-1927", "apps": 25, "goals": 0 },
       { "season": "2014/15", "clubName": "Forlì F.C." },
       { "season": "2016/17", "clubName": "S.S.D. Sansepolcro Calcio" },
-      { "season": "2016/17", "clubName": "A.C. Prato" }
+      { "season": "2016/17", "club": "ac-prato-1908", "apps": 32, "goals": 0 }
     ]
   },
   "sources": [

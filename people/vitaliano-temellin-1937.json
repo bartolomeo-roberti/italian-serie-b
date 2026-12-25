@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Vitaliano Temellin" },
+  "born": "1937",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1956,
+    "mainClub": "fc-valdagno",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 80,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 99,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "fc-valdagno", "apps": 22, "goals": 4 },
+      { "season": "1956/57", "club": "fc-valdagno", "apps": 24, "goals": 1 },
+      { "season": "1957/58", "club": "fc-valdagno" },
+      { "season": "1958/59", "club": "lecce-1908" },
+      { "season": "1959/60", "club": "fc-valdagno" },
+      { "season": "1960/61", "club": "fc-valdagno" },
+      { "season": "1962/63", "club": "pescara-1936" },
+      { "season": "1963/64", "club": "pescara-1936" },
+      { "season": "1964/65", "clubName": "US Siracusa" },
+      { "season": "1965/66", "club": "taranto-sport-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4014951" }
+  ]
+}

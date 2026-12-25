@@ -12,7 +12,7 @@
     "mainClub": "fc-pro-vercelli-1892-1892",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 213,
         "finishing": 175,
         "longShots": 156,
@@ -20,11 +20,11 @@
         "longPassing": 118,
         "crossing": 156,
         "heading": 80,
-        "tackling": 99,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 213,
         "agility": 194,
         "balance": 175,
@@ -32,7 +32,7 @@
         "stamina": 156,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
@@ -40,23 +40,23 @@
         "workRate": 156,
         "leadership": 118,
         "flair": 194,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 80,
-        "offTheBall": 175,
+        "offTheBall": 213,
         "anticipation": 156,
-        "vision": 156,
+        "vision": 137,
         "decisions": 137,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,19 +73,19 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "AC Pavia 1911" },
+      { "season": "2011/12", "club": "ac-pavia-1911-ssd-1911" },
       { "season": "2012/13", "club": "parma-1913" },
       { "season": "2012/13", "club": "parma-1913" },
       { "season": "2012/13", "club": "a-c-reggiana-1919-1919", "apps": 25, "goals": 2 },

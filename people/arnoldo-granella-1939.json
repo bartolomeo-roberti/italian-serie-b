@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Arnoldo Granella" },
+  "born": "1939",
+  "nationality": "ITA",
+  "appearance": { "height": 170 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1965,
+    "mainClub": "genoa-cfc-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 61,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 80,
+        "strength": 61,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 175,
+        "leadership": 42,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 23,
+        "offTheBall": 99,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 194,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 213,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1961/62", "club": "genoa-cfc-1893" },
+      { "season": "1962/63", "club": "genoa-cfc-1893" },
+      { "season": "1962/63", "clubName": "FC Girondins de Bordeaux" },
+      { "season": "1963/64", "clubName": "OGC Nice" },
+      { "season": "1964/65", "clubName": "OGC Nice" },
+      { "season": "1965/66", "clubName": "OGC Nice" },
+      { "season": "1966/67", "clubName": "OGC Nice" },
+      { "season": "1967/68", "clubName": "OGC Nice" },
+      { "season": "1968/69", "clubName": "OGC Nice" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3623625" }
+  ]
+}

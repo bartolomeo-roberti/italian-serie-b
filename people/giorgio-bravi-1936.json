@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Giorgio Bravi" },
+  "born": "1936",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1956,
+    "mainClub": "taranto-sport-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "lazio-1900" },
+      { "season": "1956/57", "club": "taranto-sport-1927", "apps": 27, "goals": 5 },
+      { "season": "1957/58", "club": "lazio-1900" },
+      { "season": "1958/59", "club": "lazio-1900" },
+      { "season": "1959/60", "club": "siena-fc-1904" },
+      { "season": "1960/61", "club": "siena-fc-1904" },
+      { "season": "1961/62", "club": "ac-prato-1908", "apps": 21, "goals": 2 },
+      { "season": "1962/63", "clubName": "Marsala Football Club" },
+      { "season": "1963/64", "club": "siena-fc-1904" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1466525" }
+  ]
+}

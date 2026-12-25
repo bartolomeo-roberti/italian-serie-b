@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Giorgio Bandini" },
+  "born": "1939",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1961,
+    "mainClub": "us-sambenedettese-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 7,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 80,
+        "aerialCommand": 42,
+        "oneOnOnes": 61,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "ternana-calcio-1925" },
+      { "season": "1959/60", "club": "us-sambenedettese-1923", "apps": 16, "conceded": 19 },
+      { "season": "1960/61", "club": "us-sambenedettese-1923", "apps": 5, "conceded": 4 },
+      { "season": "1961/62", "club": "us-sambenedettese-1923", "apps": 11, "conceded": 13 },
+      { "season": "1962/63", "club": "us-sambenedettese-1923" },
+      { "season": "1963/64", "club": "us-sambenedettese-1923" },
+      { "season": "1964/65", "club": "taranto-sport-1927" },
+      { "season": "1965/66", "club": "taranto-sport-1927" },
+      { "season": "1966/67", "club": "brindisi-fc-1912" },
+      { "season": "1967/68", "club": "brindisi-fc-1912" },
+      { "season": "1968/69", "club": "brindisi-fc-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20968199" }
+  ]
+}

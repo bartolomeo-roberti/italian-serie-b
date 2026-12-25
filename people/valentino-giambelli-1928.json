@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Valentino Giambelli" },
+  "born": "1928",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1951,
+    "mainClub": "ac-monza-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 42,
+        "reactions": 80,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 80,
+        "bravery": 80,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 61,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1948/49", "clubName": "U.S.D. Olginatese" },
+      { "season": "1948/49", "clubName": "Società Sportiva Pro Lissone" },
+      { "season": "1950/51", "club": "ac-monza-1912" },
+      { "season": "1951/52", "club": "ac-monza-1912", "apps": 5, "goals": 1 },
+      { "season": "1952/53", "club": "ac-monza-1912" },
+      { "season": "1952/53", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1953/54", "club": "ac-monza-1912" },
+      { "season": "1953/54", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1954/55", "club": "ac-monza-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3977564" }
+  ]
+}

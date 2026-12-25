@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Livio Pinazza" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1949,
+    "mainClub": "taranto-sport-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 213,
+        "elevation": 61,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 80,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1938/39", "clubName": "UFM Monfalcone" },
+      { "season": "1939/40", "clubName": "UFM Monfalcone" },
+      { "season": "1941/42", "club": "spezia-calcio-1906" },
+      { "season": "1943/44", "clubName": "UFM Monfalcone" },
+      { "season": "1945/46", "clubName": "UFM Monfalcone" },
+      { "season": "1946/47", "clubName": "Forlì F.C." },
+      { "season": "1947/48", "clubName": "A.C. Crema 1908" },
+      { "season": "1948/49", "clubName": "A.C. Crema 1908" },
+      { "season": "1949/50", "club": "taranto-sport-1927", "apps": 5, "goals": 0 },
+      { "season": "1950/51", "clubName": "Associazione Calcio Agrigento" },
+      { "season": "1951/52", "clubName": "Associazione Calcio Agrigento" },
+      { "season": "1952/53", "club": "siena-fc-1904" },
+      { "season": "1953/54", "clubName": "A.C. Cuneo 1905 Olmo" },
+      { "season": "1954/55", "clubName": "A.C. Cuneo 1905 Olmo" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17413165" }
+  ]
+}

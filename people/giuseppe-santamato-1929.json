@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Giuseppe Santamato" },
+  "born": "1929",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1950,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 99,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 61,
+        "reactions": 61,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 213,
+        "leadership": 23,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 137,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 42,
+        "vision": 23,
+        "decisions": 42,
+        "communication": 23,
+        "gameReading": 23,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 99,
+        "sportsmanship": 61,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 99,
+        "bigGameTemperament": 23
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "ssc-bari-1908" },
+      { "season": "1948/49", "club": "ssc-bari-1908" },
+      { "season": "1949/50", "club": "ssc-bari-1908" },
+      { "season": "1950/51", "club": "ssc-bari-1908", "apps": 1, "goals": 0 },
+      { "season": "1950/51", "club": "us-1913-seregno-calcio-1913" },
+      { "season": "1951/52", "club": "ssc-bari-1908" },
+      { "season": "1952/53", "club": "calcio-foggia-1920-1920" },
+      { "season": "1953/54", "clubName": "A.S.D. Modica Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3771396" }
+  ]
+}

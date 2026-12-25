@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Franco Zaglio" },
+  "born": "1936",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1962,
+    "mainClub": "genoa-cfc-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1954/55", "club": "us-cremonese-1903" },
+      { "season": "1955/56", "club": "us-cremonese-1903" },
+      { "season": "1956/57", "club": "lazio-1900" },
+      { "season": "1957/58", "club": "spal-1907" },
+      { "season": "1958/59", "club": "roma-1927" },
+      { "season": "1959/60", "club": "roma-1927" },
+      { "season": "1960/61", "clubName": "Inter Milan" },
+      { "season": "1961/62", "clubName": "Inter Milan" },
+      { "season": "1962/63", "clubName": "Inter Milan" },
+      { "season": "1963/64", "clubName": "Inter Milan" },
+      { "season": "1964/65", "club": "mantova-1911-1911" },
+      { "season": "1965/66", "club": "genoa-cfc-1893", "apps": 5, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3751666" }
+  ]
+}

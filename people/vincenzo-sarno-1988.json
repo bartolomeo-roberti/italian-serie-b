@@ -5,32 +5,32 @@
   "appearance": { "height": 167 },
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "CAM",
     "foot": "left",
     "stature": 137,
     "primeYear": 2014,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 194,
         "dribbling": 213,
-        "finishing": 175,
-        "longShots": 194,
+        "finishing": 156,
+        "longShots": 156,
         "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 194,
-        "heading": 80,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 61,
         "tackling": 61,
-        "sliding": 118
+        "sliding": 61
       },
       "physical": {
         "pace": 175,
         "acceleration": 194,
-        "agility": 194,
-        "balance": 156,
+        "agility": 213,
+        "balance": 175,
         "strength": 80,
-        "stamina": 118,
-        "elevation": 118,
+        "stamina": 137,
+        "elevation": 80,
         "reactions": 175,
         "flexibility": 175,
         "robustness": 118
@@ -38,26 +38,26 @@
       "mental": {
         "composure": 156,
         "workRate": 118,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 213,
         "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
+        "aggression": 99,
+        "bravery": 99,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 194,
+        "vision": 175,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 156,
+        "professionalism": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -89,8 +89,8 @@
       { "season": "2006/07", "clubName": "A.S.D. SanGiovanniValdarno" },
       { "season": "2007/08", "club": "brescia-1911" },
       { "season": "2008/09", "club": "brescia-1911" },
-      { "season": "2008/09", "clubName": "Potenza Calcio" },
-      { "season": "2009/10", "clubName": "Aurora Pro Patria 1919" },
+      { "season": "2008/09", "club": "potenza-calcio" },
+      { "season": "2009/10", "club": "aurora-pro-patria-1919-1919", "apps": 27, "goals": 5 },
       { "season": "2010/11", "club": "as-reggina-1914-1914", "apps": 5, "goals": 0 },
       { "season": "2011/12", "club": "as-reggina-1914-1914" },
       { "season": "2012/13", "club": "as-reggina-1914-1914", "apps": 26, "goals": 1 },

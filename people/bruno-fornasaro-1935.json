@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Bruno Fornasaro" },
+  "born": "1935",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1962,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 137,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 99,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1955/56", "clubName": "A.S.D. Ponziana" },
+      { "season": "1956/57", "clubName": "A.S.D. Ponziana" },
+      { "season": "1957/58", "clubName": "Q4004993" },
+      { "season": "1958/59", "club": "varese-calcio-1910" },
+      { "season": "1959/60", "club": "varese-calcio-1910" },
+      { "season": "1960/61", "club": "varese-calcio-1910" },
+      { "season": "1961/62", "club": "novara-calcio-1908", "apps": 29, "conceded": 31 },
+      { "season": "1962/63", "club": "novara-calcio-1908" },
+      { "season": "1963/64", "club": "novara-calcio-1908" },
+      { "season": "1964/65", "clubName": "A.S.D. Solbiatese Calcio 1911" },
+      { "season": "1965/66", "clubName": "A.S.D. Solbiatese Calcio 1911" },
+      { "season": "1966/67", "club": "asd-vigor-trani-calcio-1928" },
+      { "season": "1967/68", "club": "ac-legnano-1913" },
+      { "season": "1968/69", "club": "ac-legnano-1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20220135" }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Piero Merlo" },
+  "born": "1935",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1960,
+    "mainClub": "us-sambenedettese-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "spal-1907" },
+      { "season": "1958/59", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1959/60", "club": "calcio-foggia-1920-1920" },
+      { "season": "1960/61", "club": "calcio-foggia-1920-1920", "apps": 32, "goals": 15 },
+      { "season": "1961/62", "club": "a-c-reggiana-1919-1919", "apps": 4, "goals": 1 },
+      { "season": "1961/62", "club": "us-sambenedettese-1923", "apps": 24, "goals": 4 },
+      { "season": "1962/63", "club": "us-sambenedettese-1923", "apps": 27, "goals": 7 },
+      { "season": "1963/64", "club": "us-sambenedettese-1923" },
+      { "season": "1964/65", "club": "us-sambenedettese-1923" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3903299" }
+  ]
+}

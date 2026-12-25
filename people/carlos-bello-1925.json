@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Carlos Bello" },
+  "born": "1925",
+  "nationality": "ARG",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1949,
+    "mainClub": "taranto-sport-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 23,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 213,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "u-c-sampdoria-1946" },
+      { "season": "1948/49", "clubName": "U.S. Sestri Levante" },
+      { "season": "1949/50", "club": "taranto-sport-1927", "apps": 10, "goals": 2 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3660027" }
+  ]
+}

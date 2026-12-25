@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Fulvio Nesti" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 232,
+    "primeYear": 1954,
+    "mainClub": "spal-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 80,
+        "heading": 175,
+        "tackling": 232,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 232,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1946/47", "clubName": "S.S. Scafatese Calcio 1922" },
+      { "season": "1947/48", "clubName": "S.S. Scafatese Calcio 1922" },
+      { "season": "1948/49", "club": "spal-1907" },
+      { "season": "1949/50", "club": "spal-1907", "apps": 15, "goals": 0 },
+      { "season": "1950/51", "club": "spal-1907", "apps": 38, "goals": 0 },
+      { "season": "1951/52", "club": "spal-1907" },
+      { "season": "1952/53", "clubName": "Inter Milan" },
+      { "season": "1953/54", "clubName": "Inter Milan" },
+      { "season": "1954/55", "clubName": "Inter Milan" },
+      { "season": "1955/56", "clubName": "Inter Milan" },
+      { "season": "1956/57", "clubName": "Inter Milan" },
+      { "season": "1957/58", "club": "ac-prato-1908", "apps": 29, "goals": 0 },
+      { "season": "1958/59", "club": "ac-prato-1908", "apps": 16, "goals": 0 },
+      { "season": "1959/60", "club": "ac-prato-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2292663" }
+  ]
+}

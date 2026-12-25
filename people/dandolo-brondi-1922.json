@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Dandolo Brondi" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "potenza-calcio" },
+      { "season": "1940/41", "clubName": "Società Sportiva Signa 1914" },
+      { "season": "1941/42", "clubName": "A.S.D. Cecina" },
+      { "season": "1942/43", "clubName": "A.S.D. Cecina" },
+      { "season": "1943/44", "clubName": "Valdinievole Montecatini" },
+      { "season": "1945/46", "club": "lucchese-1905-1905" },
+      { "season": "1946/47", "club": "us-grosseto-1912-1912" },
+      { "season": "1947/48", "club": "us-livorno-1915-1915" },
+      { "season": "1948/49", "club": "us-livorno-1915-1915" },
+      { "season": "1949/50", "club": "catania-1908", "apps": 36, "goals": 2 },
+      { "season": "1950/51", "club": "catania-1908", "apps": 40, "goals": 7 },
+      { "season": "1951/52", "club": "catania-1908", "apps": 29, "goals": 5 },
+      { "season": "1952/53", "club": "lucchese-1905-1905", "apps": 1, "goals": 0 },
+      { "season": "1953/54", "club": "pisa-sc-1909" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1485816" }
+  ]
+}

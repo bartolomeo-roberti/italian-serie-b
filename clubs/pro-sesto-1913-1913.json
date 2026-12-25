@@ -1,0 +1,37 @@
+{
+  "name": "Pro Sesto 1913",
+  "shortName": "PSE",
+  "country": "ITA",
+  "area": "north",
+  "founded": "1913",
+  "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
+  "crest": { "partition": "plain", "charge": "rota" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#0000ff",
+        "pattern": "hoops",
+        "patternColour": "#ffffff",
+        "trim": "#ffffff",
+        "shorts": "#0000ff",
+        "socks": "#0000ff",
+        "description": "blue with white horizontal hoops; blue shorts, blue socks"
+      },
+      "away": {
+        "shirt": "#ffffff",
+        "pattern": "hoops",
+        "patternColour": "#0000cd",
+        "trim": "#0000ff",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "description": "white with blue horizontal hoops; white shorts, white socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2703612" }
+  ],
+  "extensions": {
+    "serieB": { "region": "Lombardy" }
+  }
+}

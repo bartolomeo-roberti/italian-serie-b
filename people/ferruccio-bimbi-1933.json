@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Ferruccio Bimbi" },
+  "born": "1933",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1958,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1953/54", "clubName": "U.S. Forcoli Calcio 1921 A.S.D." },
+      { "season": "1954/55", "club": "spal-1907" },
+      { "season": "1955/56", "club": "empoli-fc-1920" },
+      { "season": "1957/58", "clubName": "Squadra Calcio FEDIT" },
+      { "season": "1958/59", "club": "catania-1908", "apps": 24, "goals": 0 },
+      { "season": "1960/61", "club": "pisa-sc-1909" },
+      { "season": "1964/65", "clubName": "U.S. Città di Pontedera S.S.D." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20220132" }
+  ]
+}

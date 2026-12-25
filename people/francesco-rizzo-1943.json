@@ -5,30 +5,30 @@
   "appearance": { "height": 173 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "foot": "right",
     "stature": 194,
-    "primeYear": 1968,
+    "primeYear": 1965,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 175,
+        "dribbling": 213,
+        "finishing": 194,
         "longShots": 213,
-        "shortPassing": 213,
-        "longPassing": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 175,
         "heading": 99,
-        "tackling": 99,
-        "sliding": 99
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
         "balance": 175,
-        "strength": 156,
+        "strength": 137,
         "stamina": 194,
         "elevation": 118,
         "reactions": 194,
@@ -42,7 +42,7 @@
         "flair": 194,
         "determination": 194,
         "aggression": 118,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 194
@@ -56,8 +56,8 @@
         "decisions": 194,
         "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -81,12 +81,12 @@
         "roleLearning": 175,
         "consistency": 194,
         "ambition": 175,
-        "bigGameTemperament": 194
+        "bigGameTemperament": 175
       }
     },
     "career": [
       { "season": "1960/61", "club": "cosenza-calcio-1914", "apps": 23, "goals": 4 },
-      { "season": "1961/62", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 6 },
+      { "season": "1961/62", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 5 },
       { "season": "1962/63", "club": "cagliari-1920", "apps": 27, "goals": 6 },
       { "season": "1963/64", "club": "cagliari-1920", "apps": 26, "goals": 1 },
       { "season": "1964/65", "club": "cagliari-1920", "apps": 20, "goals": 6 },

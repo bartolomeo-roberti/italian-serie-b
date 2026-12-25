@@ -1,0 +1,96 @@
+{
+  "name": { "known": "José Adolfo Rodríguez" },
+  "born": "1922",
+  "nationality": "ARG",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1947,
+    "mainClub": "u-s-salernitana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 99,
+        "strength": 42,
+        "stamina": 61,
+        "elevation": 42,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 61,
+        "leadership": 61,
+        "flair": 213,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 99,
+        "anticipation": 99,
+        "vision": 156,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1945/46", "clubName": "Club Atlético Independiente" },
+      { "season": "1946/47", "clubName": "Club Atlético Independiente" },
+      { "season": "1947/48", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1948/49", "club": "u-s-salernitana-1919-1919", "apps": 4, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3810379" }
+  ]
+}

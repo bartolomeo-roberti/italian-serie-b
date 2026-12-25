@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Augusto Capolino" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1947,
+    "mainClub": "ssc-napoli-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 61,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 99,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1940/41", "club": "ssc-napoli-1926" },
+      { "season": "1941/42", "club": "ssc-napoli-1926" },
+      { "season": "1946/47", "club": "u-s-avellino-1912-1912" },
+      { "season": "1947/48", "club": "ssc-napoli-1926" },
+      { "season": "1948/49", "club": "ssc-napoli-1926", "apps": 15, "goals": 1 },
+      { "season": "1949/50", "clubName": "A.S.D.C. Pomigliano" },
+      { "season": "1951/52", "clubName": "SS Turris Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1538503" }
+  ]
+}

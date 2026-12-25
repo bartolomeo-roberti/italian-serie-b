@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Aroldo Collesi" },
+  "born": "1918",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1949,
+    "mainClub": "pescara-1936",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 80,
+        "shotStopping": 80,
+        "handling": 61,
+        "parrying": 61,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1942/43", "club": "ssc-ancona-1905" },
+      { "season": "1943/44", "club": "ssc-ancona-1905" },
+      { "season": "1944/45", "club": "ssc-ancona-1905" },
+      { "season": "1945/46", "club": "ssc-ancona-1905" },
+      { "season": "1946/47", "club": "ssc-ancona-1905" },
+      { "season": "1947/48", "club": "ssc-ancona-1905" },
+      { "season": "1948/49", "club": "pescara-1936" },
+      { "season": "1949/50", "club": "pescara-1936" },
+      { "season": "1950/51", "club": "ssc-ancona-1905" },
+      { "season": "1951/52", "clubName": "L'Aquila Calcio 1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1870182" }
+  ]
+}

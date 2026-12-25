@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Paolo Jacobini" },
+  "born": "1919",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1946,
+    "mainClub": "ssc-napoli-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 118,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "roma-1927" },
+      { "season": "1940/41", "club": "roma-1927" },
+      { "season": "1941/42", "club": "roma-1927" },
+      { "season": "1942/43", "club": "roma-1927" },
+      { "season": "1943/44", "club": "roma-1927" },
+      { "season": "1944/45", "club": "roma-1927" },
+      { "season": "1945/46", "club": "roma-1927" },
+      { "season": "1946/47", "club": "roma-1927" },
+      { "season": "1947/48", "club": "roma-1927" },
+      { "season": "1948/49", "club": "ssc-napoli-1926", "apps": 10, "goals": 0 },
+      { "season": "1950/51", "club": "latina-calcio-1932-1945" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3894163" }
+  ]
+}

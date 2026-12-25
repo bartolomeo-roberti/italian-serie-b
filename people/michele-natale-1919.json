@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Michele Natale" },
+  "born": "1919",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1946,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 99,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "lecce-1908" },
+      { "season": "1940/41", "club": "lecce-1908" },
+      { "season": "1941/42", "club": "lecce-1908" },
+      { "season": "1942/43", "club": "lecce-1908" },
+      { "season": "1943/44", "club": "lecce-1908" },
+      { "season": "1944/45", "club": "lecce-1908" },
+      { "season": "1945/46", "club": "lecce-1908" },
+      { "season": "1946/47", "club": "lecce-1908" },
+      { "season": "1947/48", "club": "lecce-1908" },
+      { "season": "1948/49", "club": "lecce-1908" },
+      { "season": "1949/50", "club": "cosenza-calcio-1914" },
+      { "season": "1950/51", "club": "brindisi-fc-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3856726" }
+  ]
+}

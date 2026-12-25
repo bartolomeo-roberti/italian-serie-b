@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Oscarre Vicich" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1948,
+    "mainClub": "udinese-1896",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1945/46", "clubName": "HNK Rijeka" },
+      { "season": "1946/47", "club": "juventus-1897" },
+      { "season": "1947/48", "club": "u-c-sampdoria-1946" },
+      { "season": "1948/49", "club": "u-c-sampdoria-1946" },
+      { "season": "1949/50", "club": "udinese-1896", "apps": 40, "goals": 0 },
+      { "season": "1950/51", "club": "udinese-1896" },
+      { "season": "1951/52", "club": "udinese-1896" },
+      { "season": "1952/53", "club": "udinese-1896" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3357055" }
+  ]
+}

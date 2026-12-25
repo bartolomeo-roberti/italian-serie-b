@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Danilo Venturi" },
+  "born": "1926",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1946,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 99,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 194,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1943/44", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1944/45", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1945/46", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1946/47", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1948/49", "club": "venezia-1907", "apps": 16 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3702208" }
+  ]
+}

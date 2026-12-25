@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Mario Invernizzi" },
+  "born": "1937",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1958,
+    "mainClub": "torino",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 80,
+        "strength": 61,
+        "stamina": 118,
+        "elevation": 42,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 175,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "vigevano-calcio-1921" },
+      { "season": "1957/58", "club": "vigevano-calcio-1921" },
+      { "season": "1958/59", "club": "vigevano-calcio-1921" },
+      { "season": "1959/60", "club": "torino", "apps": 1, "goals": 0 },
+      { "season": "1960/61", "club": "vigevano-calcio-1921" },
+      { "season": "1961/62", "clubName": "A.S.D. Calcio Ivrea" },
+      { "season": "1962/63", "clubName": "A.S.D. Calcio Ivrea" },
+      { "season": "1963/64", "clubName": "A.S.D. Calcio Ivrea" },
+      { "season": "1964/65", "clubName": "A.S.D. Calcio Ivrea" },
+      { "season": "1965/66", "clubName": "A.S.D. Calcio Ivrea" },
+      { "season": "1966/67", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "1967/68", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "1968/69", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "1969/70", "clubName": "Omegna Calcio 1906" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q19884114" }
+  ]
+}

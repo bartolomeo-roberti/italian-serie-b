@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Sergio Bertoni" },
+  "born": "1915",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 213,
+    "primeYear": 1938,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
+      }
+    },
+    "career": [
+      { "season": "1935/36", "club": "pisa-sc-1909" },
+      { "season": "1936/37", "club": "pisa-sc-1909" },
+      { "season": "1937/38", "club": "pisa-sc-1909" },
+      { "season": "1938/39", "club": "genoa-cfc-1893" },
+      { "season": "1939/40", "club": "genoa-cfc-1893" },
+      { "season": "1940/41", "club": "genoa-cfc-1893" },
+      { "season": "1941/42", "club": "genoa-cfc-1893" },
+      { "season": "1942/43", "club": "genoa-cfc-1893" },
+      { "season": "1943/44", "club": "genoa-cfc-1893" },
+      { "season": "1944/45", "club": "genoa-cfc-1893" },
+      { "season": "1945/46", "club": "genoa-cfc-1893" },
+      { "season": "1946/47", "club": "brescia-1911" },
+      { "season": "1947/48", "club": "modena-f-c-1912" },
+      { "season": "1948/49", "club": "modena-f-c-1912" },
+      { "season": "1949/50", "club": "spezia-calcio-1906", "apps": 25, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q721144" }
+  ]
+}

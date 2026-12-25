@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Alberto Oldani" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1951,
+    "mainClub": "ac-legnano-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 80,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 80,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 118,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1945/46", "clubName": "Associazione Calcio Parabiago" },
+      { "season": "1946/47", "clubName": "Associazione Calcio Parabiago" },
+      { "season": "1947/48", "clubName": "Associazione Calcio Parabiago" },
+      { "season": "1948/49", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1949/50", "club": "ac-legnano-1913", "apps": 5, "goals": 1 },
+      { "season": "1950/51", "club": "varese-calcio-1910" },
+      { "season": "1951/52", "club": "piacenza-1919" },
+      { "season": "1952/53", "club": "piacenza-1919" },
+      { "season": "1953/54", "clubName": "A.S.D.C. Magenta" },
+      { "season": "1954/55", "clubName": "A.S.D.C. Magenta" },
+      { "season": "1956/57", "club": "pro-sesto-1913-1913" },
+      { "season": "1958/59", "club": "vigevano-calcio-1921" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3608485" }
+  ]
+}

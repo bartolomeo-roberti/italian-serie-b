@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Aristide Nascenzi" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1948,
+    "mainClub": "us-livorno-1915-1915",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 42,
+        "bravery": 118,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 7,
+        "oneOnOnes": 61,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 23,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "us-grosseto-1912-1912" },
+      { "season": "1940/41", "club": "us-grosseto-1912-1912" },
+      { "season": "1941/42", "club": "us-grosseto-1912-1912" },
+      { "season": "1942/43", "club": "us-grosseto-1912-1912" },
+      { "season": "1943/44", "club": "us-grosseto-1912-1912" },
+      { "season": "1944/45", "club": "us-grosseto-1912-1912" },
+      { "season": "1945/46", "club": "us-grosseto-1912-1912" },
+      { "season": "1946/47", "club": "us-livorno-1915-1915" },
+      { "season": "1947/48", "club": "us-livorno-1915-1915" },
+      { "season": "1948/49", "club": "us-livorno-1915-1915" },
+      { "season": "1949/50", "club": "us-livorno-1915-1915" },
+      { "season": "1950/51", "club": "us-grosseto-1912-1912" },
+      { "season": "1951/52", "club": "us-livorno-1915-1915", "apps": 3, "conceded": 5 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18416119" }
+  ]
+}

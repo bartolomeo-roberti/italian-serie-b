@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Vincenzo Biondo" },
+  "born": "1932",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1955,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 99,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 118,
+        "vision": 42,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 61,
+        "shotStopping": 61,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 61,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1950/51", "club": "palermo-1900" },
+      { "season": "1953/54", "club": "cavese-1919-1919" },
+      { "season": "1955/56", "club": "palermo-1900", "apps": 1, "conceded": 5 },
+      { "season": "1956/57", "club": "palermo-1900" },
+      { "season": "1957/58", "clubName": "US Siracusa" },
+      { "season": "1959/60", "club": "palermo-1900" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1445175" }
+  ]
+}

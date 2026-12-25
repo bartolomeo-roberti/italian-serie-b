@@ -6,7 +6,7 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 1987,
     "mainClub": "ac-monza-1912",
     "attributes": {
@@ -15,48 +15,48 @@
         "dribbling": 137,
         "finishing": 156,
         "longShots": 213,
-        "shortPassing": 156,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 137,
-        "heading": 137,
-        "tackling": 137,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "acceleration": 118,
+        "agility": 137,
         "balance": 137,
-        "strength": 156,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 137,
-        "determination": 175,
+        "determination": 156,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 156,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,19 +72,19 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1984/85", "clubName": "Aurora Pro Patria 1919" },
+      { "season": "1984/85", "club": "aurora-pro-patria-1919-1919", "apps": 14, "goals": 1 },
       { "season": "1985/86", "club": "ac-monza-1912", "apps": 5, "goals": 0 },
       { "season": "1986/87", "club": "ac-monza-1912", "apps": 27, "goals": 5 },
       { "season": "1986/87", "club": "ac-monza-1912", "apps": 27, "goals": 5 },
@@ -94,8 +94,8 @@
       { "season": "1990/91", "club": "ac-chievoverona-1929", "apps": 32, "goals": 2 },
       { "season": "1991/92", "club": "ac-chievoverona-1929", "apps": 13, "goals": 0 },
       { "season": "1992/93", "club": "novara-calcio-1908", "apps": 12, "goals": 0 },
-      { "season": "1993/94", "clubName": "A.C. Fanfulla 1874" },
-      { "season": "1994/95", "clubName": "A.C. Fanfulla 1874" }
+      { "season": "1993/94", "club": "asd-fanfulla-1874" },
+      { "season": "1994/95", "club": "asd-fanfulla-1874" }
     ]
   },
   "sources": [

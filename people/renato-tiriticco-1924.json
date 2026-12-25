@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Renato Tiriticco" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1949,
+    "mainClub": "us-cremonese-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1940/41", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1941/42", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1942/43", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1945/46", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1947/48", "club": "pescara-1936" },
+      { "season": "1948/49", "club": "pescara-1936" },
+      { "season": "1949/50", "club": "us-cremonese-1903", "apps": 37, "goals": 1 },
+      { "season": "1950/51", "club": "ssc-napoli-1926" },
+      { "season": "1951/52", "club": "associazione-calcio-stabia-1933", "apps": 35, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3932811" }
+  ]
+}

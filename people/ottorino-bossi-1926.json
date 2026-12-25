@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Ottorino Bossi" },
+  "born": "1926",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1954,
+    "mainClub": "ac-pavia-1911-ssd-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "asd-fanfulla-1874" },
+      { "season": "1947/48", "clubName": "A.S. Pro Gorizia" },
+      { "season": "1948/49", "club": "catania-1908" },
+      { "season": "1949/50", "club": "catania-1908", "apps": 6, "goals": 1 },
+      { "season": "1951/52", "club": "vigevano-calcio-1921" },
+      { "season": "1952/53", "club": "vigevano-calcio-1921" },
+      { "season": "1953/54", "club": "vigevano-calcio-1921" },
+      { "season": "1954/55", "club": "ac-pavia-1911-ssd-1911", "apps": 27, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18811807" }
+  ]
+}

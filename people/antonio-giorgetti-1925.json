@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Antonio Giorgetti" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1949,
+    "mainClub": "u-s-salernitana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1942/43", "club": "pescara-1936" },
+      { "season": "1943/44", "club": "pescara-1936" },
+      { "season": "1944/45", "club": "pescara-1936" },
+      { "season": "1945/46", "club": "pescara-1936" },
+      { "season": "1946/47", "club": "pescara-1936" },
+      { "season": "1947/48", "club": "pescara-1936" },
+      { "season": "1948/49", "club": "u-s-salernitana-1919-1919", "apps": 25, "goals": 1 },
+      { "season": "1949/50", "club": "u-s-salernitana-1919-1919", "apps": 31, "goals": 14 },
+      { "season": "1950/51", "club": "u-s-salernitana-1919-1919", "apps": 34, "goals": 20 },
+      { "season": "1951/52", "club": "como-1907" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3619653" }
+  ]
+}

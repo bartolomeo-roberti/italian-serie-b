@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Angelo Borgogno" },
+  "born": "1919",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1949,
+    "mainClub": "pisa-sc-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1937/38", "clubName": "Associazione Calcistica Dilettantistica Rapallo Ruentes 1914" },
+      { "season": "1938/39", "clubName": "Associazione Calcistica Dilettantistica Rapallo Ruentes 1914" },
+      { "season": "1940/41", "club": "genoa-cfc-1893" },
+      { "season": "1941/42", "clubName": "A.C. Cuneo 1905 Olmo" },
+      { "season": "1942/43", "clubName": "A.C. Cuneo 1905 Olmo" },
+      { "season": "1943/44", "clubName": "A.C. Cuneo 1905 Olmo" },
+      { "season": "1945/46", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1946/47", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1947/48", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1948/49", "club": "us-alessandria-calcio-1912-1912", "apps": 34, "goals": 0 },
+      { "season": "1949/50", "club": "pisa-sc-1909", "apps": 22, "goals": 1 },
+      { "season": "1950/51", "club": "pisa-sc-1909", "apps": 17, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1461414" }
+  ]
+}

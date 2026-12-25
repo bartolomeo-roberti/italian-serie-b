@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Renzo Bragoni" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1948,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "Associazione Calcistica Dilettantistica Rapallo Ruentes 1914" },
+      { "season": "1946/47", "club": "spezia-calcio-1906" },
+      { "season": "1947/48", "club": "spezia-calcio-1906" },
+      { "season": "1948/49", "club": "spezia-calcio-1906", "apps": 41, "goals": 3 },
+      { "season": "1949/50", "club": "spezia-calcio-1906", "apps": 16, "goals": 1 },
+      { "season": "1950/51", "club": "spezia-calcio-1906", "apps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1466021" }
+  ]
+}

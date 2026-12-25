@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Sergio Rodaro" },
+  "born": "1938",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1959,
+    "mainClub": "lazio-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 23,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 213,
+        "elevation": 42,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 61,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "udinese-1896" },
+      { "season": "1959/60", "club": "udinese-1896" },
+      { "season": "1962/63", "club": "lazio-1900" },
+      { "season": "1963/64", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1964/65", "club": "taranto-sport-1927" },
+      { "season": "1965/66", "club": "taranto-sport-1927" },
+      { "season": "1966/67", "club": "taranto-sport-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3956256" }
+  ]
+}

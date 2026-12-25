@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Tommaso Galeotti" },
+  "born": "1923",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1947,
+    "mainClub": "empoli-fc-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 118,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1942/43", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1943/44", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1945/46", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1946/47", "club": "lucchese-1905-1905" },
+      { "season": "1947/48", "club": "empoli-fc-1920" },
+      { "season": "1948/49", "club": "empoli-fc-1920", "apps": 19, "goals": 5 },
+      { "season": "1949/50", "club": "benevento-calcio-1929" },
+      { "season": "1950/51", "club": "benevento-calcio-1929" },
+      { "season": "1951/52", "club": "us-massese-1919-1919" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20799865" }
+  ]
+}

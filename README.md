@@ -1,10 +1,10 @@
-# Serie B Almanac
+# Italian Serie B
 
-The Italian Serie B from the 1970-71 season to 2025-26 as an almanac in the [Open Football Almanac](https://github.com/football-reborn/open-football-almanac) format 1.2, made to be played in Football Reborn.
+The Italian Serie B from the 1948-49 season to 2025-26 as an almanac in the [Open Football Almanac](https://github.com/football-reborn/open-football-almanac) format 1.2, made to be played in Football Reborn.
 
-- 100 clubs, every one of which played at least one Serie B season in that span.
-- 6,204 players: everyone with a Wikidata item who appears in a Serie B squad of those 56 seasons. 4,368 of them rate four stars or more (stature 128 or higher), which is the level the game counts when it fills a world with players.
-- 87,416 career rows. 60,537 name a club of this almanac; the other 26,879 name a club outside it (Serie A, abroad, lower series) as plain text, and those clubs are not playable.
+- 116 clubs, every one of which played at least one Serie B season in that span. Vigevano is the one that no player has as his main club, so the game does not draw it.
+- 8,155 players: everyone with a Wikidata item who appears in a Serie B squad of those 78 seasons. 5,365 of them rate four stars or more (stature 128 or higher), which is the level the game counts when it fills a world with players.
+- 110,276 career rows. 81,403 name a club of this almanac; the other 28,873 name a club outside it (Serie A, abroad, lower series) as plain text, and those clubs are not playable.
 - No coaches, referees or national teams.
 
 ## The scale
@@ -33,14 +33,14 @@ LOCAL_ALMANAC_DIR=<this folder> bash scripts/game.sh
 
 The game then offers it on the first page of a new career as a local DNA bank.
 
-Football Reborn 0.8.3 or later draws one league from each of the three areas of this almanac: the Northern League (44 clubs), the Central League (21) and the Southern and Island League (35). A world of up to three leagues with one division each is filled from the almanac alone. A league with a second division needs more clubs than the centre and the south hold, so the game invents the missing clubs and players there. A game that does not read format 1.2 ignores the areas, puts every club in one league and generates the others.
+Football Reborn 0.8.3 or later draws one league from each of the three areas of this almanac: the Northern League (53 clubs), the Central League (24) and the Southern and Island League (39). A world of up to three leagues with one division each is filled from the almanac alone. A league with a second division needs 40 clubs and only the north holds that many, so the game invents the missing clubs and players in the others. A game that does not read format 1.2 ignores the areas, puts every club in one league and generates the others.
 
 ## Layout
 
 - `manifest.json`: name, year, licence, authors, a two-sentence description and the three areas.
 - `clubs/<id>.json`: one file a club. The id is the name followed by the founding year, and `area` names the league the club plays in.
 - `people/<id>.json`: one file a player. The id is the known name followed by the birth year.
-- `build/almanac.json`: the file the game downloads, 23 MB. It is written by `build`, never by hand, and committed with the change that produced it.
+- `build/almanac.json`: the file the game downloads, 30 MB. It is written by `build`, never by hand, and committed with the change that produced it.
 - `research/`: the tables the almanac is built from, as identifiers, years and counts.
 - `scripts/`: the scripts that built it. They keep their caches in `scripts/out/`, which git ignores, and the ones that call a model read `OPENROUTER_API_KEY` from your shell.
 - `specs/` and `test/`: the rules every file must meet, and the tests that check them.

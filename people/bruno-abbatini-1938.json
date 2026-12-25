@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Bruno Abbatini" },
+  "born": "1938",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1964,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1959/60", "clubName": "A.S. Ostiamare 1945" },
+      { "season": "1961/62", "club": "roma-1927" },
+      { "season": "1962/63", "clubName": "AC Cesena" },
+      { "season": "1963/64", "club": "calcio-padova-1910", "apps": 35, "goals": 4 },
+      { "season": "1964/65", "club": "calcio-padova-1910", "apps": 26, "goals": 0 },
+      { "season": "1965/66", "club": "u-s-avellino-1912-1912" },
+      { "season": "1966/67", "club": "u-s-avellino-1912-1912" },
+      { "season": "1967/68", "club": "u-s-avellino-1912-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q528684" }
+  ]
+}

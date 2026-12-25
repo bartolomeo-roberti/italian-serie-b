@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Giorgio Turchi" },
+  "born": "1931",
+  "nationality": "ITA",
+  "appearance": { "height": 173 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1955,
+    "mainClub": "cagliari-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1950/51", "club": "ac-carpi-1909" },
+      { "season": "1951/52", "club": "bologna-1909" },
+      { "season": "1952/53", "club": "bologna-1909" },
+      { "season": "1953/54", "club": "bologna-1909" },
+      { "season": "1954/55", "club": "juventus-1897" },
+      { "season": "1955/56", "club": "juventus-1897" },
+      { "season": "1956/57", "clubName": "Vicenza Calcio" },
+      { "season": "1957/58", "club": "juventus-1897" },
+      { "season": "1958/59", "club": "juventus-1897" },
+      { "season": "1959/60", "club": "cagliari-1920", "apps": 32, "goals": 0 },
+      { "season": "1960/61", "clubName": "AC Cesena" },
+      { "season": "1961/62", "clubName": "AC Cesena" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1747500" }
+  ]
+}

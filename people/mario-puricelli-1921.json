@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Mario Puricelli" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1947,
+    "mainClub": "pro-sesto-1913-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 61,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 213,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 175,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 213,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1945/46", "club": "pro-sesto-1913-1913" },
+      { "season": "1946/47", "club": "pro-sesto-1913-1913" },
+      { "season": "1947/48", "club": "pro-sesto-1913-1913" },
+      { "season": "1948/49", "club": "pro-sesto-1913-1913" },
+      { "season": "1949/50", "club": "pro-sesto-1913-1913", "apps": 6, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q23868701" }
+  ]
+}

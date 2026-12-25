@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Francesco Carta" },
+  "born": "1936",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1960,
+    "mainClub": "fc-valdagno",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 80,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "fc-valdagno" },
+      { "season": "1959/60", "club": "fc-valdagno" },
+      { "season": "1960/61", "club": "fc-valdagno" },
+      { "season": "1961/62", "club": "fc-valdagno" },
+      { "season": "1962/63", "clubName": "A.S.D. Sanremese" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1606998" }
+  ]
+}

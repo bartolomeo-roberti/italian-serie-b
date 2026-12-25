@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Alberto Baruzzi" },
+  "born": "1929",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1949,
+    "mainClub": "a-c-reggiana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1945/46", "clubName": "AC Cesena" },
+      { "season": "1946/47", "clubName": "AC Cesena" },
+      { "season": "1947/48", "clubName": "A.S.D. Centese 1913" },
+      { "season": "1948/49", "clubName": "AC Cesena" },
+      { "season": "1949/50", "club": "a-c-reggiana-1919-1919", "apps": 26, "goals": 6 },
+      { "season": "1950/51", "clubName": "Faenza Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1318123" }
+  ]
+}

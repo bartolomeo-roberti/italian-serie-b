@@ -19,51 +19,51 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 137,
+        "dribbling": 156,
         "finishing": 232,
         "longShots": 175,
         "shortPassing": 156,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 156,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
         "strength": 156,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 194,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 194,
         "workRate": 156,
         "leadership": 137,
-        "flair": 137,
-        "determination": 194,
-        "aggression": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
         "bravery": 156,
         "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 118,
-        "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 137,
+        "positioning": 213,
+        "marking": 61,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 156,
         "decisions": 175,
         "communication": 137,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,14 +78,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 175,
+        "roleLearning": 156,
+        "consistency": 194,
         "ambition": 175,
         "bigGameTemperament": 156
       }
@@ -96,8 +96,8 @@
       { "season": "1989/90", "club": "spal-1907", "apps": 24, "goals": 1 },
       { "season": "1990/91", "clubName": "Associazione Calcio Crevalcore" },
       { "season": "1991/92", "clubName": "Associazione Calcio Crevalcore" },
-      { "season": "1992/93", "clubName": "AC Pavia 1911", "apps": 29, "goals": 7 },
-      { "season": "1993/94", "clubName": "AC Pavia 1911", "apps": 31, "goals": 12 },
+      { "season": "1992/93", "club": "ac-pavia-1911-ssd-1911", "apps": 29, "goals": 7 },
+      { "season": "1993/94", "club": "ac-pavia-1911-ssd-1911", "apps": 31, "goals": 12 },
       { "season": "1994/95", "club": "us-livorno-1915-1915", "apps": 33, "goals": 19 },
       { "season": "1995/96", "club": "s-c-ravenna-sport-1913", "apps": 33, "goals": 21 },
       { "season": "1996/97", "club": "s-c-ravenna-sport-1913", "apps": 38, "goals": 8 },

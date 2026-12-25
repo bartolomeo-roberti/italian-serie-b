@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Enrico Conca" },
+  "born": "1932",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1952,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 213,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1950/51", "club": "atalanta-1907" },
+      { "season": "1951/52", "club": "atalanta-1907" },
+      { "season": "1952/53", "club": "atalanta-1907" },
+      { "season": "1953/54", "club": "atalanta-1907" },
+      { "season": "1954/55", "clubName": "F.C. Bolzano 1996" },
+      { "season": "1955/56", "clubName": "Pro Palazzolo SSD" },
+      { "season": "1956/57", "clubName": "Pro Palazzolo SSD" },
+      { "season": "1957/58", "clubName": "Pro Palazzolo SSD" },
+      { "season": "1958/59", "club": "brescia-1911", "apps": 1, "goals": 0 },
+      { "season": "1959/60", "club": "us-cremonese-1903" },
+      { "season": "1960/61", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1961/62", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1962/63", "clubName": "S.G. Gallaratese A.S.D." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1873666" }
+  ]
+}

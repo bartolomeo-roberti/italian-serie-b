@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Rinaldo Seri" },
+  "born": "1928",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1949,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 23,
+        "offTheBall": 7,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 80,
+        "aerialCommand": 23,
+        "oneOnOnes": 61,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 80,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "brescia-1911" },
+      { "season": "1948/49", "club": "brescia-1911", "apps": 13, "conceded": 17 },
+      { "season": "1949/50", "club": "brescia-1911" },
+      { "season": "1950/51", "club": "genoa-cfc-1893" },
+      { "season": "1951/52", "club": "brescia-1911", "apps": 1, "goals": 0 },
+      { "season": "1953/54", "clubName": "Marzotto Manerbio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3935953" }
+  ]
+}

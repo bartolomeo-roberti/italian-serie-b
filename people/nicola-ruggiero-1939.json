@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Nicola Ruggiero" },
+  "born": "1939",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1962,
+    "mainClub": "ac-prato-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1959/60", "clubName": "S.S.D. Group Città di Castello" },
+      { "season": "1960/61", "clubName": "S.S.D. Group Città di Castello" },
+      { "season": "1961/62", "club": "ac-prato-1908", "apps": 31, "goals": 1 },
+      { "season": "1962/63", "club": "ac-prato-1908" },
+      { "season": "1963/64", "club": "ac-prato-1908", "apps": 33, "goals": 2 },
+      { "season": "1964/65", "club": "aurora-pro-patria-1919-1919", "apps": 18, "goals": 1 },
+      { "season": "1965/66", "club": "cosenza-calcio-1914" },
+      { "season": "1966/67", "club": "casertana-fc-1908" },
+      { "season": "1967/68", "club": "cosenza-calcio-1914" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q24033612" }
+  ]
+}

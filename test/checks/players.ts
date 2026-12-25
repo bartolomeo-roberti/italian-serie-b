@@ -82,6 +82,24 @@ export function checkCareerFigures(person: Doc): string[] {
   return problems
 }
 
+/** CAR-002: a person has a career row at mainClub in a season that starts between 1948 and 2025 (DEC-9). */
+export function checkMainClubInRange(person: Doc): string[] {
+  if (!person || typeof person !== 'object' || Array.isArray(person)) return ['person is not an object']
+  const player = person.player && typeof person.player === 'object' && !Array.isArray(person.player) ? person.player : null
+  const mainClub = person.mainClub !== undefined ? person.mainClub : player?.mainClub
+  const career = person.career !== undefined ? person.career : player?.career
+  const rows = Array.isArray(career) ? career : []
+  const inRange = rows.some((row: Doc) => {
+    if (!row || typeof row !== 'object' || Array.isArray(row)) return false
+    if (row.club !== mainClub) return false
+    if (typeof row.season !== 'string' || !/^\d{4}/.test(row.season)) return false
+    const year = Number(row.season.slice(0, 4))
+    return year >= 1948 && year <= 2025
+  })
+  if (inRange) return []
+  return [`mainClub ${JSON.stringify(mainClub)} has no career row in a season from 1948 to 2025`]
+}
+
 /** The attributes of a grouped (or flat) attribute object, by name. */
 function attributesOf(value: unknown): Map<string, unknown> {
   const out = new Map<string, unknown>()

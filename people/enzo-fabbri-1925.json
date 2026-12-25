@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Enzo Fabbri" },
+  "born": "1925",
+  "nationality": "ITA",
+  "appearance": { "height": 188 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1949,
+    "mainClub": "spezia-calcio-1906",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 99,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 118,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1945/46", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "1946/47", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "1947/48", "club": "spezia-calcio-1906" },
+      { "season": "1948/49", "club": "spezia-calcio-1906", "apps": 40, "conceded": 58 },
+      { "season": "1949/50", "club": "spezia-calcio-1906", "apps": 5, "conceded": 9 },
+      { "season": "1950/51", "club": "spezia-calcio-1906", "apps": 27, "conceded": 41 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3726518" }
+  ]
+}

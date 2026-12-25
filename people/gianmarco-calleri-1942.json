@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Gianmarco Calleri" },
+  "born": "1942",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1962,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 42,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 42,
+        "concentration": 42,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 42,
+        "vision": 23,
+        "decisions": 42,
+        "communication": 61,
+        "gameReading": 23,
+        "tacticalDiscipline": 61,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 137,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 213,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "novara-calcio-1908" },
+      { "season": "1959/60", "club": "novara-calcio-1908" },
+      { "season": "1960/61", "club": "ac-monza-1912" },
+      { "season": "1961/62", "club": "ac-monza-1912" },
+      { "season": "1962/63", "club": "lazio-1900" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3763349" }
+  ]
+}

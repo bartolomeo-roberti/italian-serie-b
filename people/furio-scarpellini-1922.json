@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Furio Scarpellini" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1949,
+    "mainClub": "asd-fanfulla-1874",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 80,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1941/42", "clubName": "U.S. Città di Pontedera S.S.D." },
+      { "season": "1946/47", "club": "piacenza-1919" },
+      { "season": "1947/48", "club": "piacenza-1919" },
+      { "season": "1948/49", "club": "piacenza-1919" },
+      { "season": "1949/50", "club": "asd-fanfulla-1874", "apps": 14, "conceded": 22 },
+      { "season": "1950/51", "club": "casertana-fc-1908" },
+      { "season": "1951/52", "club": "casertana-fc-1908" },
+      { "season": "1952/53", "club": "casertana-fc-1908" },
+      { "season": "1953/54", "club": "casertana-fc-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18965478" }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Angelo Trentin" },
+  "born": "1925",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1946,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 80,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1943/44", "club": "venezia-1907" },
+      { "season": "1944/45", "club": "venezia-1907" },
+      { "season": "1945/46", "club": "venezia-1907" },
+      { "season": "1946/47", "club": "venezia-1907" },
+      { "season": "1947/48", "club": "venezia-1907" },
+      { "season": "1948/49", "club": "venezia-1907", "apps": 10 },
+      { "season": "1950/51", "club": "catania-1908", "apps": 2, "goals": 0 },
+      { "season": "1952/53", "club": "vigevano-calcio-1921" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3617256" }
+  ]
+}

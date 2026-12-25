@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Livio Puccioni" },
+  "born": "1926",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1949,
+    "mainClub": "empoli-fc-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 213,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 175,
+        "aggression": 61,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 99,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1948/49", "club": "empoli-fc-1920", "apps": 9 },
+      { "season": "1949/50", "club": "empoli-fc-1920", "apps": 42, "conceded": 69 },
+      { "season": "1950/51", "clubName": "Inter Milan" },
+      { "season": "1951/52", "clubName": "Inter Milan" },
+      { "season": "1952/53", "club": "torino" },
+      { "season": "1953/54", "club": "udinese-1896" },
+      { "season": "1954/55", "clubName": "Inter Milan" },
+      { "season": "1955/56", "club": "catania-1908", "apps": 11 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3835633" }
+  ]
+}

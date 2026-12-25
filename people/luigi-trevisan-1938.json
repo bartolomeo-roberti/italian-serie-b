@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Luigi Trevisan" },
+  "born": "1938",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1961,
+    "mainClub": "us-triestina-calcio-1918-1918",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1957/58", "clubName": "A.S. Pro Gorizia" },
+      { "season": "1958/59", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "1959/60", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "1960/61", "club": "us-triestina-calcio-1918-1918", "apps": 32, "goals": 5 },
+      { "season": "1961/62", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1962/63", "club": "us-triestina-calcio-1918-1918", "apps": 22, "goals": 5 },
+      { "season": "1965/66", "club": "lecce-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3840214" }
+  ]
+}

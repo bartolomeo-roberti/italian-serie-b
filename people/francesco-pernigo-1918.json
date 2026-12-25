@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Francesco Pernigo" },
+  "born": "1918",
+  "nationality": "ITA",
+  "appearance": { "height": 168 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1948,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 213,
+        "longShots": 118,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1936/37", "club": "fc-valdagno" },
+      { "season": "1937/38", "clubName": "Associazione Calcio Audace" },
+      { "season": "1947/48", "club": "modena-f-c-1912" },
+      { "season": "1948/49", "club": "modena-f-c-1912" },
+      { "season": "1949/50", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1950/51", "club": "hellas-verona-1903", "apps": 16, "goals": 3 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3081054" }
+  ]
+}

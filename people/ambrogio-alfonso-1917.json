@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Ambrogio Alfonso" },
+  "born": "1917",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1941,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1937/38", "club": "ssc-bari-1908" },
+      { "season": "1938/39", "club": "ssc-bari-1908" },
+      { "season": "1939/40", "club": "ssc-bari-1908" },
+      { "season": "1940/41", "club": "us-livorno-1915-1915" },
+      { "season": "1941/42", "club": "us-livorno-1915-1915" },
+      { "season": "1942/43", "club": "siena-fc-1904" },
+      { "season": "1944/45", "club": "novara-calcio-1908" },
+      { "season": "1945/46", "club": "lecce-1908" },
+      { "season": "1946/47", "club": "lecce-1908" },
+      { "season": "1947/48", "club": "lecce-1908" },
+      { "season": "1948/49", "club": "lecce-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q870538" }
+  ]
+}

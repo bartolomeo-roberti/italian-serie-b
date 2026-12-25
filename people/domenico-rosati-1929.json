@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Domenico Rosati" },
+  "born": "1929",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1955,
+    "mainClub": "us-sambenedettese-1923",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 118,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 80,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1951/52", "clubName": "Casale FBC" },
+      { "season": "1954/55", "club": "us-sambenedettese-1923" },
+      { "season": "1955/56", "club": "us-sambenedettese-1923" },
+      { "season": "1956/57", "club": "us-sambenedettese-1923", "apps": 28, "goals": 0 },
+      { "season": "1957/58", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1958/59", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1959/60", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1960/61", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1961/62", "clubName": "S.S. Chieti Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3713222" }
+  ]
+}

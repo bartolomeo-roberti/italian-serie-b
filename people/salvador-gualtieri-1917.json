@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Salvador Gualtieri" },
+  "born": "1917",
+  "nationality": "ARG",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1947,
+    "mainClub": "ssc-ancona-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1940/41", "club": "lazio-1900" },
+      { "season": "1941/42", "club": "lazio-1900" },
+      { "season": "1942/43", "club": "lazio-1900" },
+      { "season": "1943/44", "club": "lazio-1900" },
+      { "season": "1944/45", "club": "lazio-1900" },
+      { "season": "1945/46", "club": "lazio-1900" },
+      { "season": "1946/47", "club": "lazio-1900" },
+      { "season": "1947/48", "club": "lazio-1900" },
+      { "season": "1948/49", "club": "lazio-1900" },
+      { "season": "1949/50", "clubName": "Vicenza Calcio" },
+      { "season": "1950/51", "club": "ssc-ancona-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3945894" }
+  ]
+}

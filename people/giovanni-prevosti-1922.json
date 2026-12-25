@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Giovanni Prevosti" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1948,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1945/46", "club": "brescia-1911" },
+      { "season": "1946/47", "club": "brescia-1911" },
+      { "season": "1947/48", "club": "catania-1908" },
+      { "season": "1948/49", "club": "catania-1908" },
+      { "season": "1949/50", "club": "catania-1908", "apps": 9, "goals": 1 },
+      { "season": "1950/51", "club": "lecce-1908" },
+      { "season": "1951/52", "club": "lecce-1908" },
+      { "season": "1952/53", "club": "lecce-1908" },
+      { "season": "1953/54", "clubName": "Enna Calcio Società Cooperativa Sportiva Dilettantistica" },
+      { "season": "1954/55", "club": "matera-1933-1933" },
+      { "season": "1955/56", "club": "ssd-citta-di-acireale-1946-1946" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3767980" }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Alessandro Bazzoni" },
+  "born": "1933",
+  "nationality": "ITA",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1962,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 23,
+        "agility": 99,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 80,
+        "oneOnOnes": 80,
+        "gkPositioning": 99,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1957/58", "clubName": "Vicenza Calcio" },
+      { "season": "1958/59", "clubName": "Vicenza Calcio" },
+      { "season": "1959/60", "clubName": "Vicenza Calcio" },
+      { "season": "1960/61", "clubName": "Vicenza Calcio" },
+      { "season": "1961/62", "clubName": "Vicenza Calcio" },
+      { "season": "1962/63", "club": "calcio-padova-1910", "apps": 11, "conceded": 14 },
+      { "season": "1963/64", "club": "calcio-padova-1910", "apps": 22, "conceded": 16 },
+      { "season": "1964/65", "club": "spezia-calcio-1906" },
+      { "season": "1965/66", "club": "spezia-calcio-1906" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1319096" }
+  ]
+}

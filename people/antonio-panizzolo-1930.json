@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Antonio Panizzolo" },
+  "born": "1930",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1956,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 118,
+        "oneOnOnes": 156,
+        "gkPositioning": 118,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1950/51", "club": "calcio-padova-1910" },
+      { "season": "1951/52", "club": "calcio-padova-1910" },
+      { "season": "1952/53", "club": "calcio-padova-1910", "apps": 6, "conceded": 9 },
+      { "season": "1953/54", "clubName": "AS Siracusa" },
+      { "season": "1954/55", "club": "calcio-padova-1910", "apps": 12, "conceded": 9 },
+      { "season": "1955/56", "club": "como-1907", "apps": 33 },
+      { "season": "1956/57", "club": "como-1907", "apps": 28 },
+      { "season": "1957/58", "club": "ac-monza-1912", "apps": 4, "conceded": 7 },
+      { "season": "1958/59", "club": "como-1907", "apps": 31, "conceded": 32 },
+      { "season": "1959/60", "clubName": "FC Lugano" },
+      { "season": "1960/61", "clubName": "FC Lugano" },
+      { "season": "1961/62", "clubName": "FC Lugano" },
+      { "season": "1962/63", "clubName": "FC Lugano" },
+      { "season": "1963/64", "clubName": "FC Lugano" },
+      { "season": "1964/65", "clubName": "FC Lugano" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3620001" }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Fosco Risorti" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1951,
+    "mainClub": "roma-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 61,
+        "aerialCommand": 42,
+        "oneOnOnes": 61,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1937/38", "clubName": "Associazione Calcio Fucecchio" },
+      { "season": "1938/39", "club": "ssd-savoia-1908-fc-1908" },
+      { "season": "1939/40", "club": "ssd-savoia-1908-fc-1908" },
+      { "season": "1940/41", "club": "ssd-savoia-1908-fc-1908" },
+      { "season": "1941/42", "club": "roma-1927" },
+      { "season": "1942/43", "club": "roma-1927" },
+      { "season": "1944/45", "clubName": "Valdinievole Montecatini" },
+      { "season": "1945/46", "club": "roma-1927" },
+      { "season": "1946/47", "club": "roma-1927" },
+      { "season": "1947/48", "club": "roma-1927" },
+      { "season": "1948/49", "club": "roma-1927" },
+      { "season": "1949/50", "club": "roma-1927" },
+      { "season": "1950/51", "club": "roma-1927" },
+      { "season": "1951/52", "club": "roma-1927", "apps": 10, "conceded": 11 },
+      { "season": "1954/55", "clubName": "Colleferro Calcio 1937" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3748949" }
+  ]
+}

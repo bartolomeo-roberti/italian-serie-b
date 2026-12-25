@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Sergio Bertola" },
+  "born": "1937",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1967,
+    "mainClub": "cagliari-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 137,
+        "parrying": 118,
+        "aerialCommand": 80,
+        "oneOnOnes": 99,
+        "gkPositioning": 99,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "cagliari-1920" },
+      { "season": "1956/57", "clubName": "Iglesias Calcio" },
+      { "season": "1957/58", "club": "cagliari-1920", "apps": 4, "conceded": 7 },
+      { "season": "1958/59", "club": "cagliari-1920", "apps": 3, "conceded": 4 },
+      { "season": "1959/60", "club": "cagliari-1920", "apps": 9, "conceded": 16 },
+      { "season": "1960/61", "club": "cagliari-1920" },
+      { "season": "1961/62", "clubName": "U.S. Tempio" },
+      { "season": "1962/63", "clubName": "U.S. Tempio" },
+      { "season": "1963/64", "club": "cagliari-1920" },
+      { "season": "1964/65", "club": "cagliari-1920" },
+      { "season": "1965/66", "club": "cagliari-1920" },
+      { "season": "1966/67", "club": "hellas-verona-1903", "apps": 36, "conceded": 32 },
+      { "season": "1967/68", "club": "hellas-verona-1903", "apps": 17, "conceded": 13 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1408307" }
+  ]
+}

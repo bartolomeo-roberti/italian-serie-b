@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Mario Deotto" },
+  "born": "1935",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1959,
+    "mainClub": "a-c-reggiana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 99,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "lazio-1900" },
+      { "season": "1956/57", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1957/58", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1958/59", "club": "a-c-reggiana-1919-1919", "apps": 26, "goals": 2 },
+      { "season": "1959/60", "club": "a-c-reggiana-1919-1919", "apps": 25, "goals": 3 },
+      { "season": "1960/61", "club": "a-c-reggiana-1919-1919", "apps": 1, "goals": 0 },
+      { "season": "1961/62", "club": "pordenone-fc-1920" },
+      { "season": "1962/63", "clubName": "UFM Monfalcone" },
+      { "season": "1963/64", "clubName": "UFM Monfalcone" },
+      { "season": "1964/65", "clubName": "UFM Monfalcone" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3848525" }
+  ]
+}

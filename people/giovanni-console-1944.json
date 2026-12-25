@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Giovanni Console" },
+  "born": "1944",
+  "nationality": "ITA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1967,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 80,
+        "crossing": 156,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1962/63", "club": "u-s-avellino-1912-1912" },
+      { "season": "1963/64", "club": "u-s-avellino-1912-1912" },
+      { "season": "1964/65", "clubName": "Vicenza Calcio" },
+      { "season": "1965/66", "club": "us-livorno-1915-1915", "apps": 17, "goals": 6 },
+      { "season": "1966/67", "club": "modena-f-c-1912", "apps": 37, "goals": 7 },
+      { "season": "1967/68", "club": "modena-f-c-1912", "apps": 27, "goals": 4 },
+      { "season": "1968/69", "club": "modena-f-c-1912", "apps": 25, "goals": 3 },
+      { "season": "1969/70", "club": "calcio-lecco-1912-1912" },
+      { "season": "1970/71", "club": "spezia-calcio-1906" },
+      { "season": "1971/72", "club": "spezia-calcio-1906" },
+      { "season": "1972/73", "club": "spezia-calcio-1906" },
+      { "season": "1973/74", "club": "mantova-1911-1911" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1874030" }
+  ]
+}

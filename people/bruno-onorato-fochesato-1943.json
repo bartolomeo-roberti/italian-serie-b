@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Bruno Onorato Fochesato" },
+  "born": "1943",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1964,
+    "mainClub": "savona-fbc-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1962/63", "club": "juventus-1897" },
+      { "season": "1963/64", "club": "spal-1907" },
+      { "season": "1964/65", "club": "spal-1907" },
+      { "season": "1965/66", "club": "spal-1907" },
+      { "season": "1966/67", "club": "savona-fbc-1907", "apps": 5, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2926917" }
+  ]
+}

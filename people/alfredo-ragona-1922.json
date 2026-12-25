@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Alfredo Ragona" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1948,
+    "mainClub": "ssc-napoli-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 175,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 61,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "ssc-bari-1908" },
+      { "season": "1947/48", "club": "cosenza-calcio-1914" },
+      { "season": "1947/48", "clubName": "Cosenza Calcio 1914" },
+      { "season": "1948/49", "club": "cosenza-calcio-1914" },
+      { "season": "1948/49", "clubName": "Cosenza Calcio 1914" },
+      { "season": "1949/50", "club": "ssc-napoli-1926", "apps": 6, "goals": 0 },
+      { "season": "1950/51", "club": "brindisi-fc-1912" },
+      { "season": "1951/52", "club": "brindisi-fc-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3611487" }
+  ]
+}

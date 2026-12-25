@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Luciano Fusari" },
+  "born": "1928",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1948,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1946/47", "clubName": "G.S. Bagnolese" },
+      { "season": "1947/48", "clubName": "G.S. Bagnolese" },
+      { "season": "1948/49", "club": "brescia-1911", "apps": 25, "goals": 2 },
+      { "season": "1949/50", "club": "genoa-cfc-1893" },
+      { "season": "1950/51", "club": "genoa-cfc-1893" },
+      { "season": "1951/52", "club": "genoa-cfc-1893", "apps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3838586" }
+  ]
+}

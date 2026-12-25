@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Giovanni Calveri" },
+  "born": "1923",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1951,
+    "mainClub": "modena-f-c-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 213,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1940/41", "club": "modena-f-c-1912" },
+      { "season": "1941/42", "clubName": "AC Cesena" },
+      { "season": "1942/43", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "1945/46", "club": "modena-f-c-1912" },
+      { "season": "1946/47", "club": "varese-calcio-1910" },
+      { "season": "1947/48", "club": "piacenza-1919" },
+      { "season": "1950/51", "club": "modena-f-c-1912", "apps": 3, "goals": 0 },
+      { "season": "1951/52", "club": "modena-f-c-1912", "apps": 10, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1492131" }
+  ]
+}

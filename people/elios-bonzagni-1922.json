@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Elios Bonzagni" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1948,
+    "mainClub": "parma-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 42,
+        "balance": 42,
+        "strength": 42,
+        "stamina": 61,
+        "elevation": 42,
+        "reactions": 42,
+        "flexibility": 42,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 42,
+        "bravery": 61,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 42
+      },
+      "tactical": {
+        "positioning": 42,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 42,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 42,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 42,
+        "sportsmanship": 213,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 213,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "parma-1913" },
+      { "season": "1947/48", "club": "parma-1913" },
+      { "season": "1948/49", "club": "parma-1913" },
+      { "season": "1949/50", "club": "parma-1913" },
+      { "season": "1950/51", "club": "parma-1913" },
+      { "season": "1951/52", "club": "parma-1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16268200" }
+  ]
+}

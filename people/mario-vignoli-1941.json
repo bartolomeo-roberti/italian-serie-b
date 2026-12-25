@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Mario Vignoli" },
+  "born": "1941",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1961,
+    "mainClub": "lazio-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 23,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 61,
+        "strength": 42,
+        "stamina": 80,
+        "elevation": 42,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 194,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 213,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1961/62", "club": "lazio-1900" },
+      { "season": "1961/62", "club": "lazio-1900" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q38776998" }
+  ]
+}

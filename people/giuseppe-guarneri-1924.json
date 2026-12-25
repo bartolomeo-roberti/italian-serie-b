@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Giuseppe Guarneri" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1947,
+    "mainClub": "us-cremonese-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "us-cremonese-1903" },
+      { "season": "1947/48", "club": "us-cremonese-1903" },
+      { "season": "1948/49", "club": "us-cremonese-1903" },
+      { "season": "1949/50", "club": "us-cremonese-1903", "apps": 3, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16560828" }
+  ]
+}

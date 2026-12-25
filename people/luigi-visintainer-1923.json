@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Luigi Visintainer" },
+  "born": "1923",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1950,
+    "mainClub": "asd-fanfulla-1874",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 80,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "Trento Calcio 1921" },
+      { "season": "1946/47", "club": "mantova-1911-1911" },
+      { "season": "1947/48", "club": "mantova-1911-1911" },
+      { "season": "1948/49", "club": "mantova-1911-1911" },
+      { "season": "1949/50", "club": "mantova-1911-1911" },
+      { "season": "1950/51", "club": "asd-fanfulla-1874", "apps": 17, "goals": 0 },
+      { "season": "1952/53", "clubName": "Nocerina 1910" },
+      { "season": "1953/54", "clubName": "SS Turris Calcio" },
+      { "season": "1954/55", "clubName": "SS Turris Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17285817" }
+  ]
+}

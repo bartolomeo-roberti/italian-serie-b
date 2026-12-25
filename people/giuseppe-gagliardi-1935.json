@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Giuseppe Gagliardi" },
+  "born": "1935",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1959,
+    "mainClub": "ac-monza-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "asd-fanfulla-1874" },
+      { "season": "1956/57", "clubName": "Foligno Calcio" },
+      { "season": "1957/58", "clubName": "Vicenza Calcio" },
+      { "season": "1958/59", "clubName": "Forlì F.C." },
+      { "season": "1959/60", "club": "ac-monza-1912", "apps": 29, "goals": 9 },
+      { "season": "1960/61", "club": "cagliari-1920" },
+      { "season": "1961/62", "club": "cagliari-1920" },
+      { "season": "1962/63", "club": "cagliari-1920", "apps": 26, "goals": 0 },
+      { "season": "1963/64", "club": "pisa-sc-1909" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16560806" }
+  ]
+}

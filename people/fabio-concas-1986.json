@@ -19,7 +19,7 @@
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 213,
-        "heading": 80,
+        "heading": 99,
         "tackling": 80,
         "sliding": 118
       },
@@ -28,8 +28,8 @@
         "acceleration": 213,
         "agility": 194,
         "balance": 175,
-        "strength": 118,
-        "stamina": 175,
+        "strength": 137,
+        "stamina": 194,
         "elevation": 118,
         "reactions": 175,
         "flexibility": 175,
@@ -49,14 +49,14 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
+        "marking": 80,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 175,
+        "anticipation": 156,
+        "vision": 156,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -74,8 +74,8 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -85,9 +85,9 @@
       }
     },
     "career": [
-      { "season": "2004/05", "clubName": "Savona F.B.C." },
-      { "season": "2005/06", "clubName": "Savona F.B.C." },
-      { "season": "2006/07", "clubName": "Savona F.B.C." },
+      { "season": "2004/05", "club": "savona-fbc-1907" },
+      { "season": "2005/06", "club": "savona-fbc-1907" },
+      { "season": "2006/07", "club": "savona-fbc-1907" },
       { "season": "2007/08", "club": "carrarese-calcio-1908-1908", "apps": 31, "goals": 9 },
       { "season": "2008/09", "club": "ternana-calcio-1925", "apps": 31, "goals": 3 },
       { "season": "2009/10", "club": "ternana-calcio-1925", "apps": 33, "goals": 6 },

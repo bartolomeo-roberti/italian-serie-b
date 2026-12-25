@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Giovanni Romano" },
+  "born": "1929",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1958,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1951/52", "club": "siracusa-calcio-1924-1924", "apps": 24, "goals": 0 },
+      { "season": "1952/53", "club": "siracusa-calcio-1924-1924", "apps": 21, "goals": 0 },
+      { "season": "1953/54", "clubName": "AS Siracusa" },
+      { "season": "1954/55", "clubName": "AS Siracusa" },
+      { "season": "1955/56", "club": "ssc-bari-1908", "apps": 31, "goals": 0 },
+      { "season": "1956/57", "club": "ssc-bari-1908" },
+      { "season": "1957/58", "club": "ssc-bari-1908", "apps": 16, "goals": 0 },
+      { "season": "1958/59", "club": "ssc-bari-1908" },
+      { "season": "1959/60", "club": "ssc-bari-1908" },
+      { "season": "1960/61", "club": "ssc-bari-1908" },
+      { "season": "1961/62", "club": "ssc-bari-1908", "apps": 20, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3768051" }
+  ]
+}

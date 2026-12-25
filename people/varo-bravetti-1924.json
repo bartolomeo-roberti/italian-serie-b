@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Varo Bravetti" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1953,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1948/49", "club": "pisa-sc-1909" },
+      { "season": "1949/50", "club": "pisa-sc-1909", "apps": 42, "goals": 0 },
+      { "season": "1950/51", "club": "pisa-sc-1909", "apps": 40, "goals": 0 },
+      { "season": "1951/52", "club": "catania-1908", "apps": 34, "goals": 0 },
+      { "season": "1952/53", "club": "catania-1908", "apps": 34, "goals": 0 },
+      { "season": "1953/54", "club": "catania-1908", "apps": 32, "goals": 0 },
+      { "season": "1954/55", "club": "catania-1908" },
+      { "season": "1955/56", "club": "catania-1908", "apps": 28, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1466457" }
+  ]
+}

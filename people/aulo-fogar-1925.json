@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Aulo Fogar" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1946,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 80,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 61,
+        "communication": 80,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1941/42", "clubName": "UFM Monfalcone" },
+      { "season": "1946/47", "club": "atalanta-1907" },
+      { "season": "1947/48", "club": "mantova-1911-1911" },
+      { "season": "1948/49", "club": "venezia-1907", "apps": 6 },
+      { "season": "1952/53", "clubName": "A.S.D. Igea Virtus Barcellona" },
+      { "season": "1953/54", "clubName": "Nissa F.C. A.S.D." },
+      { "season": "1954/55", "clubName": "Nissa F.C. A.S.D." },
+      { "season": "1957/58", "clubName": "A.S.D. Manfredonia Calcio 1932" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3629752" }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Roma",
+  "fullName": "Associazione Sportiva Roma",
+  "shortName": "ROM",
+  "country": "ITA",
+  "area": "centre",
+  "founded": "1927",
+  "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
+  "crest": { "partition": "plain", "charge": "aquila" },
+  "kits": [
+    {
+      "home": {
+        "shirt": "#c8102e",
+        "pattern": "plain",
+        "trim": "#f2b705",
+        "shorts": "#c8102e",
+        "socks": "#c8102e",
+        "description": "red, yellow trim; red shorts, red socks"
+      },
+      "away": {
+        "shirt": "#ede6d6",
+        "pattern": "plain",
+        "trim": "#c8102e",
+        "shorts": "#ede6d6",
+        "socks": "#ede6d6",
+        "description": "ecru with a red and yellow chest band; ecru shorts and socks"
+      }
+    }
+  ],
+  "sources": [
+    { "type": "wikidata", "reference": "Q2739" }
+  ],
+  "extensions": {
+    "serieB": { "region": "Lazio" }
+  }
+}

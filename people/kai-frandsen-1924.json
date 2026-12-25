@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Kai Frandsen" },
+  "born": "1924",
+  "nationality": "DEN",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "lucchese-1905-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "Fremad Amager" },
+      { "season": "1943/44", "clubName": "Fremad Amager" },
+      { "season": "1944/45", "clubName": "Fremad Amager" },
+      { "season": "1945/46", "clubName": "Fremad Amager" },
+      { "season": "1946/47", "clubName": "Fremad Amager" },
+      { "season": "1947/48", "clubName": "Fremad Amager" },
+      { "season": "1948/49", "clubName": "Fremad Amager" },
+      { "season": "1949/50", "clubName": "Fremad Amager" },
+      { "season": "1950/51", "club": "us-cremonese-1903", "apps": 24, "goals": 6 },
+      { "season": "1951/52", "club": "lucchese-1905-1905" },
+      { "season": "1952/53", "club": "lucchese-1905-1905", "apps": 26, "goals": 4 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3812471" }
+  ]
+}

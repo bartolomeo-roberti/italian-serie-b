@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Andrea Milani" },
+  "born": "1919",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1948,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1938/39", "clubName": "Associazione Calcio Audace" },
+      { "season": "1939/40", "clubName": "Associazione Calcio Audace" },
+      { "season": "1940/41", "clubName": "Associazione Calcio Audace" },
+      { "season": "1941/42", "clubName": "Inter Milan" },
+      { "season": "1942/43", "clubName": "Inter Milan" },
+      { "season": "1943/44", "clubName": "Inter Milan" },
+      { "season": "1944/45", "clubName": "Inter Milan" },
+      { "season": "1945/46", "clubName": "Inter Milan" },
+      { "season": "1946/47", "clubName": "Inter Milan" },
+      { "season": "1947/48", "club": "palermo-1900" },
+      { "season": "1948/49", "club": "palermo-1900" },
+      { "season": "1949/50", "club": "palermo-1900" },
+      { "season": "1950/51", "club": "brescia-1911", "apps": 24, "goals": 0 },
+      { "season": "1951/52", "club": "brescia-1911", "apps": 31, "goals": 3 },
+      { "season": "1952/53", "club": "hellas-verona-1903", "apps": 32, "goals": 4 },
+      { "season": "1953/54", "club": "hellas-verona-1903" },
+      { "season": "1955/56", "clubName": "Associazione Sportiva Città di Bagheria" },
+      { "season": "1956/57", "clubName": "Associazione Sportiva Città di Bagheria" },
+      { "season": "1957/58", "clubName": "Associazione Sportiva Città di Bagheria" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3615868" }
+  ]
+}

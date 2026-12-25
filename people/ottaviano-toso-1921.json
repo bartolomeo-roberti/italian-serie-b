@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Ottaviano Toso" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1949,
+    "mainClub": "empoli-fc-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 175,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1940/41", "club": "ac-prato-1908" },
+      { "season": "1941/42", "club": "ac-prato-1908" },
+      { "season": "1942/43", "club": "novara-calcio-1908" },
+      { "season": "1945/46", "club": "ac-prato-1908" },
+      { "season": "1946/47", "club": "ac-prato-1908" },
+      { "season": "1947/48", "club": "a-c-perugia-calcio-1905" },
+      { "season": "1948/49", "club": "empoli-fc-1920", "apps": 16, "goals": 0 },
+      { "season": "1949/50", "club": "ac-prato-1908", "apps": 13, "goals": 3 },
+      { "season": "1950/51", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "1951/52", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "1952/53", "clubName": "U.S.D. Novese" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20901660" }
+  ]
+}

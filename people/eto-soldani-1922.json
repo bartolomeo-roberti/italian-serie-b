@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Eto Soldani" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1949,
+    "mainClub": "ssc-napoli-1926",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "pisa-sc-1909" },
+      { "season": "1940/41", "club": "pisa-sc-1909" },
+      { "season": "1941/42", "club": "pisa-sc-1909" },
+      { "season": "1942/43", "club": "us-livorno-1915-1915" },
+      { "season": "1945/46", "club": "us-livorno-1915-1915" },
+      { "season": "1946/47", "club": "us-livorno-1915-1915" },
+      { "season": "1947/48", "club": "us-livorno-1915-1915" },
+      { "season": "1948/49", "club": "ssc-napoli-1926", "apps": 23, "goals": 3 },
+      { "season": "1949/50", "club": "ssc-napoli-1926", "apps": 38, "goals": 1 },
+      { "season": "1950/51", "club": "ssc-napoli-1926" },
+      { "season": "1951/52", "club": "siena-fc-1904" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3733834" }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Antonio Bellucco" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1947,
+    "mainClub": "taranto-sport-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 7,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 23,
+        "balance": 23,
+        "strength": 42,
+        "stamina": 42,
+        "elevation": 23,
+        "reactions": 23,
+        "flexibility": 23,
+        "robustness": 42
+      },
+      "mental": {
+        "composure": 23,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 213,
+        "stability": 23,
+        "concentration": 23,
+        "thinkingSpeed": 23
+      },
+      "tactical": {
+        "positioning": 23,
+        "marking": 7,
+        "offTheBall": 23,
+        "anticipation": 23,
+        "vision": 7,
+        "decisions": 23,
+        "communication": 23,
+        "gameReading": 7,
+        "tacticalDiscipline": 42,
+        "gameManagement": 7
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 42,
+        "professionalism": 99,
+        "versatility": 23,
+        "adaptability": 23,
+        "injuryResistance": 42,
+        "sportsmanship": 99,
+        "roleLearning": 23,
+        "consistency": 23,
+        "ambition": 213,
+        "bigGameTemperament": 23
+      }
+    },
+    "career": [
+      { "season": "1937/38", "club": "taranto-sport-1927" },
+      { "season": "1940/41", "club": "taranto-sport-1927" },
+      { "season": "1947/48", "club": "taranto-sport-1927" },
+      { "season": "1948/49", "club": "taranto-sport-1927" },
+      { "season": "1949/50", "club": "lecce-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q15617276" }
+  ]
+}

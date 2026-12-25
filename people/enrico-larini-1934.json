@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Enrico Larini" },
+  "born": "1934",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1959,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1954/55", "clubName": "AS Siracusa" },
+      { "season": "1955/56", "club": "hellas-verona-1903", "apps": 19, "goals": 4 },
+      { "season": "1956/57", "club": "hellas-verona-1903", "apps": 23, "goals": 3 },
+      { "season": "1957/58", "club": "hellas-verona-1903" },
+      { "season": "1958/59", "clubName": "Vicenza Calcio" },
+      { "season": "1959/60", "club": "ac-monza-1912", "apps": 18, "goals": 5 },
+      { "season": "1960/61", "club": "us-triestina-calcio-1918-1918", "apps": 31, "goals": 3 },
+      { "season": "1961/62", "club": "us-triestina-calcio-1918-1918" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3725858" }
+  ]
+}

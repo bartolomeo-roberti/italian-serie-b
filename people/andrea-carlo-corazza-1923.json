@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Andrea Carlo Corazza" },
+  "born": "1923",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1950,
+    "mainClub": "fc-valdagno",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 99,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1945/46", "clubName": "A.S.D. Riccione 1929" },
+      { "season": "1946/47", "club": "modena-f-c-1912" },
+      { "season": "1947/48", "club": "modena-f-c-1912" },
+      { "season": "1948/49", "club": "modena-f-c-1912" },
+      { "season": "1949/50", "club": "modena-f-c-1912", "apps": 15, "conceded": 18 },
+      { "season": "1950/51", "club": "fc-valdagno" },
+      { "season": "1951/52", "club": "fc-valdagno", "apps": 37, "conceded": 47 },
+      { "season": "1953/54", "club": "brescia-1911", "apps": 5, "conceded": 10 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1875644" }
+  ]
+}

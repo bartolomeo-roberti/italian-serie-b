@@ -132,9 +132,10 @@ export function parseParticipants(wikitext: string): Participant[] {
     const lines = chunk.split(/\r?\n/).filter((line) => line.startsWith('|'))
     if (!lines.length) continue
     const first = lines[0].replace(/^\|/, '').trim()
-    const template = /\{\{\s*(Calcio [^|}]+)/.exec(first)
+    // The template name is case-insensitive on the wiki, and a few pages of the 1950s write `{{calcio Novara|N}}`.
+    const template = /\{\{\s*calcio ([^|}]+)/i.exec(first)
     const link = /\[\[([^\]|]+)/.exec(first)
-    const key = template ? template[1].trim() : link ? link[1].trim() : first.slice(0, 40)
+    const key = template ? `Calcio ${template[1].trim()}` : link ? link[1].trim() : first.slice(0, 40)
     if (key === '}') continue
     const details = /\[\[([^\]|]+)\|\s*(?:''\s*)?dettagli\s*(?:''\s*)?\]\]/.exec(chunk)
     rows.push({ key, page: details ? details[1].trim() : null })

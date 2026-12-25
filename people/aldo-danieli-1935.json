@@ -1,0 +1,95 @@
+{
+  "name": { "known": "Aldo Danieli" },
+  "born": "1935",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1956,
+    "mainClub": "fc-valdagno",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 213,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 99,
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 194,
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 156,
+        "offTheBall": 42,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "fc-valdagno", "apps": 1, "goals": 0 },
+      { "season": "1956/57", "club": "fc-valdagno", "apps": 3, "goals": 0 },
+      { "season": "1959/60", "club": "fc-valdagno" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q41476545" }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Alberto Marchetti" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1950,
+    "mainClub": "lr-vicenza-1902",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1938/39", "clubName": "Vicenza Calcio" },
+      { "season": "1939/40", "clubName": "Vicenza Calcio" },
+      { "season": "1940/41", "clubName": "Vicenza Calcio" },
+      { "season": "1941/42", "clubName": "Vicenza Calcio" },
+      { "season": "1942/43", "clubName": "Vicenza Calcio" },
+      { "season": "1944/45", "clubName": "Vicenza Calcio" },
+      { "season": "1945/46", "clubName": "Vicenza Calcio" },
+      { "season": "1946/47", "club": "acf-fiorentina-1926" },
+      { "season": "1947/48", "club": "acf-fiorentina-1926" },
+      { "season": "1948/49", "club": "acf-fiorentina-1926" },
+      { "season": "1949/50", "club": "lr-vicenza-1902", "apps": 40, "goals": 11 },
+      { "season": "1950/51", "club": "lr-vicenza-1902", "apps": 38, "goals": 9 },
+      { "season": "1951/52", "club": "lr-vicenza-1902", "apps": 28, "goals": 4 },
+      { "season": "1952/53", "club": "fc-valdagno", "apps": 23, "goals": 2 },
+      { "season": "1953/54", "club": "fc-valdagno", "apps": 2, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3608406" }
+  ]
+}

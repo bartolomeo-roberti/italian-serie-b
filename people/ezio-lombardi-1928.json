@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Ezio Lombardi" },
+  "born": "1928",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1954,
+    "mainClub": "u-s-salernitana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 80,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 99,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "ssd-savoia-1908-fc-1908" },
+      { "season": "1948/49", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1949/50", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1952/53", "clubName": "Inter Milan" },
+      { "season": "1953/54", "club": "u-s-salernitana-1919-1919", "apps": 32, "conceded": 41 },
+      { "season": "1954/55", "clubName": "Inter Milan" },
+      { "season": "1955/56", "clubName": "Inter Milan" },
+      { "season": "1956/57", "club": "venezia-1907", "apps": 9, "conceded": 1 },
+      { "season": "1957/58", "clubName": "A.S.D.C. Magenta" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3736390" }
+  ]
+}

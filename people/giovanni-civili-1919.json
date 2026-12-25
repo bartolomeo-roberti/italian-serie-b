@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Giovanni Civili" },
+  "born": "1919",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1948,
+    "mainClub": "udinese-1896",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1937/38", "club": "us-livorno-1915-1915" },
+      { "season": "1938/39", "club": "us-livorno-1915-1915" },
+      { "season": "1939/40", "clubName": "A.S.D. Cecina" },
+      { "season": "1940/41", "club": "us-livorno-1915-1915" },
+      { "season": "1941/42", "club": "us-livorno-1915-1915" },
+      { "season": "1942/43", "club": "siena-fc-1904" },
+      { "season": "1945/46", "club": "pistoiese-fc-1921" },
+      { "season": "1947/48", "clubName": "S.S. Scafatese Calcio 1922" },
+      { "season": "1948/49", "club": "udinese-1896" },
+      { "season": "1949/50", "club": "udinese-1896", "apps": 17, "goals": 2 },
+      { "season": "1950/51", "clubName": "Unione Sportiva Antonio Toma Maglie" },
+      { "season": "1951/52", "club": "carrarese-calcio-1908-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1615707" }
+  ]
+}

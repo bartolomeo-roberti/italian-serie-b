@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Arrigo Benussi" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1942,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 23,
+        "determination": 194,
+        "aggression": 99,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 61,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1939/40", "clubName": "UFM Monfalcone" },
+      { "season": "1940/41", "clubName": "UFM Monfalcone" },
+      { "season": "1941/42", "clubName": "UFM Monfalcone" },
+      { "season": "1942/43", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1943/44", "clubName": "A.S. Pro Gorizia" },
+      { "season": "1945/46", "clubName": "UFM Monfalcone" },
+      { "season": "1948/49", "club": "venezia-1907", "apps": 3 },
+      { "season": "1949/50", "club": "catania-1908", "apps": 4, "conceded": 7 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1404699" }
+  ]
+}

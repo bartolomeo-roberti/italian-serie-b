@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Rinaldo Frezza" },
+  "born": "1943",
+  "nationality": "ITA",
+  "appearance": { "height": 187 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1965,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1962/63", "club": "calcio-padova-1910", "apps": 6, "goals": 1 },
+      { "season": "1963/64", "clubName": "A.S.D. Vittorio Falmec San Martino Colle" },
+      { "season": "1964/65", "club": "calcio-padova-1910", "apps": 4, "goals": 0 },
+      { "season": "1965/66", "club": "calcio-padova-1910", "apps": 25, "goals": 0 },
+      { "season": "1966/67", "club": "calcio-padova-1910", "apps": 15, "goals": 0 },
+      { "season": "1967/68", "club": "modena-f-c-1912", "apps": 13, "goals": 0 },
+      { "season": "1968/69", "club": "a-c-perugia-calcio-1905", "apps": 9, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3935923" }
+  ]
+}

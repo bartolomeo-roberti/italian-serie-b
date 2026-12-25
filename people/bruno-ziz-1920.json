@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Bruno Ziz" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1948,
+    "mainClub": "siracusa-calcio-1924-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1935/36", "clubName": "G.S.F. Giovanni Grion Pola" },
+      { "season": "1936/37", "clubName": "G.S.F. Giovanni Grion Pola" },
+      { "season": "1937/38", "clubName": "G.S.F. Giovanni Grion Pola" },
+      { "season": "1939/40", "clubName": "G.S.F. Giovanni Grion Pola" },
+      { "season": "1940/41", "clubName": "G.S.F. Giovanni Grion Pola" },
+      { "season": "1941/42", "clubName": "G.S.F. Giovanni Grion Pola" },
+      { "season": "1942/43", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1945/46", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1946/47", "clubName": "AS Siracusa" },
+      { "season": "1947/48", "clubName": "AS Siracusa" },
+      { "season": "1948/49", "club": "siracusa-calcio-1924-1924", "apps": 29, "goals": 3 },
+      { "season": "1949/50", "club": "catania-1908", "apps": 4, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3645973" }
+  ]
+}

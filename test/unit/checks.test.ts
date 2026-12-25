@@ -4,7 +4,13 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from '../checks/clubs.ts'
-import { checkCareerFigures, checkPerson, checkRatings, checkStatureCounts } from '../checks/players.ts'
+import {
+  checkCareerFigures,
+  checkMainClubInRange,
+  checkPerson,
+  checkRatings,
+  checkStatureCounts,
+} from '../checks/players.ts'
 import { checkSourceEntry } from '../checks/sources.ts'
 import { SUBATTRIBUTES } from '../../scripts/lib/dna.ts'
 
@@ -143,6 +149,35 @@ test('CAR-001 accepts valid figures and a row with only apps', () => {
     [],
   )
   assert.deepEqual(checkCareerFigures({ id: 'a-1990', career: [{ season: '1998/99', clubName: 'Some Club', apps: 0 }] }), [])
+})
+
+test('CAR-002 accepts a main club with a row in range', () => {
+  const research = { id: 'a-1990', mainClub: 'right-fc-1900', career: [{ season: '1998/99', club: 'right-fc-1900' }] }
+  assert.deepEqual(checkMainClubInRange(research), [])
+  const published = {
+    id: 'a-1990',
+    player: { mainClub: 'right-fc-1900', career: [{ season: '1952-53', club: 'right-fc-1900' }] },
+  }
+  assert.deepEqual(checkMainClubInRange(published), [])
+})
+
+test('CAR-002 rejects a main club whose only rows are before 1948', () => {
+  const person = { id: 'a-1990', mainClub: 'right-fc-1900', career: [{ season: '1947/48', club: 'right-fc-1900' }] }
+  const failures = checkMainClubInRange(person)
+  assert.equal(failures.length, 1)
+  assert.ok(failures[0].includes('right-fc-1900'), failures[0])
+})
+
+test('CAR-002 rejects a main club with no row', () => {
+  const person = { id: 'a-1990', mainClub: 'right-fc-1900', career: [{ season: '1998/99', club: 'other-club' }] }
+  const failures = checkMainClubInRange(person)
+  assert.equal(failures.length, 1)
+  assert.ok(failures[0].includes('right-fc-1900'), failures[0])
+})
+
+test('CAR-002 reads a research season written 2014/15', () => {
+  const person = { id: 'a-1990', mainClub: 'right-fc-1900', career: [{ season: '2014/15', club: 'right-fc-1900' }] }
+  assert.deepEqual(checkMainClubInRange(person), [])
 })
 
 test('PLY-001 accepts a format person file with mainClub and career under player', () => {

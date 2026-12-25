@@ -16,7 +16,7 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
+        "shortPassing": 23,
         "longPassing": 42,
         "crossing": 7,
         "heading": 7,
@@ -24,22 +24,22 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 23,
-        "acceleration": 23,
-        "agility": 156,
+        "pace": 80,
+        "acceleration": 99,
+        "agility": 175,
         "balance": 156,
-        "strength": 175,
+        "strength": 156,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 194,
-        "flexibility": 175,
-        "robustness": 175
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
-        "leadership": 156,
-        "flair": 23,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 42,
         "determination": 175,
         "aggression": 80,
         "bravery": 194,
@@ -52,10 +52,10 @@
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 175,
-        "vision": 42,
+        "vision": 80,
         "decisions": 156,
-        "communication": 175,
-        "gameReading": 175,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
       },
@@ -63,24 +63,24 @@
         "reflexes": 175,
         "shotStopping": 175,
         "handling": 156,
-        "parrying": 156,
-        "aerialCommand": 137,
-        "oneOnOnes": 175,
+        "parrying": 137,
+        "aerialCommand": 118,
+        "oneOnOnes": 137,
         "gkPositioning": 137,
         "distribution": 61,
-        "sweeping": 42,
-        "penaltySaving": 61
+        "sweeping": 61,
+        "penaltySaving": 99
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 99,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
         "adaptability": 137,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
         "consistency": 175,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 156
       }
     },
@@ -101,7 +101,7 @@
       { "season": "1983/84", "club": "a-c-perugia-calcio-1905", "apps": 1, "conceded": 1 },
       { "season": "1984/85", "club": "como-1907" },
       { "season": "1985/86", "club": "como-1907" },
-      { "season": "1987/88", "clubName": "AC Pavia 1911" }
+      { "season": "1987/88", "club": "ac-pavia-1911-ssd-1911" }
     ]
   },
   "sources": [

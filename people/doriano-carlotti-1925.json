@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Doriano Carlotti" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1952,
+    "mainClub": "atletico-piombino-1921",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 156,
+        "parrying": 137,
+        "aerialCommand": 118,
+        "oneOnOnes": 137,
+        "gkPositioning": 118,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1949/50", "club": "atletico-piombino-1921" },
+      { "season": "1950/51", "club": "atletico-piombino-1921" },
+      { "season": "1951/52", "club": "atletico-piombino-1921", "apps": 37, "conceded": 38 },
+      { "season": "1952/53", "club": "atletico-piombino-1921", "apps": 8, "conceded": 7 },
+      { "season": "1953/54", "club": "atletico-piombino-1921", "apps": 31, "conceded": 37 },
+      { "season": "1954/55", "club": "atletico-piombino-1921" },
+      { "season": "1955/56", "club": "cosenza-calcio-1914" },
+      { "season": "1956/57", "club": "ac-prato-1908" },
+      { "season": "1957/58", "club": "ac-prato-1908", "apps": 27, "conceded": 30 },
+      { "season": "1958/59", "club": "ac-prato-1908", "apps": 34, "conceded": 48 },
+      { "season": "1959/60", "club": "ac-prato-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1541096" }
+  ]
+}

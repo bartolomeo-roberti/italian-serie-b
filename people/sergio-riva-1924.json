@@ -1,0 +1,96 @@
+{
+  "name": { "known": "Sergio Riva" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1947,
+    "mainClub": "us-cremonese-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 61,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 23,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1945/46", "club": "atalanta-1907" },
+      { "season": "1946/47", "club": "us-cremonese-1903" },
+      { "season": "1947/48", "club": "us-cremonese-1903" },
+      { "season": "1948/49", "club": "us-cremonese-1903" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3956249" }
+  ]
+}

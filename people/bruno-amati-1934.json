@@ -1,0 +1,94 @@
+{
+  "name": { "known": "Bruno Amati" },
+  "born": "1934",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1961,
+    "mainClub": "cosenza-calcio-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 99,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 99,
+        "aggression": 61,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 99,
+        "vision": 42,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 80,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1961/62", "club": "cosenza-calcio-1914" },
+      { "season": "1962/63", "club": "us-sambenedettese-1923" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q137458929" }
+  ]
+}

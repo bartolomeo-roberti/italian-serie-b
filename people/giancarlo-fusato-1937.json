@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Giancarlo Fusato" },
+  "born": "1937",
+  "nationality": "ITA",
+  "appearance": { "height": 177 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1962,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1957/58", "clubName": "Vicenza Calcio" },
+      { "season": "1958/59", "clubName": "Vicenza Calcio" },
+      { "season": "1959/60", "clubName": "Vicenza Calcio" },
+      { "season": "1960/61", "clubName": "Vicenza Calcio" },
+      { "season": "1961/62", "clubName": "Vicenza Calcio" },
+      { "season": "1962/63", "club": "calcio-padova-1910", "apps": 11, "goals": 1 },
+      { "season": "1963/64", "club": "casertana-fc-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3762861" }
+  ]
+}

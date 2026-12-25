@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Ettore Farina" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1948,
+    "mainClub": "ssc-ancona-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 42,
+        "balance": 61,
+        "strength": 80,
+        "stamina": 61,
+        "elevation": 61,
+        "reactions": 61,
+        "flexibility": 42,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 23,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 213,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 213,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 213,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "ssc-ancona-1905" },
+      { "season": "1947/48", "club": "ssc-ancona-1905" },
+      { "season": "1948/49", "club": "ssc-ancona-1905" },
+      { "season": "1949/50", "club": "ssc-ancona-1905" },
+      { "season": "1950/51", "club": "ssc-ancona-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3733919" }
+  ]
+}

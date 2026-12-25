@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Aurelio Gerin" },
+  "born": "1938",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1961,
+    "mainClub": "mantova-1911-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 213,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 80,
+        "strength": 213,
+        "stamina": 80,
+        "elevation": 156,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 118,
+        "offTheBall": 61,
+        "anticipation": 99,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1957/58", "clubName": "A.S. Pro Gorizia" },
+      { "season": "1958/59", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1959/60", "club": "f-c-crotone-1923" },
+      { "season": "1960/61", "club": "mantova-1911-1911", "apps": 18, "goals": 0 },
+      { "season": "1961/62", "club": "mantova-1911-1911" },
+      { "season": "1962/63", "club": "mantova-1911-1911" },
+      { "season": "1963/64", "club": "mantova-1911-1911" },
+      { "season": "1964/65", "club": "mantova-1911-1911" },
+      { "season": "1968/69", "club": "f-c-crotone-1923" },
+      { "season": "1969/70", "club": "f-c-crotone-1923" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3629812" }
+  ]
+}

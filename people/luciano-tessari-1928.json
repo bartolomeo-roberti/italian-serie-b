@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Luciano Tessari" },
+  "born": "1928",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1949,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 118,
+        "parrying": 80,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 80,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1948/49", "club": "hellas-verona-1903", "apps": 1, "conceded": 3 },
+      { "season": "1949/50", "club": "hellas-verona-1903", "apps": 26, "conceded": 45 },
+      { "season": "1950/51", "club": "roma-1927" },
+      { "season": "1952/53", "club": "acf-fiorentina-1926" },
+      { "season": "1953/54", "club": "roma-1927" },
+      { "season": "1953/54", "club": "palermo-1900" },
+      { "season": "1955/56", "club": "palermo-1900" },
+      { "season": "1955/56", "club": "roma-1927" },
+      { "season": "1956/57", "club": "palermo-1900" },
+      { "season": "1956/57", "club": "roma-1927" },
+      { "season": "1957/58", "club": "palermo-1900" },
+      { "season": "1957/58", "club": "roma-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3838722" }
+  ]
+}

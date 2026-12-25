@@ -1,0 +1,112 @@
+{
+  "name": { "known": "Dino Bovoli" },
+  "born": "1914",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1942,
+    "mainClub": "siracusa-calcio-1924-1924",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 42,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1932/33", "clubName": "Molinella Calcio 1911" },
+      { "season": "1933/34", "clubName": "Molinella Calcio 1911" },
+      { "season": "1933/34", "clubName": "A.S.D. Casteldebole Panigal 1919" },
+      { "season": "1934/35", "club": "rimini-fc-1912" },
+      { "season": "1935/36", "club": "rimini-fc-1912" },
+      { "season": "1936/37", "club": "rimini-fc-1912" },
+      { "season": "1937/38", "club": "rimini-fc-1912" },
+      { "season": "1938/39", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "1939/40", "club": "atalanta-1907" },
+      { "season": "1940/41", "club": "atalanta-1907" },
+      { "season": "1941/42", "clubName": "Inter Milan" },
+      { "season": "1942/43", "clubName": "Inter Milan" },
+      { "season": "1943/44", "clubName": "Inter Milan" },
+      { "season": "1944/45", "clubName": "Inter Milan" },
+      { "season": "1945/46", "club": "u-c-sampdoria-1946" },
+      { "season": "1946/47", "club": "u-c-sampdoria-1946" },
+      { "season": "1947/48", "clubName": "AS Siracusa" },
+      { "season": "1948/49", "club": "siracusa-calcio-1924-1924", "apps": 33, "goals": 0 },
+      { "season": "1949/50", "club": "siracusa-calcio-1924-1924", "apps": 31, "goals": 0 },
+      { "season": "1950/51", "club": "siracusa-calcio-1924-1924", "apps": 33, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1465572" }
+  ]
+}

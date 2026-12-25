@@ -1,0 +1,107 @@
+{
+  "name": { "known": "János Füzér" },
+  "born": "1916",
+  "nationality": "HUN",
+  "appearance": { "height": 176 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1946,
+    "mainClub": "pisa-sc-1909",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 80,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 80,
+        "leadership": 99,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 61,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 213,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1938/39", "clubName": "Diósgyőri VTK" },
+      { "season": "1939/40", "clubName": "Diósgyőri VTK" },
+      { "season": "1940/41", "clubName": "Diósgyőri VTK" },
+      { "season": "1941/42", "clubName": "Diósgyőri VTK" },
+      { "season": "1942/43", "clubName": "Diósgyőri VTK" },
+      { "season": "1943/44", "clubName": "Diósgyőri VTK" },
+      { "season": "1944/45", "clubName": "Diósgyőri VTK" },
+      { "season": "1945/46", "clubName": "MTK Budapest FC" },
+      { "season": "1946/47", "clubName": "MTK Budapest FC" },
+      { "season": "1947/48", "club": "genoa-cfc-1893" },
+      { "season": "1947/48", "clubName": "Ferar Cluj" },
+      { "season": "1948/49", "club": "pisa-sc-1909" },
+      { "season": "1949/50", "club": "savona-fbc-1907" },
+      { "season": "1950/51", "club": "parma-1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1006755" }
+  ]
+}

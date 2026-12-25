@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Walter Mantovani" },
+  "born": "1918",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1947,
+    "mainClub": "a-c-reggiana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 80,
+        "flexibility": 61,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 80,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1938/39", "club": "ac-carpi-1909" },
+      { "season": "1939/40", "club": "mantova-1911-1911" },
+      { "season": "1940/41", "club": "mantova-1911-1911" },
+      { "season": "1941/42", "club": "mantova-1911-1911" },
+      { "season": "1942/43", "club": "mantova-1911-1911" },
+      { "season": "1943/44", "club": "mantova-1911-1911" },
+      { "season": "1945/46", "clubName": "Suzzara Calcio 2000" },
+      { "season": "1946/47", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1947/48", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1948/49", "club": "a-c-reggiana-1919-1919", "apps": 10, "goals": 1 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4017959" }
+  ]
+}

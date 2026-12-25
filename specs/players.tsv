@@ -1,5 +1,6 @@
 id	when	expect	file
 PLY-001	every person of research/persons.json and every file in people/	its mainClub is the id of a file in clubs/, and every career row that has a club names the id of a file in clubs/, and a row has exactly one of club and clubName	people/*;research/persons.json
 CAR-001	every person of research/persons.json and every file in people/	a career row with apps, goals or conceded has a season, apps is a non-negative integer, goals and conceded are non-negative integers present only with apps, and no row has both club and clubName	people/*;research/persons.json
+CAR-002	every person of research/persons.json and every file in people/	a career row at the person's mainClub has a season that starts between 1948 and 2025 (DEC-9)	people/*;research/persons.json
 RAT-001	every file in people/ and research/pilot-ratings.json when it exists	every stature and every one of the 60 attributes is one of MIDPOINTS, and no attribute is missing	people/*;research/pilot-ratings.json
 PLY-002	people/* when people/ holds files	the number of persons with player.stature >= 128 is at least 204 goalkeepers, 528 defenders, 535 midfielders and 387 forwards (the game's need for two leagues without second divisions, DEC-6); with no person files there is nothing to check	people/*

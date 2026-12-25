@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Tarcisio Galbiati" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1947,
+    "mainClub": "us-alessandria-calcio-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 99,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 42,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 99,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 23,
+        "offTheBall": 99,
+        "anticipation": 80,
+        "vision": 42,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1941/42", "club": "asd-fanfulla-1874" },
+      { "season": "1942/43", "club": "asd-fanfulla-1874" },
+      { "season": "1943/44", "club": "asd-fanfulla-1874" },
+      { "season": "1944/45", "club": "asd-fanfulla-1874" },
+      { "season": "1945/46", "club": "asd-fanfulla-1874" },
+      { "season": "1946/47", "club": "asd-fanfulla-1874" },
+      { "season": "1947/48", "clubName": "A.S. Pro Gorizia" },
+      { "season": "1948/49", "club": "us-alessandria-calcio-1912-1912", "apps": 4, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17266127" }
+  ]
+}

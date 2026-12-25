@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Ernesto Marcolini" },
+  "born": "1940",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1967,
+    "mainClub": "potenza-calcio",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1961/62", "club": "varese-calcio-1910" },
+      { "season": "1962/63", "club": "varese-calcio-1910" },
+      { "season": "1963/64", "club": "varese-calcio-1910", "apps": 10, "goals": 0 },
+      { "season": "1964/65", "club": "varese-calcio-1910" },
+      { "season": "1965/66", "club": "varese-calcio-1910" },
+      { "season": "1966/67", "club": "potenza-calcio", "apps": 27, "goals": 0 },
+      { "season": "1967/68", "club": "potenza-calcio", "apps": 19, "goals": 0 },
+      { "season": "1968/69", "club": "ac-monza-1912", "apps": 32, "goals": 1 },
+      { "season": "1969/70", "club": "ac-monza-1912" },
+      { "season": "1970/71", "club": "us-triestina-calcio-1918-1918" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3732278" }
+  ]
+}

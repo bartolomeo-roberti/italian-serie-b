@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Pier Ugo Melandri" },
+  "born": "1927",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1951,
+    "mainClub": "genoa-cfc-1893",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1946/47", "clubName": "Associazione Sportiva Dilettantistica Cairese" },
+      { "season": "1947/48", "clubName": "Associazione Sportiva Dilettantistica Cairese" },
+      { "season": "1948/49", "club": "savona-fbc-1907" },
+      { "season": "1949/50", "club": "savona-fbc-1907" },
+      { "season": "1950/51", "club": "genoa-cfc-1893" },
+      { "season": "1951/52", "club": "genoa-cfc-1893", "apps": 22, "goals": 1 },
+      { "season": "1952/53", "club": "genoa-cfc-1893", "apps": 33, "goals": 1 },
+      { "season": "1953/54", "club": "genoa-cfc-1893" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3902957" }
+  ]
+}

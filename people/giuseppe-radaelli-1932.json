@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Giuseppe Radaelli" },
+  "born": "1932",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1953,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 23,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1952/53", "club": "milan-1899" },
+      { "season": "1953/54", "club": "como-1907", "apps": 13, "goals": 1 },
+      { "season": "1954/55", "clubName": "US Siracusa" },
+      { "season": "1955/56", "clubName": "US Siracusa" },
+      { "season": "1956/57", "clubName": "US Siracusa" },
+      { "season": "1957/58", "clubName": "US Siracusa" },
+      { "season": "1958/59", "clubName": "US Siracusa" },
+      { "season": "1959/60", "club": "vigevano-calcio-1921" },
+      { "season": "1960/61", "clubName": "Casale FBC" },
+      { "season": "1961/62", "clubName": "ASD Derthona FBC 1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3771282" }
+  ]
+}

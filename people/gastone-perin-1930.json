@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Gastone Perin" },
+  "born": "1930",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1955,
+    "mainClub": "us-alessandria-calcio-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1951/52", "club": "fc-valdagno", "apps": 2, "goals": 0 },
+      { "season": "1952/53", "club": "portogruaro-calcio-asd-1990" },
+      { "season": "1953/54", "club": "fc-valdagno" },
+      { "season": "1954/55", "club": "us-alessandria-calcio-1912-1912", "apps": 30, "goals": 4 },
+      { "season": "1955/56", "club": "us-alessandria-calcio-1912-1912", "apps": 23, "goals": 0 },
+      { "season": "1956/57", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1957/58", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "1958/59", "club": "fc-pro-vercelli-1892-1892" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3758773" }
+  ]
+}

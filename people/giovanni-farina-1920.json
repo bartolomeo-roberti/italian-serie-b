@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Giovanni Farina" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1947,
+    "mainClub": "pro-sesto-1913-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1939/40", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1946/47", "club": "pro-sesto-1913-1913" },
+      { "season": "1947/48", "club": "pro-sesto-1913-1913" },
+      { "season": "1948/49", "club": "pro-sesto-1913-1913" },
+      { "season": "1949/50", "club": "pro-sesto-1913-1913", "apps": 36, "goals": 5 },
+      { "season": "1950/51", "club": "pro-sesto-1913-1913" },
+      { "season": "1951/52", "clubName": "Pro Palazzolo SSD" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3767200" }
+  ]
+}

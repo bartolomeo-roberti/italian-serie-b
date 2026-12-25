@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Iro Bonci" },
+  "born": "1923",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1951,
+    "mainClub": "atletico-piombino-1921",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1940/41", "clubName": "AC Cesena" },
+      { "season": "1941/42", "clubName": "AC Cesena" },
+      { "season": "1942/43", "clubName": "AC Cesena" },
+      { "season": "1943/44", "clubName": "AC Cesena" },
+      { "season": "1944/45", "clubName": "AC Cesena" },
+      { "season": "1945/46", "clubName": "AC Cesena" },
+      { "season": "1946/47", "club": "modena-f-c-1912" },
+      { "season": "1948/49", "club": "acf-fiorentina-1926" },
+      { "season": "1950/51", "clubName": "AC Cesena" },
+      { "season": "1951/52", "club": "atletico-piombino-1921", "apps": 26, "goals": 0 },
+      { "season": "1952/53", "clubName": "A.S.D. Riccione 1929" },
+      { "season": "1953/54", "clubName": "A.S.D. Riccione 1929" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1449192" }
+  ]
+}

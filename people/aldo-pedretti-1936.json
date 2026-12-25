@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Aldo Pedretti" },
+  "born": "1936",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1961,
+    "mainClub": "lucchese-1905-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 99,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 99,
+        "strength": 61,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 137,
+        "determination": 99,
+        "aggression": 42,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 23,
+        "offTheBall": 61,
+        "anticipation": 118,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1957/58", "clubName": "A.S.D.C. Magenta" },
+      { "season": "1958/59", "clubName": "A.S.D.C. Magenta" },
+      { "season": "1959/60", "club": "a-c-perugia-calcio-1905" },
+      { "season": "1960/61", "club": "lucchese-1905-1905" },
+      { "season": "1961/62", "club": "lucchese-1905-1905", "apps": 10, "goals": 0 },
+      { "season": "1962/63", "club": "lucchese-1905-1905" },
+      { "season": "1963/64", "club": "lucchese-1905-1905" },
+      { "season": "1964/65", "club": "lucchese-1905-1905" },
+      { "season": "1965/66", "clubName": "Viareggio Calcio" },
+      { "season": "1966/67", "clubName": "Viareggio Calcio" },
+      { "season": "1967/68", "clubName": "Viareggio Calcio" },
+      { "season": "1968/69", "club": "carrarese-calcio-1908-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20140396" }
+  ]
+}

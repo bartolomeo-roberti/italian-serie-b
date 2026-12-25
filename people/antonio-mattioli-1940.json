@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Antonio Mattioli" },
+  "born": "1940",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1960,
+    "mainClub": "lazio-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 99,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 175,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "lazio-1900" },
+      { "season": "1957/58", "club": "lazio-1900" },
+      { "season": "1958/59", "club": "lazio-1900" },
+      { "season": "1959/60", "clubName": "Dopolavoro Cirio" },
+      { "season": "1960/61", "club": "lazio-1900" },
+      { "season": "1961/62", "club": "lazio-1900" },
+      { "season": "1962/63", "club": "s-s-arezzo-1923" },
+      { "season": "1963/64", "club": "pescara-1936" },
+      { "season": "1964/65", "club": "taranto-sport-1927" },
+      { "season": "1965/66", "club": "taranto-sport-1927" },
+      { "season": "1967/68", "club": "brindisi-fc-1912" },
+      { "season": "1968/69", "club": "brindisi-fc-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3619864" }
+  ]
+}

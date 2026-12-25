@@ -34,6 +34,14 @@ test('parseParticipants reads the 20 clubs of 1993-94, each with a details page'
   assert.equal(rows[0].page, 'Associazione Sportiva Acireale 1993-1994')
 })
 
+test('parseParticipants reads a club template written with a lowercase name as the same key', () => {
+  const wikitext = '== Squadre partecipanti ==\n{|\n|-\n|{{calcio Novara|N}}\n|[[Novara 1952-1953|dettagli]]\n|-\n|{{Calcio Padova|N}}\n|}\n'
+  assert.deepEqual(parseParticipants(wikitext), [
+    { key: 'Calcio Novara', page: 'Novara 1952-1953' },
+    { key: 'Calcio Padova', page: null },
+  ])
+})
+
 test('parseParticipants returns an empty list when the section or table is absent', () => {
   assert.deepEqual(parseParticipants('== Altro ==\ntext'), [])
 })

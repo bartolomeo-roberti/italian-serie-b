@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Mario Meggiorini" },
+  "born": "1937",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1957,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "hellas-verona-1903" },
+      { "season": "1958/59", "club": "hellas-verona-1903", "apps": 15, "goals": 2 },
+      { "season": "1959/60", "clubName": "ASD FBC Saronno 1910" },
+      { "season": "1960/61", "clubName": "ASD FBC Saronno 1910" },
+      { "season": "1961/62", "clubName": "ASD FBC Saronno 1910" },
+      { "season": "1962/63", "clubName": "ASD FBC Saronno 1910" },
+      { "season": "1963/64", "clubName": "ASD FBC Saronno 1910" },
+      { "season": "1964/65", "club": "us-cremonese-1903" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q17636219" }
+  ]
+}

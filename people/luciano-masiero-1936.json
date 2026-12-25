@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Luciano Masiero" },
+  "born": "1936",
+  "nationality": "ITA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1964,
+    "mainClub": "potenza-calcio",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 99,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 42,
+        "oneOnOnes": 42,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "calcio-foggia-1920-1920" },
+      { "season": "1959/60", "clubName": "Unione Sportiva Antonio Toma Maglie" },
+      { "season": "1960/61", "club": "potenza-calcio" },
+      { "season": "1961/62", "club": "potenza-calcio" },
+      { "season": "1962/63", "club": "potenza-calcio" },
+      { "season": "1963/64", "club": "potenza-calcio", "apps": 26, "conceded": 20 },
+      { "season": "1964/65", "club": "potenza-calcio", "apps": 11, "conceded": 14 },
+      { "season": "1965/66", "club": "potenza-calcio", "apps": 18, "conceded": 18 },
+      { "season": "1966/67", "club": "potenza-calcio" },
+      { "season": "1967/68", "club": "potenza-calcio", "apps": 1, "goals": 0 },
+      { "season": "1968/69", "club": "fc-trapani-1905-1905" },
+      { "season": "1969/70", "club": "fc-trapani-1905-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3838649" }
+  ]
+}

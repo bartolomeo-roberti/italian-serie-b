@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Aldo Marelli" },
+  "born": "1919",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1948,
+    "mainClub": "empoli-fc-1920",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1938/39", "club": "genoa-cfc-1893" },
+      { "season": "1938/39", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1939/40", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1941/42", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1942/43", "club": "juventus-1897" },
+      { "season": "1943/44", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1944/45", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1945/46", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1946/47", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1947/48", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1948/49", "club": "empoli-fc-1920", "apps": 27, "goals": 0 },
+      { "season": "1949/50", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1950/51", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1951/52", "clubName": "Valle d'Aosta Calcio" },
+      { "season": "1952/53", "clubName": "Valle d'Aosta Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2832323" }
+  ]
+}

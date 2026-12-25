@@ -1,0 +1,98 @@
+{
+  "name": { "known": "Giovanni Gennari" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1947,
+    "mainClub": "us-cremonese-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 99,
+        "concentration": 137,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 118,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 61,
+        "handling": 61,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1943/44", "club": "brescia-1911" },
+      { "season": "1944/45", "club": "brescia-1911" },
+      { "season": "1945/46", "club": "brescia-1911" },
+      { "season": "1946/47", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1947/48", "club": "us-cremonese-1903" },
+      { "season": "1948/49", "club": "us-cremonese-1903" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3767346" }
+  ]
+}

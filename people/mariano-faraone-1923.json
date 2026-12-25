@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Mariano Faraone" },
+  "born": "1923",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1950,
+    "mainClub": "taranto-sport-1927",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 99,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 42,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 42,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 42,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 137,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1942/43", "club": "calcio-padova-1910" },
+      { "season": "1943/44", "club": "calcio-padova-1910" },
+      { "season": "1944/45", "club": "calcio-padova-1910" },
+      { "season": "1945/46", "clubName": "Calcio Montebelluna 1919" },
+      { "season": "1946/47", "club": "varese-calcio-1910" },
+      { "season": "1947/48", "club": "calcio-padova-1910" },
+      { "season": "1948/49", "club": "taranto-sport-1927" },
+      { "season": "1949/50", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1950/51", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1951/52", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1952/53", "club": "piacenza-1919" },
+      { "season": "1952/53", "clubName": "A.S.D. Lanciotto Campi Bisenzio" },
+      { "season": "1954/55", "club": "calcio-lecco-1912-1912" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16268364" }
+  ]
+}

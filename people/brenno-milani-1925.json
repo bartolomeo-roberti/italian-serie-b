@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Brenno Milani" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1949,
+    "mainClub": "ssc-ancona-1905",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 80,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1943/44", "clubName": "Suzzara Calcio 2000" },
+      { "season": "1946/47", "club": "modena-f-c-1912" },
+      { "season": "1947/48", "club": "modena-f-c-1912" },
+      { "season": "1948/49", "club": "ssc-ancona-1905" },
+      { "season": "1949/50", "club": "ssc-ancona-1905" },
+      { "season": "1950/51", "club": "ssc-ancona-1905" },
+      { "season": "1951/52", "club": "ssc-ancona-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3644262" }
+  ]
+}

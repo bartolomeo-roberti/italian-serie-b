@@ -12,35 +12,35 @@
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 175,
+        "dribbling": 156,
         "finishing": 137,
-        "longShots": 137,
+        "longShots": 213,
         "shortPassing": 156,
-        "longPassing": 156,
+        "longPassing": 213,
         "crossing": 213,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 137
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 99,
-        "stamina": 213,
-        "elevation": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 175,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 194,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 175,
-        "determination": 175,
+        "flair": 156,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
@@ -49,14 +49,14 @@
       },
       "tactical": {
         "positioning": 137,
-        "marking": 99,
-        "offTheBall": 175,
+        "marking": 137,
+        "offTheBall": 137,
         "anticipation": 137,
         "vision": 156,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 175,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -89,7 +89,7 @@
       { "season": "2005/06", "clubName": "Vicenza Calcio" },
       { "season": "2006/07", "club": "lr-vicenza-1902" },
       { "season": "2007/08", "clubName": "Vicenza Calcio" },
-      { "season": "2007/08", "clubName": "A.C. Legnano" },
+      { "season": "2007/08", "club": "ac-legnano-1913", "apps": 29, "goals": 6 },
       { "season": "2008/09", "club": "lr-vicenza-1902", "apps": 14, "goals": 0 },
       { "season": "2009/10", "club": "u-c-albinoleffe-1998", "apps": 30, "goals": 4 },
       { "season": "2010/11", "club": "u-c-albinoleffe-1998", "apps": 29, "goals": 4 },
@@ -99,7 +99,7 @@
       { "season": "2014/15", "club": "ac-monza-1912" },
       { "season": "2015/16", "club": "novara-calcio-1908" },
       { "season": "2015/16", "club": "mantova-1911-1911" },
-      { "season": "2016/17", "clubName": "AC Pavia 1911" }
+      { "season": "2016/17", "club": "ac-pavia-1911-ssd-1911" }
     ]
   },
   "sources": [

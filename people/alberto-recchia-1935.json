@@ -1,0 +1,111 @@
+{
+  "name": { "known": "Alberto Recchia" },
+  "born": "1935",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1962,
+    "mainClub": "parma-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 156,
+        "parrying": 137,
+        "aerialCommand": 137,
+        "oneOnOnes": 137,
+        "gkPositioning": 137,
+        "distribution": 80,
+        "sweeping": 80,
+        "penaltySaving": 118
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1955/56", "clubName": "Fortitudo-Pro Roma S.G.S." },
+      { "season": "1956/57", "clubName": "U.S. Viterbese 1908" },
+      { "season": "1957/58", "clubName": "U.S. Viterbese 1908" },
+      { "season": "1959/60", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1960/61", "club": "parma-1913", "apps": 38, "conceded": 36 },
+      { "season": "1961/62", "club": "parma-1913", "apps": 35, "conceded": 31 },
+      { "season": "1962/63", "club": "parma-1913", "apps": 35, "conceded": 39 },
+      { "season": "1963/64", "club": "lazio-1900" },
+      { "season": "1964/65", "club": "a-c-r-messina-1900" },
+      { "season": "1965/66", "club": "u-s-avellino-1912-1912" },
+      { "season": "1966/67", "club": "u-s-avellino-1912-1912" },
+      { "season": "1967/68", "club": "casertana-fc-1908" },
+      { "season": "1968/69", "club": "frosinone-calcio-1928" },
+      { "season": "1969/70", "club": "frosinone-calcio-1928" },
+      { "season": "1970/71", "club": "frosinone-calcio-1928" },
+      { "season": "1971/72", "club": "frosinone-calcio-1928" },
+      { "season": "1972/73", "club": "frosinone-calcio-1928" },
+      { "season": "1973/74", "club": "frosinone-calcio-1928" },
+      { "season": "1974/75", "club": "frosinone-calcio-1928" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3608536" }
+  ]
+}

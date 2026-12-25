@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Amedeo Rega" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1943,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1936/37", "clubName": "Pol. Monterotondo Lupa" },
+      { "season": "1940/41", "club": "roma-1927" },
+      { "season": "1941/42", "club": "lazio-1900" },
+      { "season": "1943/44", "club": "lazio-1900" },
+      { "season": "1944/45", "club": "lazio-1900" },
+      { "season": "1945/46", "club": "a-c-perugia-calcio-1905" },
+      { "season": "1946/47", "club": "u-s-salernitana-1919-1919" },
+      { "season": "1948/49", "club": "catania-1908" },
+      { "season": "1949/50", "club": "catania-1908", "apps": 7, "conceded": 16 },
+      { "season": "1953/54", "clubName": "S.S. Romulea" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q4742100" }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Romolo Sforza" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1947,
+    "mainClub": "associazione-calcio-stabia-1933",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 42,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "lazio-1900" },
+      { "season": "1940/41", "club": "lazio-1900" },
+      { "season": "1941/42", "club": "lazio-1900" },
+      { "season": "1942/43", "clubName": "M.A.T.E.R." },
+      { "season": "1943/44", "clubName": "M.A.T.E.R." },
+      { "season": "1945/46", "club": "palermo-1900" },
+      { "season": "1946/47", "club": "palermo-1900" },
+      { "season": "1947/48", "club": "palermo-1900" },
+      { "season": "1948/49", "club": "palermo-1900" },
+      { "season": "1949/50", "club": "fc-trapani-1905-1905" },
+      { "season": "1951/52", "club": "associazione-calcio-stabia-1933", "apps": 19, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3940909" }
+  ]
+}

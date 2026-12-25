@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Ivano Corghi" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1950,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 137,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 80,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1939/40", "clubName": "Associazione Sportiva Dilettantistica Città di Siderno 1911" },
+      { "season": "1940/41", "clubName": "Unione Sportiva Juventina Palermo" },
+      { "season": "1945/46", "club": "palermo-1900" },
+      { "season": "1946/47", "club": "modena-f-c-1912" },
+      { "season": "1947/48", "club": "modena-f-c-1912" },
+      { "season": "1948/49", "club": "novara-calcio-1908" },
+      { "season": "1949/50", "club": "novara-calcio-1908" },
+      { "season": "1950/51", "club": "novara-calcio-1908" },
+      { "season": "1951/52", "club": "novara-calcio-1908" },
+      { "season": "1952/53", "club": "novara-calcio-1908" },
+      { "season": "1953/54", "club": "novara-calcio-1908" },
+      { "season": "1954/55", "club": "novara-calcio-1908" },
+      { "season": "1955/56", "club": "novara-calcio-1908" },
+      { "season": "1956/57", "club": "novara-calcio-1908", "apps": 22 },
+      { "season": "1957/58", "club": "novara-calcio-1908", "apps": 24 },
+      { "season": "1958/59", "club": "novara-calcio-1908", "apps": 6, "conceded": 6 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1876174" }
+  ]
+}

@@ -12,35 +12,35 @@
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 213,
-        "longShots": 137,
+        "longShots": 156,
         "shortPassing": 118,
-        "longPassing": 118,
+        "longPassing": 80,
         "crossing": 118,
-        "heading": 156,
+        "heading": 118,
         "tackling": 61,
         "sliding": 61
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 213,
         "agility": 175,
         "balance": 156,
         "strength": 137,
         "stamina": 156,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 118,
         "flair": 156,
-        "determination": 156,
+        "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
+        "marking": 61,
         "offTheBall": 213,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 137,
         "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -76,17 +76,17 @@
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2013/14", "clubName": "FC Nitra" },
-      { "season": "2014/15", "clubName": "AS Roma" },
+      { "season": "2014/15", "club": "roma-1927" },
       { "season": "2015/16", "club": "modena-f-c-1912" },
       { "season": "2018/19", "clubName": "FC Nitra", "apps": 21, "goals": 7 },
       { "season": "2021/22", "clubName": "FC Dinamo Bucharest" }

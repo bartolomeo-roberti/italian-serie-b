@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Nevio Ferrari" },
+  "born": "1926",
+  "nationality": "ITA",
+  "appearance": { "height": 180 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1950,
+    "mainClub": "us-cremonese-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 175,
+        "aggression": 80,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 175,
+        "vision": 42,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 99,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "mantova-1911-1911" },
+      { "season": "1947/48", "club": "mantova-1911-1911" },
+      { "season": "1948/49", "clubName": "Alma Juventus Fano 1906" },
+      { "season": "1949/50", "club": "roma-1927" },
+      { "season": "1950/51", "club": "us-cremonese-1903", "apps": 36, "conceded": 54 },
+      { "season": "1951/52", "club": "roma-1927" },
+      { "season": "1952/53", "club": "us-cremonese-1903" },
+      { "season": "1953/54", "club": "roma-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q16582073" }
+  ]
+}

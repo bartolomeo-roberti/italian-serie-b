@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Giuseppe Carissimi" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1947,
+    "mainClub": "ac-prato-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 61,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1938/39", "clubName": "Varazze 1912 Don Bosco" },
+      { "season": "1939/40", "clubName": "Acqui U.S. 1911" },
+      { "season": "1940/41", "clubName": "Varazze 1912 Don Bosco" },
+      { "season": "1941/42", "clubName": "Varazze 1912 Don Bosco" },
+      { "season": "1942/43", "clubName": "Valle d'Aosta Calcio" },
+      { "season": "1943/44", "clubName": "Associazione Calcio Sampierdarenese" },
+      { "season": "1946/47", "club": "varese-calcio-1910" },
+      { "season": "1947/48", "club": "u-c-sampdoria-1946" },
+      { "season": "1948/49", "club": "ac-prato-1908" },
+      { "season": "1949/50", "club": "ac-prato-1908", "apps": 17, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1540973" }
+  ]
+}

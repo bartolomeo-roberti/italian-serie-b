@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Giuseppe Pucci" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1948,
+    "mainClub": "venezia-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 80,
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 23,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1938/39", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1939/40", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1940/41", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1941/42", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1942/43", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1943/44", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1944/45", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1945/46", "club": "us-massese-1919-1919" },
+      { "season": "1946/47", "club": "siena-fc-1904" },
+      { "season": "1947/48", "club": "siena-fc-1904" },
+      { "season": "1948/49", "club": "venezia-1907", "apps": 20 },
+      { "season": "1950/51", "club": "taranto-sport-1927" },
+      { "season": "1951/52", "club": "carrarese-calcio-1908-1908" },
+      { "season": "1952/53", "club": "carrarese-calcio-1908-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3771272" }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "name": { "known": "Leonello Leoni" },
+  "born": "1936",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1968,
+    "mainClub": "ac-cesena",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 213,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "hellas-verona-1903" },
+      { "season": "1956/57", "club": "genoa-cfc-1893" },
+      { "season": "1957/58", "club": "genoa-cfc-1893" },
+      { "season": "1958/59", "club": "genoa-cfc-1893" },
+      { "season": "1959/60", "club": "genoa-cfc-1893" },
+      { "season": "1960/61", "club": "genoa-cfc-1893", "apps": 8, "goals": 2 },
+      { "season": "1961/62", "clubName": "AC Cesena" },
+      { "season": "1962/63", "clubName": "AC Cesena" },
+      { "season": "1963/64", "clubName": "AC Cesena" },
+      { "season": "1964/65", "clubName": "AC Cesena" },
+      { "season": "1965/66", "clubName": "AC Cesena" },
+      { "season": "1966/67", "clubName": "AC Cesena" },
+      { "season": "1967/68", "clubName": "AC Cesena" },
+      { "season": "1968/69", "club": "ac-cesena", "apps": 26, "goals": 0 },
+      { "season": "1969/70", "club": "ac-cesena", "apps": 19, "goals": 0 },
+      { "season": "1970/71", "clubName": "A.S. Real Cesenatico" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3830587" }
+  ]
+}

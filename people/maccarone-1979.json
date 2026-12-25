@@ -18,27 +18,27 @@
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 175,
         "dribbling": 175,
         "finishing": 232,
         "longShots": 194,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 137,
         "heading": 213,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 80
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 175,
-        "balance": 194,
+        "agility": 156,
+        "balance": 175,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
         "reactions": 194,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
@@ -47,10 +47,10 @@
         "leadership": 156,
         "flair": 175,
         "determination": 194,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 175,
         "stability": 175,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
@@ -61,9 +61,9 @@
         "vision": 156,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,11 +78,11 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
@@ -91,13 +91,13 @@
       }
     },
     "career": [
-      { "season": "1998/99", "clubName": "A.C. Prato" },
+      { "season": "1998/99", "club": "ac-prato-1908", "apps": 21, "goals": 4 },
       { "season": "1998/99", "club": "milan-1899" },
       { "season": "1998/99", "club": "modena-f-c-1912" },
       { "season": "1998/99", "club": "modena-f-c-1912" },
       { "season": "1999/00", "club": "milan-1899" },
       { "season": "1999/00", "club": "varese-calcio-1910" },
-      { "season": "1999/00", "clubName": "A.C. Prato" },
+      { "season": "1999/00", "club": "ac-prato-1908" },
       { "season": "2000/01", "club": "empoli-fc-1920", "apps": 35, "goals": 16 },
       { "season": "2001/02", "club": "empoli-fc-1920", "apps": 33, "goals": 10 },
       { "season": "2002/03", "clubName": "Middlesbrough F.C." },

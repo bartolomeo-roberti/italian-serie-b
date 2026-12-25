@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1981,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 99,
-        "finishing": 118,
-        "longShots": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 213,
-        "longPassing": 175,
+        "longPassing": 194,
         "crossing": 137,
-        "heading": 137,
-        "tackling": 213,
-        "sliding": 175
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 194,
-        "elevation": 137,
-        "reactions": 156,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 118,
-        "determination": 175,
+        "leadership": 194,
+        "flair": 99,
+        "determination": 194,
         "aggression": 156,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
         "marking": 156,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "vision": 175,
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +72,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 194,
+        "professionalism": 194,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "adaptability": 175,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -87,8 +87,8 @@
     "career": [
       { "season": "1972/73", "club": "u-c-albinoleffe-1998" },
       { "season": "1972/73", "clubName": "Società Calcio Leffe" },
-      { "season": "1973/74", "clubName": "U.S.D. 1913 Seregno Calcio" },
-      { "season": "1974/75", "clubName": "U.S.D. 1913 Seregno Calcio" },
+      { "season": "1973/74", "club": "us-1913-seregno-calcio-1913", "apps": 11, "goals": 0 },
+      { "season": "1974/75", "club": "us-1913-seregno-calcio-1913" },
       { "season": "1975/76", "club": "novara-calcio-1908", "apps": 35, "goals": 1 },
       { "season": "1976/77", "club": "novara-calcio-1908" },
       { "season": "1977/78", "club": "calcio-foggia-1920-1920", "apps": 11, "goals": 0 },
@@ -104,7 +104,7 @@
       { "season": "1986/87", "club": "varese-calcio-1910", "apps": 27, "goals": 1 },
       { "season": "1987/88", "club": "us-sambenedettese-1923", "apps": 34, "goals": 1 },
       { "season": "1988/89", "club": "us-sambenedettese-1923", "apps": 27, "goals": 0 },
-      { "season": "1989/90", "clubName": "U.S.D. 1913 Seregno Calcio" }
+      { "season": "1989/90", "club": "us-1913-seregno-calcio-1913" }
     ]
   },
   "sources": [

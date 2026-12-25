@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Rudolf Kölbl" },
+  "born": "1937",
+  "nationality": "GER",
+  "appearance": { "height": 178 },
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1962,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1956/57", "clubName": "TSV 1860 München" },
+      { "season": "1957/58", "clubName": "TSV 1860 München" },
+      { "season": "1958/59", "clubName": "TSV 1860 München" },
+      { "season": "1959/60", "clubName": "Stuttgarter Kickers" },
+      { "season": "1959/60", "clubName": "TSV 1860 München" },
+      { "season": "1960/61", "clubName": "Stuttgarter Kickers" },
+      { "season": "1961/62", "club": "calcio-padova-1910" },
+      { "season": "1962/63", "club": "calcio-padova-1910", "apps": 38, "goals": 17 },
+      { "season": "1963/64", "club": "calcio-padova-1910", "apps": 31, "goals": 10 },
+      { "season": "1964/65", "club": "genoa-cfc-1893" },
+      { "season": "1965/66", "club": "genoa-cfc-1893", "apps": 23, "goals": 2 },
+      { "season": "1969/70", "clubName": "TSV 1860 München" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q141630" }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Finn Gundersen" },
+  "born": "1933",
+  "nationality": "NOR",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1955,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 42,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 42,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 213,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1952/53", "clubName": "Skeid Fotball" },
+      { "season": "1953/54", "clubName": "Skeid Fotball" },
+      { "season": "1954/55", "clubName": "Skeid Fotball" },
+      { "season": "1955/56", "clubName": "Skeid Fotball" },
+      { "season": "1956/57", "clubName": "Skeid Fotball" },
+      { "season": "1957/58", "club": "hellas-verona-1903" },
+      { "season": "1958/59", "club": "hellas-verona-1903", "apps": 2, "goals": 0 },
+      { "season": "1959/60", "clubName": "Skeid Fotball" },
+      { "season": "1960/61", "clubName": "Skeid Fotball" },
+      { "season": "1961/62", "clubName": "Skeid Fotball" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3745735" }
+  ]
+}

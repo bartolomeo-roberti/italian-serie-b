@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Gaetano Vellani" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1948,
+    "mainClub": "spal-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 213,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1942/43", "club": "modena-f-c-1912" },
+      { "season": "1943/44", "club": "ac-carpi-1909" },
+      { "season": "1945/46", "club": "ac-carpi-1909" },
+      { "season": "1946/47", "club": "pisa-sc-1909" },
+      { "season": "1947/48", "club": "spal-1907" },
+      { "season": "1948/49", "club": "spal-1907" },
+      { "season": "1949/50", "clubName": "Forlì F.C." },
+      { "season": "1950/51", "clubName": "Forlì F.C." },
+      { "season": "1951/52", "clubName": "Forlì F.C." }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q20746945" }
+  ]
+}

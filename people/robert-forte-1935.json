@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Robert Forte" },
+  "born": "1935",
+  "nationality": "FRA",
+  "appearance": { "height": 181 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1956,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 23,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 80,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 137,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1955/56", "club": "portogruaro-calcio-asd-1990" },
+      { "season": "1956/57", "club": "palermo-1900" },
+      { "season": "1957/58", "club": "palermo-1900", "apps": 11, "conceded": 11 },
+      { "season": "1959/60", "club": "spal-1907" },
+      { "season": "1960/61", "club": "a-c-perugia-calcio-1905" },
+      { "season": "1961/62", "club": "a-c-perugia-calcio-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3938272" }
+  ]
+}

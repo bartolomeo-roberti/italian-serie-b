@@ -13,15 +13,15 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 175,
         "crossing": 118,
         "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
@@ -32,7 +32,7 @@
         "stamina": 213,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
@@ -40,21 +40,21 @@
         "workRate": 213,
         "leadership": 156,
         "flair": 80,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 156,
-        "offTheBall": 118,
+        "offTheBall": 99,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 137
@@ -75,7 +75,7 @@
         "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -85,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "1966/67", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1966/67", "club": "us-alessandria-calcio-1912-1912", "apps": 1, "goals": 0 },
       { "season": "1967/68", "club": "us-alessandria-calcio-1912-1912", "apps": 33, "goals": 3 },
       { "season": "1968/69", "club": "us-alessandria-calcio-1912-1912", "apps": 36, "goals": 0 },
       { "season": "1969/70", "club": "us-alessandria-calcio-1912-1912", "apps": 22, "goals": 1 },

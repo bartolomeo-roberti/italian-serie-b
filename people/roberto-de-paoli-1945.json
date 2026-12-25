@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Roberto De Paoli" },
+  "born": "1945",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1967,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 42,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1963/64", "club": "mantova-1911-1911" },
+      { "season": "1964/65", "club": "mantova-1911-1911" },
+      { "season": "1965/66", "club": "mantova-1911-1911", "apps": 7, "goals": 0 },
+      { "season": "1966/67", "club": "mantova-1911-1911" },
+      { "season": "1967/68", "club": "ssc-bari-1908", "apps": 11, "goals": 0 },
+      { "season": "1968/69", "club": "potenza-calcio" },
+      { "season": "1969/70", "club": "potenza-calcio" },
+      { "season": "1970/71", "club": "potenza-calcio" },
+      { "season": "1971/72", "club": "potenza-calcio" },
+      { "season": "1972/73", "clubName": "US Siracusa" },
+      { "season": "1973/74", "clubName": "US Siracusa" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3938746" }
+  ]
+}

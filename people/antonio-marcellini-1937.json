@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Antonio Marcellini" },
+  "born": "1937",
+  "nationality": "ITA",
+  "appearance": { "height": 172 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1959,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "roma-1927" },
+      { "season": "1957/58", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1958/59", "club": "catania-1908", "apps": 31, "goals": 0 },
+      { "season": "1959/60", "club": "roma-1927" },
+      { "season": "1960/61", "club": "roma-1927" },
+      { "season": "1961/62", "club": "siena-fc-1904" },
+      { "season": "1962/63", "club": "fc-trapani-1905-1905" },
+      { "season": "1963/64", "club": "fc-trapani-1905-1905" },
+      { "season": "1964/65", "club": "fc-trapani-1905-1905" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3619816" }
+  ]
+}

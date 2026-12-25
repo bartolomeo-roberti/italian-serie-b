@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Enzo Romano" },
+  "born": "1920",
+  "nationality": "ITA",
+  "appearance": { "height": 183 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1949,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 118,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1941/42", "club": "parma-1913" },
+      { "season": "1946/47", "club": "calcio-padova-1910" },
+      { "season": "1947/48", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "1948/49", "club": "calcio-padova-1910" },
+      { "season": "1949/50", "club": "calcio-padova-1910" },
+      { "season": "1950/51", "club": "calcio-padova-1910" },
+      { "season": "1951/52", "club": "calcio-padova-1910" },
+      { "season": "1952/53", "club": "calcio-padova-1910", "apps": 25, "conceded": 31 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3726630" }
+  ]
+}

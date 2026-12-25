@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Giuliano Piovanelli" },
+  "born": "1931",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1960,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 213,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 23,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1953/54", "club": "us-massese-1919-1919" },
+      { "season": "1954/55", "club": "us-massese-1919-1919" },
+      { "season": "1955/56", "club": "lucchese-1905-1905" },
+      { "season": "1956/57", "club": "lucchese-1905-1905" },
+      { "season": "1957/58", "club": "palermo-1900" },
+      { "season": "1958/59", "club": "palermo-1900", "apps": 21, "goals": 0 },
+      { "season": "1959/60", "club": "taranto-sport-1927", "apps": 30, "goals": 0 },
+      { "season": "1960/61", "club": "taranto-sport-1927" },
+      { "season": "1961/62", "club": "taranto-sport-1927" },
+      { "season": "1962/63", "club": "taranto-sport-1927" },
+      { "season": "1963/64", "club": "taranto-sport-1927" },
+      { "season": "1964/65", "club": "taranto-sport-1927" },
+      { "season": "1965/66", "club": "taranto-sport-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3769412" }
+  ]
+}

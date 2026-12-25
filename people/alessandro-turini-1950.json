@@ -5,7 +5,7 @@
   "appearance": { "height": 165 },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
     "foot": "right",
     "stature": 156,
     "primeYear": 1971,
@@ -13,50 +13,50 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 213,
-        "longShots": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
         "shortPassing": 156,
-        "longPassing": 99,
-        "crossing": 137,
-        "heading": 213,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 99,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 175,
-        "strength": 194,
-        "stamina": 156,
-        "elevation": 194,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 194,
-        "flexibility": 137,
-        "robustness": 175
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 156,
+        "flair": 194,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 194,
+        "anticipation": 213,
         "vision": 156,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,21 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 175,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1968/69", "clubName": "Aurora Pro Patria 1919" },
-      { "season": "1969/70", "clubName": "Aurora Pro Patria 1919" },
+      { "season": "1968/69", "club": "aurora-pro-patria-1919-1919", "apps": 9, "goals": 3 },
+      { "season": "1969/70", "club": "aurora-pro-patria-1919-1919", "apps": 38, "goals": 7 },
       { "season": "1970/71", "club": "como-1907", "apps": 7, "goals": 0 },
       { "season": "1971/72", "club": "como-1907", "apps": 22, "goals": 7 },
       { "season": "1972/73", "club": "como-1907", "apps": 36, "goals": 9 },
@@ -99,8 +99,8 @@
       { "season": "1978/79", "club": "f-c-crotone-1923", "apps": 29, "goals": 11 },
       { "season": "1979/80", "club": "taranto-sport-1927", "apps": 15, "goals": 1 },
       { "season": "1980/81", "club": "cavese-1919-1919", "apps": 17, "goals": 5 },
-      { "season": "1981/82", "clubName": "Savona F.B.C." },
-      { "season": "1982/83", "clubName": "Savona F.B.C." },
+      { "season": "1981/82", "club": "savona-fbc-1907", "apps": 31, "goals": 5 },
+      { "season": "1982/83", "club": "savona-fbc-1907", "apps": 23, "goals": 3 },
       { "season": "1983/84", "clubName": "A.C. Cuneo 1905 Olmo" }
     ]
   },

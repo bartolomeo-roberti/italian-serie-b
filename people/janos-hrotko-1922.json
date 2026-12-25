@@ -1,0 +1,101 @@
+{
+  "name": { "known": "János Hrotkó" },
+  "born": "1922",
+  "nationality": "HUN",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1953,
+    "mainClub": "pro-sesto-1913-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 42,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 99,
+        "leadership": 99,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 213,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "ssc-bari-1908" },
+      { "season": "1947/48", "club": "ssc-bari-1908" },
+      { "season": "1948/49", "club": "ssc-bari-1908" },
+      { "season": "1949/50", "club": "pro-sesto-1913-1913", "apps": 22, "goals": 3 },
+      { "season": "1950/51", "clubName": "Real Zaragoza" },
+      { "season": "1951/52", "clubName": "Real Zaragoza" },
+      { "season": "1953/54", "clubName": "Sporting CP" },
+      { "season": "1954/55", "clubName": "Sporting CP" },
+      { "season": "1955/56", "clubName": "S.C. Covilhã" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q733813" }
+  ]
+}

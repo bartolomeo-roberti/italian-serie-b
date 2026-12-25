@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Pietro Oldani" },
+  "born": "1929",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1954,
+    "mainClub": "ssc-bari-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 80,
+        "shotStopping": 80,
+        "handling": 80,
+        "parrying": 61,
+        "aerialCommand": 42,
+        "oneOnOnes": 61,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1951/52", "clubName": "Valle d'Aosta Calcio" },
+      { "season": "1952/53", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1954/55", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1955/56", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1956/57", "club": "ssc-bari-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3904116" }
+  ]
+}

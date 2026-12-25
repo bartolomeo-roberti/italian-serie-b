@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Dante Di Maso" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1951,
+    "mainClub": "palermo-1900",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1947/48", "club": "palermo-1900" },
+      { "season": "1948/49", "clubName": "Unione Sportiva Arsenale" },
+      { "season": "1949/50", "club": "palermo-1900" },
+      { "season": "1950/51", "club": "palermo-1900" },
+      { "season": "1951/52", "club": "palermo-1900" },
+      { "season": "1952/53", "club": "palermo-1900" },
+      { "season": "1953/54", "club": "palermo-1900" },
+      { "season": "1954/55", "club": "palermo-1900" },
+      { "season": "1955/56", "clubName": "Foligno Calcio" },
+      { "season": "1956/57", "clubName": "Foligno Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3702355" }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": { "known": "Franco Cardinali" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1950,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 80,
+        "reactions": 80,
+        "flexibility": 99,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 80,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 61,
+        "offTheBall": 80,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "ternana-calcio-1925" },
+      { "season": "1947/48", "club": "ternana-calcio-1925" },
+      { "season": "1948/49", "club": "lecce-1908" },
+      { "season": "1949/50", "club": "lecce-1908" },
+      { "season": "1950/51", "club": "lecce-1908" },
+      { "season": "1951/52", "club": "lecce-1908" },
+      { "season": "1952/53", "club": "lecce-1908" },
+      { "season": "1953/54", "club": "spal-1907" },
+      { "season": "1954/55", "club": "siena-fc-1904" },
+      { "season": "1955/56", "club": "lecce-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1540639" }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Roberto Manganotto" },
+  "born": "1943",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1962,
+    "mainClub": "udinese-1896",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1960/61", "club": "udinese-1896" },
+      { "season": "1961/62", "club": "udinese-1896" },
+      { "season": "1962/63", "club": "udinese-1896", "apps": 28, "goals": 3 },
+      { "season": "1963/64", "club": "mantova-1911-1911" },
+      { "season": "1964/65", "club": "ac-monza-1912", "apps": 8, "goals": 1 },
+      { "season": "1965/66", "club": "udinese-1896" },
+      { "season": "1966/67", "club": "udinese-1896" },
+      { "season": "1967/68", "club": "udinese-1896" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3938924" }
+  ]
+}

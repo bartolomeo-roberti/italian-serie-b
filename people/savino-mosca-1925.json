@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Savino Mosca" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1949,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 61,
+        "finishing": 80,
+        "longShots": 61,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 80,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 213,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 99,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 99,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "a-c-perugia-calcio-1905" },
+      { "season": "1947/48", "club": "a-c-perugia-calcio-1905" },
+      { "season": "1948/49", "club": "lecce-1908" },
+      { "season": "1949/50", "club": "lecce-1908" },
+      { "season": "1950/51", "club": "lecce-1908" },
+      { "season": "1951/52", "club": "mantova-1911-1911" },
+      { "season": "1952/53", "club": "mantova-1911-1911" },
+      { "season": "1955/56", "clubName": "Foligno Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3951104" }
+  ]
+}

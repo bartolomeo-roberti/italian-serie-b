@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Giancarlo Cella" },
+  "born": "1940",
+  "nationality": "ITA",
+  "appearance": { "height": 174 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1969,
+    "mainClub": "novara-calcio-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "piacenza-1919" },
+      { "season": "1958/59", "club": "torino" },
+      { "season": "1959/60", "club": "novara-calcio-1908", "apps": 33, "goals": 7 },
+      { "season": "1959/60", "club": "torino" },
+      { "season": "1960/61", "club": "torino" },
+      { "season": "1961/62", "club": "torino" },
+      { "season": "1962/63", "club": "torino" },
+      { "season": "1963/64", "club": "torino" },
+      { "season": "1964/65", "club": "torino" },
+      { "season": "1965/66", "club": "catania-1908" },
+      { "season": "1966/67", "club": "atalanta-1907" },
+      { "season": "1967/68", "club": "atalanta-1907" },
+      { "season": "1968/69", "clubName": "Inter Milan" },
+      { "season": "1969/70", "clubName": "Inter Milan" },
+      { "season": "1970/71", "clubName": "Inter Milan" },
+      { "season": "1971/72", "club": "piacenza-1919" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1612214" }
+  ]
+}

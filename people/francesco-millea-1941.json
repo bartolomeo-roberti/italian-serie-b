@@ -1,0 +1,100 @@
+{
+  "name": { "known": "Francesco Millea" },
+  "born": "1941",
+  "nationality": "ITA",
+  "appearance": { "height": 179 },
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1963,
+    "mainClub": "cosenza-calcio-1914",
+    "attributes": {
+      "technical": {
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 118,
+        "strength": 175,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 61,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1962/63", "club": "cosenza-calcio-1914", "apps": 26, "goals": 0 },
+      { "season": "1963/64", "club": "cosenza-calcio-1914" },
+      { "season": "1964/65", "club": "cosenza-calcio-1914" },
+      { "season": "1965/66", "club": "cosenza-calcio-1914" },
+      { "season": "1966/67", "club": "cosenza-calcio-1914" },
+      { "season": "1967/68", "club": "cosenza-calcio-1914" },
+      { "season": "1968/69", "club": "cosenza-calcio-1914" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3750299" }
+  ]
+}

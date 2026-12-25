@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Aldo Peruzzo" },
+  "born": "1924",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1948,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "F.S. Sestrese Calcio 1919" },
+      { "season": "1945/46", "clubName": "F.S. Sestrese Calcio 1919" },
+      { "season": "1946/47", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1947/48", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1948/49", "club": "lucchese-1905-1905" },
+      { "season": "1949/50", "club": "catania-1908", "apps": 11, "goals": 1 },
+      { "season": "1952/53", "clubName": "U.S. Sestri Levante" },
+      { "season": "1953/54", "clubName": "U.S. Sestri Levante" },
+      { "season": "1954/55", "clubName": "F.S. Sestrese Calcio 1919" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3609284" }
+  ]
+}

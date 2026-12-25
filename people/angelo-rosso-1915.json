@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Angelo Rosso" },
+  "born": "1915",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1940,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1933/34", "clubName": "F.C. Vado" },
+      { "season": "1936/37", "club": "genoa-cfc-1893" },
+      { "season": "1936/37", "clubName": "Corniglianese 1919" },
+      { "season": "1938/39", "clubName": "Associazione Calcistica Dilettantistica Rapallo Ruentes 1914" },
+      { "season": "1939/40", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1940/41", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1941/42", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1942/43", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1943/44", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1944/45", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1945/46", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1946/47", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1947/48", "club": "brescia-1911" },
+      { "season": "1948/49", "club": "brescia-1911", "apps": 40, "goals": 5 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3617203" }
+  ]
+}

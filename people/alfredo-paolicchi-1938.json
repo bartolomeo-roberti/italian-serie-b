@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Alfredo Paolicchi" },
+  "born": "1938",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1963,
+    "mainClub": "hellas-verona-1903",
+    "attributes": {
+      "technical": {
+        "ballControl": 7,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 61,
+        "agility": 213,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 80,
+        "handling": 80,
+        "parrying": 80,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 80,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1955/56", "clubName": "A.S. Sestese Calcio" },
+      { "season": "1956/57", "club": "acf-fiorentina-1926" },
+      { "season": "1957/58", "club": "acf-fiorentina-1926" },
+      { "season": "1958/59", "club": "acf-fiorentina-1926" },
+      { "season": "1959/60", "club": "acf-fiorentina-1926" },
+      { "season": "1960/61", "club": "spezia-calcio-1906" },
+      { "season": "1961/62", "club": "acf-fiorentina-1926" },
+      { "season": "1961/62", "club": "ss-barletta-1922-1922" },
+      { "season": "1962/63", "club": "s-s-arezzo-1923" },
+      { "season": "1963/64", "club": "hellas-verona-1903", "apps": 4, "conceded": 5 },
+      { "season": "1964/65", "club": "acf-fiorentina-1926" },
+      { "season": "1965/66", "club": "acf-fiorentina-1926" },
+      { "season": "1966/67", "club": "atalanta-1907" },
+      { "season": "1967/68", "club": "us-massese-1919-1919" },
+      { "season": "1972/73", "clubName": "A.S.D. Olimpia Colligiana" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3611463" }
+  ]
+}

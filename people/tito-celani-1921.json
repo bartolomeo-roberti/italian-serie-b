@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Tito Celani" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1946,
+    "mainClub": "lecce-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 61,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 99,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 61,
+        "leadership": 42,
+        "flair": 118,
+        "determination": 80,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 61,
+        "concentration": 42,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 23,
+        "offTheBall": 99,
+        "anticipation": 61,
+        "vision": 80,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 42,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 61,
+        "versatility": 99,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 80,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 80,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1940/41", "clubName": "Inter Milan" },
+      { "season": "1941/42", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1942/43", "clubName": "S.G. Gallaratese A.S.D." },
+      { "season": "1945/46", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "1946/47", "clubName": "Inter Milan" },
+      { "season": "1947/48", "club": "lecce-1908" },
+      { "season": "1948/49", "club": "lecce-1908" },
+      { "season": "1949/50", "clubName": "A.S.D. Sanremese" },
+      { "season": "1950/51", "clubName": "A.S.D. Sanremese" },
+      { "season": "1951/52", "clubName": "A.S.D. Sanremese" },
+      { "season": "1952/53", "clubName": "A.S.D. Sanremese" },
+      { "season": "1953/54", "clubName": "AS Siracusa" },
+      { "season": "1954/55", "clubName": "ASD Ceccano" },
+      { "season": "1955/56", "club": "savona-fbc-1907" },
+      { "season": "1956/57", "clubName": "U.S. Imperia 1923" },
+      { "season": "1956/57", "clubName": "A.S.D. Imperia" },
+      { "season": "1957/58", "clubName": "Corniglianese 1919" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1612160" }
+  ]
+}

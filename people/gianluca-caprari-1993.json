@@ -5,29 +5,29 @@
   "appearance": { "height": 171 },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "CAM",
     "foot": "right",
     "stature": 194,
     "primeYear": 2015,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 213,
-        "finishing": 175,
+        "finishing": 194,
         "longShots": 194,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 80,
+        "heading": 99,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
-        "agility": 213,
-        "balance": 194,
+        "agility": 194,
+        "balance": 175,
         "strength": 118,
         "stamina": 156,
         "elevation": 118,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 118,
+        "workRate": 137,
         "leadership": 118,
         "flair": 213,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
         "marking": 61,
-        "offTheBall": 194,
+        "offTheBall": 175,
         "anticipation": 175,
         "vision": 175,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,21 +73,21 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2011/12", "club": "pescara-1936" },
       { "season": "2012/13", "club": "pescara-1936", "apps": 24, "goals": 2 },
-      { "season": "2013/14", "clubName": "AS Roma" },
+      { "season": "2013/14", "club": "roma-1927" },
       { "season": "2014/15", "club": "pescara-1936", "apps": 18, "goals": 1 },
       { "season": "2015/16", "club": "pescara-1936", "apps": 34, "goals": 11 },
       { "season": "2025/26", "club": "ac-monza-1912" },

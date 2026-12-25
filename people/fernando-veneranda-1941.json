@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Fernando Veneranda" },
+  "born": "1941",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1966,
+    "mainClub": "potenza-calcio",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 61,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1960/61", "club": "acf-fiorentina-1926" },
+      { "season": "1961/62", "club": "acf-fiorentina-1926" },
+      { "season": "1962/63", "club": "ac-prato-1908" },
+      { "season": "1963/64", "club": "ac-prato-1908", "apps": 32, "goals": 6 },
+      { "season": "1964/65", "club": "brescia-1911", "apps": 25, "goals": 2 },
+      { "season": "1965/66", "club": "brescia-1911" },
+      { "season": "1966/67", "club": "potenza-calcio", "apps": 33, "goals": 6 },
+      { "season": "1967/68", "club": "palermo-1900", "apps": 15, "goals": 1 },
+      { "season": "1968/69", "club": "genoa-cfc-1893" },
+      { "season": "1969/70", "club": "matera-1933-1933" },
+      { "season": "1970/71", "club": "matera-1933-1933" },
+      { "season": "1971/72", "club": "matera-1933-1933" },
+      { "season": "1972/73", "club": "matera-1933-1933" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3742978" }
+  ]
+}

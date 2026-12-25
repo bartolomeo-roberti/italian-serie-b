@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Knut Andersen" },
+  "born": "1927",
+  "nationality": "NOR",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1951,
+    "mainClub": "calcio-padova-1910",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1946/47", "clubName": "Skeid Fotball" },
+      { "season": "1947/48", "clubName": "Skeid Fotball" },
+      { "season": "1948/49", "clubName": "Skeid Fotball" },
+      { "season": "1949/50", "clubName": "Skeid Fotball" },
+      { "season": "1950/51", "clubName": "Skeid Fotball" },
+      { "season": "1951/52", "club": "calcio-padova-1910" },
+      { "season": "1952/53", "club": "calcio-padova-1910", "apps": 26, "goals": 4 },
+      { "season": "1957/58", "clubName": "Skeid Fotball" },
+      { "season": "1958/59", "clubName": "Skeid Fotball" },
+      { "season": "1959/60", "clubName": "Frigg Oslo FK" },
+      { "season": "1960/61", "clubName": "Frigg Oslo FK" },
+      { "season": "1961/62", "clubName": "Frigg Oslo FK" },
+      { "season": "1962/63", "clubName": "Frigg Oslo FK" },
+      { "season": "1963/64", "clubName": "Frigg Oslo FK" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3816003" }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Antonio Bacchetti" },
+  "born": "1923",
+  "nationality": "ITA",
+  "appearance": { "height": 182 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1949,
+    "mainClub": "brescia-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
+      },
+      "physical": {
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 42,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1940/41", "club": "potenza-calcio" },
+      { "season": "1941/42", "club": "ssd-savoia-1908-fc-1908" },
+      { "season": "1942/43", "club": "udinese-1896" },
+      { "season": "1945/46", "club": "atalanta-1907" },
+      { "season": "1946/47", "club": "atalanta-1907" },
+      { "season": "1947/48", "club": "lucchese-1905-1905" },
+      { "season": "1948/49", "clubName": "Inter Milan" },
+      { "season": "1949/50", "club": "brescia-1911", "apps": 21, "goals": 7 },
+      { "season": "1950/51", "club": "ssc-napoli-1926" },
+      { "season": "1951/52", "club": "ssc-napoli-1926" },
+      { "season": "1952/53", "club": "ssc-napoli-1926" },
+      { "season": "1952/53", "club": "udinese-1896" },
+      { "season": "1953/54", "club": "torino" },
+      { "season": "1954/55", "club": "f-c-crotone-1923" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q987684" }
+  ]
+}

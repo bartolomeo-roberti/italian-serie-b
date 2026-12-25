@@ -51,7 +51,7 @@ interface ClubInfo {
 
 const FOOTBALLER = 'Q937857'
 const AREAS = ['north', 'centre', 'south-islands']
-const EXCLUSION_REASONS = ['not a footballer', 'no birth year', 'no nationality', 'birth year outside 1925-2010']
+const EXCLUSION_REASONS = ['not a footballer', 'no birth year', 'no nationality', 'birth year outside 1900-2010']
 
 const { flags } = args()
 const limitFlag = flags.get('limit')
@@ -205,8 +205,8 @@ for (const p of players) {
     excluded['no nationality']++
     continue
   }
-  if (born < 1925 || born > 2010) {
-    excluded['birth year outside 1925-2010']++
+  if (born < 1900 || born > 2010) {
+    excluded['birth year outside 1900-2010']++
     continue
   }
 

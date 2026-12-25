@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Plinio Patuelli" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 1949,
+    "mainClub": "spal-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 61,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 175,
+        "leadership": 80,
+        "flair": 23,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 80
+      },
+      "tactical": {
+        "positioning": 118,
+        "marking": 137,
+        "offTheBall": 42,
+        "anticipation": 99,
+        "vision": 42,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
+      }
+    },
+    "career": [
+      { "season": "1940/41", "clubName": "Imolese Calcio 1919" },
+      { "season": "1941/42", "club": "ssc-bari-1908" },
+      { "season": "1942/43", "clubName": "Foligno Calcio" },
+      { "season": "1945/46", "club": "spal-1907" },
+      { "season": "1946/47", "club": "spal-1907" },
+      { "season": "1947/48", "club": "spal-1907" },
+      { "season": "1948/49", "club": "spal-1907" },
+      { "season": "1949/50", "club": "us-livorno-1915-1915", "apps": 19, "goals": 0 },
+      { "season": "1950/51", "club": "spal-1907", "apps": 6, "goals": 0 }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3906714" }
+  ]
+}

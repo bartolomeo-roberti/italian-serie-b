@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Corrado Viciani" },
+  "born": "1929",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1953,
+    "mainClub": "como-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
+      },
+      "physical": {
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1948/49", "club": "acf-fiorentina-1926" },
+      { "season": "1949/50", "club": "acf-fiorentina-1926" },
+      { "season": "1950/51", "club": "acf-fiorentina-1926" },
+      { "season": "1951/52", "club": "acf-fiorentina-1926" },
+      { "season": "1952/53", "club": "acf-fiorentina-1926" },
+      { "season": "1953/54", "club": "como-1907", "apps": 30, "goals": 1 },
+      { "season": "1954/55", "club": "como-1907", "apps": 34, "goals": 0 },
+      { "season": "1955/56", "club": "como-1907", "apps": 6, "goals": 0 },
+      { "season": "1956/57", "club": "genoa-cfc-1893" },
+      { "season": "1957/58", "club": "genoa-cfc-1893" },
+      { "season": "1958/59", "clubName": "Squadra Calcio FEDIT" },
+      { "season": "1960/61", "club": "fermana-fc-1920" },
+      { "season": "1961/62", "club": "fermana-fc-1920" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3694344" }
+  ]
+}

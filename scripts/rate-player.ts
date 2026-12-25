@@ -20,7 +20,7 @@ interface Usage {
   completion_tokens: number
 }
 
-interface ClubInfo {
+export interface ClubInfo {
   name: string
   seasons: ReadonlySet<string>
 }
@@ -64,23 +64,29 @@ const eraOf = (born: unknown): number => {
 
 const hashId = (id: string): string => createHash('sha256').update(id).digest('hex')
 
-function readClubLookup(): (id: string) => ClubInfo | undefined {
-  const researchClubs = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'clubs.json'), 'utf8')) as {
-    q?: string
-    seasons?: string[]
-  }[]
+export function clubLookupFrom(
+  researchClubs: { q?: string; seasons?: string[] }[],
+  clubsDir: string,
+): (id: string) => ClubInfo | undefined {
   const seasonsByQid = new Map<string, Set<string>>()
   for (const club of researchClubs) if (club.q) seasonsByQid.set(club.q, new Set(club.seasons ?? []))
   const lookup = new Map<string, ClubInfo>()
-  const dir = path.join(ROOT, 'clubs')
-  for (const file of fs.readdirSync(dir).filter((name) => name.endsWith('.json')).sort()) {
+  for (const file of fs.readdirSync(clubsDir).filter((name) => name.endsWith('.json')).sort()) {
     const id = file.slice(0, -'.json'.length)
-    const doc = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) as Doc
+    const doc = JSON.parse(fs.readFileSync(path.join(clubsDir, file), 'utf8')) as Doc
     const qid = doc.sources?.find((source: Doc) => source?.type === 'wikidata')?.reference
     const seasons = typeof qid === 'string' ? seasonsByQid.get(qid) ?? new Set<string>() : new Set<string>()
     lookup.set(id, { name: typeof doc.name === 'string' ? doc.name : id, seasons })
   }
   return (id: string) => lookup.get(id)
+}
+
+function readClubLookup(): (id: string) => ClubInfo | undefined {
+  const researchClubs = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'clubs.json'), 'utf8')) as {
+    q?: string
+    seasons?: string[]
+  }[]
+  return clubLookupFrom(researchClubs, path.join(ROOT, 'clubs'))
 }
 
 const careerOf = (person: Doc): Doc[] => (Array.isArray(person?.career) ? person.career : [])

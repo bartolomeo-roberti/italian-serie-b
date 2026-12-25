@@ -1,0 +1,105 @@
+{
+  "name": { "known": "Celestino Russova" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1950,
+    "mainClub": "ac-pavia-1911-ssd-1911",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 80,
+        "shotStopping": 80,
+        "handling": 61,
+        "parrying": 61,
+        "aerialCommand": 23,
+        "oneOnOnes": 80,
+        "gkPositioning": 42,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 23
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 137,
+        "versatility": 61,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
+      }
+    },
+    "career": [
+      { "season": "1941/42", "club": "pisa-sc-1909" },
+      { "season": "1942/43", "club": "pisa-sc-1909" },
+      { "season": "1944/45", "club": "us-massese-1919-1919" },
+      { "season": "1945/46", "club": "novara-calcio-1908" },
+      { "season": "1946/47", "club": "novara-calcio-1908" },
+      { "season": "1947/48", "club": "novara-calcio-1908" },
+      { "season": "1948/49", "club": "novara-calcio-1908" },
+      { "season": "1949/50", "club": "novara-calcio-1908" },
+      { "season": "1950/51", "club": "novara-calcio-1908" },
+      { "season": "1951/52", "club": "novara-calcio-1908" },
+      { "season": "1952/53", "club": "novara-calcio-1908" },
+      { "season": "1953/54", "club": "ac-pavia-1911-ssd-1911", "apps": 9, "conceded": 16 },
+      { "season": "1955/56", "clubName": "FC Lugano" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3664250" }
+  ]
+}

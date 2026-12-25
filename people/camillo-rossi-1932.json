@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Camillo Rossi" },
+  "born": "1932",
+  "nationality": "ITA",
+  "player": {
+    "role": "defender",
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1955,
+    "mainClub": "ac-legnano-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 23,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 23,
+        "crossing": 23,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 42,
+        "balance": 61,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 61,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 80
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 7,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 80,
+        "marking": 80,
+        "offTheBall": 23,
+        "anticipation": 61,
+        "vision": 23,
+        "decisions": 42,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 99,
+        "gameManagement": 23
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 80,
+        "professionalism": 99,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 61,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 99,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1952/53", "club": "ac-legnano-1913", "apps": 1, "goals": 0 },
+      { "season": "1953/54", "club": "ac-legnano-1913" },
+      { "season": "1954/55", "club": "ac-legnano-1913", "apps": 1, "goals": 0 },
+      { "season": "1955/56", "club": "ac-legnano-1913" },
+      { "season": "1956/57", "club": "ac-legnano-1913" },
+      { "season": "1957/58", "club": "ac-legnano-1913" },
+      { "season": "1958/59", "club": "ac-legnano-1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q18416643" }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": { "known": "Cesare Goffi" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1947,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 23,
+        "acceleration": 23,
+        "agility": 156,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 137,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 99,
+        "leadership": 118,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 118,
+        "gkPositioning": 118,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 99
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 42,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1937/38", "clubName": "Casale FBC" },
+      { "season": "1938/39", "clubName": "Casale FBC" },
+      { "season": "1939/40", "club": "cosenza-calcio-1914" },
+      { "season": "1939/40", "clubName": "Cosenza Calcio 1914" },
+      { "season": "1940/41", "club": "juventus-1897" },
+      { "season": "1941/42", "club": "juventus-1897" },
+      { "season": "1942/43", "club": "calcio-padova-1910" },
+      { "season": "1943/44", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "1945/46", "clubName": "A.C. Cuneo 1905 Olmo" },
+      { "season": "1946/47", "club": "catania-1908" },
+      { "season": "1947/48", "club": "catania-1908" },
+      { "season": "1948/49", "club": "catania-1908" },
+      { "season": "1949/50", "club": "catania-1908", "apps": 31, "conceded": 38 },
+      { "season": "1951/52", "clubName": "Marsala Football Club" },
+      { "season": "1952/53", "clubName": "Marsala Football Club" },
+      { "season": "1953/54", "clubName": "Marsala Football Club" },
+      { "season": "1954/55", "clubName": "A.S.D. Calcio Ivrea" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q2947014" }
+  ]
+}

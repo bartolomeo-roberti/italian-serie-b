@@ -1,0 +1,97 @@
+{
+  "name": { "known": "Bruno Pizzul" },
+  "born": "1938",
+  "nationality": "ITA",
+  "appearance": { "height": 198 },
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1960,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 42,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 42,
+        "acceleration": 42,
+        "agility": 61,
+        "balance": 61,
+        "strength": 61,
+        "stamina": 80,
+        "elevation": 42,
+        "reactions": 61,
+        "flexibility": 61,
+        "robustness": 61
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 80,
+        "leadership": 99,
+        "flair": 42,
+        "determination": 80,
+        "aggression": 42,
+        "bravery": 61,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 42,
+        "anticipation": 61,
+        "vision": 80,
+        "decisions": 61,
+        "communication": 213,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 42,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 61,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 80,
+        "injuryResistance": 61,
+        "sportsmanship": 213,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1958/59", "club": "catania-1908" },
+      { "season": "1959/60", "club": "catania-1908" },
+      { "season": "1960/61", "clubName": "S.S.D. Ischia Isolaverde" },
+      { "season": "1961/62", "club": "catania-1908" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3547906" }
+  ]
+}

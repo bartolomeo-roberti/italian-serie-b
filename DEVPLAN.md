@@ -1,10 +1,10 @@
 # DEVPLAN
 
-An almanac of the Italian Serie B, 1970-71 to 2025-26, in the Open Football Almanac format 1.1, playable in Football Reborn. Principles are in `PRINCIPLES.md`, decisions in `DECISIONS.md`, threats in `THREATS.md`.
+An almanac of the Italian Serie B, 1948-49 to 2025-26, in the Open Football Almanac format 1.2, playable in Football Reborn. Principles are in `PRINCIPLES.md`, decisions in `DECISIONS.md`, threats in `THREATS.md`.
 
 ## Objective
 
-A playable almanac of the players and clubs of Serie B from the 1970s to today, with ratings on a scale of its own, published as `bartolomeo-roberti/serie-b-almanac` under CC-BY-SA-4.0.
+A playable almanac of the players and clubs of Serie B from 1948-49 to today, with ratings on a scale of its own, published as `bartolomeo-roberti/italian-serie-b` (named `serie-b-almanac` until v0.2.0, DEC-9) under CC-BY-SA-4.0.
 
 ## Approach
 
@@ -240,6 +240,32 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 **Done when:** `v0.2.0` is the latest release and the game draws its leagues from the three areas.
 
 **Result:** the manifest declares three areas and every one of the 100 clubs names one (44 north, 21 centre, 35 south-islands); `extensions.serieB` keeps only `region`. In game 0.8.3 a new career offers 3 leagues with one division, 60 clubs, no invented club or player, and draws the Northern, Central and Southern and Island League with 20 clubs each from their areas. A league with a second division is filled alone only by the north.
+
+### M12: Release v0.3.0 from 1948-49, named Italian Serie B 🔄
+
+**Why:** 22 more seasons add about 2,250 players and 23 club names that have a page on the Italian Wikipedia, and the name should say the country (DEC-9).
+
+**Approach:** Run the steps of M1 to M6 again over 1948-49 to 2025-26: the seasons, club-season pages and Wikidata items of 1948-1969 are already in the cache of `scripts/out/`. The existing players keep their ids and their files; a person whose career rows change is rated again, a new person is rated once, on the same scale and the same model. The figures of the second source are asked only for players without appearances and with an item that names a page, at the same pace (DEC-2). Rename the repositories when the build is done, then publish `v0.3.0` with the steps of M8.
+
+**Tasks:**
+- [x] Write DEC-9 and this plan
+- [x] Source: `measure.ts` runs over 1948-2025 and reads the participants written as `{{calcio X|N}}`; the scale text says "since 1948-49"; persons born from 1900 are admitted; `rerate-changed.ts` finds the persons whose evidence changed
+- [x] Measure: run `clubs` and `tables` over 1948-2025; print the new clubs with their area and seasons, and the new players
+- [x] Persons: build the persons of 1948-2025; ids and legends of the existing 6,204 unchanged
+- [x] Figures: list the new players with a page that can fill appearances, fetch them with moderation, apply to matching rows
+- [x] Rate: the new persons and the existing ones whose career rows or `mainClub` changed
+- [x] Write people and clubs; `ofa validate`; read the size report
+- [x] Test: conformance — added `CAR-002` in `specs/players.tsv` verifies every person has a career row at his `mainClub` in a season from 1948 to 2025
+- [x] Rename: manifest `name` and `description`, README, repository names, remotes
+- [x] Test: the three flows green; a new career in game 0.8.3 draws three leagues of the almanac
+- [x] Commit & push the working repository
+- [ ] Add one commit to the public repository, scan it, tag `v0.3.0` and publish the release with `almanac.json`
+
+**Deviations:** the fetch of the 1,904 new pages of the second source was stopped after 14 because the source answered in about 13 s a page (a day's work at that pace, against 1.6 s when M4 ran); the figures applied are those of the 5,940 pages already cached, and the new persons keep the appearances of their Wikipedia tables, which cover 79-91% of the roster rows of 1948-1969. `persons.json` is rebuilt from scratch by `build-persons.ts`, so the figure-matching script's `apply` re-applies the cache after it.
+
+**Result:** 116 clubs (north 53, centre 24, south-islands 39) and 8,155 players, 5,365 of them at stature 128 or higher (GK 424, DF 1,741, MF 1,910, FW 1,290); 110,276 career rows. The 1,951 new players and the 1,269 whose evidence changed were rated again at a list price of $0.87; the three flows pass, with `CAR-002` on the real data. In game 0.8.3 a three-league world takes each league from its own area (7 seeds, no console error) and needs no invented club. `vigevano-calcio-1921` has no player with it as main club and was never drawn in those seeds.
+
+**Done when:** `v0.3.0` is the latest release of `bartolomeo-roberti/italian-serie-b`, the old URL redirects to it, and the game draws its leagues from it.
 
 ## Out of scope
 

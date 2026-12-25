@@ -2,7 +2,13 @@
 // The conformance adapter uses it to execute rows, and the security test runs SEC-001 through it.
 import type { Doc } from '../../scripts/lib/almanac.ts'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from './clubs.ts'
-import { checkCareerFigures, checkPerson, checkRatings, checkStatureCounts } from './players.ts'
+import {
+  checkCareerFigures,
+  checkMainClubInRange,
+  checkPerson,
+  checkRatings,
+  checkStatureCounts,
+} from './players.ts'
 import { checkSourceEntry } from './sources.ts'
 
 export interface AlmanacData {
@@ -44,6 +50,16 @@ export const CHECKS: Record<string, CheckRunner> = {
     const researchFailures = (almanac.researchPeople ?? []).flatMap((doc, index) => {
       const label = typeof doc?.id === 'string' ? `research/persons.json ${doc.id}` : `research/persons.json[${index}]`
       return checkCareerFigures(doc).map((problem) => `${label}: ${problem}`)
+    })
+    return [...peopleFailures, ...researchFailures]
+  },
+  'CAR-002': (almanac) => {
+    const peopleFailures = sorted(almanac.people).flatMap(([id, doc]) =>
+      checkMainClubInRange(doc).map((problem) => `people/${id}.json: ${problem}`),
+    )
+    const researchFailures = (almanac.researchPeople ?? []).flatMap((doc, index) => {
+      const label = typeof doc?.id === 'string' ? `research/persons.json ${doc.id}` : `research/persons.json[${index}]`
+      return checkMainClubInRange(doc).map((problem) => `${label}: ${problem}`)
     })
     return [...peopleFailures, ...researchFailures]
   },

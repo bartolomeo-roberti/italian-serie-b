@@ -3,7 +3,7 @@
 ## DEC-1: Only clubs that played Serie B have a file
 **Status:** Active
 **Context:** the game draws its leagues from clubs that are some player's `mainClub`, and a career row may name a club the almanac does not hold.
-**Decision:** a club file exists for every club that played at least one Serie B season from 1970-71 to 2025-26. Every other club (Serie A clubs never in B, foreign clubs, lower series) appears in careers as a `clubName` row and has no file.
+**Decision:** a club file exists for every club that played at least one Serie B season in the range of the almanac (1970-71 to 2025-26 until DEC-9, 1948-49 to 2025-26 since). Every other club (Serie A clubs never in B, foreign clubs, lower series) appears in careers as a `clubName` row and has no file.
 **Consequence:** such clubs can never be drawn into the game. A club that did play B, such as one that spent a single season there, becomes playable only if a player has it as `mainClub`, which M3 reports and the user can review.
 **Principle:** P2
 
@@ -53,3 +53,11 @@
 **Decision:** the manifest declares the areas `north` (Northern League), `centre` (Central League) and `south-islands` (Southern and Island League), every club names its area in `club.area`, and `extensions.serieB.area` goes. Every club stays playable. DEC-5 and the consequence of DEC-6 about one league and generated ones end with this.
 **Consequence:** a world of up to three leagues with one division each is filled from this almanac; a league with a second division needs more clubs than the centre (21) and the south-islands (35) hold, so only the north fills one and the game invents the missing clubs elsewhere.
 **Principle:** P3
+
+## DEC-9: The almanac starts at 1948-49 and is called Italian Serie B
+**Status:** Active
+**Context:** the Italian Wikipedia has a single-table page, a roster page for every club-season and a statistics table on 404 of 434 of them for the 22 seasons from 1948-49 to 1969-70, which holds about 2,250 more players and 23 more club names. The seasons of 1946-47 and 1947-48 were played in groups and have no such table. The name "Serie B Almanac" does not say which country's league it is, and the user asked for "Italian Serie B".
+**Decision:** the range is 1948-49 to 2025-26, built by the same pipeline, the same scale and the same sources as 1970-71 onwards; the manifest `name` is "Italian Serie B", the public repository `bartolomeo-roberti/italian-serie-b`, the working repository `bartolomeo-roberti/italian-serie-b-dev`. The release is v0.3.0.
+**Consequence:** the old repository name is never created again, so GitHub's redirects keep careers of the games that stored it working (the game's advice, 2026-12-25); the commits and tags of v0.1.0 to v0.2.0 stay reachable; the topic `open-football-almanac` stays. A career begun on v0.2.0 keeps showing "Serie B Almanac"; a new one shows the new name from v0.3.0. Players of the 1950s and 1960s are rated on the scale of the 1970s onwards, so "the best the league has had" now includes them.
+**Principle:** P3
+

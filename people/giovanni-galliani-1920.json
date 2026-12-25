@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Giovanni Galliani" },
+  "born": "1920",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 23,
+    "primeYear": 1946,
+    "mainClub": "us-1913-seregno-calcio-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 118,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 99,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 23,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 118,
+        "vision": 61,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
+      },
+      "goalkeeping": {
+        "reflexes": 61,
+        "shotStopping": 61,
+        "handling": 42,
+        "parrying": 42,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 80,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1939/40", "club": "us-1913-seregno-calcio-1913" },
+      { "season": "1940/41", "club": "us-1913-seregno-calcio-1913" },
+      { "season": "1941/42", "club": "us-1913-seregno-calcio-1913" },
+      { "season": "1945/46", "club": "us-1913-seregno-calcio-1913" },
+      { "season": "1946/47", "club": "us-1913-seregno-calcio-1913" },
+      { "season": "1947/48", "club": "us-1913-seregno-calcio-1913" },
+      { "season": "1948/49", "club": "us-1913-seregno-calcio-1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q19884112" }
+  ]
+}

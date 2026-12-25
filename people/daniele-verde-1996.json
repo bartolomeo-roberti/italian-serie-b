@@ -7,12 +7,12 @@
     "role": "forward",
     "mainPosition": "RFW",
     "foot": "left",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2016,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 213,
         "finishing": 156,
         "longShots": 175,
@@ -20,43 +20,43 @@
         "longPassing": 137,
         "crossing": 175,
         "heading": 80,
-        "tackling": 80,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 213,
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
         "balance": 175,
         "strength": 80,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 175,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 137,
+        "composure": 156,
+        "workRate": 118,
         "leadership": 118,
-        "flair": 194,
-        "determination": 137,
+        "flair": 213,
+        "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
-        "offTheBall": 156,
+        "marking": 61,
+        "offTheBall": 175,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 137,
+        "vision": 175,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,16 +76,16 @@
         "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2014/15", "clubName": "AS Roma" },
+      { "season": "2014/15", "club": "roma-1927" },
       { "season": "2015/16", "club": "pescara-1936", "apps": 7, "goals": 1 },
       { "season": "2016/17", "club": "u-s-avellino-1912-1912", "apps": 32, "goals": 8 },
       { "season": "2019/20", "clubName": "AEK Athens F.C." },

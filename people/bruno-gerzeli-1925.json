@@ -1,0 +1,103 @@
+{
+  "name": { "known": "Bruno Gerzeli" },
+  "born": "1925",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 61,
+    "primeYear": 1948,
+    "mainClub": "u-s-salernitana-1919-1919",
+    "attributes": {
+      "technical": {
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
+      },
+      "physical": {
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 175,
+        "balance": 137,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 99
+      },
+      "mental": {
+        "composure": 80,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 213,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 80,
+        "concentration": 61,
+        "thinkingSpeed": 99
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 23,
+        "offTheBall": 118,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 42,
+        "gameReading": 61,
+        "tacticalDiscipline": 61,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 42,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 118,
+        "professionalism": 80,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
+      }
+    },
+    "career": [
+      { "season": "1942/43", "clubName": "UFM Monfalcone" },
+      { "season": "1945/46", "clubName": "UFM Monfalcone" },
+      { "season": "1946/47", "club": "venezia-1907" },
+      { "season": "1947/48", "clubName": "A.S.D. Boca Ascesa Val Liona" },
+      { "season": "1947/48", "club": "fc-valdagno" },
+      { "season": "1948/49", "club": "u-s-salernitana-1919-1919", "apps": 9, "goals": 2 },
+      { "season": "1949/50", "club": "ss-juve-stabia-1907" },
+      { "season": "1950/51", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "1951/52", "club": "ssc-ancona-1905" },
+      { "season": "1952/53", "clubName": "Unión Magdalena" },
+      { "season": "1954/55", "clubName": "Valle d'Aosta Calcio" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3645773" }
+  ]
+}

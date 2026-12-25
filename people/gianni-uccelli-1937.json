@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Gianni Uccelli" },
+  "born": "1937",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1962,
+    "mainClub": "parma-1913",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 23,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 118,
+        "elevation": 175,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 137,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 137,
+        "aggression": 61,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 99,
+        "aerialCommand": 118,
+        "oneOnOnes": 80,
+        "gkPositioning": 99,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "ac-carpi-1909" },
+      { "season": "1958/59", "club": "ac-carpi-1909" },
+      { "season": "1959/60", "club": "ac-carpi-1909" },
+      { "season": "1960/61", "club": "ac-carpi-1909" },
+      { "season": "1961/62", "club": "parma-1913", "apps": 3, "conceded": 2 },
+      { "season": "1962/63", "club": "parma-1913", "apps": 3, "conceded": 5 },
+      { "season": "1963/64", "club": "parma-1913", "apps": 16, "conceded": 25 },
+      { "season": "1964/65", "club": "parma-1913" },
+      { "season": "1965/66", "club": "parma-1913" },
+      { "season": "1966/67", "club": "parma-1913" },
+      { "season": "1967/68", "club": "parma-1913" },
+      { "season": "1968/69", "club": "parma-1913" },
+      { "season": "1969/70", "club": "us-cremonese-1903" },
+      { "season": "1970/71", "club": "us-cremonese-1903" },
+      { "season": "1971/72", "club": "us-cremonese-1903" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q21123407" }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": { "known": "Bruno Ducati" },
+  "born": "1938",
+  "nationality": "ITA",
+  "appearance": { "height": 175 },
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 118,
+    "primeYear": 1964,
+    "mainClub": "potenza-calcio",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 42,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 118,
+        "robustness": 137
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 23,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 61,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 137,
+        "shotStopping": 137,
+        "handling": 118,
+        "parrying": 118,
+        "aerialCommand": 99,
+        "oneOnOnes": 99,
+        "gkPositioning": 118,
+        "distribution": 61,
+        "sweeping": 42,
+        "penaltySaving": 80
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
+      }
+    },
+    "career": [
+      { "season": "1956/57", "club": "calcio-lecco-1912-1912" },
+      { "season": "1957/58", "club": "parma-1913", "apps": 17, "conceded": 20 },
+      { "season": "1958/59", "club": "milan-1899" },
+      { "season": "1959/60", "club": "milan-1899" },
+      { "season": "1960/61", "club": "milan-1899" },
+      { "season": "1961/62", "club": "s-c-ravenna-sport-1913" },
+      { "season": "1962/63", "club": "s-c-ravenna-sport-1913" },
+      { "season": "1963/64", "club": "potenza-calcio", "apps": 12, "conceded": 8 },
+      { "season": "1964/65", "club": "potenza-calcio", "apps": 26, "conceded": 26 },
+      { "season": "1965/66", "clubName": "US Siracusa" },
+      { "season": "1966/67", "clubName": "US Siracusa" },
+      { "season": "1967/68", "clubName": "US Siracusa" },
+      { "season": "1968/69", "clubName": "US Siracusa" },
+      { "season": "1969/70", "clubName": "US Siracusa" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3645734" }
+  ]
+}

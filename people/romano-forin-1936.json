@@ -1,0 +1,101 @@
+{
+  "name": { "known": "Romano Forin" },
+  "born": "1936",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 42,
+    "primeYear": 1961,
+    "mainClub": "us-alessandria-calcio-1912-1912",
+    "attributes": {
+      "technical": {
+        "ballControl": 42,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
+        "longPassing": 42,
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
+      },
+      "physical": {
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 213,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 99,
+        "robustness": 118
+      },
+      "mental": {
+        "composure": 61,
+        "workRate": 213,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 61
+      },
+      "tactical": {
+        "positioning": 61,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 42,
+        "communication": 61,
+        "gameReading": 42,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
+      },
+      "goalkeeping": {
+        "reflexes": 42,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 23,
+        "aerialCommand": 7,
+        "oneOnOnes": 7,
+        "gkPositioning": 7,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 42
+      },
+      "intangibles": {
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 194,
+        "sportsmanship": 137,
+        "roleLearning": 80,
+        "consistency": 42,
+        "ambition": 175,
+        "bigGameTemperament": 42
+      }
+    },
+    "career": [
+      { "season": "1957/58", "club": "calcio-padova-1910" },
+      { "season": "1958/59", "clubName": "A.S.D. Mestrina 1929" },
+      { "season": "1959/60", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1960/61", "club": "f-c-crotone-1923" },
+      { "season": "1961/62", "club": "us-alessandria-calcio-1912-1912", "apps": 1, "goals": 0 },
+      { "season": "1962/63", "club": "f-c-crotone-1923" },
+      { "season": "1963/64", "club": "f-c-crotone-1923" },
+      { "season": "1964/65", "clubName": "A.S.D. Mestrina 1929" },
+      { "season": "1965/66", "clubName": "A.S.D. Mestrina 1929" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3940664" }
+  ]
+}

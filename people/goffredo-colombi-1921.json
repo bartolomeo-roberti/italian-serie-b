@@ -1,0 +1,106 @@
+{
+  "name": { "known": "Goffredo Colombi" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "forward",
+    "mainPosition": "CFW",
+    "foot": "right",
+    "stature": 194,
+    "primeYear": 1950,
+    "mainClub": "spal-1907",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 42,
+        "sliding": 42
+      },
+      "physical": {
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 194,
+        "workRate": 99,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 213,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 23,
+        "handling": 42,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 42,
+        "gkPositioning": 23,
+        "distribution": 23,
+        "sweeping": 7,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1940/41", "clubName": "Acqui U.S. 1911" },
+      { "season": "1941/42", "club": "vigevano-calcio-1921" },
+      { "season": "1942/43", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1945/46", "clubName": "Casale FBC" },
+      { "season": "1946/47", "club": "us-cremonese-1903" },
+      { "season": "1947/48", "club": "us-cremonese-1903" },
+      { "season": "1948/49", "club": "venezia-1907", "apps": 26 },
+      { "season": "1949/50", "club": "spal-1907", "apps": 29, "goals": 20 },
+      { "season": "1950/51", "club": "spal-1907", "apps": 37, "goals": 9 },
+      { "season": "1951/52", "club": "spal-1907" },
+      { "season": "1952/53", "club": "spal-1907" },
+      { "season": "1953/54", "club": "novara-calcio-1908" },
+      { "season": "1954/55", "club": "novara-calcio-1908" },
+      { "season": "1956/57", "clubName": "U.S.D. Novese" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q1870862" }
+  ]
+}

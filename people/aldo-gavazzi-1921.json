@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Aldo Gavazzi" },
+  "born": "1921",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1950,
+    "mainClub": "catania-1908",
+    "attributes": {
+      "technical": {
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 99
+      },
+      "physical": {
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 118,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 7,
+        "shotStopping": 7,
+        "handling": 7,
+        "parrying": 7,
+        "aerialCommand": 23,
+        "oneOnOnes": 23,
+        "gkPositioning": 23,
+        "distribution": 7,
+        "sweeping": 42,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
+      }
+    },
+    "career": [
+      { "season": "1946/47", "club": "lecce-1908" },
+      { "season": "1947/48", "club": "lecce-1908" },
+      { "season": "1948/49", "club": "lecce-1908" },
+      { "season": "1949/50", "club": "catania-1908", "apps": 35, "goals": 4 },
+      { "season": "1950/51", "club": "catania-1908", "apps": 33, "goals": 12 },
+      { "season": "1951/52", "club": "catania-1908", "apps": 4, "goals": 1 },
+      { "season": "1952/53", "club": "taranto-sport-1927" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3609227" }
+  ]
+}

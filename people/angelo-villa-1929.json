@@ -1,0 +1,104 @@
+{
+  "name": { "known": "Angelo Villa" },
+  "born": "1929",
+  "nationality": "ITA",
+  "player": {
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 1955,
+    "mainClub": "asd-fanfulla-1874",
+    "attributes": {
+      "technical": {
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 118
+      },
+      "physical": {
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
+      },
+      "goalkeeping": {
+        "reflexes": 23,
+        "shotStopping": 7,
+        "handling": 23,
+        "parrying": 7,
+        "aerialCommand": 7,
+        "oneOnOnes": 23,
+        "gkPositioning": 7,
+        "distribution": 7,
+        "sweeping": 23,
+        "penaltySaving": 7
+      },
+      "intangibles": {
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1949/50", "club": "pro-sesto-1913-1913", "apps": 27, "goals": 1 },
+      { "season": "1950/51", "clubName": "A.C. Crema 1908" },
+      { "season": "1951/52", "club": "asd-fanfulla-1874", "apps": 29, "goals": 3 },
+      { "season": "1952/53", "club": "atalanta-1907" },
+      { "season": "1953/54", "club": "atalanta-1907" },
+      { "season": "1954/55", "club": "atalanta-1907" },
+      { "season": "1955/56", "club": "lazio-1900" },
+      { "season": "1956/57", "club": "spal-1907" },
+      { "season": "1957/58", "club": "spal-1907" },
+      { "season": "1958/59", "club": "spal-1907" },
+      { "season": "1959/60", "club": "pordenone-fc-1920" },
+      { "season": "1960/61", "club": "pro-sesto-1913-1913" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3617270" }
+  ]
+}

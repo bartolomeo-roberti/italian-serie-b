@@ -12,52 +12,52 @@
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 156,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
+        "longShots": 118,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 175,
-        "heading": 118,
-        "tackling": 175,
-        "sliding": 175
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
-        "acceleration": 213,
+        "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 137,
+        "strength": 99,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 137,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 137,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,17 +76,17 @@
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2006/07", "clubName": "AS Roma" },
-      { "season": "2006/07", "clubName": "AS Roma" },
+      { "season": "2006/07", "club": "roma-1927" },
+      { "season": "2006/07", "club": "roma-1927" },
       { "season": "2007/08", "club": "s-s-arezzo-1923", "apps": 10, "goals": 0 },
       { "season": "2007/08", "club": "us-sambenedettese-1923" },
       { "season": "2008/09", "club": "s-s-arezzo-1923", "apps": 29, "goals": 1 },
@@ -98,7 +98,7 @@
       { "season": "2013/14", "club": "varese-calcio-1910", "apps": 15, "goals": 1 },
       { "season": "2014/15", "club": "pescara-1936", "apps": 12, "goals": 0 },
       { "season": "2015/16", "club": "pescara-1936" },
-      { "season": "2016/17", "clubName": "AC Pavia 1911" }
+      { "season": "2016/17", "club": "ac-pavia-1911-ssd-1911" }
     ]
   },
   "sources": [

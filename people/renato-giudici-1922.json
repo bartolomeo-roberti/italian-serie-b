@@ -1,0 +1,99 @@
+{
+  "name": { "known": "Renato Giudici" },
+  "born": "1922",
+  "nationality": "ITA",
+  "player": {
+    "role": "goalkeeper",
+    "mainPosition": "GK",
+    "foot": "right",
+    "stature": 99,
+    "primeYear": 1951,
+    "mainClub": "associazione-calcio-stabia-1933",
+    "attributes": {
+      "technical": {
+        "ballControl": 23,
+        "dribbling": 7,
+        "finishing": 7,
+        "longShots": 7,
+        "shortPassing": 23,
+        "longPassing": 42,
+        "crossing": 7,
+        "heading": 7,
+        "tackling": 7,
+        "sliding": 7
+      },
+      "physical": {
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
+      },
+      "mental": {
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 175,
+        "thinkingSpeed": 137
+      },
+      "tactical": {
+        "positioning": 156,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
+      },
+      "goalkeeping": {
+        "reflexes": 118,
+        "shotStopping": 118,
+        "handling": 99,
+        "parrying": 80,
+        "aerialCommand": 61,
+        "oneOnOnes": 80,
+        "gkPositioning": 80,
+        "distribution": 7,
+        "sweeping": 7,
+        "penaltySaving": 61
+      },
+      "intangibles": {
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
+      }
+    },
+    "career": [
+      { "season": "1945/46", "club": "us-livorno-1915-1915" },
+      { "season": "1946/47", "club": "lucchese-1905-1905" },
+      { "season": "1947/48", "club": "pistoiese-fc-1921" },
+      { "season": "1948/49", "club": "u-s-avellino-1912-1912" },
+      { "season": "1951/52", "club": "associazione-calcio-stabia-1933", "apps": 26, "conceded": 54 },
+      { "season": "1952/53", "club": "us-livorno-1915-1915" },
+      { "season": "1953/54", "club": "us-livorno-1915-1915" }
+    ]
+  },
+  "sources": [
+    { "type": "wikidata", "reference": "Q3932685" }
+  ]
+}
