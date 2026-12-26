@@ -6,34 +6,34 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
-    "foot": "right",
+    "foot": "left",
     "stature": 213,
-    "primeYear": 1995,
+    "primeYear": 1998,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 156,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 232,
-        "longPassing": 194,
-        "crossing": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 213,
+        "crossing": 156,
         "heading": 118,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
+        "acceleration": 99,
         "agility": 137,
         "balance": 175,
-        "strength": 137,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 194,
@@ -41,7 +41,7 @@
         "leadership": 194,
         "flair": 137,
         "determination": 194,
-        "aggression": 118,
+        "aggression": 137,
         "bravery": 156,
         "stability": 175,
         "concentration": 194,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 156,
-        "offTheBall": 118,
+        "marking": 137,
+        "offTheBall": 137,
         "anticipation": 194,
-        "vision": 232,
+        "vision": 213,
         "decisions": 194,
         "communication": 194,
-        "gameReading": 232,
+        "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,12 +72,12 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 194,
         "versatility": 175,
         "adaptability": 194,
-        "injuryResistance": 156,
-        "sportsmanship": 194,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
         "roleLearning": 194,
         "consistency": 175,
         "ambition": 175,
@@ -85,8 +85,8 @@
       }
     },
     "career": [
-      { "season": "1989/90", "clubName": "Marconi Stallions FC" },
-      { "season": "1990/91", "clubName": "Marconi Stallions FC" },
+      { "season": "1989/90", "clubName": "Marconi Stallions FC", "apps": 22, "goals": 2 },
+      { "season": "1990/91", "clubName": "Marconi Stallions FC", "apps": 27, "goals": 2 },
       { "season": "1991/92", "clubName": "Club Brugge K.V." },
       { "season": "1992/93", "clubName": "Club Brugge K.V.", "apps": 5, "goals": 0 },
       { "season": "1993/94", "clubName": "Club Brugge K.V.", "apps": 27, "goals": 0 },
@@ -97,10 +97,10 @@
       { "season": "1998/99", "club": "lazio-1900", "apps": 5, "goals": 0 },
       { "season": "1999/00", "club": "acf-fiorentina-1926", "apps": 11, "goals": 0 },
       { "season": "2000/01", "clubName": "Middlesbrough F.C.", "apps": 24, "goals": 0 },
-      { "season": "2001/02", "clubName": "Middlesbrough F.C." },
+      { "season": "2001/02", "clubName": "Middlesbrough F.C.", "apps": 4, "goals": 0 },
       { "season": "2002/03", "clubName": "Watford F.C." },
-      { "season": "2002/03", "clubName": "Leeds United F.C." },
-      { "season": "2003/04", "club": "lr-vicenza-1902" },
+      { "season": "2002/03", "clubName": "Leeds United F.C.", "apps": 15, "goals": 0 },
+      { "season": "2003/04", "club": "lr-vicenza-1902", "apps": 28, "goals": 2 },
       { "season": "2004/05", "clubName": "KV Oostende" },
       { "season": "2004/05", "clubName": "Football Club Molenbeek Brussels Strombeek" },
       { "season": "2005/06", "clubName": "APOEL F.C." },

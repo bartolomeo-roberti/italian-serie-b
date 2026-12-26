@@ -5,7 +5,7 @@
   "appearance": { "height": 185 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "foot": "right",
     "stature": 194,
     "primeYear": 2011,
@@ -13,14 +13,14 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 80,
-        "finishing": 99,
-        "longShots": 80,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 80,
-        "heading": 194,
-        "tackling": 213,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
@@ -31,31 +31,31 @@
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 156,
-        "flexibility": 99,
+        "reactions": 175,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 156,
         "leadership": 156,
-        "flair": 61,
+        "flair": 118,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 61,
+        "offTheBall": 118,
         "anticipation": 194,
         "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
         "gameManagement": 156
       },
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -91,7 +91,7 @@
       { "season": "2005/06", "clubName": "CA Boca Juniors", "apps": 21, "goals": 4 },
       { "season": "2006/07", "clubName": "CA Boca Juniors", "apps": 21, "goals": 1 },
       { "season": "2007/08", "clubName": "CA Boca Juniors", "apps": 2, "goals": 0 },
-      { "season": "2007/08", "club": "catania-1908" },
+      { "season": "2007/08", "club": "catania-1908", "apps": 11, "goals": 0 },
       { "season": "2008/09", "club": "catania-1908", "apps": 36, "goals": 0 },
       { "season": "2009/10", "club": "catania-1908", "apps": 35, "goals": 1 },
       { "season": "2010/11", "club": "catania-1908", "apps": 36, "goals": 6 },
@@ -105,7 +105,7 @@
       { "season": "2016/17", "club": "u-c-sampdoria-1946", "apps": 36, "goals": 0 },
       { "season": "2017/18", "club": "u-c-sampdoria-1946", "apps": 34, "goals": 1 },
       { "season": "2018/19", "club": "empoli-fc-1920", "apps": 34, "goals": 2 },
-      { "season": "2019/20", "club": "us-livorno-1915-1915" },
+      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 5, "goals": 0 },
       { "season": "2020/21", "clubName": "Royal Excel Mouscron (-2022)", "apps": 24, "goals": 3 },
       { "season": "2021/22", "club": "virtus-entella-1914", "apps": 20, "goals": 0 }
     ]

@@ -12,15 +12,15 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
+        "dribbling": 175,
         "finishing": 232,
-        "longShots": 194,
-        "shortPassing": 118,
-        "longPassing": 80,
-        "crossing": 118,
-        "heading": 194,
-        "tackling": 61,
-        "sliding": 61
+        "longShots": 175,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 118,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
         "pace": 194,
@@ -28,35 +28,35 @@
         "agility": 175,
         "balance": 175,
         "strength": 175,
-        "stamina": 175,
-        "elevation": 175,
+        "stamina": 194,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
         "workRate": 175,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 175,
         "determination": 194,
-        "aggression": 118,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 61,
+        "positioning": 213,
+        "marking": 42,
         "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 118,
-        "decisions": 175,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,20 +72,20 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1964/65", "club": "spezia-calcio-1906" },
-      { "season": "1965/66", "club": "spezia-calcio-1906" },
+      { "season": "1964/65", "club": "spezia-calcio-1906", "apps": 26, "goals": 14 },
+      { "season": "1965/66", "club": "spezia-calcio-1906", "apps": 34, "goals": 22 },
       { "season": "1966/67", "club": "spezia-calcio-1906", "apps": 33, "goals": 10 },
       { "season": "1967/68", "club": "as-reggina-1914-1914", "apps": 28, "goals": 9 },
       { "season": "1968/69", "club": "as-reggina-1914-1914", "apps": 31, "goals": 11 },

@@ -15,25 +15,25 @@
         "ballControl": 194,
         "dribbling": 213,
         "finishing": 194,
-        "longShots": 175,
+        "longShots": 156,
         "shortPassing": 156,
-        "longPassing": 118,
+        "longPassing": 99,
         "crossing": 137,
-        "heading": 99,
+        "heading": 80,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 194,
-        "strength": 99,
+        "agility": 213,
+        "balance": 175,
+        "strength": 80,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 80,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
@@ -49,7 +49,7 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 194,
         "anticipation": 175,
         "vision": 156,
@@ -72,13 +72,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
@@ -86,7 +86,7 @@
     },
     "career": [
       { "season": "2007/08", "club": "cagliari-1920" },
-      { "season": "2007/08", "clubName": "A.S.D. Manfredonia Calcio 1932" },
+      { "season": "2007/08", "clubName": "A.S.D. Manfredonia Calcio 1932", "apps": 31, "goals": 10 },
       { "season": "2008/09", "club": "u-c-albinoleffe-1998", "apps": 18, "goals": 0 },
       { "season": "2009/10", "club": "cagliari-1920" },
       { "season": "2009/10", "club": "calcio-lecco-1912-1912", "apps": 30, "goals": 3 },
@@ -98,12 +98,12 @@
       { "season": "2015/16", "club": "cagliari-1920", "apps": 28, "goals": 10 },
       { "season": "2016/17", "club": "cagliari-1920", "apps": 34, "goals": 7 },
       { "season": "2017/18", "club": "cagliari-1920", "apps": 29, "goals": 2 },
-      { "season": "2018/19", "club": "cagliari-1920" },
-      { "season": "2018/19", "club": "u-c-sampdoria-1946" },
+      { "season": "2018/19", "club": "cagliari-1920", "apps": 14, "goals": 1 },
+      { "season": "2018/19", "club": "u-c-sampdoria-1946", "apps": 5, "goals": 0 },
       { "season": "2019/20", "club": "benevento-calcio-1929", "apps": 31, "goals": 13 },
       { "season": "2020/21", "club": "benevento-calcio-1929", "apps": 24, "goals": 4 },
       { "season": "2021/22", "club": "benevento-calcio-1929", "apps": 12, "goals": 1 },
-      { "season": "2022/23", "club": "feralpisalo-2009" },
+      { "season": "2022/23", "club": "feralpisalo-2009", "apps": 5, "goals": 0 },
       { "season": "2023/24", "club": "feralpisalo-2009", "apps": 11, "goals": 1 }
     ]
   },

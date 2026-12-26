@@ -12,35 +12,35 @@
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 137,
-        "finishing": 137,
-        "longShots": 156,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
         "shortPassing": 194,
-        "longPassing": 194,
+        "longPassing": 175,
         "crossing": 137,
         "heading": 156,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
         "reactions": 175,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 213,
-        "leadership": 194,
-        "flair": 99,
-        "determination": 213,
+        "leadership": 213,
+        "flair": 80,
+        "determination": 194,
         "aggression": 156,
         "bravery": 175,
         "stability": 175,
@@ -48,12 +48,12 @@
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 156,
-        "offTheBall": 156,
-        "anticipation": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
         "vision": 175,
-        "decisions": 194,
+        "decisions": 175,
         "communication": 194,
         "gameReading": 194,
         "tacticalDiscipline": 194,
@@ -72,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 194,
         "versatility": 156,
         "adaptability": 175,
@@ -85,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "2001/02", "club": "pistoiese-fc-1921" },
+      { "season": "2001/02", "club": "pistoiese-fc-1921", "apps": 4, "goals": 0 },
       { "season": "2002/03", "club": "pistoiese-fc-1921", "apps": 23, "goals": 0 },
       { "season": "2003/04", "club": "pistoiese-fc-1921", "apps": 18, "goals": 2 },
       { "season": "2004/05", "club": "pistoiese-fc-1921", "apps": 30, "goals": 3 },

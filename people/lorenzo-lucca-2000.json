@@ -6,8 +6,8 @@
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
-    "foot": "right",
-    "stature": 232,
+    "foot": "left",
+    "stature": 194,
     "primeYear": 2024,
     "mainClub": "pisa-sc-1909",
     "attributes": {
@@ -19,7 +19,7 @@
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 232,
+        "heading": 213,
         "tackling": 118,
         "sliding": 118
       },
@@ -27,16 +27,16 @@
         "pace": 99,
         "acceleration": 99,
         "agility": 99,
-        "balance": 118,
-        "strength": 232,
+        "balance": 137,
+        "strength": 213,
         "stamina": 156,
-        "elevation": 232,
+        "elevation": 213,
         "reactions": 175,
         "flexibility": 118,
         "robustness": 175
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 156,
         "leadership": 137,
         "flair": 137,
@@ -45,7 +45,7 @@
         "bravery": 175,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
@@ -54,7 +54,7 @@
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
@@ -74,7 +74,7 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
@@ -85,15 +85,15 @@
       }
     },
     "career": [
-      { "season": "2017/18", "club": "lr-vicenza-1902" },
-      { "season": "2019/20", "club": "palermo-1900" },
+      { "season": "2017/18", "club": "lr-vicenza-1902", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "club": "palermo-1900", "apps": 3, "goals": 1 },
       { "season": "2020/21", "club": "palermo-1900", "apps": 27, "goals": 13 },
       { "season": "2021/22", "club": "pisa-sc-1909", "apps": 30, "goals": 6 },
-      { "season": "2022/23", "clubName": "AFC Ajax" },
+      { "season": "2022/23", "clubName": "AFC Ajax", "apps": 14, "goals": 2 },
       { "season": "2023/24", "club": "udinese-1896", "apps": 37, "goals": 8 },
       { "season": "2024/25", "club": "udinese-1896", "apps": 33, "goals": 12 },
-      { "season": "2025/26", "club": "ssc-napoli-1926" },
-      { "season": "2025/26", "clubName": "Nottingham Forest" },
+      { "season": "2025/26", "club": "ssc-napoli-1926", "apps": 21, "goals": 1 },
+      { "season": "2025/26", "clubName": "Nottingham Forest", "apps": 4, "goals": 1 },
       { "season": "2026/27", "club": "ssc-napoli-1926", "apps": 12, "goals": 0 }
     ]
   },

@@ -16,13 +16,13 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
+        "dribbling": 194,
         "finishing": 213,
         "longShots": 232,
-        "shortPassing": 156,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 194,
-        "heading": 118,
+        "heading": 99,
         "tackling": 61,
         "sliding": 61
       },
@@ -32,35 +32,35 @@
         "agility": 194,
         "balance": 175,
         "strength": 156,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 137,
         "reactions": 194,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
         "workRate": 156,
-        "leadership": 175,
+        "leadership": 137,
         "flair": 213,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 175,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 61,
+        "positioning": 80,
+        "marking": 42,
         "offTheBall": 194,
         "anticipation": 194,
         "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 194
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -101,7 +101,7 @@
       { "season": "1983/84", "club": "ssc-napoli-1926", "apps": 19, "goals": 1 },
       { "season": "1984/85", "clubName": "Foligno Calcio", "apps": 15, "goals": 6 },
       { "season": "1985/86", "clubName": "Foligno Calcio", "apps": 17, "goals": 8 },
-      { "season": "1986/87", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "1986/87", "club": "unione-sportiva-catanzaro-1927", "apps": 29, "goals": 17 },
       { "season": "1987/88", "club": "unione-sportiva-catanzaro-1927", "apps": 35, "goals": 14 },
       { "season": "1988/89", "club": "unione-sportiva-catanzaro-1927", "apps": 34, "goals": 12 },
       { "season": "1989/90", "club": "unione-sportiva-catanzaro-1927", "apps": 28, "goals": 2 }
