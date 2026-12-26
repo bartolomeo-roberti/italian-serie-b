@@ -3,7 +3,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { coachOnlyDoc, coachProfile, personDoc, siblingIdOf } from '../../scripts/write-people.ts'
-import type { Doc } from '../../scripts/lib/almanac.ts'
+import { starsOf, type Doc } from '../../scripts/lib/almanac.ts'
+import { GK_CORE, gkKeepingForStature } from '../../scripts/lib/anchors.ts'
 
 function ratingOf(overrides: Doc = {}): Doc {
   return {
@@ -85,6 +86,39 @@ test('personDoc copies name and appearance from a legend sibling but never its r
   assert.equal(doc.player.foot, rating.foot)
   assert.equal(doc.player.primeYear, rating.primeYear)
   assert.deepEqual(doc.sources, [{ type: 'wikidata', reference: 'Q213007' }])
+})
+
+test('personDoc levels a goalkeeper on the current keeping rule without touching the other groups', () => {
+  const goalkeeping = Object.fromEntries(
+    [...GK_CORE, 'parrying', 'distribution', 'sweeping', 'penaltySaving'].map((a) => [a, 99]),
+  )
+  const rating = ratingOf({ mainPosition: 'GK', stature: 156, attributes: { ...ratingOf().attributes, goalkeeping } })
+  const doc = personDoc(personOf({ role: 'goalkeeper' }), rating, null, new Set(['milan-1899']))
+  const out = doc.player.attributes
+  const mean = GK_CORE.reduce((sum, a) => sum + starsOf(out.goalkeeping[a]), 0) / GK_CORE.length
+  assert.ok(Math.abs(mean - gkKeepingForStature(4.5)) <= 0.25, `mean ${mean} should be near ${gkKeepingForStature(4.5)}`)
+  for (const group of ['technical', 'physical', 'mental', 'tactical', 'intangibles']) {
+    assert.deepEqual(out[group], rating.attributes[group])
+  }
+})
+
+test('personDoc leaves a goalkeeper already inside his stature band unchanged', () => {
+  const goalkeeping = Object.fromEntries(
+    [...GK_CORE, 'parrying', 'distribution', 'sweeping', 'penaltySaving'].map((a) => [a, 194]),
+  )
+  for (const a of GK_CORE.slice(0, 2)) goalkeeping[a] = 213
+  const rating = ratingOf({ mainPosition: 'GK', stature: 156, attributes: { ...ratingOf().attributes, goalkeeping } })
+  const doc = personDoc(personOf({ role: 'goalkeeper' }), rating, null, new Set(['milan-1899']))
+  assert.deepEqual(doc.player.attributes.goalkeeping, goalkeeping)
+})
+
+test('personDoc keeps a defender\'s goalkeeping values', () => {
+  const goalkeeping = Object.fromEntries(
+    [...GK_CORE, 'parrying', 'distribution', 'sweeping', 'penaltySaving'].map((a) => [a, 7]),
+  )
+  const rating = ratingOf({ attributes: { ...ratingOf().attributes, goalkeeping } })
+  const doc = personDoc(personOf(), rating, null, new Set(['milan-1899']))
+  assert.deepEqual(doc.player.attributes.goalkeeping, goalkeeping)
 })
 
 test('personDoc takes height only for a non-legend with an integer between 140 and 215', () => {

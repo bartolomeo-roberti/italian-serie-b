@@ -7,7 +7,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { OUT, ROOT, args, commit, readJsonl, type Change, type Doc } from './lib/almanac.ts'
+import { OUT, ROOT, args, commit, ratingOf, readJsonl, starsOf, type Change, type Doc } from './lib/almanac.ts'
+import { levelKeeper } from './lib/anchors.ts'
 
 const isObject = (value: unknown): value is Doc =>
   Boolean(value) && typeof value === 'object' && !Array.isArray(value)
@@ -48,6 +49,19 @@ export function coachOnlyDoc(coach: Doc, rating: Doc, clubIds?: ReadonlySet<stri
   doc.coach = coachProfile(coach, rating, clubIds)
   doc.sources = [{ type: 'wikidata', reference: coach.q }]
   return doc
+}
+
+/** A rating's attributes with a goalkeeper's goalkeeping levelled to his stature under the current rule. */
+export function levelledAttributes(role: string, rating: Doc): Doc {
+  const attributes: Doc = structuredClone(rating.attributes)
+  if (role !== 'goalkeeper' || !isObject(attributes) || !isObject(attributes.goalkeeping)) return attributes
+  const keeping = attributes.goalkeeping
+  const row = Object.fromEntries(Object.entries(keeping).map(([a, v]) => [a, typeof v === 'number' ? starsOf(v) : v]))
+  const stature = typeof rating.stature === 'number' ? starsOf(rating.stature) : rating.stature
+  const levelled = levelKeeper(row, stature)
+  if (Object.keys(levelled).length === 0) return attributes
+  attributes.goalkeeping = Object.fromEntries(Object.entries(levelled).map(([a, v]) => [a, ratingOf(v)]))
+  return attributes
 }
 
 /** Builds one format person document from a research person, his rating and his sibling legend file when he is one. */
@@ -104,7 +118,7 @@ export function personDoc(
     stature: rating.stature,
     primeYear: rating.primeYear,
     mainClub: person.mainClub,
-    attributes: structuredClone(rating.attributes),
+    attributes: levelledAttributes(person.role, rating),
     career,
   }
 

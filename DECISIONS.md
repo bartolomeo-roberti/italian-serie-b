@@ -82,3 +82,19 @@
 **Decision:** the line opens with the Serie B figures of the rows that are Serie B seasons and says for how many seasons a count exists (`no count recorded` when none), lists the other clubs' appearances and goals apart, and names an unidentified club "a club not identified". The prompt says that a club not marked B is at another level, that the national team's caps are not in the line, and that a missing count is not a zero. The 2,067 players whose line changed in substance (no Serie B count, or other-club appearances at least 150 and at least their Serie B ones) were rated again; the other 6,088 keep their ratings.
 **Consequence:** two answers on the same evidence differ by 0.26 stars on average, so a half-star difference between two builds is noise; the 489 players with no Serie B count moved from 2.8 to 3.2 stars on average and the rest of the population did not move.
 **Principle:** P3
+
+
+## DEC-13: A keeper's core skills sit where the official almanac puts a keeper of his stature
+**Status:** Active
+**Context:** the game's balance run of v0.3.0 found the mean of a keeper's six core skills (reflexes, shotStopping, handling, aerialCommand, gkPositioning, oneOnOnes) 3 grid units over his stature in this almanac against 39 in the official one (keepers at 4 stars or more), because the rating step set the core mean equal to the stature. In the official almanac the core mean is 5.50 stars for a keeper of 4 stars, 5.70 for 4.5, 5.98 for 5, 6.23 for 5.5, 6.36 for 6, 6.71 for 6.5 and 6.92 for 7, with a spread of 0.15 to 0.24 within a stature. Outfield players' key skills already matched the official ones (finishing +24 against +21).
+**Decision:** the core mean of a keeper follows a table through these official means (`GK_KEEPING_KNOTS` in `scripts/lib/anchors.ts`), run down to a core of 1 at stature 1 because the official almanac has no keeper below 3.5 stars, and the ten goalkeeping skills move together to put it there. The levelling is applied again when a person file is written, so a change of the table reaches every stored rating without a model call. Stature is not touched.
+**Consequence:** at each stature from 4 to 7 stars the core mean of the keepers here is within 0.07 stars of the official almanac's; each of the ten skills is within 12 grid units of the official mean offset.
+**Principle:** P3
+
+
+## DEC-14: The scale is one for every era, and the prompt says so
+**Status:** Active
+**Context:** the 1,797 players born before 1940 averaged 3.8 stars against 4.2 to 4.4 for those born in 1940 to 1979. At equal Serie B seasons and a count in every season the cohort of the 1930s rated 0.2 to 0.3 stars under the 1940s, for every role, although they play as many appearances a season (21 to 22 against 22 to 24). The anchors named in the scale text are players of the 1970s to the 2010s, and the prompt did not say that a player of 1955 is judged against his own years.
+**Decision:** the prompt says that the scale is one for every era: a player is judged against the Serie B players of his own years, and is not rated lower because he played before the 1970s, because little is written about him or because only part of his career is in Serie B. The 1,797 players born before 1940 were rated again with it; the other 6,358 keep their ratings because a control of 60 players born in 1940 to 1969 did not move (-0.04).
+**Consequence:** the players born before 1940 average 3.98 stars (3.79 before) and 61% of them rate four stars or more (52% before). At equal seasons and a count in every season the cohort of the 1930s is 0.1 to 0.2 under the 1940s to 1950s for 2 or more seasons, and 0.4 under for a single season. No anchor of the scale text is older than 1950; none was added, so the scale text and the manifest are unchanged.
+**Principle:** P3

@@ -184,6 +184,11 @@ test('ratingPrompt states the club-level, missing-count and first-segment rules'
       '- The Serie B figures of the first segment cover Serie B seasons only; the appearances and goals at other clubs are listed apart.',
     ),
   )
+  assert.ok(
+    prompt.includes(
+      '- The scale is one for every era. Judge a player against the Serie B players of his own years: a regular starter of 1955 is rated like a regular starter of 2005, and a player is not rated lower because he played before the 1970s, because little is written about him or because only part of his career is in Serie B.',
+    ),
+  )
 })
 
 test('checkAnswer accepts a good answer and rejects off-grid values, wrong role, year and flatness', () => {
@@ -233,17 +238,47 @@ test('ratingsOf returns only MIDPOINTS values for outfielders and keepers', () =
 })
 
 test('a keeper keeping follows his stature', () => {
-  assert.equal(gkKeepingForStature(4), 4)
+  const knots: [number, number][] = [
+    [1, 1],
+    [3.5, 5.1],
+    [4, 5.5],
+    [4.5, 5.7],
+    [5, 6],
+    [5.5, 6.25],
+    [6, 6.35],
+    [6.5, 6.7],
+    [7, 6.9],
+  ]
+  for (const [stature, expected] of knots) {
+    assert.ok(
+      Math.abs(gkKeepingForStature(stature) - expected) <= 1e-9,
+      `gkKeepingForStature(${stature}) was ${gkKeepingForStature(stature)}, expected ${expected}`,
+    )
+  }
+  let previous = gkKeepingForStature(1)
+  for (let stature = 1.5; stature <= 7; stature += 0.5) {
+    const current = gkKeepingForStature(stature)
+    assert.ok(current >= previous, `gkKeepingForStature dropped at ${stature}: ${previous} -> ${current}`)
+    previous = current
+  }
   assert.equal(gkKeepingForStature(0), 0.5)
-  assert.equal(gkKeepingForStature(9), 7)
+  assert.equal(gkKeepingForStature(9), 6.9)
 
-  const keeper = goodAnswer('goalkeeper')
-  keeper.statureScore = 6
-  for (const attr of CATEGORY_GROUPS.goalkeeping) keeper[attr] = 4
-  const ratings = ratingsOf(keeper, true)
-  const mean =
-    GK_CORE.reduce((sum, attr) => sum + starsOf(ratings.attributes.goalkeeping[attr]), 0) / GK_CORE.length
-  assert.ok(Math.abs(mean - 6) <= 0.25, `six core mean was ${mean}`)
+  for (const stature of [2, 4, 5.5, 7]) {
+    const keeper = goodAnswer('goalkeeper')
+    keeper.statureScore = stature
+    for (const attr of CATEGORY_GROUPS.goalkeeping) keeper[attr] = 4
+    const ratings = ratingsOf(keeper, true)
+    const mean =
+      GK_CORE.reduce((sum, attr) => sum + starsOf(ratings.attributes.goalkeeping[attr]), 0) / GK_CORE.length
+    const target = gkKeepingForStature(stature)
+    const withinTarget = Math.abs(mean - target) <= 0.25
+    const atClamp = stature === 7 && mean === 7 - 0.25
+    assert.ok(
+      withinTarget || atClamp,
+      `stature ${stature}: six core mean was ${mean}, target ${target}`,
+    )
+  }
 })
 
 test('ratingPrompt carries the data rule and every SS_SCALE level', () => {

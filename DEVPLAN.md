@@ -326,7 +326,35 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 **Result:** the 2,067 players were rated again ($0.61 at list price, 7.3 million tokens): the 489 with no Serie B count went from 2.8 to 3.2 stars on average, the 1,578 with other-club appearances from 4.95 to 4.82, and the other 6,088 were left as they were. The share at 5.5 stars or more is 13.6% (13.7% before) and at 4.5 or more 40.4% (42.1%). Named players, v0.4.0 then v0.4.1: Batistuta 7, 7; Hagi 7, 7; Milito 7, 7; Francioso 6, 6; Stroppa 5.5, 6; Nappi 5, 5; Carparelli 5, 5. Not done here: the goalkeepers' skills against the official almanac and the 1940s-1950s, which football's balance run raised and which this evidence fix does not touch (the players born before 1940 average 3.8 stars against 4.2 to 4.4 for the 1940s to 1970s).
 
+**Published:** `v0.4.1` is `f9b92c5` of `bartolomeo-roberti/italian-serie-b`, latest release, asset identical to `build/almanac.json` at the tag.
+
 **Done when:** the named players are checked against evidence and the result is written in the plan.
+
+### M16: Level the goalkeepers' skills to the official almanac and check the players born before 1940, release v0.4.2 🔄
+
+**Why:** The game's balance run of v0.3.0 found goalkeepers' core skills well under the official almanac's at the same stature (core mean minus stature, goalkeepers at 4 stars or more: 3 against 39), which lets shots through (2.99 goals a match against 2.73, hat-tricks 21.3 against 16.4 per 380 matches). The players born before 1940 average 3.8 stars against 4.2 to 4.4 for those born in the 1940s to 1970s; the owner asked for both after M15.
+
+**Approach:** Measure first, on this almanac and on the official one with the same statistic: the goalkeepers' ten skills against stature, and the stars of the players born before 1940 against what the model reads (Serie B seasons, how many have a count, the era of the seasons). `levelKeeper` sets a keeper's six core skills on his stature, so the model's answers are not the cause and the fix goes in the levelling, with no model call. For the old players, fix the evidence or the prompt only where the measure shows the model misreads them, rate a sample, and re-rate only the players whose line changed.
+
+**Tasks:**
+- [x] Measure: the goalkeepers' skills against stature in both almanacs, and the stars of the players born before 1940 by Serie B seasons, counts and era
+- [x] Level the keepers' core skills to the official almanac's relation of core skills to stature; rebuild, validate, three flows
+- [x] Fix what the measure shows for the old players, compare a sample, re-rate the changed ones, rebuild, validate, three flows
+- [~] Release `v0.4.2`
+
+**Measured (keepers):** on v0.4.1 the mean of the six core skills minus stature, keepers at 4 stars or more, is 3 grid units here (420 keepers) and 39 in the official almanac (942), the figures football found; by stature the official core mean is 5.50 stars at 4, 5.70 at 4.5, 5.98 at 5, 6.23 at 5.5, 6.36 at 6, 6.71 at 6.5 and 6.92 at 7, and here it was 4.06, 4.61, 5.12, 5.61, 5.93, 6.43 and 6.87. The cause is `levelKeeper`, which put the core mean on the stature and ran only when a player was rated, so a stored rating kept the old level.
+
+**Measured (born before 1940, v0.4.1):** 1,797 players, mean 3.8 stars (50% at 4 or more for those born before 1930, 54% for the 1930s, against 73% to 80% for the 1940s to 1960s). The gap is not in the count of appearances: they play 21 to 22 appearances a season in Serie B, against 22 to 24 for the 1940s to 1960s. At equal Serie B seasons and a count in every season the cohort born in the 1930s rates 0.2 to 0.3 stars under the 1940s: 4.03 against 4.27 at 4 to 6 seasons, 4.35 against 4.59 at 7 to 10. It is the same for every role (goalkeepers 3.6, defenders and midfielders 3.8, forwards 3.9 against 4.1 to 4.3). The scale text has no anchor older than 1950: its anchors are players of the 1970s to 2010s.
+
+**Keepers:** `GK_KEEPING_KNOTS` gives the core mean by stature (DEC-13) and `personDoc` applies it when a file is written. At each stature from 4 to 7 stars the core mean is now 5.49, 5.69, 6.00, 6.16, 6.33, 6.70 and 6.87, within 0.07 of the official almanac's; each of the ten skills is within 12 grid units of the official mean offset (reflexes +59 against +53, handling +42 against +32, distribution -36 against -25). Three flows pass on the working tree (18, 27 and 157 tests).
+
+**Old players (sample):** one bullet added to the prompt, "the scale is one for every era" (DEC-14). 120 players born before 1940 and 60 born in 1940 to 1969 were rated with it ($0.05 at list price): the 120 went from 3.82 to 4.04 stars (+0.22; 50 up, 54 the same, 16 down) and the 60 controls from 4.45 to 4.41 (-0.04, inside the 0.26 of the model's own noise), so the rule moves only the era it names.
+
+**Result:** the 1,797 players born before 1940 were rated again, the 120 of the sample and 1,677 more ($0.49 at list price, 5.7 million tokens, none unrated): 3.79 to 3.98 stars on average (712 up, 859 the same, 226 down), 52% to 61% at four stars or more; goalkeepers 3.59 to 3.73, defenders 3.79 to 3.99, midfielders 3.79 to 4.02, forwards 3.86 to 4.02. The other 6,358 players are unchanged. Mean stars by birth decade are now 3.95 (before 1930), 4.02 (1930s), 4.18, 4.30, 4.41, 4.29, 4.24 and 3.80 (1990 and later). At equal seasons and a count in every season the 1930s cohort is 0.4 under the 1940s-1950s for a single Serie B season (3.83 against 4.20), 0.1 under for 2 to 3 (4.06 against 4.14), 0.2 for 4 to 6 (4.13 against 4.32) and 0.1 for 7 or more (4.47 against 4.59). Players at four stars or more: 5,416 of 8,155 (66.4%); 431 goalkeepers, 1,758 defenders, 1,917 midfielders, 1,310 forwards. Named, v0.4.1 then now: Guarneri 7, 7; Picchi 7, 7; Borel 7, 6.5; Nesti 6.5, 6; Anzolin 6.5, 6.5; Milani 6.5, 6; Pivatelli 6.5, 6.5; Fraschini 5, 5; Carminati 5, 5; Tonani 4.5, 4.5.
+
+Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 16.4 per 380 matches) football found slightly high; the keepers are the one cause measured here, and football's harness can say how much of it they were.
+
+**Done when:** the keepers' skill means sit within a grid step of the official almanac's at 4 stars or more, the result for the players born before 1940 is written here, and `v0.4.2` is the latest release.
 
 ## Out of scope
 

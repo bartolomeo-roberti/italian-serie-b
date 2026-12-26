@@ -6,26 +6,26 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 1948,
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 137,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 194,
-        "longPassing": 213,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 194,
         "crossing": 156,
         "heading": 118,
-        "tackling": 80,
+        "tackling": 137,
         "sliding": 118
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 137,
+        "agility": 118,
         "balance": 156,
         "strength": 137,
         "stamina": 156,
@@ -35,10 +35,10 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 213,
-        "workRate": 156,
-        "leadership": 156,
-        "flair": 175,
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 156,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
@@ -49,14 +49,14 @@
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 213,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 156,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -78,9 +78,9 @@
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [

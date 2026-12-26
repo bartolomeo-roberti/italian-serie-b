@@ -105,10 +105,36 @@ export const SS_SCALE_TEXT = [
   ...SS_SCALE.map(fmtSs),
 ].join('\n')
 
-// A keeper's keeping level equals his stature on this scale, held between 0.5 and 7.
+// A keeper's six core keeping skills sit on the keeping level that follows his stature on this scale.
 export const GK_CORE = ['reflexes', 'shotStopping', 'handling', 'aerialCommand', 'gkPositioning', 'oneOnOnes'] as const
 
-export const gkKeepingForStature = (stature: number): number => Math.max(0.5, Math.min(7, stature))
+// Core mean of the official almanac's keepers by stature (3.5 to 7); the line from (1, 1) to (3.5, 5.1) is this
+// almanac's own, since the official one has no keeper below 3.5.
+export const GK_KEEPING_KNOTS: readonly (readonly [number, number])[] = [
+  [1, 1],
+  [3.5, 5.1],
+  [4, 5.5],
+  [4.5, 5.7],
+  [5, 6],
+  [5.5, 6.25],
+  [6, 6.35],
+  [6.5, 6.7],
+  [7, 6.9],
+]
+
+/** A keeper's keeping level in stars: piecewise-linear through GK_KEEPING_KNOTS, clamped below 1 and above 7. */
+export const gkKeepingForStature = (stature: number): number => {
+  if (stature < 1) return Math.max(0.5, stature)
+  if (stature > 7) return GK_KEEPING_KNOTS[GK_KEEPING_KNOTS.length - 1][1]
+  for (let i = 1; i < GK_KEEPING_KNOTS.length; i++) {
+    const [x1, y1] = GK_KEEPING_KNOTS[i]
+    if (stature <= x1) {
+      const [x0, y0] = GK_KEEPING_KNOTS[i - 1]
+      return y0 + ((stature - x0) / (x1 - x0)) * (y1 - y0)
+    }
+  }
+  return GK_KEEPING_KNOTS[GK_KEEPING_KNOTS.length - 1][1]
+}
 
 const GK_TEN: readonly string[] = CATEGORY_GROUPS.goalkeeping
 const EPS = 1e-9
@@ -124,8 +150,8 @@ function keepingOf(k: Record<string, unknown>): number | null {
 
 /**
  * The ten goalkeeping attributes moved together by the fewest half-steps that bring the mean of the six core into the band
- * from a quarter of a star under the level of stature `lo` to a quarter over the level of `hi` (or closest to it), each held
- * between 0.5 and 7.0. A shape already in the band does not move.
+ * from a quarter of a star under `gkKeepingForStature(lo)` to a quarter over `gkKeepingForStature(hi)` (or closest to it),
+ * each held between 0.5 and 7.0. A shape already in the band does not move.
  */
 export function levelTo(attrs: Record<string, number>, lo: number, hi = lo): Record<string, number> {
   const bottom = gkKeepingForStature(lo) - 0.25, top = gkKeepingForStature(hi) + 0.25
@@ -143,7 +169,7 @@ export function levelTo(attrs: Record<string, number>, lo: number, hi = lo): Rec
 }
 
 /**
- * A keeper's ten goalkeeping attributes set on the keeping level of `stature` by `levelTo`. Returns the ten, or nothing
+ * A keeper's ten goalkeeping attributes set on `gkKeepingForStature(stature)` by `levelTo`. Returns the ten, or nothing
  * when the stature is off the 1–7 half-step grid or one of the ten is missing or off the 0.5–7.0 grid: a value out of
  * range is left for the validation to refuse, never clamped onto the scale here.
  */
