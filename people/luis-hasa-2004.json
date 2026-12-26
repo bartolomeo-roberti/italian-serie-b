@@ -5,32 +5,32 @@
   "appearance": { "height": 172 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
     "foot": "left",
-    "stature": 42,
+    "stature": 80,
     "primeYear": 2025,
     "mainClub": "carrarese-calcio-1908-1908",
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 194,
+        "longShots": 137,
+        "shortPassing": 213,
         "longPassing": 175,
-        "crossing": 175,
-        "heading": 118,
-        "tackling": 61,
-        "sliding": 80
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 99
       },
       "physical": {
         "pace": 156,
         "acceleration": 175,
         "agility": 194,
-        "balance": 156,
-        "strength": 61,
+        "balance": 175,
+        "strength": 80,
         "stamina": 137,
-        "elevation": 118,
+        "elevation": 80,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 118
@@ -38,26 +38,26 @@
       "mental": {
         "composure": 156,
         "workRate": 137,
-        "leadership": 118,
-        "flair": 213,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 194,
+        "vision": 213,
         "decisions": 156,
         "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,9 +74,9 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 118,

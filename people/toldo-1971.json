@@ -15,31 +15,31 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 232,
+    "stature": 250,
     "primeYear": 1999,
     "mainClub": "acf-fiorentina-1926",
     "attributes": {
       "technical": {
-        "ballControl": 23,
-        "dribbling": 7,
+        "ballControl": 42,
+        "dribbling": 23,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 7,
-        "heading": 7,
+        "shortPassing": 61,
+        "longPassing": 99,
+        "crossing": 23,
+        "heading": 23,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
-        "agility": 213,
-        "balance": 175,
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 175,
+        "balance": 137,
         "strength": 175,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 213,
+        "reactions": 232,
         "flexibility": 175,
         "robustness": 194
       },
@@ -47,25 +47,25 @@
         "composure": 213,
         "workRate": 156,
         "leadership": 194,
-        "flair": 61,
+        "flair": 42,
         "determination": 213,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 194,
         "stability": 194,
         "concentration": 213,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 23,
-        "offTheBall": 23,
+        "positioning": 213,
+        "marking": 7,
+        "offTheBall": 7,
         "anticipation": 213,
-        "vision": 137,
+        "vision": 99,
         "decisions": 194,
         "communication": 194,
-        "gameReading": 194,
+        "gameReading": 213,
         "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 250,
@@ -73,14 +73,14 @@
         "handling": 232,
         "parrying": 232,
         "aerialCommand": 232,
-        "oneOnOnes": 232,
+        "oneOnOnes": 250,
         "gkPositioning": 232,
-        "distribution": 175,
-        "sweeping": 156,
-        "penaltySaving": 232
+        "distribution": 194,
+        "sweeping": 175,
+        "penaltySaving": 213
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 194,
         "versatility": 99,
         "adaptability": 156,
@@ -89,7 +89,7 @@
         "roleLearning": 175,
         "consistency": 213,
         "ambition": 194,
-        "bigGameTemperament": 232
+        "bigGameTemperament": 213
       }
     },
     "career": [

@@ -13,8 +13,8 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RMF",
-    "foot": "right",
+    "mainPosition": "RAM",
+    "foot": "left",
     "stature": 250,
     "primeYear": 1982,
     "mainClub": "genoa-cfc-1893",
@@ -28,15 +28,15 @@
         "longPassing": 194,
         "crossing": 232,
         "heading": 80,
-        "tackling": 61,
-        "sliding": 80
+        "tackling": 80,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 232,
         "agility": 232,
-        "balance": 232,
-        "strength": 99,
+        "balance": 213,
+        "strength": 118,
         "stamina": 194,
         "elevation": 118,
         "reactions": 213,
@@ -47,7 +47,7 @@
         "composure": 213,
         "workRate": 194,
         "leadership": 194,
-        "flair": 232,
+        "flair": 250,
         "determination": 213,
         "aggression": 118,
         "bravery": 156,
@@ -56,15 +56,15 @@
         "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 61,
-        "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 213,
-        "decisions": 194,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
         "gameManagement": 175
       },
       "goalkeeping": {
@@ -82,12 +82,12 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 194,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 194,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 194,
-        "consistency": 194,
+        "consistency": 213,
         "ambition": 213,
         "bigGameTemperament": 232
       }

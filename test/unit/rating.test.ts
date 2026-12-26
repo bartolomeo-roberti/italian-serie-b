@@ -88,7 +88,7 @@ test('evidenceOf merges consecutive rows at a club and marks Serie B seasons', (
   }
   assert.equal(
     evidenceOf(fixture, clubName),
-    'Serie B: 5 seasons, 120 apps recorded, 14 goals · 1987-92 Brescia (B, 120 apps, 14 goals) · 1992-93 Other · 1993-94 Foreign Club',
+    'Serie B: 5 seasons, counts for 5: 120 apps, 14 goals · 1987-92 Brescia (B, 120 apps, 14 goals) · 1992-93 Other · 1993-94 Foreign Club',
   )
 })
 
@@ -101,9 +101,89 @@ test('evidenceOf does not print a keeper goals conceded', () => {
     career: [{ season: '2006/07', club: 'brescia', apps: 37, conceded: 21 }],
   }
   const line = evidenceOf(keeper, clubName)
-  assert.equal(line, 'Serie B: 1 seasons, 37 apps recorded, 0 goals · 2006-07 Brescia (B, 37 apps)')
+  assert.equal(line, 'Serie B: 1 season, counts for 1: 37 apps, 0 goals · 2006-07 Brescia (B, 37 apps)')
   assert.ok(!line.includes('conceded'))
   assert.ok(!line.includes('21'))
+})
+
+test('evidenceOf says when a count is missing', () => {
+  const clubName = () => ({ name: 'Brescia', seasons: new Set(['1960-61', '1961-62', '1962-63']) })
+  const fixture: Doc = {
+    id: 'p3',
+    role: 'forward',
+    bSeasons: 3,
+    career: [
+      { season: '1960/61', club: 'brescia' },
+      { season: '1961/62', club: 'brescia' },
+      { season: '1962/63', club: 'brescia' },
+    ],
+  }
+  assert.equal(evidenceOf(fixture, clubName), 'Serie B: 3 seasons, no count recorded · 1960-63 Brescia (B)')
+})
+
+test('evidenceOf states other-club counts apart from Serie B', () => {
+  const clubs: Record<string, { name: string; seasons: Set<string> }> = {
+    brescia: { name: 'Brescia', seasons: new Set(['1990-91']) },
+    other: { name: 'Other', seasons: new Set() },
+  }
+  const clubName = (id: string) => clubs[id]
+  const fixture: Doc = {
+    id: 'p4',
+    role: 'forward',
+    bSeasons: 1,
+    career: [
+      { season: '1990/91', club: 'brescia', apps: 10, goals: 2 },
+      { season: '1991/92', club: 'other', apps: 40, goals: 6 },
+    ],
+  }
+  assert.equal(
+    evidenceOf(fixture, clubName),
+    'Serie B: 1 season, counts for 1: 10 apps, 2 goals · Other clubs: 40 apps, 6 goals · 1990-91 Brescia (B, 10 apps, 2 goals) · 1991-92 Other (40 apps, 6 goals)',
+  )
+})
+
+test('evidenceOf does not show a bare Wikidata id as a club name', () => {
+  const fixture: Doc = {
+    id: 'p5',
+    role: 'forward',
+    bSeasons: 0,
+    career: [{ season: '2000/01', clubName: 'Q3625823', apps: 5, goals: 1 }],
+  }
+  const line = evidenceOf(fixture, () => undefined)
+  assert.ok(line.includes('2000-01 a club not identified (5 apps, 1 goals)'), line)
+  assert.ok(!line.includes('Q3625823'), line)
+})
+
+test('ratingPrompt states the club-level, missing-count and first-segment rules', () => {
+  const validYears = new Map<string, number[]>([['p1', [1994, 1995, 1996]]])
+  const prompt = ratingPrompt(
+    [
+      {
+        id: 'p1',
+        name: 'Test Player',
+        born: 1970,
+        role: 'forward',
+        nationality: 'ITA',
+        evidence: 'Serie B: 2 seasons, counts for 2: 30 apps, 7 goals · 1994-96 Club A (B, 30 apps, 7 goals)',
+      },
+    ],
+    validYears,
+  )
+  assert.ok(
+    prompt.includes(
+      '- A club not marked B is at another level (Serie A, a lower division, abroad) and the line does not say which: judge the level of each club and year from what you know of football. The caps of the national team are not in the line either: use what you know.',
+    ),
+  )
+  assert.ok(
+    prompt.includes(
+      '- A missing count means the data does not record it, never that he did not play. Counts are often missing for players born before 1960, and a season marked B with no count is a Serie B season all the same: judge him from his seasons, his clubs and what you know of him.',
+    ),
+  )
+  assert.ok(
+    prompt.includes(
+      '- The Serie B figures of the first segment cover Serie B seasons only; the appearances and goals at other clubs are listed apart.',
+    ),
+  )
 })
 
 test('checkAnswer accepts a good answer and rejects off-grid values, wrong role, year and flatness', () => {

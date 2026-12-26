@@ -24,9 +24,9 @@
         "dribbling": 213,
         "finishing": 250,
         "longShots": 232,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 232,
         "tackling": 61,
         "sliding": 61
@@ -40,32 +40,32 @@
         "stamina": 213,
         "elevation": 213,
         "reactions": 232,
-        "flexibility": 156,
-        "robustness": 213
+        "flexibility": 175,
+        "robustness": 194
       },
       "mental": {
         "composure": 232,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 213,
         "flair": 213,
-        "determination": 250,
-        "aggression": 175,
+        "determination": 232,
+        "aggression": 194,
         "bravery": 232,
         "stability": 213,
-        "concentration": 194,
-        "thinkingSpeed": 194
+        "concentration": 213,
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 232,
-        "marking": 42,
+        "marking": 61,
         "offTheBall": 232,
         "anticipation": 232,
         "vision": 175,
-        "decisions": 194,
-        "communication": 175,
+        "decisions": 213,
+        "communication": 194,
         "gameReading": 194,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -82,13 +82,13 @@
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 213,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 194,
+        "injuryResistance": 175,
         "sportsmanship": 194,
         "roleLearning": 175,
-        "consistency": 213,
-        "ambition": 232,
+        "consistency": 232,
+        "ambition": 213,
         "bigGameTemperament": 232
       }
     },

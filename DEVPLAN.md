@@ -302,21 +302,29 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 **Result:** 784 head coaches, 469 of them also players (the `coach` profile sits on the player's file) and 315 with a file of their own, with 2,024 spells at clubs of the almanac; 40 names left out (33 with no page, 7 without a birth year, a nationality or a human item; listed in `research/coaches-excluded.json`). The stature came from `deepseek/deepseek-v4.1-flash-1214` for $0.07 at list price. The first scale put 46% of the coaches at 2 stars or less, against the game's own almanac, which keeps most coaches between 2.5 and 4.5; the floor of the scale was lifted to 2.5 and all 784 were rated again: 84% now sit between 2.5 and 4.5, 25 at 6.5 or more. In Football Reborn 0.8.3 Franco Scoglio (4.5 stars), Luigi Cagni (4.5) and Bortolo Mutti (4.5) can be chosen as the player's manager and a career started with Scoglio reaches the career screen without a console error.
 
+**Published:** `v0.4.0` is `bc9c24f` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 30,222,355 bytes, identical to `build/almanac.json` at the tag; the topic and the tags `v0.1.0` to `v0.3.1` are kept.
+
 **Deviations:** `parseCoaches` was first written for entries that start with a flag template and missed 4% of the entries, the ones with no flag, and the pairs written `A-B`; both are read now (2,601 entries over 1,585 pages, 806 linked coaches). Checks PLY-001, CAR-001, CAR-002 and GAM-001 now skip a person with no player profile, since a coach who never played has no main club.
 
 **Done when:** `v0.4.0` is the latest release, Scoglio, Cagni and Mutti are coaches in it, and the three flows pass on the working tree and on the exported tree.
 
-### M15: Check the ratings of the stars and of the regulars, release v0.4.1
+### M15: Check the ratings of the stars and of the regulars, release v0.4.1 ✅
 
 **Why:** The owner doubts the stature given to the champions (Milito, Batistuta, Hagi) and to the regulars (Stroppa, Nappi, Francioso, Carparelli), and the game's balance run of v0.3.0 found goalkeepers too weak in their core skills, players with no recorded appearances rated low and the 1940s-1950s under-rated.
 
 **Approach:** Measure first where the evidence the model reads misleads it (the evidence line adds goals and appearances of every level into one "Serie B" total and carries neither the level of the club nor the caps of the national team), fix the evidence and the prompt, compare a sample of at least 40 named players before and after, and only then re-rate the changed ones with `rerate-changed.ts`.
 
 **Tasks:**
-- [ ] Measure: the stars of the named players against their evidence line, the share of players whose line counts lower-league goals, the 254 players with no appearances and the 1940s-1950s
-- [ ] Fix the evidence line and the prompt; compare a sample before and after
-- [ ] Re-rate the changed players, rebuild, validate, three flows
-- [ ] Release `v0.4.1`
+- [x] Measure: the stars of the named players against their evidence line, the share of players whose line counts lower-league goals, the players with no appearances and the 1940s-1950s
+- [x] Fix the evidence line and the prompt (Serie B counts apart from the other clubs', a missing count marked as unknown, a bare Wikidata id as club name replaced); rate a sample of at least 40 named players into a separate folder and compare with the ratings in force
+- [x] Re-rate the changed players (the 489 with no Serie B count and the 1,626 with other-club appearances at least 150 and at least their Serie B ones: 2,067 in all), rebuild, validate, three flows
+- [x] Release `v0.4.1`
+
+**Measured (v0.4.0, 8,155 players):** the stars range from 7 (50 players, 0.6%: Batistuta, Milito, Hagi among them, which is what the scale says of the world-class players who passed through Serie B) to 1; 13.7% rate 5.5 or more and 42% rate 4.5 or more. Francioso has 296 apps and 131 goals in Serie B rows (6 stars), Stroppa 164 apps in Serie B and four years of Serie A (5.5), Nappi 5, Carparelli 5. Three defects in what the model reads: the first figure of the line, labelled "Serie B", adds the appearances and goals of every level (2,757 players have 100 or more appearances below Serie B, mean stature 4.8, and 603 outfield players have 30 or more goals there, mean 5.3); 235 players have no count in any row, mean stature 1.8, 115 of them born before 1960; 127 career rows of 80 players name a club by a bare Wikidata id. Mean stature by birth decade: 3.7 for 1900-39, 4.2 for the 1940s, 4.4 for the 1950s and 1960s, 4.3 for the 1970s and 1980s, 3.8 for 1990 and later.
+
+**Sample (66 players, rated twice with the new line, $0.03 at list price):** two answers on the same evidence differ by 0.26 stars on average and 94% are within half a star, so a half-star move is noise. For the 48 players who have counts the mean is 4.4 before and after. For the 18 with no count anywhere it goes from 1.8 to 3.4. Named players, old, then the two new answers: Batistuta 7, 7, 7; Hagi 7, 7, 7; Milito 7, 6.5, 6.5; Francioso 6, 5, 5; Stroppa 5.5, 5.5, 4.5; Nappi 5, 4.5, 5; Carparelli 5, 5, 5. The change is therefore applied to the two groups whose evidence was wrong, not to everyone.
+
+**Result:** the 2,067 players were rated again ($0.61 at list price, 7.3 million tokens): the 489 with no Serie B count went from 2.8 to 3.2 stars on average, the 1,578 with other-club appearances from 4.95 to 4.82, and the other 6,088 were left as they were. The share at 5.5 stars or more is 13.6% (13.7% before) and at 4.5 or more 40.4% (42.1%). Named players, v0.4.0 then v0.4.1: Batistuta 7, 7; Hagi 7, 7; Milito 7, 7; Francioso 6, 6; Stroppa 5.5, 6; Nappi 5, 5; Carparelli 5, 5. Not done here: the goalkeepers' skills against the official almanac and the 1940s-1950s, which football's balance run raised and which this evidence fix does not touch (the players born before 1940 average 3.8 stars against 4.2 to 4.4 for the 1940s to 1970s).
 
 **Done when:** the named players are checked against evidence and the result is written in the plan.
 

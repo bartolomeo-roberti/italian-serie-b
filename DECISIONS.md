@@ -75,3 +75,10 @@
 **Consequence:** the world-size page of the game stops inventing the coaches the almanac holds; stature is the only rating, because the sources say nothing about tempo, pressing or mentality, and the game measures `developing` and `motivating` from the spells; the README no longer says "no coaches" and the manifest description names the head coaches (DEC-10 still holds: it says only what the almanac holds).
 **Principle:** P3
 
+
+## DEC-12: A rating reads Serie B figures apart from the other clubs', and a missing count is unknown
+**Status:** Active
+**Context:** the evidence line of v0.4.0 opened with "Serie B: N seasons, X apps recorded, Y goals", and X and Y added the rows of every level, so a player with 100 or more appearances below Serie B (2,757 of the 8,155) read as a Serie B veteran. A season with no count printed nothing, and a player with no count in any row (235) was rated 1.8 stars on average. 127 career rows of 80 players named a club by a bare Wikidata id.
+**Decision:** the line opens with the Serie B figures of the rows that are Serie B seasons and says for how many seasons a count exists (`no count recorded` when none), lists the other clubs' appearances and goals apart, and names an unidentified club "a club not identified". The prompt says that a club not marked B is at another level, that the national team's caps are not in the line, and that a missing count is not a zero. The 2,067 players whose line changed in substance (no Serie B count, or other-club appearances at least 150 and at least their Serie B ones) were rated again; the other 6,088 keep their ratings.
+**Consequence:** two answers on the same evidence differ by 0.26 stars on average, so a half-star difference between two builds is noise; the 489 players with no Serie B count moved from 2.8 to 3.2 stars on average and the rest of the population did not move.
+**Principle:** P3

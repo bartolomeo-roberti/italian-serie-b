@@ -6,58 +6,58 @@
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "left",
+    "foot": "right",
     "stature": 61,
     "primeYear": 2025,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 61,
-        "finishing": 42,
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
         "longShots": 42,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 61,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 42,
         "heading": 194,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 99,
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
         "balance": 118,
         "strength": 213,
-        "stamina": 137,
+        "stamina": 118,
         "elevation": 213,
-        "reactions": 118,
-        "flexibility": 99,
-        "robustness": 137
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 118
       },
       "mental": {
         "composure": 80,
         "workRate": 137,
         "leadership": 61,
-        "flair": 42,
-        "determination": 137,
+        "flair": 23,
+        "determination": 175,
         "aggression": 175,
         "bravery": 213,
         "stability": 99,
-        "concentration": 99,
+        "concentration": 80,
         "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 99,
         "marking": 118,
-        "offTheBall": 61,
-        "anticipation": 99,
-        "vision": 61,
+        "offTheBall": 42,
+        "anticipation": 80,
+        "vision": 42,
         "decisions": 80,
         "communication": 80,
         "gameReading": 80,
         "tacticalDiscipline": 99,
-        "gameManagement": 61
+        "gameManagement": 42
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 99,
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
         "adaptability": 99,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 99,
-        "consistency": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 61,
         "ambition": 137,
-        "bigGameTemperament": 80
+        "bigGameTemperament": 61
       }
     },
     "career": [
