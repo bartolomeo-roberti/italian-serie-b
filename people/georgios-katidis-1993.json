@@ -2,7 +2,7 @@
   "name": { "known": "Georgios Katidis" },
   "born": "1993",
   "nationality": "GRE",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -16,52 +16,52 @@
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 213,
-        "finishing": 156,
+        "finishing": 137,
         "longShots": 213,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 156,
+        "crossing": 137,
         "heading": 99,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 213,
-        "agility": 194,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
         "balance": 156,
-        "strength": 118,
-        "stamina": 137,
+        "strength": 99,
+        "stamina": 118,
         "elevation": 99,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 99
       },
       "mental": {
         "composure": 137,
         "workRate": 80,
         "leadership": 80,
         "flair": 213,
-        "determination": 137,
+        "determination": 118,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 99,
         "stability": 99,
-        "concentration": 80,
+        "concentration": 99,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 118,
         "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 118,
-        "vision": 156,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 175,
         "decisions": 118,
-        "communication": 99,
-        "gameReading": 99,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 80,
-        "gameManagement": 61
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,10 +77,10 @@
       },
       "intangibles": {
         "naturalFitness": 118,
-        "professionalism": 61,
-        "versatility": 137,
-        "adaptability": 118,
-        "injuryResistance": 118,
+        "professionalism": 80,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 99,
         "sportsmanship": 80,
         "roleLearning": 99,
         "consistency": 80,
@@ -91,18 +91,18 @@
     "career": [
       { "season": "2010/11", "clubName": "Aris Thessaloniki F.C." },
       { "season": "2010/11", "clubName": "Aris Thessaloniki F.C." },
-      { "season": "2011/12", "clubName": "Aris Thessaloniki F.C." },
-      { "season": "2011/12", "clubName": "Aris Thessaloniki F.C." },
+      { "season": "2011/12", "clubName": "Aris Thessaloniki F.C.", "apps": 12, "goals": 0 },
+      { "season": "2011/12", "clubName": "Aris Thessaloniki F.C.", "apps": 12, "goals": 0 },
       { "season": "2012/13", "clubName": "AEK Athens F.C.", "apps": 20, "goals": 2 },
       { "season": "2013/14", "club": "novara-calcio-1908", "apps": 10, "goals": 0 },
-      { "season": "2014/15", "clubName": "Levadiakos" },
-      { "season": "2014/15", "clubName": "Veria 1960" },
+      { "season": "2014/15", "clubName": "Levadiakos", "apps": 9, "goals": 1 },
+      { "season": "2014/15", "clubName": "Veria 1960", "apps": 4, "goals": 0 },
       { "season": "2015/16", "clubName": "Levadiakos F.C." },
       { "season": "2016/17", "clubName": "FF Jaro", "apps": 10, "goals": 3 },
       { "season": "2016/17", "clubName": "Panegialios FC" },
       { "season": "2017/18", "clubName": "SC Olympia Radotin", "apps": 22, "goals": 8 },
       { "season": "2018/19", "clubName": "FK Pribram", "apps": 7, "goals": 0 },
-      { "season": "2021/22", "clubName": "Pedes Irodotos" }
+      { "season": "2021/22", "clubName": "Pedes Irodotos", "apps": 11, "goals": 0 }
     ]
   },
   "sources": [

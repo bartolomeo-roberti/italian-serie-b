@@ -2,60 +2,61 @@
   "name": { "known": "Carmine Jacovazzo" },
   "born": "1920",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 99,
     "primeYear": 1947,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 42,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 99,
-        "heading": 61,
-        "tackling": 99,
-        "sliding": 99
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 118,
-        "strength": 99,
-        "stamina": 156,
-        "elevation": 80,
-        "reactions": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 118
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 137,
         "flair": 118,
-        "determination": 175,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
-        "offTheBall": 99,
-        "anticipation": 137,
-        "vision": 213,
-        "decisions": 156,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -71,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -98,7 +99,7 @@
       { "season": "1948/49", "club": "u-s-salernitana-1919-1919", "apps": 17, "goals": 0 },
       { "season": "1950/51", "clubName": "Unione Sportiva Antonio Toma Maglie" },
       { "season": "1951/52", "clubName": "Unione Sportiva Antonio Toma Maglie" },
-      { "season": "1952/53", "clubName": "Unione Sportiva Antonio Toma Maglie" }
+      { "season": "1952/53", "clubName": "Unione Sportiva Antonio Toma Maglie", "apps": 34, "goals": 0 }
     ]
   },
   "sources": [

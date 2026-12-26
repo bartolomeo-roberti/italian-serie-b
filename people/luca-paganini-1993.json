@@ -2,7 +2,7 @@
   "name": { "known": "Luca Paganini" },
   "born": "1993",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -12,18 +12,18 @@
       { "position": "RAM", "level": 2 }
     ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2016,
+    "stature": 137,
+    "primeYear": 2017,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
+        "dribbling": 175,
         "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 194,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
         "heading": 99,
         "tackling": 99,
         "sliding": 118
@@ -34,15 +34,15 @@
         "agility": 194,
         "balance": 156,
         "strength": 99,
-        "stamina": 194,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 156,
         "leadership": 118,
         "flair": 175,
         "determination": 156,
@@ -55,8 +55,8 @@
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 175,
-        "anticipation": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 137,
         "decisions": 137,
         "communication": 137,
@@ -77,22 +77,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2010/11", "club": "frosinone-calcio-1928" },
-      { "season": "2011/12", "club": "frosinone-calcio-1928" },
-      { "season": "2012/13", "club": "frosinone-calcio-1928" },
+      { "season": "2011/12", "club": "frosinone-calcio-1928", "apps": 1, "goals": 0 },
+      { "season": "2012/13", "club": "frosinone-calcio-1928", "apps": 8, "goals": 0 },
       { "season": "2013/14", "clubName": "S.S. Racing Club Fondi", "apps": 26, "goals": 3 },
       { "season": "2014/15", "club": "frosinone-calcio-1928", "apps": 29, "goals": 4 },
       { "season": "2015/16", "club": "frosinone-calcio-1928", "apps": 27, "goals": 2 },

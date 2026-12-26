@@ -2,62 +2,62 @@
   "name": { "known": "Andrea Boscolo" },
   "born": "1974",
   "nationality": "ITA",
-  "appearance": { "height": 165 },
+  "appearance": { "height": 165, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2002,
+    "stature": 118,
+    "primeYear": 2001,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
+        "longShots": 80,
+        "shortPassing": 213,
         "longPassing": 156,
         "crossing": 118,
-        "heading": 156,
-        "tackling": 194,
+        "heading": 118,
+        "tackling": 213,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 156,
+        "balance": 137,
         "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 99,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "leadership": 118,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 156,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 137,
         "vision": 137,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 213,
-        "gameManagement": 137
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 137,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -108,7 +108,7 @@
       { "season": "2007/08", "clubName": "Calcio Montebelluna 1919" },
       { "season": "2008/09", "clubName": "Casale FBC" },
       { "season": "2009/10", "clubName": "S.S.D. Calcio San Donà" },
-      { "season": "2010/11", "clubName": "Q4005296" }
+      { "season": "2010/11", "clubName": "Q4005296", "apps": 22, "goals": 0 }
     ]
   },
   "sources": [

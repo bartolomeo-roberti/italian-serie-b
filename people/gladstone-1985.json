@@ -2,7 +2,7 @@
   "name": { "known": "Gladstone" },
   "born": "1985",
   "nationality": "BRA",
-  "appearance": { "height": 184 },
+  "appearance": { "height": 184, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 80,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 156,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 137,
         "strength": 213,
         "stamina": 156,
-        "elevation": 213,
-        "reactions": 156,
-        "flexibility": 118,
-        "robustness": 137
+        "elevation": 194,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 156,
         "leadership": 118,
-        "flair": 118,
-        "determination": 175,
+        "flair": 99,
+        "determination": 194,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 213,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 175,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -75,13 +75,13 @@
         "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -101,14 +101,14 @@
       { "season": "2011/12", "clubName": "FC Vaslui" },
       { "season": "2012/13", "clubName": "ABC Futebol Clube" },
       { "season": "2013/14", "clubName": "Clube de Regatas Brasil" },
-      { "season": "2014/15", "clubName": "Associação Desportiva Cabofriense" },
-      { "season": "2014/15", "clubName": "Gil Vicente F.C." },
-      { "season": "2014/15", "clubName": "Gil Vicente F.C." },
+      { "season": "2014/15", "clubName": "Associação Desportiva Cabofriense", "apps": 2, "goals": 0 },
+      { "season": "2014/15", "clubName": "Gil Vicente F.C.", "apps": 4, "goals": 0 },
+      { "season": "2014/15", "clubName": "Gil Vicente F.C.", "apps": 4, "goals": 0 },
       { "season": "2015/16", "clubName": "Itumbiara Esporte Clube" },
       { "season": "2015/16", "clubName": "Guarani Futebol Clube" },
       { "season": "2016/17", "clubName": "Itumbiara Esporte Clube", "apps": 16, "goals": 2 },
       { "season": "2017/18", "clubName": "Botafogo FC", "apps": 11, "goals": 0 },
-      { "season": "2018/19", "clubName": "União Recreativa dos Trabalhadores (MG)" },
+      { "season": "2018/19", "clubName": "União Recreativa dos Trabalhadores (MG)", "apps": 14, "goals": 2 },
       { "season": "2019/20", "clubName": "Vitória FC" }
     ]
   },

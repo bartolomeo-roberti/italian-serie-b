@@ -2,7 +2,7 @@
   "name": { "known": "Stefano Bellè" },
   "born": "1976",
   "nationality": "ITA",
-  "appearance": { "height": 187 },
+  "appearance": { "height": 187, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -10,39 +10,39 @@
       { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2003,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 213,
-        "finishing": 175,
+        "dribbling": 175,
+        "finishing": 156,
         "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
         "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 194,
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
         "strength": 118,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 213,
+        "leadership": 137,
+        "flair": 175,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
@@ -53,14 +53,14 @@
       "tactical": {
         "positioning": 137,
         "marking": 80,
-        "offTheBall": 175,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 175,
+        "vision": 213,
         "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
+        "communication": 156,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,15 +75,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 175,
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -100,9 +100,9 @@
       { "season": "2003/04", "club": "pescara-1936", "apps": 37, "goals": 1 },
       { "season": "2004/05", "club": "us-grosseto-1912-1912", "apps": 34, "goals": 9 },
       { "season": "2005/06", "club": "frosinone-calcio-1928", "apps": 29, "goals": 6 },
-      { "season": "2006/07", "club": "frosinone-calcio-1928" },
-      { "season": "2007/08", "clubName": "A.S.D. Gallipoli Calcio" },
-      { "season": "2007/08", "club": "lucchese-1905-1905" },
+      { "season": "2006/07", "club": "frosinone-calcio-1928", "apps": 30, "goals": 0 },
+      { "season": "2007/08", "clubName": "A.S.D. Gallipoli Calcio", "apps": 11, "goals": 3 },
+      { "season": "2007/08", "club": "lucchese-1905-1905", "apps": 5, "goals": 0 },
       { "season": "2008/09", "clubName": "Atletico Roma F.C.", "apps": 18, "goals": 3 },
       { "season": "2009/10", "clubName": "Atletico Roma F.C.", "apps": 15, "goals": 1 }
     ]

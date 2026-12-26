@@ -2,7 +2,7 @@
   "name": { "known": "Domenico Labrocca" },
   "born": "1952",
   "nationality": "ITA",
-  "appearance": { "height": 173 },
+  "appearance": { "height": 173, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,31 +12,31 @@
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 118,
-        "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
-        "strength": 213,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 194,
+        "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 175,
         "leadership": 156,
         "flair": 80,
@@ -45,17 +45,17 @@
         "bravery": 194,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 80,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
+        "vision": 99,
+        "decisions": 137,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 137
       },
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,7 +99,7 @@
       { "season": "1981/82", "clubName": "US Siracusa", "apps": 33, "goals": 5 },
       { "season": "1982/83", "club": "catania-1908", "apps": 6, "goals": 0 },
       { "season": "1983/84", "club": "ssc-ancona-1905", "apps": 29, "goals": 1 },
-      { "season": "1984/85", "club": "fermana-fc-1920" }
+      { "season": "1984/85", "club": "fermana-fc-1920", "apps": 23 }
     ]
   },
   "sources": [

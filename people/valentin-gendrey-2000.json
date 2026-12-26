@@ -2,62 +2,62 @@
   "name": { "known": "Valentin Gendrey" },
   "born": "2000",
   "nationality": "FRA",
-  "appearance": { "height": 179 },
+  "appearance": { "height": 179, "skinTone": "dark" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2024,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 175,
+        "dribbling": 156,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 156,
         "longPassing": 156,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 99,
-        "tackling": 175,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
-        "balance": 175,
-        "strength": 175,
+        "balance": 156,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 156,
-        "reactions": 175,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,7 +91,7 @@
       { "season": "2023/24", "club": "lecce-1908", "apps": 37, "goals": 2 },
       { "season": "2024/25", "clubName": "TSG 1899 Hoffenheim", "apps": 22, "goals": 1 },
       { "season": "2025/26", "clubName": "TSG 1899 Hoffenheim", "apps": 8, "goals": 1 },
-      { "season": "2025/26", "clubName": "TSG 1899 Hoffenheim II" }
+      { "season": "2025/26", "clubName": "TSG 1899 Hoffenheim II", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

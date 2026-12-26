@@ -2,7 +2,7 @@
   "name": { "known": "Viorel Năstase" },
   "born": "1953",
   "nationality": "ROU",
-  "appearance": { "height": 179 },
+  "appearance": { "height": 179, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -18,46 +18,46 @@
         "longShots": 175,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 137,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
         "balance": 156,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 194,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 137,
-        "flair": 175,
+        "flair": 156,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
+        "marking": 80,
         "offTheBall": 213,
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,10 +73,10 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
@@ -99,7 +99,7 @@
       { "season": "1981/82", "club": "unione-sportiva-catanzaro-1927", "apps": 14, "goals": 1 },
       { "season": "1982/83", "club": "unione-sportiva-catanzaro-1927", "apps": 9, "goals": 1 },
       { "season": "1983/84", "club": "unione-sportiva-catanzaro-1927", "apps": 8, "goals": 1 },
-      { "season": "1984/85", "clubName": "FC Red Bull Salzburg" }
+      { "season": "1984/85", "clubName": "FC Red Bull Salzburg", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

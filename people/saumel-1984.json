@@ -19,40 +19,40 @@
     "mainClub": "torino",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 118,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 118,
-        "heading": 156,
+        "heading": 137,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 118,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 213,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
         "leadership": 175,
         "flair": 80,
-        "determination": 213,
+        "determination": 194,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
@@ -63,8 +63,8 @@
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,16 +79,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 175,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,13 +99,13 @@
       { "season": "2006/07", "clubName": "SK Sturm Graz", "apps": 12, "goals": 1 },
       { "season": "2007/08", "clubName": "SK Sturm Graz", "apps": 30, "goals": 5 },
       { "season": "2008/09", "club": "torino", "apps": 19, "goals": 2 },
-      { "season": "2009/10", "club": "brescia-1911" },
+      { "season": "2009/10", "club": "brescia-1911", "apps": 10, "goals": 0 },
       { "season": "2009/10", "club": "torino", "apps": 11, "goals": 0 },
       { "season": "2010/11", "club": "torino" },
       { "season": "2011/12", "clubName": "MSV Duisburg" },
-      { "season": "2011/12", "clubName": "SK Sturm Graz" },
+      { "season": "2011/12", "clubName": "SK Sturm Graz", "apps": 15, "goals": 0 },
       { "season": "2012/13", "clubName": "SK Sturm Graz", "apps": 12, "goals": 2 },
-      { "season": "2013/14", "clubName": "SC Wiener Neustadt" },
+      { "season": "2013/14", "clubName": "SC Wiener Neustadt", "apps": 19, "goals": 0 },
       { "season": "2014/15", "clubName": "FC Wacker Innsbruck", "apps": 32, "goals": 2 },
       { "season": "2015/16", "clubName": "FC Wacker Innsbruck", "apps": 25, "goals": 1 },
       { "season": "2016/17", "clubName": "FC Wacker Innsbruck", "apps": 22, "goals": 2 }

@@ -2,13 +2,13 @@
   "name": { "known": "Fabiano" },
   "born": "1979",
   "nationality": "BRA",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2006,
+    "primeYear": 2003,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
@@ -16,10 +16,10 @@
         "dribbling": 118,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 118,
-        "heading": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
         "tackling": 213,
         "sliding": 194
       },
@@ -27,37 +27,37 @@
         "pace": 118,
         "acceleration": 118,
         "agility": 137,
-        "balance": 175,
+        "balance": 156,
         "strength": 194,
         "stamina": 213,
         "elevation": 156,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 156,
-        "flair": 99,
+        "flair": 118,
         "determination": 194,
         "aggression": 194,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
+        "positioning": 175,
+        "marking": 175,
         "offTheBall": 118,
-        "anticipation": 194,
+        "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,17 +91,17 @@
       { "season": "2000/01", "clubName": "Club Athletico Paranaense", "apps": 21, "goals": 1 },
       { "season": "2001/02", "clubName": "Club Athletico Paranaense", "apps": 21, "goals": 5 },
       { "season": "2002/03", "clubName": "São Paulo Futebol Clube", "apps": 37, "goals": 1 },
-      { "season": "2003/04", "clubName": "São Paulo FC" },
-      { "season": "2004/05", "club": "a-c-perugia-calcio-1905" },
-      { "season": "2004/05", "clubName": "Fenerbahçe Istanbul" },
-      { "season": "2005/06", "club": "s-s-arezzo-1923" },
+      { "season": "2003/04", "clubName": "São Paulo FC", "apps": 36, "goals": 1 },
+      { "season": "2004/05", "club": "a-c-perugia-calcio-1905", "apps": 12, "goals": 0 },
+      { "season": "2004/05", "clubName": "Fenerbahçe Istanbul", "apps": 14, "goals": 0 },
+      { "season": "2005/06", "club": "s-s-arezzo-1923", "apps": 9, "goals": 1 },
       { "season": "2006/07", "club": "genoa-cfc-1893", "apps": 35, "goals": 0 },
       { "season": "2007/08", "club": "genoa-cfc-1893", "apps": 28, "goals": 0 },
       { "season": "2008/09", "clubName": "RC Celta de Vigo", "apps": 10, "goals": 0 },
       { "season": "2008/09", "club": "genoa-cfc-1893" },
       { "season": "2008/09", "club": "as-reggina-1914-1914" },
-      { "season": "2009/10", "club": "lr-vicenza-1902" },
-      { "season": "2010/11", "clubName": "Guarani Futebol Clube" },
+      { "season": "2009/10", "club": "lr-vicenza-1902", "apps": 14, "goals": 0 },
+      { "season": "2010/11", "clubName": "Guarani Futebol Clube", "apps": 9, "goals": 0 },
       { "season": "2011/12", "clubName": "Criciúma Esporte Clube" }
     ]
   },

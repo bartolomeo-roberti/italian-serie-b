@@ -2,62 +2,62 @@
   "name": { "known": "Benito Zanutto" },
   "born": "1950",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1974,
+    "stature": 118,
+    "primeYear": 1973,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 61,
+        "ballControl": 118,
+        "dribbling": 80,
         "finishing": 61,
         "longShots": 61,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 80,
-        "heading": 213,
+        "crossing": 99,
+        "heading": 194,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
         "agility": 99,
-        "balance": 137,
-        "strength": 175,
-        "stamina": 137,
-        "elevation": 194,
-        "reactions": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 80,
-        "determination": 156,
-        "aggression": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 175,
         "bravery": 194,
-        "stability": 137,
-        "concentration": 137,
+        "stability": 156,
+        "concentration": 194,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
-        "offTheBall": 61,
-        "anticipation": 137,
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 80,
+        "anticipation": 175,
         "vision": 99,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -97,7 +97,7 @@
       { "season": "1977/78", "club": "novara-calcio-1908", "apps": 25, "goals": 1 },
       { "season": "1978/79", "club": "benevento-calcio-1929", "apps": 18, "goals": 0 },
       { "season": "1979/80", "club": "benevento-calcio-1929" },
-      { "season": "1979/80", "club": "sorrento-calcio-1945-1945" }
+      { "season": "1979/80", "club": "sorrento-calcio-1945-1945", "apps": 19, "goals": 0 }
     ]
   },
   "sources": [

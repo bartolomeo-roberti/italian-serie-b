@@ -2,7 +2,7 @@
   "name": { "known": "Raphael Martinho" },
   "born": "1988",
   "nationality": "BRA",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "LAM",
@@ -17,52 +17,52 @@
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
+        "ballControl": 194,
+        "dribbling": 213,
         "finishing": 156,
         "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 175,
-        "heading": 99,
+        "crossing": 194,
+        "heading": 80,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 99
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 213,
         "agility": 194,
-        "balance": 156,
+        "balance": 175,
         "strength": 99,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
+        "elevation": 80,
+        "reactions": 156,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 118,
         "flair": 213,
         "determination": 156,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 137,
         "vision": 156,
         "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -80,7 +80,7 @@
         "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
@@ -91,8 +91,8 @@
     },
     "career": [
       { "season": "2008/09", "clubName": "Paulista Futebol Clube" },
-      { "season": "2008/09", "clubName": "Votoraty Futebol Clube" },
-      { "season": "2009/10", "clubName": "Paulista Futebol Clube" },
+      { "season": "2008/09", "clubName": "Votoraty Futebol Clube", "apps": 25, "goals": 4 },
+      { "season": "2009/10", "clubName": "Paulista Futebol Clube", "apps": 6, "goals": 0 },
       { "season": "2010/11", "club": "catania-1908", "apps": 11, "goals": 0 },
       { "season": "2011/12", "club": "catania-1908" },
       { "season": "2011/12", "clubName": "AC Cesena", "apps": 18, "goals": 0 },
@@ -101,10 +101,10 @@
       { "season": "2014/15", "club": "catania-1908", "apps": 20, "goals": 3 },
       { "season": "2015/16", "club": "ac-carpi-1909", "apps": 11, "goals": 0 },
       { "season": "2016/17", "club": "ssc-bari-1908", "apps": 12, "goals": 0 },
-      { "season": "2017/18", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2017/18", "club": "ascoli-calcio-1898-fc-1898", "apps": 9, "goals": 0 },
       { "season": "2017/18", "club": "ssc-bari-1908", "apps": 0, "goals": 0 },
       { "season": "2018/19", "clubName": "Esporte Clube São Bento (SP)", "apps": 10, "goals": 2 },
-      { "season": "2018/19", "club": "virtus-entella-1914" }
+      { "season": "2018/19", "club": "virtus-entella-1914", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

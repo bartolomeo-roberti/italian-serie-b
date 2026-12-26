@@ -2,7 +2,7 @@
   "name": { "known": "Giuseppe Maria Butti" },
   "born": "1963",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,51 +12,51 @@
     "mainClub": "como-1907",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 156,
-        "heading": 80,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
         "tackling": 137,
-        "sliding": 118
+        "sliding": 137
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
-        "strength": 137,
-        "stamina": 194,
-        "elevation": 80,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 137,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 118,
         "offTheBall": 137,
         "anticipation": 156,
-        "vision": 213,
-        "decisions": 175,
+        "vision": 156,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -95,13 +95,13 @@
       { "season": "1988/89", "club": "ss-barletta-1922-1922", "apps": 0, "goals": 0 },
       { "season": "1989/90", "clubName": "Vicenza Calcio", "apps": 25, "goals": 3 },
       { "season": "1990/91", "clubName": "Vicenza Calcio", "apps": 3, "goals": 0 },
-      { "season": "1991/92", "clubName": "Imolese Calcio 1919" },
+      { "season": "1991/92", "clubName": "Imolese Calcio 1919", "apps": 18, "goals": 0 },
       { "season": "1992/93", "clubName": "Casale FBC", "apps": 32, "goals": 0 },
-      { "season": "1993/94", "clubName": "FC Rieti 1936" },
+      { "season": "1993/94", "clubName": "FC Rieti 1936", "apps": 18, "goals": 1 },
       { "season": "1994/95", "club": "ac-pavia-1911-ssd-1911", "apps": 17, "goals": 0 },
       { "season": "1995/96", "club": "ac-pavia-1911-ssd-1911", "apps": 25, "goals": 0 },
       { "season": "1997/98", "clubName": "F.B.C. Casteggio Broni" },
-      { "season": "1998/99", "club": "ac-pavia-1911-ssd-1911" }
+      { "season": "1998/99", "club": "ac-pavia-1911-ssd-1911", "apps": 22, "goals": 1 }
     ]
   },
   "sources": [

@@ -2,7 +2,7 @@
   "name": { "known": "Nicola Donazzan" },
   "born": "1985",
   "nationality": "ITA",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
@@ -14,18 +14,18 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 213,
+        "longPassing": 99,
+        "crossing": 137,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 213,
+        "acceleration": 194,
         "agility": 156,
         "balance": 137,
         "strength": 118,
@@ -39,24 +39,24 @@
         "composure": 118,
         "workRate": 213,
         "leadership": 99,
-        "flair": 99,
-        "determination": 156,
+        "flair": 80,
+        "determination": 175,
         "aggression": 137,
-        "bravery": 137,
-        "stability": 118,
-        "concentration": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
+        "positioning": 118,
+        "marking": 118,
         "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
+        "anticipation": 118,
+        "vision": 99,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 99
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,7 +94,7 @@
       { "season": "2010/11", "club": "sassuolo-1920", "apps": 21, "goals": 0 },
       { "season": "2011/12", "club": "sassuolo-1920", "apps": 3, "goals": 0 },
       { "season": "2013/14", "club": "sassuolo-1920" },
-      { "season": "2013/14", "club": "mantova-1911-1911" },
+      { "season": "2013/14", "club": "mantova-1911-1911", "apps": 1, "goals": 0 },
       { "season": "2014/15", "club": "as-cittadella-1973", "apps": 4, "goals": 0 },
       { "season": "2015/16", "club": "as-cittadella-1973", "apps": 9, "goals": 0 }
     ]

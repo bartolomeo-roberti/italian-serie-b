@@ -2,26 +2,26 @@
   "name": { "known": "Daniele Liotti" },
   "born": "1994",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
     "stature": 137,
-    "primeYear": 2020,
+    "primeYear": 2021,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 137,
+        "dribbling": 156,
         "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 213,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 194,
         "heading": 99,
         "tackling": 137,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
@@ -33,7 +33,7 @@
         "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
@@ -50,7 +50,7 @@
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 175,
+        "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
         "decisions": 137,
@@ -76,8 +76,8 @@
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
@@ -85,22 +85,22 @@
       }
     },
     "career": [
-      { "season": "2010/11", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2010/11", "club": "unione-sportiva-catanzaro-1927", "apps": 5, "goals": 0 },
       { "season": "2012/13", "club": "cosenza-calcio-1914", "apps": 17, "goals": 0 },
       { "season": "2013/14", "club": "brindisi-fc-1912", "apps": 30, "goals": 0 },
       { "season": "2014/15", "club": "ss-juve-stabia-1907", "apps": 6, "goals": 0 },
       { "season": "2015/16", "club": "ss-juve-stabia-1907", "apps": 23, "goals": 0 },
-      { "season": "2016/17", "club": "feralpisalo-2009" },
-      { "season": "2016/17", "club": "ss-juve-stabia-1907" },
+      { "season": "2016/17", "club": "feralpisalo-2009", "apps": 9, "goals": 0 },
+      { "season": "2016/17", "club": "ss-juve-stabia-1907", "apps": 17, "goals": 1 },
       { "season": "2017/18", "club": "siracusa-calcio-1924-1924", "apps": 27, "goals": 5 },
       { "season": "2018/19", "club": "pisa-sc-1909", "apps": 15, "goals": 0 },
-      { "season": "2019/20", "club": "pisa-sc-1909" },
+      { "season": "2019/20", "club": "pisa-sc-1909", "apps": 14, "goals": 0 },
       { "season": "2020/21", "club": "as-reggina-1914-1914", "apps": 31, "goals": 5 },
       { "season": "2021/22", "club": "cosenza-calcio-1914", "apps": 18, "goals": 2 },
       { "season": "2022/23", "club": "as-reggina-1914-1914", "apps": 29, "goals": 1 },
-      { "season": "2023/24", "club": "u-s-avellino-1912-1912" },
-      { "season": "2024/25", "club": "u-s-avellino-1912-1912" },
-      { "season": "2024/25", "club": "fc-trapani-1905-1905" },
+      { "season": "2023/24", "club": "u-s-avellino-1912-1912", "apps": 15, "goals": 2 },
+      { "season": "2024/25", "club": "u-s-avellino-1912-1912", "apps": 15, "goals": 0 },
+      { "season": "2024/25", "club": "fc-trapani-1905-1905", "apps": 6, "goals": 0 },
       { "season": "2025/26", "club": "casertana-fc-1908", "apps": 31, "goals": 2 }
     ]
   },

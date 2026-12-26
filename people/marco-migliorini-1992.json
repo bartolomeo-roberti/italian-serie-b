@@ -2,23 +2,23 @@
   "name": { "known": "Marco Migliorini" },
   "born": "1992",
   "nationality": "ITA",
-  "appearance": { "height": 194 },
+  "appearance": { "height": 194, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2018,
+    "primeYear": 2019,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
+        "longPassing": 99,
+        "crossing": 61,
         "heading": 213,
         "tackling": 194,
         "sliding": 175
@@ -26,37 +26,37 @@
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 118,
+        "agility": 99,
         "balance": 137,
         "strength": 213,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 118,
+        "flair": 42,
         "determination": 194,
         "aggression": 175,
-        "bravery": 194,
-        "stability": 137,
-        "concentration": 156,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
-        "offTheBall": 118,
+        "marking": 194,
+        "offTheBall": 80,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 99,
         "decisions": 137,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,20 +76,20 @@
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2010/11", "clubName": "FC Zbrojovka Brno" },
+      { "season": "2010/11", "clubName": "FC Zbrojovka Brno", "apps": 5, "goals": 0 },
       { "season": "2011/12", "clubName": "FC Zbrojovka Brno" },
-      { "season": "2011/12", "clubName": "S.S. Chieti Calcio" },
+      { "season": "2011/12", "clubName": "S.S. Chieti Calcio", "apps": 30, "goals": 3 },
       { "season": "2012/13", "club": "torino" },
-      { "season": "2013/14", "club": "como-1907" },
+      { "season": "2013/14", "club": "como-1907", "apps": 10, "goals": 0 },
       { "season": "2014/15", "club": "ss-juve-stabia-1907", "apps": 33, "goals": 1 },
       { "season": "2015/16", "club": "u-s-avellino-1912-1912", "apps": 4, "goals": 0 },
       { "season": "2016/17", "club": "u-s-avellino-1912-1912", "apps": 10, "goals": 0 },
@@ -98,7 +98,7 @@
       { "season": "2019/20", "club": "u-s-salernitana-1919-1919", "apps": 27, "goals": 1 },
       { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 1, "goals": 0 },
       { "season": "2021/22", "club": "as-gubbio-1910-1913", "apps": 15, "goals": 1 },
-      { "season": "2022/23", "club": "us-sambenedettese-1923" }
+      { "season": "2022/23", "club": "us-sambenedettese-1923", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

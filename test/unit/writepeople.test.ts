@@ -428,3 +428,35 @@ test('personDoc sets the role to the line of the rated main position when there 
   assert.equal(doc.player.mainPosition, 'CAM')
   assert.equal(doc.player.role, 'midfielder')
 })
+
+test('personDoc adds a skin tone to an appearance with height, keeping the height', () => {
+  const doc = personDoc(personOf({ height: 180 }), ratingOf(), null, new Set(['milan-1899']), undefined, undefined, {
+    tone: 'dark',
+    from: 'photo',
+  })
+  assert.deepEqual(doc.appearance, { height: 180, skinTone: 'dark' })
+})
+
+test('personDoc creates an appearance when a skin tone is set and there is no height', () => {
+  const doc = personDoc(personOf({ height: undefined }), ratingOf(), null, new Set(['milan-1899']), undefined, undefined, {
+    tone: 'medium',
+    from: 'model',
+  })
+  assert.deepEqual(doc.appearance, { skinTone: 'medium' })
+})
+
+test('personDoc keeps the skin tone copied from the sibling legend unless the entry is the owner\'s', () => {
+  const person = personOf({ legend: true })
+  const copied = personDoc(person, ratingOf(), siblingLegend, new Set(['milan-1899']), undefined, undefined, {
+    tone: 'dark',
+    from: 'photo',
+  })
+  assert.deepEqual(copied.appearance, siblingLegend.appearance)
+  assert.equal(copied.appearance.skinTone, 'light')
+
+  const overridden = personDoc(person, ratingOf(), siblingLegend, new Set(['milan-1899']), undefined, undefined, {
+    tone: 'dark',
+    from: 'owner',
+  })
+  assert.deepEqual(overridden.appearance, { ...siblingLegend.appearance, skinTone: 'dark' })
+})

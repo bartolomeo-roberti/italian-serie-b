@@ -2,6 +2,7 @@
   "name": { "known": "Antonino Fiorile" },
   "born": "1946",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -11,52 +12,52 @@
     "mainClub": "sorrento-calcio-1945-1945",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 42,
-        "finishing": 23,
-        "longShots": 42,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 61,
-        "heading": 118,
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
         "tackling": 137,
         "sliding": 137
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 61,
-        "agility": 80,
-        "balance": 99,
-        "strength": 137,
-        "stamina": 156,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 118,
-        "flexibility": 99,
-        "robustness": 137
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
-        "composure": 99,
+        "composure": 118,
         "workRate": 213,
         "leadership": 137,
-        "flair": 23,
+        "flair": 118,
         "determination": 213,
         "aggression": 156,
-        "bravery": 213,
+        "bravery": 175,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 99
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
         "marking": 137,
-        "offTheBall": 42,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 61,
+        "vision": 118,
         "decisions": 118,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -71,20 +72,20 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 175,
-        "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 137,
+        "naturalFitness": 175,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 99,
-        "bigGameTemperament": 99
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1961/62", "club": "sorrento-calcio-1945-1945" },
+      { "season": "1961/62", "club": "sorrento-calcio-1945-1945", "apps": 3, "goals": 0 },
       { "season": "1963/64", "club": "sorrento-calcio-1945-1945" },
       { "season": "1964/65", "club": "sorrento-calcio-1945-1945" },
       { "season": "1965/66", "club": "sorrento-calcio-1945-1945" },

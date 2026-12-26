@@ -2,7 +2,7 @@
   "name": { "known": "Davide Falcioni" },
   "born": "1975",
   "nationality": "ITA",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
@@ -26,14 +26,14 @@
       "physical": {
         "pace": 61,
         "acceleration": 61,
-        "agility": 156,
+        "agility": 137,
         "balance": 137,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 175,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
         "reactions": 194,
-        "flexibility": 213,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
@@ -42,19 +42,19 @@
         "flair": 23,
         "determination": 156,
         "aggression": 99,
-        "bravery": 194,
+        "bravery": 156,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 7,
-        "offTheBall": 7,
+        "marking": 23,
+        "offTheBall": 23,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 61,
         "decisions": 137,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
@@ -62,45 +62,45 @@
       "goalkeeping": {
         "reflexes": 137,
         "shotStopping": 137,
-        "handling": 118,
+        "handling": 137,
         "parrying": 118,
         "aerialCommand": 99,
         "oneOnOnes": 99,
         "gkPositioning": 99,
-        "distribution": 80,
+        "distribution": 61,
         "sweeping": 61,
-        "penaltySaving": 99
+        "penaltySaving": 80
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
-        "versatility": 61,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1992/93", "clubName": "Alma Juventus Fano 1906" },
+      { "season": "1992/93", "clubName": "Alma Juventus Fano 1906", "apps": 1, "goals": 0 },
       { "season": "1993/94", "club": "parma-1913" },
       { "season": "1995/96", "clubName": "U.S. Olbia 1905", "apps": 33, "goals": 0 },
       { "season": "1996/97", "club": "juventus-1897", "apps": 1, "goals": 0 },
       { "season": "1997/98", "club": "treviso-f-b-c-1993-1909", "apps": 8, "conceded": 8 },
       { "season": "1998/99", "club": "us-livorno-1915-1915", "apps": 27, "goals": 0 },
       { "season": "1998/99", "club": "juventus-1897" },
-      { "season": "1998/99", "clubName": "Vicenza Calcio" },
+      { "season": "1998/99", "clubName": "Vicenza Calcio", "apps": 3, "goals": 0 },
       { "season": "1999/00", "club": "cosenza-calcio-1914" },
       { "season": "2000/01", "club": "juventus-1897" },
       { "season": "2001/02", "club": "cosenza-calcio-1914", "apps": 3, "goals": 0 },
       { "season": "2002/03", "club": "catania-1908", "apps": 1, "goals": 0 },
-      { "season": "2003/04", "clubName": "S.S. Real Montecchio" },
+      { "season": "2003/04", "clubName": "S.S. Real Montecchio", "apps": 4, "goals": 0 },
       { "season": "2004/05", "clubName": "Alma Juventus Fano 1906", "apps": 9, "goals": 0 },
-      { "season": "2006/07", "clubName": "U.S. Pergolese" },
-      { "season": "2007/08", "clubName": "Vis Pesaro dal 1898" }
+      { "season": "2006/07", "clubName": "U.S. Pergolese", "apps": 33, "goals": 0 },
+      { "season": "2007/08", "clubName": "Vis Pesaro dal 1898", "apps": 21, "goals": 0 }
     ]
   },
   "sources": [

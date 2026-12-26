@@ -15,7 +15,8 @@
     "otherPositions": [
       { "position": "CMF", "level": 3 },
       { "position": "LDM", "level": 3 },
-      { "position": "RDM", "level": 3 }
+      { "position": "RDM", "level": 3 },
+      { "position": "CDF", "level": 3 }
     ],
     "foot": "right",
     "stature": 175,
@@ -23,51 +24,51 @@
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 137,
+        "ballControl": 156,
+        "dribbling": 118,
         "finishing": 99,
-        "longShots": 156,
+        "longShots": 175,
         "shortPassing": 213,
         "longPassing": 213,
         "crossing": 137,
         "heading": 156,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 175,
+        "composure": 175,
+        "workRate": 156,
         "leadership": 175,
         "flair": 118,
-        "determination": 175,
-        "aggression": 137,
+        "determination": 156,
+        "aggression": 118,
         "bravery": 156,
         "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
-        "marking": 137,
-        "offTheBall": 118,
+        "marking": 156,
+        "offTheBall": 137,
         "anticipation": 175,
         "vision": 213,
         "decisions": 194,
         "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 175
       },
       "goalkeeping": {
@@ -83,14 +84,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "roleLearning": 175,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -121,7 +122,7 @@
       { "season": "2014/15", "club": "ssc-bari-1908", "apps": 35, "goals": 2 },
       { "season": "2015/16", "club": "ssc-bari-1908", "apps": 16, "goals": 0 },
       { "season": "2016/17", "clubName": "Hamilton Academical FC", "apps": 31, "goals": 2 },
-      { "season": "2017/18", "clubName": "Hamilton Academical FC" },
+      { "season": "2017/18", "clubName": "Hamilton Academical FC", "apps": 10, "goals": 0 },
       { "season": "2017/18", "clubName": "St. Mirren FC", "apps": 1, "goals": 0 }
     ]
   },

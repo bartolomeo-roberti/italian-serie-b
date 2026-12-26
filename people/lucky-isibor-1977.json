@@ -2,7 +2,7 @@
   "name": { "known": "Lucky Isibor" },
   "born": "1977",
   "nationality": "NGA",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "dark" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -26,14 +26,14 @@
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 156,
+        "agility": 137,
+        "balance": 137,
         "strength": 213,
         "stamina": 156,
-        "elevation": 175,
-        "reactions": 137,
+        "elevation": 137,
+        "reactions": 118,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 118,
@@ -41,17 +41,17 @@
         "leadership": 118,
         "flair": 137,
         "determination": 156,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
         "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
@@ -76,7 +76,7 @@
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 118,
@@ -86,12 +86,12 @@
     },
     "career": [
       { "season": "1995/96", "clubName": "AC Bellinzona" },
-      { "season": "1996/97", "clubName": "FC Koper" },
+      { "season": "1996/97", "clubName": "FC Koper", "apps": 12, "goals": 2 },
       { "season": "1997/98", "clubName": "Enosis Neon Paralimni FC", "apps": 27, "goals": 4 },
       { "season": "1998/99", "club": "a-c-reggiana-1919-1919", "apps": 4, "goals": 0 },
-      { "season": "1999/00", "clubName": "FC Dinamo Moscow" },
-      { "season": "1999/00", "club": "a-c-reggiana-1919-1919" },
-      { "season": "2000/01", "clubName": "Suwon Samsung Bluewings FC" },
+      { "season": "1999/00", "clubName": "FC Dinamo Moscow", "apps": 24, "goals": 1 },
+      { "season": "1999/00", "club": "a-c-reggiana-1919-1919", "apps": 4, "goals": 0 },
+      { "season": "2000/01", "clubName": "Suwon Samsung Bluewings FC", "apps": 5, "goals": 1 },
       { "season": "2002/03", "clubName": "FC Zürich" }
     ]
   },

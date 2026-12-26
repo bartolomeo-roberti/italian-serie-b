@@ -2,18 +2,18 @@
   "name": { "known": "Vincenzo Esposito" },
   "born": "1971",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1995,
+    "stature": 156,
+    "primeYear": 1994,
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 175,
@@ -26,10 +26,10 @@
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 137,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 194,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameReading": 194,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -92,7 +92,7 @@
       { "season": "1990/91", "club": "catania-1908", "apps": 28, "goals": 3 },
       { "season": "1991/92", "club": "u-s-avellino-1912-1912", "apps": 24, "goals": 1 },
       { "season": "1991/92", "club": "u-s-avellino-1912-1912", "apps": 24, "goals": 1 },
-      { "season": "1992/93", "club": "taranto-sport-1927" },
+      { "season": "1992/93", "club": "taranto-sport-1927", "apps": 4, "goals": 1 },
       { "season": "1993/94", "club": "hellas-verona-1903", "apps": 14, "goals": 0 },
       { "season": "1994/95", "club": "hellas-verona-1903", "apps": 29, "goals": 0 },
       { "season": "1995/96", "club": "ssc-ancona-1905", "apps": 34, "goals": 2 },

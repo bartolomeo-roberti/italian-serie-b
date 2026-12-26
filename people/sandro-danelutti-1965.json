@@ -2,7 +2,7 @@
   "name": { "known": "Sandro Danelutti" },
   "born": "1965",
   "nationality": "ITA",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -15,33 +15,33 @@
         "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
+        "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 137,
-        "stamina": 175,
+        "strength": 156,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
         "flair": 118,
         "determination": 213,
-        "aggression": 156,
+        "aggression": 194,
         "bravery": 194,
         "stability": 156,
         "concentration": 156,
@@ -56,7 +56,7 @@
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,10 +74,10 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
@@ -85,8 +85,8 @@
       }
     },
     "career": [
-      { "season": "1983/84", "club": "udinese-1896" },
-      { "season": "1984/85", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1983/84", "club": "udinese-1896", "apps": 8, "goals": 0 },
+      { "season": "1984/85", "club": "a-c-reggiana-1919-1919", "apps": 15, "goals": 0 },
       { "season": "1985/86", "club": "carrarese-calcio-1908-1908", "apps": 24, "goals": 2 },
       { "season": "1986/87", "club": "carrarese-calcio-1908-1908", "apps": 30, "goals": 4 },
       { "season": "1987/88", "club": "ssc-bari-1908", "apps": 4, "goals": 0 },

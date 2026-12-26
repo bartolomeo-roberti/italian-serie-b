@@ -2,13 +2,13 @@
   "name": { "known": "Luigi Bosco" },
   "born": "1922",
   "nationality": "ITA",
-  "appearance": { "height": 184 },
+  "appearance": { "height": 184, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1949,
+    "stature": 156,
+    "primeYear": 1948,
     "mainClub": "como-1907",
     "attributes": {
       "technical": {
@@ -16,47 +16,47 @@
         "dribbling": 80,
         "finishing": 42,
         "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 80,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 99,
-        "balance": 137,
-        "strength": 175,
+        "balance": 156,
+        "strength": 194,
         "stamina": 156,
         "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
-        "leadership": 137,
-        "flair": 61,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 213,
-        "thinkingSpeed": 118
+        "concentration": 194,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 61,
+        "offTheBall": 80,
         "anticipation": 175,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,25 +72,25 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1946/47", "club": "juventus-1897" },
+      { "season": "1946/47", "club": "juventus-1897", "apps": 4, "goals": 0 },
       { "season": "1947/48", "club": "como-1907", "apps": 26, "goals": 0 },
       { "season": "1948/49", "club": "como-1907", "apps": 35, "goals": 1 },
       { "season": "1949/50", "club": "como-1907", "apps": 34, "goals": 0 },
       { "season": "1950/51", "club": "como-1907", "apps": 9, "goals": 0 },
-      { "season": "1951/52", "club": "catania-1908" },
+      { "season": "1951/52", "club": "catania-1908", "apps": 3, "goals": 0 },
       { "season": "1951/52", "club": "lucchese-1905-1905" }
     ]
   },

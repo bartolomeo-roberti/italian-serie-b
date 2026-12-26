@@ -2,62 +2,62 @@
   "name": { "known": "Antonio Di Nardo" },
   "born": "1979",
   "nationality": "ITA",
-  "appearance": { "height": 162 },
+  "appearance": { "height": 162, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 175,
-    "primeYear": 2009,
+    "stature": 156,
+    "primeYear": 2010,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 213,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 99,
-        "crossing": 99,
-        "heading": 194,
+        "shortPassing": 156,
+        "longPassing": 80,
+        "crossing": 137,
+        "heading": 118,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
         "balance": 156,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 137,
+        "composure": 175,
+        "workRate": 213,
         "leadership": 137,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 137,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 80,
+        "positioning": 175,
+        "marking": 61,
         "offTheBall": 213,
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -103,9 +103,9 @@
       { "season": "2011/12", "club": "as-cittadella-1973", "apps": 24, "goals": 7 },
       { "season": "2011/12", "club": "calcio-padova-1910" },
       { "season": "2012/13", "club": "as-cittadella-1973", "apps": 20, "goals": 7 },
-      { "season": "2013/14", "clubName": "S.S.D. Ischia Isolaverde" },
+      { "season": "2013/14", "clubName": "S.S.D. Ischia Isolaverde", "apps": 14, "goals": 1 },
       { "season": "2014/15", "club": "ss-juve-stabia-1907" },
-      { "season": "2014/15", "club": "carrarese-calcio-1908-1908" },
+      { "season": "2014/15", "club": "carrarese-calcio-1908-1908", "apps": 21, "goals": 0 },
       { "season": "2015/16", "clubName": "S.S. Chieti Calcio" },
       { "season": "2016/17", "clubName": "A.S.D. Nerostellati Frattese" }
     ]

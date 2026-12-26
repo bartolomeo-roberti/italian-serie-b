@@ -2,25 +2,25 @@
   "name": { "known": "Carlo Gori" },
   "born": "1942",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1966,
+    "primeYear": 1967,
     "mainClub": "us-alessandria-calcio-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 118,
-        "tackling": 213,
+        "heading": 137,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
@@ -30,7 +30,7 @@
         "balance": 137,
         "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
         "robustness": 156
@@ -38,13 +38,13 @@
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 80,
-        "determination": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 213,
         "aggression": 175,
         "bravery": 175,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -57,7 +57,7 @@
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,8 +72,8 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
@@ -85,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "1961/62", "club": "us-livorno-1915-1915" },
+      { "season": "1961/62", "club": "us-livorno-1915-1915", "apps": 8, "goals": 0 },
       { "season": "1962/63", "club": "empoli-fc-1920" },
       { "season": "1963/64", "club": "empoli-fc-1920", "apps": 15, "goals": 1 },
       { "season": "1964/65", "club": "empoli-fc-1920", "apps": 34, "goals": 2 },

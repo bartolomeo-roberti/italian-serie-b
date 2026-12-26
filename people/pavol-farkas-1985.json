@@ -2,23 +2,23 @@
   "name": { "known": "Pavol Farkaš" },
   "born": "1985",
   "nationality": "SVK",
-  "appearance": { "height": 192 },
+  "appearance": { "height": 192, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2013,
+    "primeYear": 2010,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 99,
+        "dribbling": 80,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 213,
         "tackling": 194,
         "sliding": 175
@@ -32,31 +32,31 @@
         "stamina": 175,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
         "workRate": 175,
         "leadership": 137,
-        "flair": 80,
+        "flair": 118,
         "determination": 194,
-        "aggression": 194,
+        "aggression": 175,
         "bravery": 213,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,8 +91,8 @@
       { "season": "2006/07", "clubName": "FC Nitra", "apps": 19, "goals": 1 },
       { "season": "2007/08", "clubName": "FC Petržalka", "apps": 17, "goals": 0 },
       { "season": "2008/09", "clubName": "FC Nitra" },
-      { "season": "2008/09", "clubName": "FC Petrzalka" },
-      { "season": "2008/09", "clubName": "FC Vaslui (- 2014)" },
+      { "season": "2008/09", "clubName": "FC Petrzalka", "apps": 14, "goals": 0 },
+      { "season": "2008/09", "clubName": "FC Vaslui (- 2014)", "apps": 16, "goals": 2 },
       { "season": "2009/10", "clubName": "FC Vaslui", "apps": 14, "goals": 0 },
       { "season": "2010/11", "clubName": "FC Vaslui", "apps": 10, "goals": 0 },
       { "season": "2011/12", "clubName": "FC Vaslui", "apps": 19, "goals": 0 },

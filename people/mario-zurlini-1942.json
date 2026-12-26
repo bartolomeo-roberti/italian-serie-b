@@ -2,13 +2,13 @@
   "name": { "known": "Mario Zurlini" },
   "born": "1942",
   "nationality": "ITA",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 175,
-    "primeYear": 1968,
+    "primeYear": 1969,
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
@@ -24,40 +24,40 @@
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 118,
         "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 175
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 194,
         "flair": 61,
-        "determination": 194,
-        "aggression": 175,
+        "determination": 213,
+        "aggression": 156,
         "bravery": 194,
         "stability": 175,
         "concentration": 213,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 61,
-        "anticipation": 194,
+        "offTheBall": 80,
+        "anticipation": 175,
         "vision": 118,
         "decisions": 175,
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 194,
+        "professionalism": 213,
         "versatility": 118,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 194,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 194,
-        "ambition": 156,
-        "bigGameTemperament": 175
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -89,7 +89,7 @@
       { "season": "1962/63", "club": "parma-1913", "apps": 20, "goals": 1 },
       { "season": "1963/64", "club": "parma-1913", "apps": 36, "goals": 0 },
       { "season": "1964/65", "club": "ssc-napoli-1926", "apps": 15, "goals": 0 },
-      { "season": "1965/66", "club": "ssc-napoli-1926" },
+      { "season": "1965/66", "club": "ssc-napoli-1926", "apps": 3, "goals": 0 },
       { "season": "1966/67", "club": "ssc-napoli-1926", "apps": 3, "goals": 0 },
       { "season": "1967/68", "club": "ssc-napoli-1926", "apps": 11, "goals": 0 },
       { "season": "1968/69", "club": "ssc-napoli-1926", "apps": 27, "goals": 0 },
@@ -98,7 +98,7 @@
       { "season": "1971/72", "club": "ssc-napoli-1926", "apps": 30, "goals": 0 },
       { "season": "1972/73", "club": "ssc-napoli-1926", "apps": 30, "goals": 0 },
       { "season": "1973/74", "club": "ssc-napoli-1926", "apps": 23, "goals": 1 },
-      { "season": "1975/76", "club": "matera-1933-1933" },
+      { "season": "1975/76", "club": "matera-1933-1933", "apps": 31, "goals": 1 },
       { "season": "1976/77", "club": "matera-1933-1933", "apps": 33, "goals": 1 }
     ]
   },

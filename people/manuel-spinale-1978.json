@@ -2,30 +2,30 @@
   "name": { "known": "Manuel Spinale" },
   "born": "1978",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 156,
     "primeYear": 2007,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 118,
         "finishing": 118,
-        "longShots": 137,
+        "longShots": 118,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 118,
         "heading": 137,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 156,
@@ -36,27 +36,27 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 213,
         "leadership": 213,
-        "flair": 99,
-        "determination": 194,
-        "aggression": 156,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 175,
         "bravery": 175,
         "stability": 175,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
         "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 175,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
         "communication": 194,
         "gameReading": 175,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 194,
         "gameManagement": 175
       },
       "goalkeeping": {
@@ -72,26 +72,26 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 194,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1997/98", "clubName": "A.S.D. Giorgione Calcio 2000" },
-      { "season": "1997/98", "clubName": "A.S.D. Mestrina 1929" },
+      { "season": "1997/98", "clubName": "A.S.D. Giorgione Calcio 2000", "apps": 1 },
+      { "season": "1997/98", "clubName": "A.S.D. Mestrina 1929", "apps": 34 },
       { "season": "1998/99", "clubName": "A.S.D. Mestrina 1929", "apps": 15, "goals": 0 },
       { "season": "1999/00", "clubName": "Vis Pesaro dal 1898", "apps": 21, "goals": 0 },
-      { "season": "2000/01", "clubName": "Moncalieri Calcio" },
+      { "season": "2000/01", "clubName": "Moncalieri Calcio", "apps": 21, "goals": 0 },
       { "season": "2001/02", "clubName": "A.S.D. Biellese 1902", "apps": 32, "goals": 2 },
-      { "season": "2002/03", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "2002/03", "clubName": "A.S.D. Biellese 1902", "apps": 18, "goals": 0 },
       { "season": "2003/04", "club": "mantova-1911-1911", "apps": 28, "goals": 3 },
       { "season": "2004/05", "club": "mantova-1911-1911", "apps": 32, "goals": 4 },
       { "season": "2005/06", "club": "mantova-1911-1911", "apps": 29, "goals": 0 },
@@ -104,7 +104,7 @@
       { "season": "2012/13", "club": "mantova-1911-1911", "apps": 33, "goals": 1 },
       { "season": "2013/14", "club": "mantova-1911-1911", "apps": 28, "goals": 1 },
       { "season": "2014/15", "clubName": "ASD Villafranca Veronese", "apps": 32, "goals": 1 },
-      { "season": "2015/16", "clubName": "U.S. Darfo Boario S.S.D." }
+      { "season": "2015/16", "clubName": "U.S. Darfo Boario S.S.D.", "apps": 16, "goals": 1 }
     ]
   },
   "sources": [

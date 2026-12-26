@@ -2,6 +2,7 @@
   "name": { "known": "Seydou Fini" },
   "born": "2006",
   "nationality": "ITA",
+  "appearance": { "skinTone": "dark" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -18,15 +19,15 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 213,
-        "finishing": 137,
-        "longShots": 118,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 118,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 137,
         "heading": 80,
-        "tackling": 42,
-        "sliding": 42
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
@@ -37,15 +38,15 @@
         "stamina": 118,
         "elevation": 99,
         "reactions": 137,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 99
       },
       "mental": {
-        "composure": 118,
+        "composure": 99,
         "workRate": 118,
         "leadership": 61,
-        "flair": 194,
-        "determination": 137,
+        "flair": 213,
+        "determination": 118,
         "aggression": 80,
         "bravery": 99,
         "stability": 99,
@@ -53,15 +54,15 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 99,
         "marking": 42,
         "offTheBall": 137,
         "anticipation": 118,
         "vision": 118,
         "decisions": 99,
-        "communication": 80,
+        "communication": 99,
         "gameReading": 99,
-        "tacticalDiscipline": 80,
+        "tacticalDiscipline": 99,
         "gameManagement": 61
       },
       "goalkeeping": {
@@ -79,21 +80,21 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 118,
-        "sportsmanship": 137,
+        "sportsmanship": 118,
         "roleLearning": 137,
         "consistency": 80,
-        "ambition": 175,
-        "bigGameTemperament": 80
+        "ambition": 156,
+        "bigGameTemperament": 99
       }
     },
     "career": [
-      { "season": "2023/24", "club": "genoa-cfc-1893" },
-      { "season": "2024/25", "clubName": "Standard Liège" },
-      { "season": "2024/25", "clubName": "Excelsior Rotterdam" },
-      { "season": "2025/26", "club": "frosinone-calcio-1928" }
+      { "season": "2023/24", "club": "genoa-cfc-1893", "apps": 3, "goals": 0 },
+      { "season": "2024/25", "clubName": "Standard Liège", "apps": 9, "goals": 0 },
+      { "season": "2024/25", "clubName": "Excelsior Rotterdam", "apps": 36, "goals": 4 },
+      { "season": "2025/26", "club": "frosinone-calcio-1928", "apps": 8, "goals": 1 }
     ]
   },
   "sources": [

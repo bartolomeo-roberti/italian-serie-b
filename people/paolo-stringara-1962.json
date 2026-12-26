@@ -2,35 +2,35 @@
   "name": { "known": "Paolo Stringara" },
   "born": "1962",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 156,
-    "primeYear": 1989,
+    "primeYear": 1988,
     "mainClub": "bologna-1909",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 118,
-        "heading": 99,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
@@ -39,11 +39,11 @@
         "composure": 156,
         "workRate": 213,
         "leadership": 156,
-        "flair": 118,
+        "flair": 80,
         "determination": 213,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 156
       },
@@ -51,11 +51,11 @@
         "positioning": 175,
         "marking": 156,
         "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 156,
+        "anticipation": 175,
+        "vision": 137,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 194,
         "gameManagement": 156
       },
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -100,7 +100,7 @@
       { "season": "1992/93", "club": "bologna-1909", "apps": 17, "goals": 0 },
       { "season": "1993/94", "club": "u-s-avellino-1912-1912" },
       { "season": "1994/95", "clubName": "Valle d'Aosta Calcio", "apps": 15, "goals": 1 },
-      { "season": "1995/96", "clubName": "A.S.D. Boca Pietri" }
+      { "season": "1995/96", "clubName": "A.S.D. Boca Pietri", "apps": 15, "goals": 0 }
     ]
   },
   "coach": {

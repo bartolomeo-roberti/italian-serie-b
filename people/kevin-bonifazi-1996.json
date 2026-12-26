@@ -2,7 +2,7 @@
   "name": { "known": "Kevin Bonifazi" },
   "born": "1996",
   "nationality": "ITA",
-  "appearance": { "height": 187 },
+  "appearance": { "height": 187, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,13 +12,13 @@
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
+        "ballControl": 137,
+        "dribbling": 99,
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 80,
         "heading": 213,
         "tackling": 194,
         "sliding": 175
@@ -26,37 +26,37 @@
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
+        "agility": 99,
+        "balance": 137,
         "strength": 213,
         "stamina": 156,
-        "elevation": 194,
+        "elevation": 213,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 156,
         "leadership": 137,
-        "flair": 118,
+        "flair": 80,
         "determination": 175,
         "aggression": 175,
-        "bravery": 213,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 194,
-        "offTheBall": 118,
-        "anticipation": 156,
+        "offTheBall": 99,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,11 +72,11 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 99,
         "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 137,
@@ -86,17 +86,17 @@
     },
     "career": [
       { "season": "2013/14", "club": "siena-fc-1904" },
-      { "season": "2015/16", "club": "benevento-calcio-1929" },
-      { "season": "2015/16", "club": "casertana-fc-1908" },
+      { "season": "2015/16", "club": "benevento-calcio-1929", "apps": 3, "goals": 0 },
+      { "season": "2015/16", "club": "casertana-fc-1908", "apps": 8, "goals": 1 },
       { "season": "2016/17", "club": "spal-1907", "apps": 20, "goals": 3 },
       { "season": "2017/18", "club": "torino", "apps": 6, "goals": 0 },
       { "season": "2018/19", "club": "spal-1907", "apps": 27, "goals": 2 },
-      { "season": "2019/20", "club": "spal-1907" },
+      { "season": "2019/20", "club": "spal-1907", "apps": 14, "goals": 1 },
       { "season": "2020/21", "club": "udinese-1896", "apps": 30, "goals": 0 },
       { "season": "2021/22", "club": "bologna-1909", "apps": 22, "goals": 0 },
       { "season": "2022/23", "club": "bologna-1909", "apps": 13, "goals": 0 },
       { "season": "2023/24", "club": "bologna-1909" },
-      { "season": "2023/24", "club": "frosinone-calcio-1928" },
+      { "season": "2023/24", "club": "frosinone-calcio-1928", "apps": 7, "goals": 0 },
       { "season": "2024/25", "club": "sassuolo-1920" }
     ]
   },

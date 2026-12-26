@@ -2,7 +2,7 @@
   "name": { "known": "Marcelinho" },
   "born": "1987",
   "nationality": "BRA",
-  "appearance": { "height": 172 },
+  "appearance": { "height": 172, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -11,57 +11,57 @@
       { "position": "RFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2012,
+    "stature": 99,
+    "primeYear": 2018,
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 194,
         "dribbling": 213,
-        "finishing": 194,
-        "longShots": 175,
+        "finishing": 175,
+        "longShots": 213,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 175,
-        "heading": 61,
-        "tackling": 42,
-        "sliding": 61
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 194,
         "agility": 194,
-        "balance": 156,
-        "strength": 80,
-        "stamina": 137,
-        "elevation": 80,
-        "reactions": 175,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 118,
-        "leadership": 99,
+        "workRate": 137,
+        "leadership": 118,
         "flair": 213,
-        "determination": 137,
-        "aggression": 80,
-        "bravery": 99,
-        "stability": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 137,
         "concentration": 118,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 42,
-        "offTheBall": 175,
-        "anticipation": 156,
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 175,
         "decisions": 137,
         "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 99,
-        "gameManagement": 99
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,21 +76,21 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2005/06", "clubName": "Clube de Regatas do Flamengo" },
-      { "season": "2006/07", "clubName": "Atlético Madrid B" },
+      { "season": "2006/07", "clubName": "Atlético Madrid B", "apps": 2, "goals": 0 },
       { "season": "2007/08", "clubName": "E.C. Vitória" },
       { "season": "2007/08", "clubName": "Tombense Futebol Clube" },
       { "season": "2008/09", "clubName": "Kalamata F.C." },
@@ -101,17 +101,17 @@
       { "season": "2010/11", "clubName": "Xanthi F.C.", "apps": 26, "goals": 5 },
       { "season": "2011/12", "clubName": "Xanthi F.C.", "apps": 29, "goals": 3 },
       { "season": "2012/13", "clubName": "Xanthi F.C.", "apps": 25, "goals": 3 },
-      { "season": "2013/14", "clubName": "Baniyas SC" },
-      { "season": "2014/15", "club": "catania-1908" },
-      { "season": "2015/16", "clubName": "Atromitos F.C." },
-      { "season": "2016/17", "clubName": "Anápolis Futebol Clube" },
+      { "season": "2013/14", "clubName": "Baniyas SC", "apps": 11, "goals": 3 },
+      { "season": "2014/15", "club": "catania-1908", "apps": 9, "goals": 1 },
+      { "season": "2015/16", "clubName": "Atromitos F.C.", "apps": 25, "goals": 4 },
+      { "season": "2016/17", "clubName": "Anápolis Futebol Clube", "apps": 9, "goals": 1 },
       { "season": "2017/18", "clubName": "FC Pune City (diss.)", "apps": 15, "goals": 8 },
       { "season": "2018/19", "clubName": "FC Pune City (diss.)", "apps": 14, "goals": 6 },
       { "season": "2019/20", "clubName": "Hyderabad FC", "apps": 17, "goals": 7 },
       { "season": "2020/21", "clubName": "Mohun Bagan Super Giant" },
       { "season": "2020/21", "clubName": "Odisha FC", "apps": 8, "goals": 0 },
       { "season": "2021/22", "clubName": "NorthEast United FC" },
-      { "season": "2021/22", "clubName": "Rodos FC" }
+      { "season": "2021/22", "clubName": "Rodos FC", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

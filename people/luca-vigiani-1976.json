@@ -2,7 +2,7 @@
   "name": { "known": "Luca Vigiani" },
   "born": "1976",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
@@ -11,57 +11,57 @@
       { "position": "CAM", "level": 2 }
     ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2005,
+    "stature": 137,
+    "primeYear": 2004,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 99,
+        "dribbling": 175,
+        "finishing": 118,
         "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 213,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 118
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 175,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 156,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 156
+        "balance": 137,
+        "strength": 99,
+        "stamina": 156,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 156,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 99,
+        "positioning": 137,
+        "marking": 80,
         "offTheBall": 156,
-        "anticipation": 156,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,21 +76,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 194,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1994/95", "club": "acf-fiorentina-1926", "apps": 1, "goals": 0 },
-      { "season": "1995/96", "club": "acf-fiorentina-1926" },
+      { "season": "1995/96", "club": "acf-fiorentina-1926", "apps": 1, "goals": 0 },
       { "season": "1996/97", "clubName": "US Fiorenzuola 1922", "apps": 1, "goals": 0 },
       { "season": "1997/98", "clubName": "ASD FBC Saronno 1910", "apps": 22, "goals": 1 },
       { "season": "1998/99", "clubName": "Atletico Roma F.C.", "apps": 30, "goals": 1 },
@@ -102,12 +102,12 @@
       { "season": "2004/05", "club": "us-livorno-1915-1915", "apps": 33, "goals": 3 },
       { "season": "2005/06", "club": "as-reggina-1914-1914", "apps": 36, "goals": 0 },
       { "season": "2005/06", "club": "us-livorno-1915-1915" },
-      { "season": "2006/07", "club": "us-livorno-1915-1915" },
+      { "season": "2006/07", "club": "us-livorno-1915-1915", "apps": 15, "goals": 1 },
       { "season": "2007/08", "club": "as-reggina-1914-1914", "apps": 29, "goals": 5 },
       { "season": "2008/09", "club": "as-reggina-1914-1914", "apps": 19, "goals": 0 },
-      { "season": "2009/10", "club": "as-reggina-1914-1914" },
+      { "season": "2009/10", "club": "as-reggina-1914-1914", "apps": 14, "goals": 1 },
       { "season": "2010/11", "club": "carrarese-calcio-1908-1908", "apps": 25, "goals": 1 },
-      { "season": "2010/11", "club": "as-reggina-1914-1914" }
+      { "season": "2010/11", "club": "as-reggina-1914-1914", "apps": 19, "goals": 1 }
     ]
   },
   "sources": [

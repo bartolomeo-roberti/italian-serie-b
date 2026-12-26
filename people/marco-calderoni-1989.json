@@ -2,20 +2,20 @@
   "name": { "known": "Marco Calderoni" },
   "born": "1989",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 2018,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
-        "finishing": 99,
-        "longShots": 118,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 213,
@@ -24,13 +24,13 @@
         "sliding": 156
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 175,
         "agility": 156,
         "balance": 156,
         "strength": 118,
         "stamina": 213,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 175
@@ -51,13 +51,13 @@
         "positioning": 156,
         "marking": 137,
         "offTheBall": 156,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -80,8 +80,8 @@
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -101,10 +101,10 @@
       { "season": "2018/19", "club": "lecce-1908", "apps": 31, "goals": 0 },
       { "season": "2019/20", "club": "lecce-1908", "apps": 26, "goals": 3 },
       { "season": "2020/21", "club": "lecce-1908", "apps": 10, "goals": 1 },
-      { "season": "2021/22", "club": "lr-vicenza-1902" },
+      { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 16, "goals": 0 },
       { "season": "2022/23", "club": "ac-cesena", "apps": 28, "goals": 2 },
-      { "season": "2023/24", "club": "brindisi-fc-1912" },
-      { "season": "2023/24", "clubName": "Fermana FC" },
+      { "season": "2023/24", "club": "brindisi-fc-1912", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "clubName": "Fermana FC", "apps": 15, "goals": 0 },
       { "season": "2024/25", "clubName": "AC Nardò", "apps": 29, "goals": 2 },
       { "season": "2025/26", "clubName": "AC Nardò", "apps": 31, "goals": 0 }
     ]

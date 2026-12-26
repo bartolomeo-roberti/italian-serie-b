@@ -2,7 +2,7 @@
   "name": { "known": "Francesco Radio" },
   "born": "1953",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,13 +12,13 @@
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 175,
+        "dribbling": 156,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
         "heading": 99,
         "tackling": 156,
         "sliding": 137
@@ -26,12 +26,12 @@
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 137,
+        "agility": 156,
         "balance": 156,
-        "strength": 137,
+        "strength": 156,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
@@ -40,24 +40,24 @@
         "workRate": 213,
         "leadership": 156,
         "flair": 118,
-        "determination": 194,
+        "determination": 175,
         "aggression": 137,
         "bravery": 156,
         "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
         "marking": 137,
         "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 213,
-        "gameManagement": 137
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,19 +74,19 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1971/72", "clubName": "A.S.D. Imperia" },
-      { "season": "1972/73", "clubName": "Foligno Calcio" },
+      { "season": "1971/72", "clubName": "A.S.D. Imperia", "apps": 20, "goals": 1 },
+      { "season": "1972/73", "clubName": "Foligno Calcio", "apps": 31, "goals": 3 },
       { "season": "1973/74", "club": "empoli-fc-1920", "apps": 35, "goals": 3 },
       { "season": "1974/75", "club": "empoli-fc-1920", "apps": 37, "goals": 2 },
       { "season": "1975/76", "club": "us-sambenedettese-1923", "apps": 21, "goals": 0 },

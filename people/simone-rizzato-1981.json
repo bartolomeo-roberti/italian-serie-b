@@ -2,7 +2,7 @@
   "name": { "known": "Simone Rizzato" },
   "born": "1981",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "LMF",
@@ -12,56 +12,56 @@
     ],
     "foot": "left",
     "stature": 156,
-    "primeYear": 2013,
+    "primeYear": 2014,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 99,
+        "dribbling": 156,
+        "finishing": 80,
         "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 213,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 137
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 99,
-        "agility": 137,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
         "leadership": 156,
-        "flair": 118,
+        "flair": 137,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 137,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -80,24 +80,24 @@
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1998/99", "clubName": "Alma Juventus Fano 1906" },
-      { "season": "1999/00", "clubName": "Alma Juventus Fano 1906" },
-      { "season": "2000/01", "clubName": "Alma Juventus Fano 1906" },
+      { "season": "1998/99", "clubName": "Alma Juventus Fano 1906", "apps": 1, "goals": 0 },
+      { "season": "1999/00", "clubName": "Alma Juventus Fano 1906", "apps": 32, "goals": 2 },
+      { "season": "2000/01", "clubName": "Alma Juventus Fano 1906", "apps": 33, "goals": 4 },
       { "season": "2001/02", "clubName": "Vis Pesaro dal 1898", "apps": 31, "goals": 0 },
       { "season": "2002/03", "clubName": "Vis Pesaro dal 1898", "apps": 29, "goals": 2 },
       { "season": "2003/04", "club": "torino", "apps": 25, "goals": 0 },
       { "season": "2004/05", "club": "torino", "apps": 5, "goals": 0 },
-      { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927" },
-      { "season": "2006/07", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927", "apps": 21, "goals": 0 },
+      { "season": "2006/07", "club": "a-c-perugia-calcio-1905", "apps": 10, "goals": 0 },
       { "season": "2006/07", "club": "ssc-ancona-1905", "apps": 32, "goals": 2 },
       { "season": "2007/08", "club": "ssc-ancona-1905", "apps": 33, "goals": 2 },
       { "season": "2008/09", "club": "ssc-ancona-1905", "apps": 41, "goals": 1 },
@@ -111,7 +111,7 @@
       { "season": "2016/17", "club": "fc-trapani-1905-1905", "apps": 34, "goals": 1 },
       { "season": "2017/18", "club": "u-s-avellino-1912-1912", "apps": 13, "goals": 0 },
       { "season": "2018/19", "clubName": "Vis Pesaro 1898", "apps": 32, "goals": 1 },
-      { "season": "2020/21", "clubName": "AC Virtus Acquaviva" }
+      { "season": "2020/21", "clubName": "AC Virtus Acquaviva", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

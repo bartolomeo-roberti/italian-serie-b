@@ -2,7 +2,7 @@
   "name": { "known": "Daniele Verde" },
   "born": "1996",
   "nationality": "ITA",
-  "appearance": { "height": 169 },
+  "appearance": { "height": 169, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -12,57 +12,57 @@
       { "position": "RAM", "level": 3 },
       { "position": "LFW", "level": 3 }
     ],
-    "foot": "left",
+    "foot": "right",
     "stature": 175,
-    "primeYear": 2023,
+    "primeYear": 2021,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 156,
+        "finishing": 175,
         "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 175,
-        "heading": 118,
-        "tackling": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 80,
+        "tackling": 61,
         "sliding": 118
       },
       "physical": {
-        "pace": 175,
+        "pace": 194,
         "acceleration": 194,
         "agility": 194,
         "balance": 156,
-        "strength": 99,
+        "strength": 80,
         "stamina": 156,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
+        "flexibility": 175,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 137,
         "leadership": 118,
-        "flair": 213,
+        "flair": 232,
         "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
-        "marking": 80,
+        "marking": 118,
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 175,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -81,17 +81,17 @@
         "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2014/15", "club": "roma-1927" },
+      { "season": "2014/15", "club": "roma-1927", "apps": 7, "goals": 0 },
       { "season": "2015/16", "club": "pescara-1936", "apps": 7, "goals": 1 },
       { "season": "2016/17", "club": "u-s-avellino-1912-1912", "apps": 32, "goals": 8 },
       { "season": "2017/18", "club": "hellas-verona-1903", "apps": 30, "goals": 2 },
@@ -102,7 +102,7 @@
       { "season": "2022/23", "club": "spezia-calcio-1906", "apps": 25, "goals": 3 },
       { "season": "2023/24", "club": "spezia-calcio-1906", "apps": 29, "goals": 7 },
       { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 35, "goals": 3 },
-      { "season": "2025/26", "club": "spezia-calcio-1906" }
+      { "season": "2025/26", "club": "spezia-calcio-1906", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

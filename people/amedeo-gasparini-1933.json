@@ -2,7 +2,7 @@
   "name": { "known": "Amedeo Gasparini" },
   "born": "1933",
   "nationality": "ITA",
-  "appearance": { "height": 173 },
+  "appearance": { "height": 173, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -12,52 +12,52 @@
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 194,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 99,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 42,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 175,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
         "strength": 156,
-        "stamina": 156,
-        "elevation": 137,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 156
+        "stamina": 118,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
+        "composure": 137,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 175,
-        "determination": 194,
-        "aggression": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 118,
         "bravery": 156,
-        "stability": 156,
+        "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 23,
-        "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,7 +94,7 @@
       { "season": "1958/59", "club": "ssc-napoli-1926", "apps": 12, "goals": 1 },
       { "season": "1959/60", "club": "ssc-napoli-1926", "apps": 13, "goals": 0 },
       { "season": "1961/62", "club": "savona-fbc-1907" },
-      { "season": "1961/62", "club": "us-livorno-1915-1915" }
+      { "season": "1961/62", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

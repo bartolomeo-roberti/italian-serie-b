@@ -18,56 +18,56 @@
     ],
     "foot": "left",
     "stature": 194,
-    "primeYear": 2002,
+    "primeYear": 2003,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
         "finishing": 61,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 194,
         "heading": 99,
-        "tackling": 194,
-        "sliding": 194
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
         "acceleration": 194,
-        "agility": 156,
-        "balance": 156,
+        "agility": 175,
+        "balance": 175,
         "strength": 137,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 137,
-        "determination": 175,
+        "determination": 194,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 175,
+        "marking": 156,
         "offTheBall": 137,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -84,19 +84,19 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 194,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
+        "consistency": 175,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1997/98", "clubName": "HNK Hajduk Split" },
-      { "season": "1998/99", "clubName": "HNK Hajduk Split" },
+      { "season": "1997/98", "clubName": "HNK Hajduk Split", "apps": 11, "goals": 0 },
+      { "season": "1998/99", "clubName": "HNK Hajduk Split", "apps": 16, "goals": 0 },
       { "season": "1999/00", "club": "parma-1913" },
       { "season": "1999/00", "club": "hellas-verona-1903", "apps": 10, "goals": 0 },
       { "season": "2000/01", "club": "parma-1913" },
@@ -108,13 +108,13 @@
       { "season": "2005/06", "clubName": "Panathinaikos F.C.", "apps": 21, "goals": 1 },
       { "season": "2006/07", "clubName": "Panathinaikos F.C.", "apps": 17, "goals": 0 },
       { "season": "2007/08", "clubName": "Panathinaikos F.C.", "apps": 12, "goals": 0 },
-      { "season": "2008/09", "clubName": "Beşiktaş J.K." },
-      { "season": "2008/09", "clubName": "Beşiktaş J.K." },
+      { "season": "2008/09", "clubName": "Beşiktaş J.K.", "apps": 3, "goals": 0 },
+      { "season": "2008/09", "clubName": "Beşiktaş J.K.", "apps": 3, "goals": 0 },
       { "season": "2009/10", "clubName": "HNK Hajduk Split", "apps": 11, "goals": 1 },
       { "season": "2010/11", "clubName": "Kardemir Karabükspor", "apps": 32, "goals": 1 },
       { "season": "2011/12", "clubName": "Kardemir Karabükspor", "apps": 28, "goals": 0 },
       { "season": "2012/13", "clubName": "Kardemir Karabükspor", "apps": 26, "goals": 0 },
-      { "season": "2013/14", "clubName": "S.C. Olhanense" }
+      { "season": "2013/14", "clubName": "S.C. Olhanense", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,7 +2,7 @@
   "name": { "known": "Jacopo Dezi" },
   "born": "1992",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -16,51 +16,51 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 137,
-        "longShots": 137,
+        "dribbling": 137,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 213,
         "longPassing": 175,
-        "crossing": 137,
+        "crossing": 99,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
-        "agility": 156,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
+        "composure": 156,
+        "workRate": 213,
         "leadership": 137,
-        "flair": 175,
+        "flair": 118,
         "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
-        "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 213,
-        "decisions": 175,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,20 +75,20 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 175,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2009/10", "clubName": "Giulianova Calcio" },
+      { "season": "2009/10", "clubName": "Giulianova Calcio", "apps": 18, "goals": 0 },
       { "season": "2010/11", "club": "ssc-napoli-1926" },
       { "season": "2011/12", "club": "ssc-napoli-1926" },
       { "season": "2012/13", "club": "ss-barletta-1922-1922", "apps": 26, "goals": 7 },
@@ -98,10 +98,10 @@
       { "season": "2016/17", "club": "a-c-perugia-calcio-1905", "apps": 36, "goals": 7 },
       { "season": "2017/18", "club": "parma-1913", "apps": 35, "goals": 1 },
       { "season": "2018/19", "club": "parma-1913", "apps": 1, "goals": 0 },
-      { "season": "2019/20", "club": "empoli-fc-1920" },
-      { "season": "2020/21", "club": "venezia-1907" },
+      { "season": "2019/20", "club": "empoli-fc-1920", "apps": 18, "goals": 2 },
+      { "season": "2020/21", "club": "venezia-1907", "apps": 12, "goals": 0 },
       { "season": "2021/22", "club": "calcio-padova-1910" },
-      { "season": "2021/22", "club": "venezia-1907" },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 1, "goals": 0 },
       { "season": "2022/23", "club": "calcio-padova-1910", "apps": 29, "goals": 2 },
       { "season": "2023/24", "club": "calcio-padova-1910", "apps": 23, "goals": 2 },
       { "season": "2024/25", "club": "s-s-arezzo-1923" }

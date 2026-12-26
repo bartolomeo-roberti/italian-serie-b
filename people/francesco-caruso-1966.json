@@ -2,6 +2,7 @@
   "name": { "known": "Francesco Caruso" },
   "born": "1966",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -11,52 +12,52 @@
     "mainClub": "campobasso-fc-1919",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 137,
-        "finishing": 99,
-        "longShots": 80,
+        "finishing": 156,
+        "longShots": 118,
         "shortPassing": 118,
-        "longPassing": 80,
+        "longPassing": 118,
         "crossing": 118,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 156,
-        "strength": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 99,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 99,
-        "workRate": 194,
-        "leadership": 99,
-        "flair": 156,
-        "determination": 194,
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 175,
         "stability": 137,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 42,
-        "offTheBall": 156,
-        "anticipation": 137,
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 118,
-        "communication": 99,
+        "decisions": 137,
+        "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 137,
-        "bigGameTemperament": 99
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,7 +100,7 @@
       { "season": "1995/96", "club": "acd-castel-di-sangro-cep-1953-1953", "apps": 28, "goals": 5 },
       { "season": "1996/97", "club": "pistoiese-fc-1921", "apps": 33, "goals": 5 },
       { "season": "1997/98", "clubName": "Aquila Montevarchi 1902", "apps": 27, "goals": 2 },
-      { "season": "1998/99", "clubName": "Aquila Montevarchi 1902" },
+      { "season": "1998/99", "clubName": "Aquila Montevarchi 1902", "apps": 12, "goals": 0 },
       { "season": "1998/99", "clubName": "Calcio Castel San Pietro Terme", "apps": 15, "goals": 1 }
     ]
   },

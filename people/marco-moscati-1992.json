@@ -2,7 +2,7 @@
   "name": { "known": "Marco Moscati" },
   "born": "1992",
   "nationality": "ITA",
-  "appearance": { "height": 179 },
+  "appearance": { "height": 179, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,51 +12,51 @@
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 213,
-        "longPassing": 175,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
         "balance": 156,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 118,
-        "determination": 175,
+        "flair": 80,
+        "determination": 194,
         "aggression": 137,
         "bravery": 156,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
+        "marking": 137,
         "offTheBall": 137,
         "anticipation": 156,
-        "vision": 175,
+        "vision": 156,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 213,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -74,18 +74,18 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2010/11", "club": "us-livorno-1915-1915" },
+      { "season": "2010/11", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
       { "season": "2011/12", "club": "a-c-perugia-calcio-1905", "apps": 32, "goals": 5 },
       { "season": "2012/13", "club": "a-c-perugia-calcio-1905", "apps": 29, "goals": 3 },
       { "season": "2013/14", "club": "a-c-perugia-calcio-1905", "apps": 32, "goals": 5 },
@@ -94,10 +94,10 @@
       { "season": "2016/17", "club": "virtus-entella-1914", "apps": 38, "goals": 1 },
       { "season": "2017/18", "club": "novara-calcio-1908", "apps": 39, "goals": 6 },
       { "season": "2018/19", "club": "a-c-perugia-calcio-1905", "apps": 17, "goals": 0 },
-      { "season": "2019/20", "club": "fc-trapani-1905-1905" },
+      { "season": "2019/20", "club": "fc-trapani-1905-1905", "apps": 19, "goals": 2 },
       { "season": "2020/21", "club": "a-c-perugia-calcio-1905", "apps": 27, "goals": 2 },
       { "season": "2021/22", "club": "fc-sudtirol-1974", "apps": 20, "goals": 0 },
-      { "season": "2022/23", "club": "fc-sudtirol-1974" },
+      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 6, "goals": 0 },
       { "season": "2023/24", "clubName": "FC Lumezzane", "apps": 35, "goals": 2 },
       { "season": "2024/25", "clubName": "FC Lumezzane", "apps": 36, "goals": 0 },
       { "season": "2025/26", "clubName": "FC Lumezzane", "apps": 36, "goals": 1 }

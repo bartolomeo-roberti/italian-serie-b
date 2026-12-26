@@ -2,7 +2,7 @@
   "name": { "known": "Rolando Marchetti" },
   "born": "1946",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -13,8 +13,8 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 137,
+        "dribbling": 118,
+        "finishing": 156,
         "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
@@ -24,23 +24,23 @@
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 137,
         "strength": 213,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
-        "leadership": 118,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 118,
-        "determination": 194,
+        "determination": 213,
         "aggression": 156,
         "bravery": 175,
         "stability": 137,
@@ -72,10 +72,10 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 118,
-        "adaptability": 137,
+        "adaptability": 118,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
@@ -87,7 +87,7 @@
     "career": [
       { "season": "1963/64", "club": "siena-fc-1904" },
       { "season": "1964/65", "club": "siena-fc-1904" },
-      { "season": "1965/66", "club": "empoli-fc-1920" },
+      { "season": "1965/66", "club": "empoli-fc-1920", "apps": 11, "goals": 1 },
       { "season": "1966/67", "club": "siena-fc-1904", "apps": 19, "goals": 3 },
       { "season": "1967/68", "club": "siena-fc-1904" },
       { "season": "1968/69", "club": "siena-fc-1904", "apps": 32, "goals": 4 },

@@ -2,62 +2,62 @@
   "name": { "known": "Hany Said" },
   "born": "1980",
   "nationality": "EGY",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "medium" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2008,
+    "primeYear": 2009,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
+        "longShots": 80,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 118,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 137,
         "strength": 156,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 194,
+        "leadership": 156,
         "flair": 99,
         "determination": 213,
-        "aggression": 175,
+        "aggression": 194,
         "bravery": 194,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 156,
-        "offTheBall": 118,
+        "offTheBall": 99,
         "anticipation": 156,
         "vision": 137,
-        "decisions": 156,
-        "communication": 175,
+        "decisions": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,19 +73,19 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 213,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1997/98", "clubName": "Al Ahly SC" },
+      { "season": "1997/98", "clubName": "Al Ahly SC", "apps": 12, "goals": 2 },
       { "season": "1998/99", "club": "ssc-bari-1908", "apps": 1, "goals": 0 },
       { "season": "1999/00", "club": "ssc-bari-1908" },
       { "season": "2000/01", "club": "ssc-bari-1908", "apps": 20, "goals": 1 },
@@ -102,7 +102,7 @@
       { "season": "2007/08", "clubName": "Ismaily SC", "apps": 23, "goals": 0 },
       { "season": "2008/09", "clubName": "Zamalek SC", "apps": 24, "goals": 3 },
       { "season": "2009/10", "clubName": "Zamalek SC", "apps": 21, "goals": 0 },
-      { "season": "2010/11", "clubName": "Zamalek SC" },
+      { "season": "2010/11", "clubName": "Zamalek SC", "apps": 8, "goals": 0 },
       { "season": "2011/12", "clubName": "Misr Lel Makkasa SC", "apps": 15, "goals": 0 },
       { "season": "2012/13", "clubName": "Misr Lel Makkasa SC", "apps": 13, "goals": 0 },
       { "season": "2013/14", "clubName": "Smouha SC", "apps": 14, "goals": 0 },
@@ -111,7 +111,7 @@
       { "season": "2016/17", "clubName": " Masr El Makasa", "apps": 27, "goals": 0 },
       { "season": "2017/18", "clubName": " Masr El Makasa", "apps": 23, "goals": 1 },
       { "season": "2018/19", "clubName": " Masr El Makasa", "apps": 10, "goals": 0 },
-      { "season": "2019/20", "clubName": " Masr El Makasa" }
+      { "season": "2019/20", "clubName": " Masr El Makasa", "apps": 9, "goals": 0 }
     ]
   },
   "sources": [

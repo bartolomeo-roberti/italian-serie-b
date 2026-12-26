@@ -2,62 +2,62 @@
   "name": { "known": "Marco Sala" },
   "born": "1999",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2020,
     "mainClub": "virtus-entella-1914",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
+        "dribbling": 175,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
         "crossing": 194,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 137
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 118,
+        "agility": 194,
+        "balance": 175,
+        "strength": 99,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 194,
-        "leadership": 99,
+        "leadership": 137,
         "flair": 156,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 137,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
         "vision": 137,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -92,9 +92,9 @@
       { "season": "2021/22", "club": "f-c-crotone-1923", "apps": 13, "goals": 0 },
       { "season": "2022/23", "club": "palermo-1900", "apps": 26, "goals": 1 },
       { "season": "2023/24", "club": "como-1907", "apps": 29, "goals": 0 },
-      { "season": "2024/25", "club": "como-1907" },
-      { "season": "2024/25", "club": "lecce-1908" },
-      { "season": "2025/26", "club": "u-s-avellino-1912-1912" }
+      { "season": "2024/25", "club": "como-1907", "apps": 8, "goals": 0 },
+      { "season": "2024/25", "club": "lecce-1908", "apps": 2, "goals": 0 },
+      { "season": "2025/26", "club": "u-s-avellino-1912-1912", "apps": 13, "goals": 0 }
     ]
   },
   "sources": [

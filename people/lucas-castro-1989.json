@@ -2,7 +2,7 @@
   "name": { "known": "Lucas Castro" },
   "born": "1989",
   "nationality": "ARG",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -13,7 +13,7 @@
       { "position": "LFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2016,
     "mainClub": "catania-1908",
     "attributes": {
@@ -24,46 +24,46 @@
         "longShots": 194,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 175,
         "acceleration": 194,
         "agility": 194,
-        "balance": 194,
+        "balance": 175,
         "strength": 118,
         "stamina": 175,
         "elevation": 99,
         "reactions": 175,
-        "flexibility": 175,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
-        "leadership": 156,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 213,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 61,
-        "offTheBall": 175,
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 194,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -80,18 +80,18 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 194,
+        "adaptability": 194,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "2008/09", "clubName": "Club de Gimnasia y Esgrima La Plata" },
+      { "season": "2008/09", "clubName": "Club de Gimnasia y Esgrima La Plata", "apps": 1, "goals": 0 },
       { "season": "2009/10", "clubName": "Club de Gimnasia y Esgrima La Plata", "apps": 33, "goals": 2 },
       { "season": "2010/11", "clubName": "Club de Gimnasia y Esgrima La Plata", "apps": 29, "goals": 3 },
       { "season": "2011/12", "clubName": "Racing Club", "apps": 29, "goals": 5 },
@@ -102,8 +102,8 @@
       { "season": "2016/17", "club": "ac-chievoverona-1929", "apps": 33, "goals": 5 },
       { "season": "2017/18", "club": "ac-chievoverona-1929", "apps": 25, "goals": 3 },
       { "season": "2018/19", "club": "cagliari-1920", "apps": 12, "goals": 1 },
-      { "season": "2019/20", "club": "cagliari-1920" },
-      { "season": "2019/20", "club": "spal-1907" },
+      { "season": "2019/20", "club": "cagliari-1920", "apps": 15, "goals": 2 },
+      { "season": "2019/20", "club": "spal-1907", "apps": 7, "goals": 0 },
       { "season": "2020/21", "club": "spal-1907", "apps": 11, "goals": 3 },
       { "season": "2021/22", "clubName": "Adana Demirspor", "apps": 11, "goals": 0 },
       { "season": "2021/22", "clubName": "CA Sarmiento (Junin)", "apps": 23, "goals": 0 },

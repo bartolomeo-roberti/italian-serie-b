@@ -2,6 +2,7 @@
   "name": { "known": "Dionisio Collavini" },
   "born": "1951",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -11,52 +12,52 @@
     "mainClub": "u-s-avellino-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 118,
         "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 175,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
         "longPassing": 137,
         "crossing": 99,
-        "heading": 99,
-        "tackling": 175,
-        "sliding": 156
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
-        "strength": 137,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 118,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 99,
-        "reactions": 137,
+        "elevation": 80,
+        "reactions": 118,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 80,
+        "leadership": 118,
+        "flair": 99,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 156,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 118,
+        "marking": 118,
         "offTheBall": 99,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,28 +72,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 118,
+        "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "1969/70", "clubName": "Inter Milan" },
       { "season": "1970/71", "club": "calcio-padova-1910" },
       { "season": "1971/72", "club": "calcio-padova-1910", "apps": 38, "goals": 2 },
-      { "season": "1972/73", "club": "sorrento-calcio-1945-1945" },
+      { "season": "1972/73", "club": "sorrento-calcio-1945-1945", "apps": 27, "goals": 4 },
       { "season": "1973/74", "club": "u-s-avellino-1912-1912", "apps": 24, "goals": 1 },
       { "season": "1974/75", "club": "brindisi-fc-1912", "apps": 4, "goals": 0 },
       { "season": "1975/76", "clubName": "Sport Club Marsala 1912", "apps": 31, "goals": 1 },
       { "season": "1978/79", "clubName": "US Palmese", "apps": 30, "goals": 0 },
-      { "season": "1979/80", "clubName": "Palmese" }
+      { "season": "1979/80", "clubName": "Palmese", "apps": 22 }
     ]
   },
   "sources": [

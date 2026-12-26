@@ -2,62 +2,62 @@
   "name": { "known": "Alberto Dossena" },
   "born": "1998",
   "nationality": "ITA",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "left",
+    "foot": "right",
     "stature": 175,
     "primeYear": 2023,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 118,
-        "finishing": 99,
-        "longShots": 99,
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 156,
         "longPassing": 156,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 213,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 194,
+        "stamina": 175,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 156,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 156,
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 118,
         "determination": 194,
-        "aggression": 175,
+        "aggression": 194,
         "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,21 +72,21 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 175,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "2016/17", "club": "a-c-perugia-calcio-1905" },
-      { "season": "2017/18", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2016/17", "club": "a-c-perugia-calcio-1905", "apps": 5, "goals": 0 },
+      { "season": "2017/18", "club": "a-c-perugia-calcio-1905", "apps": 5, "goals": 1 },
       { "season": "2018/19", "club": "pistoiese-fc-1921", "apps": 27, "goals": 0 },
       { "season": "2019/20", "club": "us-alessandria-calcio-1912-1912", "apps": 26, "goals": 0 },
       { "season": "2020/21", "club": "u-s-avellino-1912-1912", "apps": 20, "goals": 2 },
@@ -94,7 +94,7 @@
       { "season": "2022/23", "club": "cagliari-1920", "apps": 23, "goals": 0 },
       { "season": "2023/24", "club": "cagliari-1920", "apps": 35, "goals": 2 },
       { "season": "2024/25", "club": "como-1907", "apps": 23, "goals": 0 },
-      { "season": "2025/26", "club": "cagliari-1920" }
+      { "season": "2025/26", "club": "cagliari-1920", "apps": 12, "goals": 0 }
     ]
   },
   "sources": [

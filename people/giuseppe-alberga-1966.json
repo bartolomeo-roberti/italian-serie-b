@@ -2,7 +2,7 @@
   "name": { "known": "Giuseppe Alberga" },
   "born": "1966",
   "nationality": "ITA",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
@@ -12,11 +12,11 @@
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 7,
+        "ballControl": 23,
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 23,
+        "shortPassing": 42,
         "longPassing": 42,
         "crossing": 7,
         "heading": 7,
@@ -32,41 +32,41 @@
         "stamina": 99,
         "elevation": 137,
         "reactions": 213,
-        "flexibility": 118,
-        "robustness": 118
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 99,
+        "composure": 137,
         "workRate": 118,
-        "leadership": 80,
-        "flair": 7,
+        "leadership": 118,
+        "flair": 23,
         "determination": 137,
         "aggression": 61,
         "bravery": 137,
-        "stability": 99,
-        "concentration": 118,
-        "thinkingSpeed": 99
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 99,
+        "positioning": 137,
         "marking": 7,
         "offTheBall": 7,
-        "anticipation": 118,
-        "vision": 42,
-        "decisions": 99,
-        "communication": 80,
-        "gameReading": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 156,
         "shotStopping": 156,
-        "handling": 156,
-        "parrying": 137,
-        "aerialCommand": 61,
-        "oneOnOnes": 80,
-        "gkPositioning": 42,
+        "handling": 137,
+        "parrying": 118,
+        "aerialCommand": 80,
+        "oneOnOnes": 99,
+        "gkPositioning": 99,
         "distribution": 23,
         "sweeping": 23,
         "penaltySaving": 80
@@ -74,23 +74,23 @@
       "intangibles": {
         "naturalFitness": 118,
         "professionalism": 137,
-        "versatility": 42,
-        "adaptability": 99,
-        "injuryResistance": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 99,
-        "consistency": 99,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 99,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1984/85", "club": "ssc-bari-1908" },
       { "season": "1985/86", "club": "ssc-bari-1908" },
-      { "season": "1986/87", "clubName": "Unione Sportiva Altamura" },
-      { "season": "1987/88", "clubName": "Unione Sportiva Altamura" },
+      { "season": "1986/87", "clubName": "Unione Sportiva Altamura", "apps": 30, "goals": 0 },
+      { "season": "1987/88", "clubName": "Unione Sportiva Altamura", "apps": 30, "goals": 0 },
       { "season": "1988/89", "club": "ssc-bari-1908", "apps": 1, "conceded": 1 },
-      { "season": "1989/90", "club": "asd-vigor-trani-calcio-1928" },
+      { "season": "1989/90", "club": "asd-vigor-trani-calcio-1928", "apps": 23, "goals": 0 },
       { "season": "1990/91", "club": "ssc-bari-1908", "apps": 10, "goals": 0 },
       { "season": "1991/92", "club": "ssc-bari-1908", "apps": 17, "goals": 0 },
       { "season": "1992/93", "club": "ssc-bari-1908" },
@@ -98,7 +98,7 @@
       { "season": "1994/95", "club": "ssc-bari-1908", "apps": 1, "goals": 0 },
       { "season": "1995/96", "club": "ssc-bari-1908", "apps": 2, "goals": 0 },
       { "season": "1996/97", "club": "ssc-bari-1908", "apps": 4, "goals": 0 },
-      { "season": "1997/98", "club": "taranto-sport-1927" },
+      { "season": "1997/98", "club": "taranto-sport-1927", "apps": 29, "goals": 0 },
       { "season": "1998/99", "club": "a-c-r-messina-1900", "apps": 2, "goals": 0 }
     ]
   },

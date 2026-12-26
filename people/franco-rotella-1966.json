@@ -2,32 +2,33 @@
   "name": { "known": "Franco Rotella" },
   "born": "1966",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 1993,
+    "stature": 175,
+    "primeYear": 1992,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 137,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
         "pace": 137,
-        "acceleration": 137,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 213,
         "elevation": 137,
         "reactions": 156,
@@ -37,14 +38,14 @@
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 80,
-        "determination": 175,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
         "aggression": 175,
-        "bravery": 175,
-        "stability": 156,
+        "bravery": 194,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
@@ -53,7 +54,7 @@
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 137
@@ -71,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,7 +100,7 @@
       { "season": "1994/95", "club": "atalanta-1907", "apps": 18, "goals": 1 },
       { "season": "1995/96", "club": "atalanta-1907", "apps": 17, "goals": 0 },
       { "season": "1996/97", "club": "atalanta-1907", "apps": 11, "goals": 1 },
-      { "season": "1997/98", "clubName": "U.S. Imperia 1923" },
+      { "season": "1997/98", "clubName": "U.S. Imperia 1923", "apps": 12, "goals": 2 },
       { "season": "1997/98", "clubName": "A.S.D. Imperia" },
       { "season": "1998/99", "clubName": "A.S.D. Imperia" },
       { "season": "2001/02", "clubName": "A.S.D. Cecina" }

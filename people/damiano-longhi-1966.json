@@ -2,12 +2,12 @@
   "name": { "known": "Damiano Longhi" },
   "born": "1966",
   "nationality": "ITA",
-  "appearance": { "height": 173 },
+  "appearance": { "height": 173, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 1994,
     "mainClub": "calcio-padova-1910",
     "attributes": {
@@ -19,26 +19,26 @@
         "shortPassing": 213,
         "longPassing": 213,
         "crossing": 156,
-        "heading": 99,
+        "heading": 80,
         "tackling": 137,
-        "sliding": 137
+        "sliding": 118
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 137,
         "balance": 156,
-        "strength": 156,
+        "strength": 137,
         "stamina": 194,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 194,
-        "leadership": 194,
+        "leadership": 175,
         "flair": 156,
         "determination": 194,
         "aggression": 137,
@@ -54,7 +54,7 @@
         "anticipation": 175,
         "vision": 213,
         "decisions": 194,
-        "communication": 194,
+        "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 175,
         "gameManagement": 175
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 194,
         "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 194,
+        "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,7 +99,7 @@
       { "season": "1993/94", "club": "calcio-padova-1910", "apps": 37, "goals": 6 },
       { "season": "1994/95", "club": "calcio-padova-1910", "apps": 31, "goals": 5 },
       { "season": "1995/96", "club": "calcio-padova-1910", "apps": 32, "goals": 0 },
-      { "season": "1996/97", "clubName": "Hércules CF" },
+      { "season": "1996/97", "clubName": "Hércules CF", "apps": 13, "goals": 0 },
       { "season": "1997/98", "club": "acd-castel-di-sangro-cep-1953-1953", "apps": 28, "goals": 9 },
       { "season": "1998/99", "club": "treviso-f-b-c-1993-1909", "apps": 26, "goals": 2 },
       { "season": "1999/00", "club": "treviso-f-b-c-1993-1909", "apps": 8, "goals": 0 },

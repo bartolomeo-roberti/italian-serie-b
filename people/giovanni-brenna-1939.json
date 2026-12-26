@@ -2,7 +2,7 @@
   "name": { "known": "Giovanni Brenna" },
   "born": "1939",
   "nationality": "ITA",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -15,49 +15,49 @@
         "ballControl": 137,
         "dribbling": 137,
         "finishing": 213,
-        "longShots": 137,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "longShots": 156,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 118,
-        "heading": 213,
-        "tackling": 80,
-        "sliding": 118
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
         "agility": 137,
-        "balance": 156,
-        "strength": 175,
+        "balance": 137,
+        "strength": 156,
         "stamina": 137,
-        "elevation": 194,
-        "reactions": 194,
-        "flexibility": 137,
-        "robustness": 156
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
-        "composure": 194,
+        "composure": 156,
         "workRate": 156,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 137,
-        "determination": 194,
-        "aggression": 156,
+        "determination": 213,
+        "aggression": 118,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 118,
+        "positioning": 175,
+        "marking": 42,
         "offTheBall": 213,
-        "anticipation": 194,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 156,
-        "communication": 137,
+        "decisions": 137,
+        "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -97,7 +97,7 @@
       { "season": "1967/68", "club": "spal-1907", "apps": 22, "goals": 7 },
       { "season": "1968/69", "club": "spal-1907", "apps": 15, "goals": 3 },
       { "season": "1969/70", "club": "ac-legnano-1913", "apps": 22, "goals": 3 },
-      { "season": "1970/71", "club": "ac-legnano-1913" }
+      { "season": "1970/71", "club": "ac-legnano-1913", "apps": 16, "goals": 2 }
     ]
   },
   "sources": [

@@ -2,11 +2,12 @@
   "name": { "known": "Ivar Eidefjäll" },
   "born": "1921",
   "nationality": "SWE",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1951,
     "mainClub": "ac-legnano-1913",
     "attributes": {
@@ -15,12 +16,12 @@
         "dribbling": 137,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "shortPassing": 99,
+        "longPassing": 99,
         "crossing": 118,
         "heading": 213,
-        "tackling": 61,
-        "sliding": 80
+        "tackling": 99,
+        "sliding": 118
       },
       "physical": {
         "pace": 156,
@@ -32,31 +33,31 @@
         "elevation": 194,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
+        "composure": 175,
+        "workRate": 156,
         "leadership": 137,
         "flair": 137,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 175,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 61,
+        "marking": 118,
         "offTheBall": 213,
         "anticipation": 175,
-        "vision": 137,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,22 +74,22 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1945/46", "clubName": "Jönköpings Södra IF" },
+      { "season": "1945/46", "clubName": "Jönköpings Södra IF", "apps": 22, "goals": 8 },
       { "season": "1946/47", "clubName": "Jönköpings Södra IF" },
-      { "season": "1947/48", "clubName": "Jönköpings Södra IF" },
-      { "season": "1948/49", "clubName": "Jönköpings Södra IF" },
-      { "season": "1949/50", "clubName": "Jönköpings Södra IF" },
+      { "season": "1947/48", "clubName": "Jönköpings Södra IF", "apps": 22, "goals": 7 },
+      { "season": "1948/49", "clubName": "Jönköpings Södra IF", "apps": 22, "goals": 4 },
+      { "season": "1949/50", "clubName": "Jönköpings Södra IF", "apps": 22, "goals": 11 },
       { "season": "1950/51", "club": "ac-legnano-1913", "apps": 37, "goals": 16 },
       { "season": "1951/52", "club": "ac-legnano-1913", "apps": 29, "goals": 2 },
       { "season": "1952/53", "club": "ac-legnano-1913", "apps": 31, "goals": 3 },

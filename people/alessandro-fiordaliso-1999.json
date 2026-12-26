@@ -2,62 +2,62 @@
   "name": { "known": "Alessandro Fiordaliso" },
   "born": "1999",
   "nationality": "ITA",
-  "appearance": { "height": 184 },
+  "appearance": { "height": 184, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2022,
+    "primeYear": 2023,
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 137
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 156,
-        "balance": 137,
+        "agility": 175,
+        "balance": 156,
         "strength": 99,
         "stamina": 194,
-        "elevation": 99,
-        "reactions": 137,
-        "flexibility": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 99,
-        "flair": 99,
-        "determination": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 99,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 80
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 99
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -92,7 +92,7 @@
       { "season": "2022/23", "club": "spal-1907", "apps": 15, "goals": 0 },
       { "season": "2023/24", "club": "spal-1907", "apps": 24, "goals": 1 },
       { "season": "2024/25", "club": "spal-1907", "apps": 10, "goals": 0 },
-      { "season": "2025/26", "clubName": "AC Bra" }
+      { "season": "2025/26", "clubName": "AC Bra", "apps": 22, "goals": 1 }
     ]
   },
   "sources": [

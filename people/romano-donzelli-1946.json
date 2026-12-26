@@ -2,23 +2,23 @@
   "name": { "known": "Romano Donzelli" },
   "born": "1946",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 99,
-    "primeYear": 1967,
+    "primeYear": 1968,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
+        "ballControl": 118,
+        "dribbling": 61,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 175,
         "tackling": 213,
         "sliding": 194
@@ -26,7 +26,7 @@
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 99,
+        "agility": 118,
         "balance": 137,
         "strength": 175,
         "stamina": 137,
@@ -36,28 +36,28 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 156,
         "leadership": 118,
-        "flair": 61,
+        "flair": 118,
         "determination": 175,
-        "aggression": 175,
+        "aggression": 194,
         "bravery": 213,
-        "stability": 137,
-        "concentration": 175,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 118,
         "marking": 213,
-        "offTheBall": 61,
-        "anticipation": 156,
-        "vision": 80,
-        "decisions": 137,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
         "communication": 118,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 99
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,7 +73,7 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
         "injuryResistance": 137,
@@ -91,8 +91,8 @@
       { "season": "1967/68", "club": "a-c-reggiana-1919-1919", "apps": 5, "goals": 0 },
       { "season": "1968/69", "club": "a-c-reggiana-1919-1919", "apps": 12, "goals": 2 },
       { "season": "1969/70", "club": "a-c-reggiana-1919-1919", "apps": 15, "goals": 0 },
-      { "season": "1970/71", "clubName": "Unione Sportiva Rovereto" },
-      { "season": "1971/72", "club": "parma-1913" },
+      { "season": "1970/71", "clubName": "Unione Sportiva Rovereto", "apps": 35, "goals": 0 },
+      { "season": "1971/72", "club": "parma-1913", "apps": 25, "goals": 0 },
       { "season": "1972/73", "club": "parma-1913", "apps": 27, "goals": 0 },
       { "season": "1973/74", "club": "parma-1913", "apps": 1, "goals": 0 }
     ]

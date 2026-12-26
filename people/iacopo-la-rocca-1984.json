@@ -2,26 +2,26 @@
   "name": { "known": "Iacopo La Rocca" },
   "born": "1984",
   "nationality": "ITA",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 2013,
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 118,
+        "crossing": 80,
         "heading": 213,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
@@ -29,11 +29,11 @@
         "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 156
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
@@ -41,20 +41,20 @@
         "leadership": 194,
         "flair": 118,
         "determination": 194,
-        "aggression": 194,
-        "bravery": 213,
+        "aggression": 213,
+        "bravery": 194,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 175,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
@@ -72,23 +72,23 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
-      { "season": "2001/02", "club": "fc-pro-vercelli-1892-1892" },
-      { "season": "2002/03", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "2001/02", "club": "fc-pro-vercelli-1892-1892", "apps": 1, "goals": 0 },
+      { "season": "2002/03", "club": "fc-pro-vercelli-1892-1892", "apps": 1, "goals": 0 },
       { "season": "2003/04", "club": "fc-pro-vercelli-1892-1892", "apps": 22, "goals": 1 },
-      { "season": "2004/05", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "2004/05", "club": "treviso-f-b-c-1993-1909", "apps": 22, "goals": 1 },
       { "season": "2005/06", "club": "fermana-fc-1920", "apps": 8, "goals": 1 },
       { "season": "2006/07", "clubName": "S.E.F. Torres 1903", "apps": 5, "goals": 0 },
       { "season": "2007/08", "clubName": "AC Bellinzona", "apps": 25, "goals": 1 },
@@ -101,7 +101,7 @@
       { "season": "2014/15", "clubName": "Western Sydney Wanderers FC", "apps": 18, "goals": 1 },
       { "season": "2015/16", "clubName": "Adelaide United Football Club", "apps": 10, "goals": 0 },
       { "season": "2016/17", "clubName": "Adelaide United", "apps": 18, "goals": 0 },
-      { "season": "2017/18", "clubName": "Melbourne City FC" },
+      { "season": "2017/18", "clubName": "Melbourne City FC", "apps": 12, "goals": 0 },
       { "season": "2018/19", "clubName": "Melbourne City FC", "apps": 8, "goals": 0 }
     ]
   },

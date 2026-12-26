@@ -2,6 +2,7 @@
   "name": { "known": "Renzo Tonghini" },
   "born": "1952",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -9,57 +10,57 @@
       { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 118,
-    "primeYear": 1972,
+    "stature": 61,
+    "primeYear": 1973,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 118,
-        "heading": 80,
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 213,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 118,
-        "strength": 99,
-        "stamina": 213,
-        "elevation": 99,
-        "reactions": 118,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 137,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
         "composure": 99,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 99,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
+        "positioning": 99,
+        "marking": 61,
+        "offTheBall": 99,
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
         "communication": 99,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameReading": 80,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,20 +75,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
+        "versatility": 99,
+        "adaptability": 99,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 99,
+        "consistency": 80,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 80
       }
     },
     "career": [
-      { "season": "1971/72", "club": "mantova-1911-1911" },
+      { "season": "1971/72", "club": "mantova-1911-1911", "apps": 7, "goals": 1 },
       { "season": "1972/73", "club": "mantova-1911-1911", "apps": 4, "goals": 1 },
       { "season": "1973/74", "club": "mantova-1911-1911", "apps": 13, "goals": 0 },
       { "season": "1974/75", "club": "mantova-1911-1911", "apps": 14, "goals": 0 }

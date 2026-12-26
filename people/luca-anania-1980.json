@@ -2,13 +2,13 @@
   "name": { "known": "Luca Anania" },
   "born": "1980",
   "nationality": "ITA",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
     "stature": 175,
-    "primeYear": 2011,
+    "primeYear": 2012,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
@@ -16,18 +16,18 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 61,
-        "longPassing": 80,
+        "shortPassing": 42,
+        "longPassing": 42,
         "crossing": 7,
-        "heading": 7,
+        "heading": 23,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 156,
-        "balance": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 175,
+        "balance": 156,
         "strength": 156,
         "stamina": 137,
         "elevation": 175,
@@ -39,12 +39,12 @@
         "composure": 175,
         "workRate": 137,
         "leadership": 137,
-        "flair": 42,
+        "flair": 118,
         "determination": 175,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 175,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
@@ -52,36 +52,36 @@
         "marking": 23,
         "offTheBall": 23,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 156,
         "communication": 175,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 232,
         "shotStopping": 232,
-        "handling": 213,
+        "handling": 232,
         "parrying": 213,
-        "aerialCommand": 194,
-        "oneOnOnes": 232,
-        "gkPositioning": 213,
-        "distribution": 118,
-        "sweeping": 118,
-        "penaltySaving": 194
+        "aerialCommand": 175,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 99,
+        "penaltySaving": 118
       },
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 61,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -89,13 +89,13 @@
       { "season": "1999/00", "club": "calcio-lecco-1912-1912", "apps": 8, "goals": 0 },
       { "season": "2000/01", "club": "pro-sesto-1913-1913", "apps": 10, "goals": 0 },
       { "season": "2001/02", "club": "pro-sesto-1913-1913", "apps": 12, "goals": 0 },
-      { "season": "2002/03", "club": "fc-pro-vercelli-1892-1892" },
-      { "season": "2002/03", "club": "u-s-avellino-1912-1912" },
+      { "season": "2002/03", "club": "fc-pro-vercelli-1892-1892", "apps": 12, "goals": 0 },
+      { "season": "2002/03", "club": "u-s-avellino-1912-1912", "apps": 9, "goals": 0 },
       { "season": "2003/04", "club": "u-s-avellino-1912-1912", "apps": 9, "goals": 0 },
       { "season": "2004/05", "club": "lecce-1908", "apps": 3, "goals": 0 },
       { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927", "apps": 8, "goals": 0 },
       { "season": "2006/07", "club": "lecce-1908" },
-      { "season": "2006/07", "club": "us-grosseto-1912-1912" },
+      { "season": "2006/07", "club": "us-grosseto-1912-1912", "apps": 10, "goals": 0 },
       { "season": "2007/08", "club": "ac-pavia-1911-ssd-1911" },
       { "season": "2007/08", "club": "aurora-pro-patria-1919-1919", "apps": 30, "goals": 0 },
       { "season": "2008/09", "club": "aurora-pro-patria-1919-1919", "apps": 31, "goals": 0 },
@@ -105,7 +105,7 @@
       { "season": "2011/12", "club": "pescara-1936", "apps": 37, "goals": 0 },
       { "season": "2012/13", "club": "calcio-padova-1910", "apps": 19, "conceded": 24 },
       { "season": "2013/14", "club": "calcio-padova-1910" },
-      { "season": "2014/15", "club": "catania-1908" }
+      { "season": "2014/15", "club": "catania-1908", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

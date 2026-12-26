@@ -2,6 +2,7 @@
   "name": { "known": "Maurizio Gaiardi" },
   "born": "1955",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -11,51 +12,51 @@
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 156,
-        "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
         "balance": 156,
-        "strength": 99,
-        "stamina": 194,
-        "elevation": 80,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 137,
         "offTheBall": 137,
         "anticipation": 156,
-        "vision": 213,
-        "decisions": 175,
+        "vision": 156,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -71,11 +72,11 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
@@ -97,7 +98,7 @@
       { "season": "1982/83", "club": "piacenza-1919", "apps": 32, "goals": 1 },
       { "season": "1983/84", "club": "ac-prato-1908", "apps": 31, "goals": 0 },
       { "season": "1985/86", "clubName": "C.S. Trevigliese" },
-      { "season": "1986/87", "clubName": "A.C. Crema 1908" }
+      { "season": "1986/87", "clubName": "A.C. Crema 1908", "apps": 29 }
     ]
   },
   "sources": [

@@ -2,49 +2,49 @@
   "name": { "known": "Biagio Meccariello" },
   "born": "1991",
   "nationality": "ITA",
-  "appearance": { "height": 187 },
+  "appearance": { "height": 187, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2018,
+    "stature": 137,
+    "primeYear": 2019,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 61,
+        "finishing": 99,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 80,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 118,
         "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 137,
+        "reactions": 156,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
+        "composure": 137,
+        "workRate": 175,
         "leadership": 156,
         "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 213,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -76,16 +76,16 @@
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "2008/09", "clubName": "A.S.D.C. Pomigliano" },
+      { "season": "2008/09", "clubName": "A.S.D.C. Pomigliano", "apps": 33, "goals": 3 },
       { "season": "2009/10", "clubName": "ASD Viribus Unitis" },
       { "season": "2010/11", "clubName": "ASD Viribus Unitis" },
       { "season": "2011/12", "club": "fidelis-andria-2018-1920", "apps": 26, "goals": 2 },
@@ -103,7 +103,7 @@
       { "season": "2022/23", "club": "spal-1907", "apps": 35, "goals": 2 },
       { "season": "2023/24", "club": "benevento-calcio-1929", "apps": 1, "goals": 0 },
       { "season": "2024/25", "club": "benevento-calcio-1929", "apps": 3, "goals": 0 },
-      { "season": "2025/26", "club": "ternana-calcio-1925" }
+      { "season": "2025/26", "club": "ternana-calcio-1925", "apps": 16, "goals": 0 }
     ]
   },
   "sources": [

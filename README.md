@@ -3,8 +3,9 @@
 The Italian Serie B from the 1948-49 season to 2025-26 as an almanac in the [Open Football Almanac](https://github.com/football-reborn/open-football-almanac) format 1.2, made to be played in Football Reborn.
 
 - 116 clubs, every one of which played at least one Serie B season in that span. Vigevano is the one that no player has as his main club, so the game does not draw it.
-- 8,155 players: everyone with a Wikidata item who appears in a Serie B squad of those 78 seasons. 5,503 of them rate four stars or more (stature 128 or higher), which is the level the game counts when it fills a world with players. 1,307 have other positions besides the main one.
-- 123,733 career rows. 87,331 name a club of this almanac; the other 36,402 name a club outside it (Serie A, abroad, lower series) as plain text, and those clubs are not playable. 85,891 rows carry league appearances.
+- 8,155 players: everyone with a Wikidata item who appears in a Serie B squad of those 78 seasons. 5,561 of them rate four stars or more (stature 128 or higher), which is the level the game counts when it fills a world with players. 1,307 have other positions besides the main one.
+- A skin tone for every player: 877 copied from All-Time Legends, 2,664 read from a photo, the others from what is known of the player or from the commonest tone of his nation.
+- 123,733 career rows. 87,331 name a club of this almanac; the other 36,402 name a club outside it (Serie A, abroad, lower series) as plain text, and those clubs are not playable. 98,453 rows carry league appearances.
 - 784 head coaches: everyone linked as the head coach of a Serie B club-season on the Italian Wikipedia, with a Wikidata item, a birth year and a nationality. 469 of them are also players of the almanac and hold both profiles. Each has a spell for every run of seasons at a club of this almanac; his work elsewhere is not recorded. 435 of them have preferred formations; for the others the game takes those of the years they worked. 40 more names on those pages are left out, 33 for having no page and 7 for lacking a birth year or nationality (`research/coaches-excluded.json`).
 - No referees or national teams.
 

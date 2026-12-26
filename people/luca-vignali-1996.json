@@ -2,7 +2,7 @@
   "name": { "known": "Luca Vignali" },
   "born": "1996",
   "nationality": "ITA",
-  "appearance": { "height": 186 },
+  "appearance": { "height": 186, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -12,52 +12,52 @@
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 213,
-        "heading": 99,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 118,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 156,
-        "balance": 156,
-        "strength": 99,
-        "stamina": 213,
-        "elevation": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 156,
-        "flair": 137,
-        "determination": 175,
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
         "aggression": 137,
         "bravery": 156,
-        "stability": 156,
+        "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "vision": 118,
+        "decisions": 137,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
+        "professionalism": 156,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -94,7 +94,7 @@
       { "season": "2021/22", "club": "como-1907", "apps": 33, "goals": 3 },
       { "season": "2022/23", "club": "como-1907", "apps": 33, "goals": 2 },
       { "season": "2023/24", "club": "como-1907", "apps": 5, "goals": 0 },
-      { "season": "2023/24", "club": "spezia-calcio-1906" },
+      { "season": "2023/24", "club": "spezia-calcio-1906", "apps": 17, "goals": 1 },
       { "season": "2024/25", "club": "spezia-calcio-1906", "apps": 29, "goals": 5 },
       { "season": "2025/26", "club": "spezia-calcio-1906", "apps": 29, "goals": 1 }
     ]

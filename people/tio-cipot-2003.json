@@ -2,7 +2,7 @@
   "name": { "known": "Tio Cipot" },
   "born": "2003",
   "nationality": "SVN",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -14,57 +14,57 @@
       { "position": "CFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 2024,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 156,
+        "finishing": 137,
         "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 156,
+        "crossing": 137,
         "heading": 61,
-        "tackling": 99,
-        "sliding": 118
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 175,
         "acceleration": 213,
         "agility": 194,
-        "balance": 156,
+        "balance": 175,
         "strength": 80,
-        "stamina": 156,
-        "elevation": 118,
+        "stamina": 137,
+        "elevation": 80,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 175,
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
         "workRate": 137,
-        "leadership": 118,
+        "leadership": 80,
         "flair": 213,
         "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 156,
         "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 118,
-        "marking": 118,
+        "marking": 42,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 156,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,27 +79,27 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 99,
         "ambition": 175,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
-      { "season": "2019/20", "clubName": "NS Mura" },
-      { "season": "2020/21", "clubName": "NS Mura" },
+      { "season": "2019/20", "clubName": "NS Mura", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "clubName": "NS Mura", "apps": 3, "goals": 0 },
       { "season": "2021/22", "clubName": "NS Mura", "apps": 19, "goals": 2 },
-      { "season": "2022/23", "clubName": "NS Mura" },
-      { "season": "2022/23", "club": "spezia-calcio-1906" },
+      { "season": "2022/23", "clubName": "NS Mura", "apps": 17, "goals": 2 },
+      { "season": "2022/23", "club": "spezia-calcio-1906", "apps": 9, "goals": 0 },
       { "season": "2023/24", "club": "spezia-calcio-1906", "apps": 9, "goals": 0 },
       { "season": "2024/25", "clubName": "Grazer AK 1902", "apps": 27, "goals": 7 },
-      { "season": "2025/26", "clubName": "Grazer AK 1902" },
+      { "season": "2025/26", "clubName": "Grazer AK 1902", "apps": 16, "goals": 1 },
       { "season": "2025/26", "clubName": "NK Maribor" }
     ]
   },

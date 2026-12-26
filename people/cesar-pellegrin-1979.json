@@ -2,62 +2,62 @@
   "name": { "known": "César Pellegrín" },
   "born": "1979",
   "nationality": "URU",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 1999,
+    "primeYear": 2001,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
         "ballControl": 80,
         "dribbling": 61,
         "finishing": 42,
-        "longShots": 42,
+        "longShots": 61,
         "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 42,
+        "longPassing": 80,
+        "crossing": 61,
         "heading": 213,
-        "tackling": 137,
-        "sliding": 137
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 61,
+        "acceleration": 61,
         "agility": 80,
         "balance": 99,
-        "strength": 213,
-        "stamina": 118,
+        "strength": 194,
+        "stamina": 99,
         "elevation": 194,
         "reactions": 99,
         "flexibility": 80,
-        "robustness": 118
+        "robustness": 99
       },
       "mental": {
         "composure": 80,
-        "workRate": 118,
-        "leadership": 80,
+        "workRate": 99,
+        "leadership": 99,
         "flair": 42,
         "determination": 137,
-        "aggression": 156,
-        "bravery": 213,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 99,
         "concentration": 99,
         "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 137,
-        "offTheBall": 61,
-        "anticipation": 99,
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 42,
+        "anticipation": 137,
         "vision": 61,
         "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 61
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 99,
-        "professionalism": 80,
+        "professionalism": 99,
         "versatility": 80,
-        "adaptability": 99,
+        "adaptability": 80,
         "injuryResistance": 80,
-        "sportsmanship": 80,
-        "roleLearning": 80,
+        "sportsmanship": 99,
+        "roleLearning": 99,
         "consistency": 61,
         "ambition": 99,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 80
       }
     },
     "career": [
@@ -89,15 +89,15 @@
       { "season": "1996/97", "clubName": "Danubio F.C." },
       { "season": "1997/98", "club": "juventus-1897" },
       { "season": "1998/99", "club": "ternana-calcio-1925" },
-      { "season": "1999/00", "clubName": "Club Nacional de Football" },
-      { "season": "2001/02", "clubName": "Danubio F.C." },
-      { "season": "2003/04", "clubName": "Central Español" },
+      { "season": "1999/00", "clubName": "Club Nacional de Football", "apps": 1, "goals": 0 },
+      { "season": "2001/02", "clubName": "Danubio F.C.", "apps": 18, "goals": 0 },
+      { "season": "2003/04", "clubName": "Central Español", "apps": 12, "goals": 0 },
       { "season": "2004/05", "clubName": "Deportivo Maldonado", "apps": 5, "goals": 0 },
-      { "season": "2005/06", "clubName": "RoPS" },
-      { "season": "2006/07", "clubName": "El Tanque Sisley" },
-      { "season": "2007/08", "clubName": "C.S. Herediano" },
-      { "season": "2008/09", "clubName": "Rah Ahan F.C." },
-      { "season": "2009/10", "clubName": "Rampla Juniors Football Club" }
+      { "season": "2005/06", "clubName": "RoPS", "apps": 5, "goals": 0 },
+      { "season": "2006/07", "clubName": "El Tanque Sisley", "apps": 15, "goals": 4 },
+      { "season": "2007/08", "clubName": "C.S. Herediano", "apps": 2, "goals": 0 },
+      { "season": "2008/09", "clubName": "Rah Ahan F.C.", "apps": 11, "goals": 2 },
+      { "season": "2009/10", "clubName": "Rampla Juniors Football Club", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,26 +2,26 @@
   "name": { "known": "Mensur Kurtiši" },
   "born": "1986",
   "nationality": "MKD",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
     "foot": "right",
     "stature": 99,
-    "primeYear": 2005,
+    "primeYear": 2013,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
         "finishing": 213,
-        "longShots": 213,
+        "longShots": 175,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 137,
-        "heading": 99,
-        "tackling": 61,
-        "sliding": 61
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
@@ -29,35 +29,35 @@
         "agility": 156,
         "balance": 137,
         "strength": 118,
-        "stamina": 137,
-        "elevation": 99,
+        "stamina": 118,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 80,
-        "leadership": 99,
-        "flair": 194,
-        "determination": 137,
-        "aggression": 99,
+        "composure": 175,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 61,
+        "positioning": 118,
+        "marking": 80,
         "offTheBall": 213,
         "anticipation": 156,
         "vision": 137,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 80,
-        "gameManagement": 99
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,12 +76,12 @@
         "professionalism": 118,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 118,
         "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 156,
-        "bigGameTemperament": 99
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -93,17 +93,17 @@
       { "season": "2008/09", "clubName": "SC Wiener Neustadt" },
       { "season": "2008/09", "clubName": "PFC CSKA Sofia" },
       { "season": "2009/10", "clubName": "SC Wiener Neustadt", "apps": 23, "goals": 7 },
-      { "season": "2010/11", "clubName": "Al-Taawon FC" },
-      { "season": "2011/12", "clubName": "FK Shkëndija" },
-      { "season": "2011/12", "clubName": "Al-Shaab CSC" },
+      { "season": "2010/11", "clubName": "Al-Taawon FC", "apps": 15, "goals": 8 },
+      { "season": "2011/12", "clubName": "FK Shkëndija", "apps": 14, "goals": 5 },
+      { "season": "2011/12", "clubName": "Al-Shaab CSC", "apps": 12, "goals": 7 },
       { "season": "2011/12", "clubName": "FK Shkëndija" },
       { "season": "2012/13", "clubName": "FC Tobol", "apps": 29, "goals": 7 },
       { "season": "2013/14", "clubName": "FC Tobol", "apps": 13, "goals": 9 },
       { "season": "2014/15", "club": "varese-calcio-1910", "apps": 3, "goals": 0 },
-      { "season": "2015/16", "club": "varese-calcio-1910" },
+      { "season": "2015/16", "club": "varese-calcio-1910", "apps": 3, "goals": 0 },
       { "season": "2015/16", "club": "matera-1933-1933" },
       { "season": "2016/17", "clubName": "First Vienna FC", "apps": 26, "goals": 18 },
-      { "season": "2017/18", "clubName": "First Vienna FC" },
+      { "season": "2017/18", "clubName": "First Vienna FC", "apps": 6 },
       { "season": "2019/20", "clubName": "First Vienna FC", "apps": 11, "goals": 14 },
       { "season": "2020/21", "clubName": "First Vienna FC", "apps": 8, "goals": 6 }
     ]

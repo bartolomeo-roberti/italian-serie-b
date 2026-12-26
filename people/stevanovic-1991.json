@@ -19,12 +19,12 @@
       { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2012,
+    "stature": 156,
+    "primeYear": 2011,
     "mainClub": "torino",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 175,
         "dribbling": 213,
         "finishing": 118,
         "longShots": 137,
@@ -33,43 +33,43 @@
         "crossing": 156,
         "heading": 80,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
+        "pace": 194,
+        "acceleration": 213,
         "agility": 194,
         "balance": 156,
-        "strength": 118,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 156,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 118,
         "flair": 213,
         "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 61,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 156,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 118,
-        "gameReading": 137,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -99,25 +99,25 @@
     "career": [
       { "season": "2007/08", "clubName": "FK Radnički Obrenovac" },
       { "season": "2008/09", "clubName": "FK Radnički Obrenovac" },
-      { "season": "2009/10", "clubName": "Inter Milan" },
+      { "season": "2009/10", "clubName": "Inter Milan", "apps": 1, "goals": 0 },
       { "season": "2010/11", "club": "torino", "apps": 8, "goals": 0 },
       { "season": "2011/12", "club": "torino", "apps": 34, "goals": 3 },
       { "season": "2012/13", "club": "torino", "apps": 15, "goals": 2 },
       { "season": "2013/14", "club": "palermo-1900", "apps": 21, "goals": 0 },
       { "season": "2014/15", "club": "ssc-bari-1908", "apps": 16, "goals": 1 },
       { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 9, "goals": 1 },
-      { "season": "2015/16", "club": "spezia-calcio-1906" },
+      { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 9, "goals": 1 },
       { "season": "2015/16", "clubName": "FK Partizan" },
       { "season": "2016/17", "clubName": "FK Partizan", "apps": 17, "goals": 2 },
       { "season": "2017/18", "clubName": "FK Partizan" },
-      { "season": "2018/19", "clubName": "Shonan Bellmare" },
-      { "season": "2019/20", "clubName": "Wisła Płock" },
+      { "season": "2018/19", "clubName": "Shonan Bellmare", "apps": 8, "goals": 2 },
+      { "season": "2019/20", "clubName": "Wisła Płock", "apps": 9, "goals": 1 },
       { "season": "2020/21", "clubName": "Tsarsko Selo (-2022)" },
-      { "season": "2021/22", "clubName": "FC Tsarsko Selo" },
+      { "season": "2021/22", "clubName": "FC Tsarsko Selo", "apps": 17, "goals": 1 },
       { "season": "2022/23", "clubName": "FK IMT Belgrad", "apps": 21, "goals": 3 },
       { "season": "2023/24", "clubName": "Jamshedpur FC", "apps": 16, "goals": 0 },
       { "season": "2024/25", "clubName": "FK IMT Belgrad", "apps": 23, "goals": 2 },
-      { "season": "2025/26", "clubName": "FK IMT Belgrad" }
+      { "season": "2025/26", "clubName": "FK IMT Belgrad", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

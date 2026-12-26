@@ -2,7 +2,7 @@
   "name": { "known": "Paolo Baldieri" },
   "born": "1965",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -13,55 +13,55 @@
       { "position": "CFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1992,
+    "stature": 156,
+    "primeYear": 1988,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 194,
         "dribbling": 194,
-        "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "finishing": 194,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 156,
         "heading": 80,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 213,
-        "balance": 156,
+        "balance": 175,
         "strength": 118,
         "stamina": 156,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
+        "composure": 156,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 175,
+        "flair": 194,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 156,
         "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 118,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 137,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
         "gameManagement": 118
       },
@@ -80,18 +80,18 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1980/81", "clubName": "S.S. Romulea" },
+      { "season": "1980/81", "clubName": "S.S. Romulea", "apps": 7, "goals": 1 },
       { "season": "1981/82", "club": "roma-1927" },
       { "season": "1982/83", "club": "roma-1927" },
       { "season": "1983/84", "club": "roma-1927", "apps": 1, "goals": 0 },
@@ -107,7 +107,7 @@
       { "season": "1993/94", "club": "lecce-1908", "apps": 29, "goals": 7 },
       { "season": "1994/95", "club": "lecce-1908", "apps": 24, "goals": 0 },
       { "season": "1995/96", "club": "a-c-perugia-calcio-1905", "apps": 6, "goals": 1 },
-      { "season": "1996/97", "club": "ssd-savoia-1908-fc-1908" },
+      { "season": "1996/97", "club": "ssd-savoia-1908-fc-1908", "apps": 12, "goals": 1 },
       { "season": "1997/98", "clubName": "A.S.D. Civitavecchia 1920" }
     ]
   },

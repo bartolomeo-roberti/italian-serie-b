@@ -2,7 +2,7 @@
   "name": { "known": "Michele Scaringella" },
   "born": "1968",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,52 +12,52 @@
     "mainClub": "ss-barletta-1922-1922",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 137,
-        "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 99
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 137,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 137,
-        "strength": 118,
-        "stamina": 175,
+        "strength": 156,
+        "stamina": 213,
         "elevation": 99,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 118,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 156,
+        "leadership": 118,
+        "flair": 99,
         "determination": 213,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
-        "marking": 99,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 175,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -77,11 +77,11 @@
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -96,9 +96,9 @@
       { "season": "1995/96", "club": "fidelis-andria-2018-1920", "apps": 35, "goals": 4 },
       { "season": "1996/97", "club": "ssd-savoia-1908-fc-1908", "apps": 28, "goals": 1 },
       { "season": "1997/98", "clubName": "Giulianova Calcio", "apps": 27, "goals": 3 },
-      { "season": "1998/99", "club": "cosenza-calcio-1914" },
+      { "season": "1998/99", "club": "cosenza-calcio-1914", "apps": 3, "goals": 0 },
       { "season": "1999/00", "club": "a-c-r-messina-1900", "apps": 29, "goals": 3 },
-      { "season": "2000/01", "club": "a-c-r-messina-1900" },
+      { "season": "2000/01", "club": "a-c-r-messina-1900", "apps": 23, "goals": 1 },
       { "season": "2001/02", "club": "palermo-1900", "apps": 0, "goals": 0 },
       { "season": "2002/03", "club": "unione-sportiva-catanzaro-1927" }
     ]

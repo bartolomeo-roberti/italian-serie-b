@@ -2,6 +2,7 @@
   "name": { "known": "Eugenio Fantini" },
   "born": "1932",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -11,52 +12,52 @@
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 213,
         "longShots": 175,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 213,
-        "tackling": 42,
-        "sliding": 42
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 175,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 194,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
         "reactions": 194,
-        "flexibility": 156,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
         "workRate": 137,
         "leadership": 137,
-        "flair": 175,
-        "determination": 194,
-        "aggression": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 42,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "anticipation": 213,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,21 +72,21 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1957/58", "club": "mantova-1911-1911" },
-      { "season": "1958/59", "club": "mantova-1911-1911" },
+      { "season": "1957/58", "club": "mantova-1911-1911", "apps": 29 },
+      { "season": "1958/59", "club": "mantova-1911-1911", "apps": 40, "goals": 17 },
       { "season": "1959/60", "club": "acf-fiorentina-1926", "apps": 6, "goals": 3 },
       { "season": "1960/61", "club": "palermo-1900", "apps": 36, "goals": 14 },
       { "season": "1961/62", "club": "ac-monza-1912", "apps": 26, "goals": 4 },
@@ -94,7 +95,7 @@
       { "season": "1964/65", "clubName": "AC Cesena", "apps": 30, "goals": 0 },
       { "season": "1965/66", "clubName": "AC Cesena", "apps": 17, "goals": 4 },
       { "season": "1966/67", "clubName": "AC Cesena", "apps": 9, "goals": 0 },
-      { "season": "1967/68", "clubName": "Alma Juventus Fano 1906" }
+      { "season": "1967/68", "clubName": "Alma Juventus Fano 1906", "apps": 8, "goals": 1 }
     ]
   },
   "coach": {

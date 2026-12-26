@@ -2,7 +2,7 @@
   "name": { "known": "Paolo De Ceglie" },
   "born": "1986",
   "nationality": "ITA",
-  "appearance": { "height": 184 },
+  "appearance": { "height": 184, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
@@ -17,15 +17,15 @@
     "mainClub": "juventus-1897",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 175,
-        "finishing": 80,
+        "finishing": 118,
         "longShots": 137,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 213,
-        "heading": 99,
-        "tackling": 137,
+        "heading": 118,
+        "tackling": 99,
         "sliding": 137
       },
       "physical": {
@@ -34,34 +34,34 @@
         "agility": 175,
         "balance": 156,
         "strength": 99,
-        "stamina": 194,
+        "stamina": 175,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 118,
         "flair": 156,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
+        "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
+        "positioning": 118,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 137,
-        "vision": 156,
+        "vision": 137,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -77,9 +77,9 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 194,
+        "versatility": 175,
         "adaptability": 156,
         "injuryResistance": 118,
         "sportsmanship": 156,
@@ -97,13 +97,13 @@
       { "season": "2010/11", "club": "juventus-1897", "apps": 7, "goals": 0 },
       { "season": "2011/12", "club": "juventus-1897", "apps": 21, "goals": 1 },
       { "season": "2012/13", "club": "juventus-1897", "apps": 14, "goals": 0 },
-      { "season": "2013/14", "club": "genoa-cfc-1893" },
-      { "season": "2013/14", "club": "juventus-1897" },
+      { "season": "2013/14", "club": "genoa-cfc-1893", "apps": 12, "goals": 1 },
+      { "season": "2013/14", "club": "juventus-1897", "apps": 4, "goals": 0 },
       { "season": "2014/15", "club": "genoa-cfc-1893" },
-      { "season": "2014/15", "club": "parma-1913" },
-      { "season": "2015/16", "clubName": "Olympique de Marseille" },
+      { "season": "2014/15", "club": "parma-1913", "apps": 11, "goals": 3 },
+      { "season": "2015/16", "clubName": "Olympique de Marseille", "apps": 7, "goals": 0 },
       { "season": "2015/16", "club": "juventus-1897" },
-      { "season": "2017/18", "clubName": "Servette FC" },
+      { "season": "2017/18", "clubName": "Servette FC", "apps": 11, "goals": 2 },
       { "season": "2018/19", "clubName": "Servette FC" }
     ]
   },

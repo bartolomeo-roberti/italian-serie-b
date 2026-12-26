@@ -2,12 +2,12 @@
   "name": { "known": "Valentin Cojocaru" },
   "born": "1995",
   "nationality": "ROU",
-  "appearance": { "height": 195 },
+  "appearance": { "height": 195, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 2024,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
@@ -17,7 +17,7 @@
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
-        "longPassing": 61,
+        "longPassing": 42,
         "crossing": 7,
         "heading": 7,
         "tackling": 7,
@@ -39,13 +39,13 @@
         "composure": 156,
         "workRate": 137,
         "leadership": 118,
-        "flair": 23,
+        "flair": 61,
         "determination": 156,
-        "aggression": 61,
-        "bravery": 175,
-        "stability": 156,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
@@ -54,22 +54,22 @@
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
-        "communication": 156,
-        "gameReading": 137,
+        "communication": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
-        "reflexes": 194,
-        "shotStopping": 194,
-        "handling": 175,
-        "parrying": 175,
-        "aerialCommand": 156,
-        "oneOnOnes": 194,
-        "gkPositioning": 156,
-        "distribution": 118,
-        "sweeping": 99,
-        "penaltySaving": 156
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 118,
+        "oneOnOnes": 156,
+        "gkPositioning": 118,
+        "distribution": 23,
+        "sweeping": 23,
+        "penaltySaving": 118
       },
       "intangibles": {
         "naturalFitness": 156,
@@ -77,10 +77,10 @@
         "versatility": 99,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
@@ -102,8 +102,8 @@
       { "season": "2021/22", "clubName": "SC Dnipro-1 ( - 2024)", "apps": 14, "goals": 0 },
       { "season": "2022/23", "clubName": "Feyenoord Rotterdam" },
       { "season": "2022/23", "clubName": "Oud-Heverlee Leuven", "apps": 34, "goals": 0 },
-      { "season": "2023/24", "clubName": "Oud-Heverlee Leuven" },
-      { "season": "2023/24", "clubName": "Pogoń Szczecin" },
+      { "season": "2023/24", "clubName": "Oud-Heverlee Leuven", "apps": 3, "goals": 0 },
+      { "season": "2023/24", "clubName": "Pogoń Szczecin", "apps": 27, "goals": 0 },
       { "season": "2024/25", "clubName": "Pogoń Szczecin", "apps": 34, "goals": 0 },
       { "season": "2025/26", "clubName": "Pogon Szczecin", "apps": 31, "goals": 0 }
     ]

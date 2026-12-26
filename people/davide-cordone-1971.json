@@ -2,65 +2,65 @@
   "name": { "known": "Davide Cordone" },
   "born": "1971",
   "nationality": "ITA",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
     "otherPositions": [
       { "position": "CMF", "level": 3 }
     ],
-    "foot": "left",
+    "foot": "right",
     "stature": 137,
-    "primeYear": 2003,
+    "primeYear": 1998,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
-        "finishing": 118,
+        "finishing": 137,
         "longShots": 194,
-        "shortPassing": 175,
-        "longPassing": 194,
-        "crossing": 194,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 175,
         "heading": 99,
-        "tackling": 99,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 156,
         "balance": 137,
         "strength": 118,
         "stamina": 213,
         "elevation": 99,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
         "marking": 99,
         "offTheBall": 137,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 156,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,13 +78,13 @@
         "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -104,7 +104,7 @@
       { "season": "2002/03", "club": "catania-1908", "apps": 25, "goals": 1 },
       { "season": "2003/04", "club": "genoa-cfc-1893", "apps": 37, "goals": 4 },
       { "season": "2004/05", "clubName": "A.S.D. Calcio Ivrea", "apps": 17, "goals": 0 },
-      { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927", "apps": 3, "goals": 0 },
       { "season": "2006/07", "club": "unione-sportiva-catanzaro-1927" },
       { "season": "2006/07", "clubName": "U.S. Sestese Calcio" }
     ]

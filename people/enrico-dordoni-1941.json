@@ -2,12 +2,12 @@
   "name": { "known": "Enrico Dordoni" },
   "born": "1941",
   "nationality": "ITA",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1966,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
@@ -15,9 +15,9 @@
         "ballControl": 137,
         "dribbling": 99,
         "finishing": 61,
-        "longShots": 80,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 156,
         "tackling": 213,
@@ -25,11 +25,11 @@
       },
       "physical": {
         "pace": 137,
-        "acceleration": 137,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
-        "stamina": 194,
+        "strength": 194,
+        "stamina": 213,
         "elevation": 156,
         "reactions": 175,
         "flexibility": 137,
@@ -39,17 +39,17 @@
         "composure": 156,
         "workRate": 213,
         "leadership": 156,
-        "flair": 118,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
+        "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
+        "marking": 194,
         "offTheBall": 118,
         "anticipation": 175,
         "vision": 137,
@@ -72,7 +72,7 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
@@ -81,12 +81,12 @@
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1961/62", "club": "u-c-sampdoria-1946" },
-      { "season": "1962/63", "club": "lucchese-1905-1905" },
+      { "season": "1962/63", "club": "lucchese-1905-1905", "apps": 12, "goals": 0 },
       { "season": "1963/64", "clubName": "Vis Pesaro dal 1898", "apps": 22, "goals": 5 },
       { "season": "1964/65", "club": "u-c-sampdoria-1946", "apps": 13, "goals": 0 },
       { "season": "1965/66", "club": "u-c-sampdoria-1946", "apps": 30, "goals": 0 },

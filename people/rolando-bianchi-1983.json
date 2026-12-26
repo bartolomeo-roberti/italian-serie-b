@@ -13,56 +13,56 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 194,
+    "stature": 213,
     "primeYear": 2006,
     "mainClub": "torino",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 232,
         "longShots": 175,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 80,
-        "heading": 213,
-        "tackling": 42,
-        "sliding": 42
+        "crossing": 118,
+        "heading": 232,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 99,
         "balance": 156,
         "strength": 213,
         "stamina": 156,
         "elevation": 194,
         "reactions": 175,
-        "flexibility": 99,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 194,
         "workRate": 156,
-        "leadership": 156,
+        "leadership": 175,
         "flair": 137,
-        "determination": 175,
-        "aggression": 137,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 175,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 42,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -79,19 +79,19 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 99,
+        "professionalism": 175,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 175
       }
     },
     "career": [
-      { "season": "2000/01", "club": "atalanta-1907" },
+      { "season": "2000/01", "club": "atalanta-1907", "apps": 1, "goals": 0 },
       { "season": "2001/02", "club": "atalanta-1907", "apps": 3, "goals": 0 },
       { "season": "2002/03", "club": "atalanta-1907", "apps": 16, "goals": 0 },
       { "season": "2003/04", "club": "atalanta-1907", "apps": 1, "goals": 0 },
@@ -99,7 +99,7 @@
       { "season": "2004/05", "club": "cagliari-1920", "apps": 25, "goals": 2 },
       { "season": "2005/06", "club": "as-reggina-1914-1914", "apps": 9, "goals": 1 },
       { "season": "2006/07", "club": "as-reggina-1914-1914", "apps": 37, "goals": 18 },
-      { "season": "2007/08", "clubName": "Manchester City F.C." },
+      { "season": "2007/08", "clubName": "Manchester City F.C.", "apps": 19, "goals": 4 },
       { "season": "2008/09", "club": "lazio-1900" },
       { "season": "2008/09", "club": "torino", "apps": 28, "goals": 9 },
       { "season": "2009/10", "club": "torino", "apps": 39 },
@@ -110,7 +110,7 @@
       { "season": "2014/15", "club": "bologna-1909" },
       { "season": "2014/15", "club": "atalanta-1907", "apps": 21, "goals": 0 },
       { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 7, "goals": 1 },
-      { "season": "2016/17", "club": "fc-pro-vercelli-1892-1892" }
+      { "season": "2016/17", "club": "fc-pro-vercelli-1892-1892", "apps": 11, "goals": 3 }
     ]
   },
   "sources": [

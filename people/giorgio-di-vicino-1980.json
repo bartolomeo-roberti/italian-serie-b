@@ -2,7 +2,7 @@
   "name": { "known": "Giorgio Di Vicino" },
   "born": "1980",
   "nationality": "ITA",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -17,12 +17,12 @@
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 175,
         "dribbling": 213,
-        "finishing": 137,
-        "longShots": 194,
-        "shortPassing": 194,
-        "longPassing": 156,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 156,
         "heading": 80,
         "tackling": 80,
@@ -31,12 +31,12 @@
       "physical": {
         "pace": 156,
         "acceleration": 175,
-        "agility": 194,
-        "balance": 156,
+        "agility": 213,
+        "balance": 175,
         "strength": 118,
         "stamina": 156,
         "elevation": 118,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 156,
         "robustness": 137
       },
@@ -50,18 +50,18 @@
         "bravery": 118,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
         "marking": 61,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 194,
+        "vision": 175,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -78,15 +78,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 175,
+        "professionalism": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -98,9 +98,9 @@
       { "season": "2002/03", "club": "u-s-salernitana-1919-1919", "apps": 0, "goals": 0 },
       { "season": "2003/04", "club": "u-s-salernitana-1919-1919", "apps": 40, "goals": 8 },
       { "season": "2004/05", "club": "piacenza-1919", "apps": 9, "goals": 1 },
-      { "season": "2004/05", "club": "ternana-calcio-1925" },
+      { "season": "2004/05", "club": "ternana-calcio-1925", "apps": 12, "goals": 1 },
       { "season": "2005/06", "club": "ternana-calcio-1925" },
-      { "season": "2005/06", "club": "piacenza-1919" },
+      { "season": "2005/06", "club": "piacenza-1919", "apps": 9, "goals": 1 },
       { "season": "2005/06", "club": "u-s-salernitana-1919-1919", "apps": 29, "goals": 6 },
       { "season": "2006/07", "club": "ssc-bari-1908", "apps": 15, "goals": 1 },
       { "season": "2007/08", "club": "spezia-calcio-1906" },

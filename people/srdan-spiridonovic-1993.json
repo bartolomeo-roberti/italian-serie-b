@@ -2,7 +2,7 @@
   "name": { "known": "Srđan Spiridonović" },
   "born": "1993",
   "nationality": "AUT",
-  "appearance": { "height": 172 },
+  "appearance": { "height": 172, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -11,52 +11,52 @@
       { "position": "CAM", "level": 2 }
     ],
     "foot": "right",
-    "stature": 99,
+    "stature": 80,
     "primeYear": 2013,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 213,
-        "finishing": 175,
-        "longShots": 156,
-        "shortPassing": 137,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 156,
+        "crossing": 118,
         "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 156,
+        "agility": 156,
+        "balance": 137,
         "strength": 118,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 137,
         "leadership": 118,
-        "flair": 194,
-        "determination": 156,
+        "flair": 213,
+        "determination": 137,
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 118,
-        "offTheBall": 175,
-        "anticipation": 137,
-        "vision": 137,
+        "offTheBall": 156,
+        "anticipation": 118,
+        "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
@@ -76,23 +76,23 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 137,
+        "professionalism": 118,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2010/11", "clubName": "Young Violets Austria Wien", "apps": 10, "goals": 3 },
       { "season": "2011/12", "clubName": "FK Austria Wien", "apps": 24, "goals": 11 },
-      { "season": "2012/13", "clubName": "FK Austria Wien" },
-      { "season": "2013/14", "clubName": "FK Austria Wien" },
+      { "season": "2012/13", "clubName": "FK Austria Wien", "apps": 2, "goals": 0 },
+      { "season": "2013/14", "clubName": "FK Austria Wien", "apps": 8, "goals": 0 },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 8, "goals": 0 },
       { "season": "2015/16", "clubName": "Admira Wacker" },
       { "season": "2015/16", "club": "a-c-r-messina-1900" },
@@ -107,7 +107,7 @@
       { "season": "2023/24", "clubName": "Hajer Club" },
       { "season": "2024/25", "clubName": "NS Mura" },
       { "season": "2025/26", "clubName": "Chania City FC", "apps": 8, "goals": 1 },
-      { "season": "2025/26", "clubName": "FK Smederevo 1924" }
+      { "season": "2025/26", "clubName": "FK Smederevo 1924", "apps": 13, "goals": 4 }
     ]
   },
   "sources": [

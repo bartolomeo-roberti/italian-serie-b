@@ -2,41 +2,42 @@
   "name": { "known": "Luigi Lorini" },
   "born": "1926",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 1948,
+    "primeYear": 1947,
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
         "ballControl": 61,
-        "dribbling": 80,
+        "dribbling": 61,
         "finishing": 42,
         "longShots": 42,
         "shortPassing": 80,
         "longPassing": 61,
-        "crossing": 42,
-        "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 61,
+        "heading": 156,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 61,
-        "acceleration": 61,
-        "agility": 80,
-        "balance": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
         "strength": 213,
         "stamina": 137,
-        "elevation": 156,
+        "elevation": 175,
         "reactions": 118,
         "flexibility": 99,
         "robustness": 137
       },
       "mental": {
         "composure": 99,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 99,
         "flair": 42,
         "determination": 213,
@@ -48,15 +49,15 @@
       },
       "tactical": {
         "positioning": 137,
-        "marking": 156,
+        "marking": 137,
         "offTheBall": 61,
-        "anticipation": 118,
+        "anticipation": 99,
         "vision": 61,
         "decisions": 99,
         "communication": 99,
         "gameReading": 99,
-        "tacticalDiscipline": 118,
-        "gameManagement": 61
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 80,
+        "versatility": 99,
         "adaptability": 99,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 99,
+        "roleLearning": 118,
         "consistency": 99,
-        "ambition": 118,
+        "ambition": 137,
         "bigGameTemperament": 99
       }
     },
@@ -88,8 +89,8 @@
       { "season": "1946/47", "club": "us-1913-seregno-calcio-1913", "apps": 6, "goals": 0 },
       { "season": "1947/48", "club": "empoli-fc-1920", "apps": 32, "goals": 0 },
       { "season": "1948/49", "club": "parma-1913", "apps": 5, "goals": 0 },
-      { "season": "1949/50", "club": "parma-1913" },
-      { "season": "1950/51", "club": "parma-1913" },
+      { "season": "1949/50", "club": "parma-1913", "apps": 29, "goals": 0 },
+      { "season": "1950/51", "club": "parma-1913", "apps": 18, "goals": 0 },
       { "season": "1951/52", "club": "parma-1913", "apps": 31, "goals": 0 }
     ]
   },

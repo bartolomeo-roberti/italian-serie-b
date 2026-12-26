@@ -2,61 +2,62 @@
   "name": { "known": "Corrado Perli" },
   "born": "1935",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1958,
+    "primeYear": 1962,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 194,
-        "longShots": 118,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 118,
-        "heading": 213,
-        "tackling": 42,
-        "sliding": 118
+        "dribbling": 99,
+        "finishing": 213,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 156,
-        "strength": 194,
-        "stamina": 156,
-        "elevation": 194,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 137,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 118,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 194,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
+        "positioning": 156,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 118,
         "decisions": 137,
-        "communication": 118,
+        "communication": 99,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -71,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -92,7 +93,7 @@
       { "season": "1960/61", "clubName": "Marsala Football Club", "apps": 34, "goals": 15 },
       { "season": "1961/62", "club": "cosenza-calcio-1914", "apps": 18, "goals": 2 },
       { "season": "1962/63", "club": "u-s-avellino-1912-1912", "apps": 28, "goals": 15 },
-      { "season": "1963/64", "club": "ternana-calcio-1925" },
+      { "season": "1963/64", "club": "ternana-calcio-1925", "apps": 34, "goals": 19 },
       { "season": "1964/65", "club": "ternana-calcio-1925", "apps": 28, "goals": 4 }
     ]
   },

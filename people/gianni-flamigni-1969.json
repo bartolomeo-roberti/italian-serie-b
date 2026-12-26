@@ -2,7 +2,7 @@
   "name": { "known": "Gianni Flamigni" },
   "born": "1969",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,13 +13,13 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 194,
+        "heading": 175,
         "tackling": 213,
         "sliding": 194
       },
@@ -29,11 +29,11 @@
         "agility": 118,
         "balance": 156,
         "strength": 175,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 175,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
@@ -44,11 +44,11 @@
         "aggression": 175,
         "bravery": 175,
         "stability": 156,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -77,8 +77,8 @@
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
@@ -87,14 +87,14 @@
     "career": [
       { "season": "1987/88", "clubName": "AC Cesena", "apps": 2, "goals": 0 },
       { "season": "1988/89", "club": "parma-1913", "apps": 20, "goals": 0 },
-      { "season": "1989/90", "club": "ac-monza-1912" },
+      { "season": "1989/90", "club": "ac-monza-1912", "apps": 15, "goals": 1 },
       { "season": "1990/91", "club": "brescia-1911", "apps": 26, "goals": 0 },
       { "season": "1991/92", "club": "brescia-1911", "apps": 24, "goals": 0 },
       { "season": "1992/93", "club": "lecce-1908", "apps": 15, "goals": 0 },
       { "season": "1993/94", "club": "brescia-1911", "apps": 1, "goals": 0 },
-      { "season": "1993/94", "club": "pisa-sc-1909" },
-      { "season": "1994/95", "clubName": "Football Club Ospitaletto 2000" },
-      { "season": "1995/96", "clubName": "Forlì F.C." },
+      { "season": "1993/94", "club": "pisa-sc-1909", "apps": 20, "goals": 0 },
+      { "season": "1994/95", "clubName": "Football Club Ospitaletto 2000", "apps": 18, "goals": 0 },
+      { "season": "1995/96", "clubName": "Forlì F.C.", "apps": 22, "goals": 0 },
       { "season": "1996/97", "clubName": "Forlì F.C.", "apps": 20, "goals": 0 },
       { "season": "1997/98", "club": "us-massese-1919-1919" },
       { "season": "1998/99", "club": "us-massese-1919-1919" },

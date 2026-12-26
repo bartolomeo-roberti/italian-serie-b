@@ -2,47 +2,47 @@
   "name": { "known": "Delio Rossi" },
   "born": "1960",
   "nationality": "ITA",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 1984,
+    "stature": 99,
+    "primeYear": 1983,
     "mainClub": "calcio-foggia-1920-1920",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
         "balance": 137,
-        "strength": 156,
-        "stamina": 213,
-        "elevation": 118,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 99,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
-        "leadership": 156,
-        "flair": 99,
-        "determination": 213,
-        "aggression": 175,
-        "bravery": 175,
+        "workRate": 156,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
@@ -50,14 +50,14 @@
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 118,
+        "offTheBall": 99,
         "anticipation": 137,
         "vision": 137,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,13 +72,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 137,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
@@ -92,8 +92,8 @@
       { "season": "1984/85", "club": "calcio-foggia-1920-1920", "apps": 29, "goals": 0 },
       { "season": "1985/86", "club": "calcio-foggia-1920-1920", "apps": 13, "goals": 0 },
       { "season": "1986/87", "club": "calcio-foggia-1920-1920", "apps": 26, "goals": 2 },
-      { "season": "1987/88", "clubName": "Vis Pesaro dal 1898" },
-      { "season": "1988/89", "club": "fidelis-andria-2018-1920" },
+      { "season": "1987/88", "clubName": "Vis Pesaro dal 1898", "apps": 22, "goals": 0 },
+      { "season": "1988/89", "club": "fidelis-andria-2018-1920", "apps": 15, "goals": 0 },
       { "season": "1989/90", "club": "fidelis-andria-2018-1920", "apps": 15, "goals": 0 }
     ]
   },

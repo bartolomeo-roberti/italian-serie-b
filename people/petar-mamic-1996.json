@@ -2,62 +2,62 @@
   "name": { "known": "Petar Mamić" },
   "born": "1996",
   "nationality": "CRO",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 80,
-    "primeYear": 2023,
+    "stature": 61,
+    "primeYear": 2025,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 137,
-        "finishing": 61,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 194,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 213,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 80,
+        "sliding": 99
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 175,
         "balance": 137,
-        "strength": 99,
-        "stamina": 156,
-        "elevation": 118,
+        "strength": 80,
+        "stamina": 194,
+        "elevation": 99,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
-        "composure": 118,
+        "composure": 99,
         "workRate": 156,
-        "leadership": 118,
+        "leadership": 80,
         "flair": 137,
         "determination": 137,
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
-        "concentration": 118,
+        "concentration": 99,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
+        "positioning": 80,
+        "marking": 80,
         "offTheBall": 137,
         "anticipation": 118,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 99,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
-      { "season": "2013/14", "clubName": "GNK Dinamo Zagreb" },
+      { "season": "2013/14", "clubName": "GNK Dinamo Zagreb", "apps": 1, "goals": 0 },
       { "season": "2014/15", "clubName": "GNK Dinamo Zagreb" },
       { "season": "2015/16", "clubName": "GNK Dinamo Zagreb" },
       { "season": "2015/16", "clubName": "NK Lokomotiva" },
@@ -99,7 +99,7 @@
       { "season": "2021/22", "clubName": "Podbeskidzie Bielsko-Biała" },
       { "season": "2021/22", "clubName": "NK Hrvatski Dragovoljac" },
       { "season": "2022/23", "clubName": "FK Žalgiris", "apps": 24, "goals": 1 },
-      { "season": "2023/24", "clubName": "CFR Cluj" },
+      { "season": "2023/24", "clubName": "CFR Cluj", "apps": 3, "goals": 0 },
       { "season": "2024/25", "clubName": "CFR Cluj" },
       { "season": "2025/26", "clubName": "HSK Zrinjski Mostar", "apps": 27, "goals": 2 }
     ]

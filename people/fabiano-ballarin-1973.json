@@ -2,21 +2,21 @@
   "name": { "known": "Fabiano Ballarin" },
   "born": "1973",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 1998,
+    "primeYear": 1997,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
+        "ballControl": 118,
+        "dribbling": 80,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
         "heading": 213,
@@ -24,27 +24,27 @@
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 118,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 156,
         "flair": 118,
-        "determination": 194,
-        "aggression": 194,
+        "determination": 175,
+        "aggression": 175,
         "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -57,7 +57,7 @@
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1990/91", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "1990/91", "club": "treviso-f-b-c-1993-1909", "apps": 5, "goals": 0 },
       { "season": "1991/92", "clubName": "A.S.D. Sacilese Calcio" },
       { "season": "1992/93", "club": "venezia-1907", "apps": 5, "goals": 0 },
       { "season": "1993/94", "club": "ac-chievoverona-1929", "apps": 26, "goals": 0 },

@@ -2,12 +2,13 @@
   "name": { "known": "Candiano Barranco" },
   "born": "1929",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1951,
+    "primeYear": 1950,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
@@ -18,28 +19,28 @@
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 137,
+        "heading": 175,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
-        "strength": 175,
+        "strength": 213,
         "stamina": 213,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 156,
-        "flair": 80,
-        "determination": 213,
+        "flair": 99,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
@@ -52,7 +53,7 @@
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
@@ -71,13 +72,13 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
@@ -90,7 +91,7 @@
       { "season": "1952/53", "club": "spal-1907", "apps": 15, "goals": 1 },
       { "season": "1953/54", "club": "cagliari-1920", "apps": 17, "goals": 0 },
       { "season": "1954/55", "club": "cagliari-1920", "apps": 3, "goals": 0 },
-      { "season": "1955/56", "club": "pisa-sc-1909" },
+      { "season": "1955/56", "club": "pisa-sc-1909", "apps": 16, "goals": 1 },
       { "season": "1956/57", "clubName": "U.S. Tempio" },
       { "season": "1957/58", "clubName": "U.S. Tempio" }
     ]

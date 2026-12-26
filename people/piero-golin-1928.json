@@ -2,7 +2,7 @@
   "name": { "known": "Piero Golin" },
   "born": "1928",
   "nationality": "ITA",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -12,52 +12,52 @@
     "mainClub": "cagliari-1920",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 137,
         "finishing": 213,
         "longShots": 137,
         "shortPassing": 118,
-        "longPassing": 80,
-        "crossing": 80,
-        "heading": 175,
-        "tackling": 42,
-        "sliding": 23
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
         "agility": 137,
         "balance": 137,
-        "strength": 137,
+        "strength": 156,
         "stamina": 137,
-        "elevation": 156,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
+        "composure": 156,
+        "workRate": 118,
         "leadership": 118,
         "flair": 137,
-        "determination": 156,
+        "determination": 175,
         "aggression": 118,
-        "bravery": 137,
-        "stability": 118,
-        "concentration": 118,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 23,
+        "positioning": 175,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 118,
         "decisions": 137,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -80,8 +80,8 @@
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -95,7 +95,7 @@
       { "season": "1955/56", "club": "ssc-napoli-1926", "apps": 7, "goals": 1 },
       { "season": "1956/57", "club": "calcio-padova-1910", "apps": 19, "goals": 4 },
       { "season": "1957/58", "club": "calcio-padova-1910" },
-      { "season": "1958/59", "clubName": "Asti Calcio Football Club S.r.l." },
+      { "season": "1958/59", "clubName": "Asti Calcio Football Club S.r.l.", "apps": 31, "goals": 6 },
       { "season": "1959/60", "clubName": "S.S. Chieti Calcio" }
     ]
   },

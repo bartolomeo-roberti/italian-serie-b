@@ -2,7 +2,7 @@
   "name": { "known": "Angelo Antonazzo" },
   "born": "1981",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -12,13 +12,13 @@
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 156,
         "finishing": 80,
-        "longShots": 118,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 99,
         "tackling": 156,
         "sliding": 156
@@ -28,11 +28,11 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 99,
+        "strength": 118,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
@@ -40,7 +40,7 @@
         "workRate": 194,
         "leadership": 118,
         "flair": 137,
-        "determination": 156,
+        "determination": 175,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
@@ -56,7 +56,7 @@
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -77,10 +77,10 @@
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -101,7 +101,7 @@
       { "season": "2010/11", "club": "taranto-sport-1927", "apps": 26, "goals": 1 },
       { "season": "2011/12", "club": "taranto-sport-1927", "apps": 24, "goals": 1 },
       { "season": "2012/13", "club": "us-grosseto-1912-1912", "apps": 15, "goals": 1 },
-      { "season": "2012/13", "club": "as-reggina-1914-1914" },
+      { "season": "2012/13", "club": "as-reggina-1914-1914", "apps": 17, "goals": 1 },
       { "season": "2013/14", "club": "as-reggina-1914-1914" },
       { "season": "2013/14", "club": "casertana-fc-1908", "apps": 21, "goals": 2 },
       { "season": "2014/15", "club": "casertana-fc-1908", "apps": 19, "goals": 1 },

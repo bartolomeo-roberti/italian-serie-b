@@ -2,32 +2,32 @@
   "name": { "known": "Luca Caldirola" },
   "born": "1991",
   "nationality": "ITA",
-  "appearance": { "height": 189 },
+  "appearance": { "height": 189, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "left",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2022,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 175,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 156,
         "longPassing": 175,
         "crossing": 99,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 156,
+        "balance": 175,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
@@ -36,26 +36,26 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 194,
-        "workRate": 156,
+        "composure": 175,
+        "workRate": 175,
         "leadership": 175,
-        "flair": 80,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 194,
-        "vision": 156,
+        "vision": 137,
         "decisions": 175,
         "communication": 175,
-        "gameReading": 194,
+        "gameReading": 175,
         "tacticalDiscipline": 194,
         "gameManagement": 156
       },
@@ -72,22 +72,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
+        "naturalFitness": 175,
+        "professionalism": 194,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
       { "season": "2010/11", "clubName": "Inter Milan" },
-      { "season": "2010/11", "clubName": "SBV Vitesse" },
-      { "season": "2011/12", "club": "brescia-1911" },
+      { "season": "2010/11", "clubName": "SBV Vitesse", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "club": "brescia-1911", "apps": 19, "goals": 0 },
       { "season": "2012/13", "club": "brescia-1911", "apps": 18, "goals": 0 },
       { "season": "2012/13", "club": "ac-cesena", "apps": 18, "goals": 0 },
       { "season": "2013/14", "club": "brescia-1911" },
@@ -95,9 +95,9 @@
       { "season": "2014/15", "clubName": "SV Werder Bremen", "apps": 7, "goals": 1 },
       { "season": "2015/16", "clubName": "SV Darmstadt 98", "apps": 34, "goals": 0 },
       { "season": "2016/17", "clubName": "SV Werder Bremen", "apps": 5, "goals": 0 },
-      { "season": "2016/17", "clubName": "SV Werder Bremen II" },
+      { "season": "2016/17", "clubName": "SV Werder Bremen II", "apps": 2, "goals": 0 },
       { "season": "2017/18", "clubName": "SV Werder Bremen", "apps": 1, "goals": 0 },
-      { "season": "2017/18", "clubName": "SV Werder Bremen II" },
+      { "season": "2017/18", "clubName": "SV Werder Bremen II", "apps": 1, "goals": 0 },
       { "season": "2018/19", "club": "benevento-calcio-1929" },
       { "season": "2019/20", "club": "benevento-calcio-1929", "apps": 33, "goals": 3 },
       { "season": "2020/21", "club": "benevento-calcio-1929", "apps": 25, "goals": 2 },
@@ -106,7 +106,7 @@
       { "season": "2023/24", "club": "ac-monza-1912", "apps": 29, "goals": 1 },
       { "season": "2024/25", "club": "ac-monza-1912", "apps": 14, "goals": 0 },
       { "season": "2025/26", "club": "benevento-calcio-1929" },
-      { "season": "2025/26", "clubName": "US Folgore Caratese" }
+      { "season": "2025/26", "clubName": "US Folgore Caratese", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

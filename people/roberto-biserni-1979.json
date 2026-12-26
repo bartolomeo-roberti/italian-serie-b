@@ -2,62 +2,62 @@
   "name": { "known": "Roberto Biserni" },
   "born": "1979",
   "nationality": "ITA",
-  "appearance": { "height": 173 },
+  "appearance": { "height": 173, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2006,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 80,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 118,
         "longPassing": 99,
         "crossing": 80,
-        "heading": 137,
-        "tackling": 194,
-        "sliding": 156
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 118,
+        "agility": 99,
         "balance": 137,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 137,
-        "reactions": 118,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
-        "leadership": 99,
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 61,
         "determination": 213,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 175,
         "stability": 137,
-        "concentration": 118,
+        "concentration": 175,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 175,
-        "offTheBall": 80,
-        "anticipation": 118,
-        "vision": 80,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,21 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 99,
+        "consistency": 137,
         "ambition": 118,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1996/97", "clubName": "AC Cesena" },
-      { "season": "1997/98", "clubName": "AC Cesena" },
+      { "season": "1997/98", "clubName": "AC Cesena", "apps": 1, "goals": 0 },
       { "season": "1998/99", "clubName": "S.S.D. Castel San Pietro Terme Calcio" },
       { "season": "1999/00", "clubName": "S.S.D. Castel San Pietro Terme Calcio" },
       { "season": "2000/01", "clubName": "San Marino Calcio" },
@@ -94,12 +94,12 @@
       { "season": "2001/02", "clubName": "Imolese Calcio 1919" },
       { "season": "2002/03", "clubName": "AC Cesena" },
       { "season": "2003/04", "clubName": "AC Cesena" },
-      { "season": "2004/05", "club": "ac-cesena" },
-      { "season": "2005/06", "club": "ac-cesena" },
-      { "season": "2006/07", "club": "ac-cesena" },
+      { "season": "2004/05", "club": "ac-cesena", "apps": 30, "goals": 2 },
+      { "season": "2005/06", "club": "ac-cesena", "apps": 37, "goals": 1 },
+      { "season": "2006/07", "club": "ac-cesena", "apps": 37, "goals": 0 },
       { "season": "2007/08", "club": "ac-cesena" },
-      { "season": "2008/09", "clubName": "AC Cesena" },
-      { "season": "2010/11", "club": "s-c-ravenna-sport-1913" }
+      { "season": "2008/09", "clubName": "AC Cesena", "apps": 25, "goals": 0 },
+      { "season": "2010/11", "club": "s-c-ravenna-sport-1913", "apps": 16, "goals": 0 }
     ]
   },
   "sources": [

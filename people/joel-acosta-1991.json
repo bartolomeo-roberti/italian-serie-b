@@ -2,7 +2,7 @@
   "name": { "known": "Joel Acosta" },
   "born": "1991",
   "nationality": "ARG",
-  "appearance": { "height": 177 },
+  "appearance": { "height": 177, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -10,57 +10,57 @@
       { "position": "LFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 80,
+    "stature": 61,
     "primeYear": 2014,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 213,
-        "finishing": 61,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 137,
-        "heading": 61,
-        "tackling": 61,
-        "sliding": 61
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 61,
+        "crossing": 99,
+        "heading": 42,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 194,
         "balance": 137,
         "strength": 61,
         "stamina": 118,
-        "elevation": 80,
+        "elevation": 61,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 99
+        "robustness": 80
       },
       "mental": {
-        "composure": 99,
-        "workRate": 118,
-        "leadership": 80,
-        "flair": 194,
-        "determination": 137,
-        "aggression": 99,
-        "bravery": 99,
-        "stability": 99,
-        "concentration": 99,
-        "thinkingSpeed": 137
+        "composure": 80,
+        "workRate": 99,
+        "leadership": 42,
+        "flair": 213,
+        "determination": 99,
+        "aggression": 61,
+        "bravery": 61,
+        "stability": 80,
+        "concentration": 61,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
+        "positioning": 80,
+        "marking": 23,
         "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 99,
-        "communication": 80,
-        "gameReading": 99,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 61,
+        "gameManagement": 42
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 99,
-        "consistency": 80,
-        "ambition": 137,
-        "bigGameTemperament": 80
+        "naturalFitness": 99,
+        "professionalism": 80,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 42
       }
     },
     "career": [
@@ -96,8 +96,8 @@
       { "season": "2014/15", "clubName": "Club Olimpo", "apps": 25, "goals": 1 },
       { "season": "2015/16", "club": "pescara-1936", "apps": 8, "goals": 0 },
       { "season": "2016/17", "club": "pescara-1936" },
-      { "season": "2017/18", "clubName": "CD O'Higgins" },
-      { "season": "2018/19", "clubName": "Apollon Smyrni" },
+      { "season": "2017/18", "clubName": "CD O'Higgins", "apps": 11, "goals": 2 },
+      { "season": "2018/19", "clubName": "Apollon Smyrni", "apps": 12, "goals": 0 },
       { "season": "2019/20", "clubName": "Liverpool FC Montevideo" }
     ]
   },

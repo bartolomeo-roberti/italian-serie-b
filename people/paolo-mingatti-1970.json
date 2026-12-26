@@ -2,62 +2,62 @@
   "name": { "known": "Paolo Mingatti" },
   "born": "1970",
   "nationality": "ITA",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 1990,
+    "primeYear": 1992,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 80,
-        "longPassing": 80,
-        "crossing": 61,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 118,
-        "strength": 137,
-        "stamina": 175,
-        "elevation": 99,
-        "reactions": 80,
-        "flexibility": 99,
-        "robustness": 137
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 213,
+        "elevation": 61,
+        "reactions": 118,
+        "flexibility": 137,
+        "robustness": 99
       },
       "mental": {
-        "composure": 80,
+        "composure": 99,
         "workRate": 213,
-        "leadership": 61,
-        "flair": 42,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 213,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 118,
         "stability": 99,
         "concentration": 99,
-        "thinkingSpeed": 61
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 99,
-        "marking": 99,
-        "offTheBall": 80,
-        "anticipation": 80,
-        "vision": 61,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 61,
-        "tacticalDiscipline": 137,
-        "gameManagement": 42
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,24 +72,24 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
         "injuryResistance": 137,
-        "sportsmanship": 118,
-        "roleLearning": 99,
+        "sportsmanship": 137,
+        "roleLearning": 118,
         "consistency": 80,
-        "ambition": 137,
+        "ambition": 99,
         "bigGameTemperament": 61
       }
     },
     "career": [
-      { "season": "1988/89", "club": "calcio-padova-1910" },
+      { "season": "1988/89", "club": "calcio-padova-1910", "apps": 3, "goals": 0 },
       { "season": "1989/90", "clubName": "A.S.D. Riccione 1929", "apps": 32, "goals": 6 },
       { "season": "1990/91", "clubName": "A.S.D. Riccione 1929", "apps": 32, "goals": 1 },
-      { "season": "1991/92", "clubName": "Imolese Calcio 1919" },
-      { "season": "1992/93", "club": "fc-pro-vercelli-1892-1892" }
+      { "season": "1991/92", "clubName": "Imolese Calcio 1919", "apps": 13, "goals": 2 },
+      { "season": "1992/93", "club": "fc-pro-vercelli-1892-1892", "apps": 26, "goals": 0 }
     ]
   },
   "sources": [

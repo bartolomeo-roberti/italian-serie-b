@@ -9,27 +9,27 @@
     "otherPositions": [
       { "position": "CAM", "level": 3 }
     ],
-    "foot": "left",
+    "foot": "right",
     "stature": 175,
-    "primeYear": 1993,
+    "primeYear": 1990,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 194,
-        "finishing": 156,
-        "longShots": 175,
+        "finishing": 175,
+        "longShots": 194,
         "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 175,
+        "longPassing": 175,
+        "crossing": 156,
         "heading": 118,
-        "tackling": 118,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 175,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
         "balance": 175,
         "strength": 99,
         "stamina": 156,
@@ -39,27 +39,27 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 137,
-        "leadership": 156,
-        "flair": 213,
+        "leadership": 137,
+        "flair": 194,
         "determination": 156,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
-        "offTheBall": 156,
+        "marking": 61,
+        "offTheBall": 175,
         "anticipation": 175,
         "vision": 213,
         "decisions": 175,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -75,8 +75,8 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
@@ -84,7 +84,7 @@
         "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,7 +94,7 @@
       { "season": "1987/88", "clubName": "Conegliano Calcio" },
       { "season": "1988/89", "club": "as-reggina-1914-1914", "apps": 22, "goals": 1 },
       { "season": "1989/90", "club": "as-reggina-1914-1914", "apps": 34, "goals": 2 },
-      { "season": "1990/91", "club": "acf-fiorentina-1926" },
+      { "season": "1990/91", "club": "acf-fiorentina-1926", "apps": 25, "goals": 8 },
       { "season": "1990/91", "club": "juventus-1897" },
       { "season": "1991/92", "club": "acf-fiorentina-1926", "apps": 28, "goals": 3 },
       { "season": "1992/93", "club": "acf-fiorentina-1926", "apps": 29, "goals": 3 },
@@ -105,7 +105,7 @@
       { "season": "1997/98", "club": "atalanta-1907", "apps": 2, "goals": 1 },
       { "season": "1998/99", "club": "atalanta-1907", "apps": 10, "goals": 0 },
       { "season": "1999/00", "club": "atalanta-1907", "apps": 0, "goals": 0 },
-      { "season": "1999/00", "club": "pistoiese-fc-1921" },
+      { "season": "1999/00", "club": "pistoiese-fc-1921", "apps": 2, "goals": 0 },
       { "season": "2000/01", "club": "pistoiese-fc-1921" }
     ]
   },

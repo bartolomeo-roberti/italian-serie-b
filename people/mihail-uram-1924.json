@@ -2,6 +2,7 @@
   "name": { "known": "Mihail Uram" },
   "born": "1924",
   "nationality": "HUN",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -11,52 +12,52 @@
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 156,
-        "sliding": 137
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 61,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 137,
-        "balance": 156,
-        "strength": 99,
-        "stamina": 213,
-        "elevation": 80,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 156
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 137,
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 118,
         "flair": 118,
         "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
         "marking": 118,
         "offTheBall": 118,
         "anticipation": 137,
-        "vision": 175,
-        "decisions": 156,
+        "vision": 137,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "naturalFitness": 137,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 213,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 118,
         "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1948/49", "clubName": "ŠK Slovan Bratislava" },
+      { "season": "1948/49", "clubName": "ŠK Slovan Bratislava", "apps": 8, "goals": 0 },
       { "season": "1948/49", "club": "lucchese-1905-1905", "apps": 7, "goals": 0 },
       { "season": "1949/50", "club": "spezia-calcio-1906", "apps": 26, "goals": 0 },
       { "season": "1950/51", "club": "spezia-calcio-1906", "apps": 2, "goals": 0 },

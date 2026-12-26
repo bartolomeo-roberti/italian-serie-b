@@ -2,12 +2,12 @@
   "name": { "known": "Nicolò Cherubin" },
   "born": "1986",
   "nationality": "ITA",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "left",
-    "stature": 175,
+    "foot": "right",
+    "stature": 156,
     "primeYear": 2012,
     "mainClub": "as-cittadella-1973",
     "attributes": {
@@ -18,46 +18,46 @@
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
-        "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "crossing": 80,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
         "reactions": 175,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 156,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
         "flair": 80,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
-        "concentration": 175,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
         "offTheBall": 99,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 118,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -89,7 +89,7 @@
       { "season": "2004/05", "club": "as-cittadella-1973" },
       { "season": "2005/06", "club": "as-cittadella-1973", "apps": 17, "goals": 0 },
       { "season": "2006/07", "club": "as-cittadella-1973", "apps": 31, "goals": 2 },
-      { "season": "2007/08", "club": "u-s-avellino-1912-1912" },
+      { "season": "2007/08", "club": "u-s-avellino-1912-1912", "apps": 8, "goals": 0 },
       { "season": "2008/09", "club": "as-cittadella-1973", "apps": 41, "goals": 0 },
       { "season": "2009/10", "club": "as-cittadella-1973", "apps": 35, "goals": 1 },
       { "season": "2010/11", "club": "bologna-1909", "apps": 12, "goals": 0 },
@@ -99,10 +99,10 @@
       { "season": "2014/15", "club": "atalanta-1907", "apps": 13, "goals": 0 },
       { "season": "2015/16", "club": "atalanta-1907", "apps": 14, "goals": 1 },
       { "season": "2016/17", "club": "hellas-verona-1903", "apps": 5, "goals": 0 },
-      { "season": "2017/18", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2017/18", "club": "ascoli-calcio-1898-fc-1898", "apps": 10, "goals": 0 },
       { "season": "2018/19", "club": "calcio-padova-1910", "apps": 15, "goals": 0 },
       { "season": "2019/20", "club": "calcio-padova-1910", "apps": 3, "goals": 0 },
-      { "season": "2020/21", "club": "s-s-arezzo-1923" },
+      { "season": "2020/21", "club": "s-s-arezzo-1923", "apps": 22, "goals": 0 },
       { "season": "2021/22", "clubName": "Luparense FC", "apps": 20, "goals": 1 }
     ]
   },

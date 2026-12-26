@@ -2,26 +2,26 @@
   "name": { "known": "Nicola Princivalli" },
   "born": "1979",
   "nationality": "ITA",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2008,
+    "primeYear": 2004,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 137,
-        "finishing": 137,
-        "longShots": 194,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
         "shortPassing": 213,
-        "longPassing": 175,
+        "longPassing": 194,
         "crossing": 137,
         "heading": 99,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 80,
@@ -29,34 +29,34 @@
         "agility": 118,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 99,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 175,
-        "flair": 137,
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 99,
         "determination": 175,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
-        "offTheBall": 137,
+        "marking": 137,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 213,
+        "vision": 194,
         "decisions": 175,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -101,7 +101,7 @@
       { "season": "2009/10", "club": "us-triestina-calcio-1918-1918", "apps": 16, "goals": 1 },
       { "season": "2010/11", "club": "us-triestina-calcio-1918-1918", "apps": 1, "goals": 0 },
       { "season": "2011/12", "club": "us-triestina-calcio-1918-1918", "apps": 27, "goals": 0 },
-      { "season": "2012/13", "club": "venezia-1907" },
+      { "season": "2012/13", "club": "venezia-1907", "apps": 12, "goals": 0 },
       { "season": "2013/14", "club": "ssc-ancona-1905" },
       { "season": "2014/15", "clubName": "UFM Monfalcone" },
       { "season": "2015/16", "clubName": "Amicale F.C." }

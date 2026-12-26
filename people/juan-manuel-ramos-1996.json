@@ -2,43 +2,43 @@
   "name": { "known": "Juan Manuel Ramos" },
   "born": "1996",
   "nationality": "URU",
-  "appearance": { "height": 179 },
+  "appearance": { "height": 179, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
     "stature": 99,
-    "primeYear": 2022,
+    "primeYear": 2021,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 137,
-        "finishing": 42,
-        "longShots": 61,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 156,
+        "longPassing": 99,
+        "crossing": 175,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 137
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
-        "balance": 156,
-        "strength": 118,
+        "balance": 137,
+        "strength": 80,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 137,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 118,
-        "workRate": 175,
-        "leadership": 118,
+        "workRate": 213,
+        "leadership": 99,
         "flair": 118,
         "determination": 156,
         "aggression": 137,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 137,
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
         "anticipation": 118,
-        "vision": 118,
+        "vision": 99,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,13 +74,13 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -94,9 +94,9 @@
       { "season": "2020/21", "club": "spezia-calcio-1906", "apps": 6, "goals": 0 },
       { "season": "2021/22", "clubName": "CA Peñarol" },
       { "season": "2022/23", "clubName": "CA Peñarol" },
-      { "season": "2023/24", "clubName": "CA Boston River" },
-      { "season": "2024/25", "clubName": "Club Plaza Colonia" },
-      { "season": "2025/26", "clubName": "Club Deportivo Maldonado" }
+      { "season": "2023/24", "clubName": "CA Boston River", "apps": 12, "goals": 2 },
+      { "season": "2024/25", "clubName": "Club Plaza Colonia", "apps": 31, "goals": 1 },
+      { "season": "2025/26", "clubName": "Club Deportivo Maldonado", "apps": 27, "goals": 2 }
     ]
   },
   "sources": [

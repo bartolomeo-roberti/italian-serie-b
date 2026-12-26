@@ -2,25 +2,25 @@
   "name": { "known": "Róbert Mazáň" },
   "born": "1994",
   "nationality": "SVK",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 2018,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 137,
         "longShots": 213,
         "shortPassing": 137,
         "longPassing": 156,
         "crossing": 213,
-        "heading": 118,
-        "tackling": 99,
+        "heading": 99,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
@@ -28,9 +28,9 @@
         "acceleration": 194,
         "agility": 156,
         "balance": 137,
-        "strength": 118,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 137,
         "flexibility": 137,
         "robustness": 118
@@ -38,8 +38,8 @@
       "mental": {
         "composure": 137,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 156,
+        "leadership": 99,
+        "flair": 137,
         "determination": 137,
         "aggression": 118,
         "bravery": 118,
@@ -48,8 +48,8 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 80,
+        "positioning": 118,
+        "marking": 99,
         "offTheBall": 137,
         "anticipation": 118,
         "vision": 137,
@@ -57,7 +57,7 @@
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,7 +78,7 @@
         "adaptability": 156,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
         "bigGameTemperament": 118
@@ -86,7 +86,7 @@
     },
     "career": [
       { "season": "2010/11", "clubName": "FK AS Trenčín" },
-      { "season": "2011/12", "clubName": "FK AS Trenčín" },
+      { "season": "2011/12", "clubName": "FK AS Trenčín", "apps": 7, "goals": 0 },
       { "season": "2012/13", "clubName": "FK AS Trenčín", "apps": 30, "goals": 0 },
       { "season": "2013/14", "clubName": "FK Senica (- 2022)" },
       { "season": "2013/14", "clubName": "AS Trencin" },
@@ -99,13 +99,13 @@
       { "season": "2017/18", "clubName": "MSK Zilina" },
       { "season": "2018/19", "club": "venezia-1907", "apps": 14, "goals": 6 },
       { "season": "2019/20", "clubName": "CD Tenerife" },
-      { "season": "2020/21", "clubName": "MFK Karvina" },
+      { "season": "2020/21", "clubName": "MFK Karvina", "apps": 9, "goals": 0 },
       { "season": "2020/21", "clubName": "FK Mlada Boleslav" },
       { "season": "2021/22", "clubName": "AEL Limassol", "apps": 15, "goals": 0 },
       { "season": "2022/23", "clubName": "Hebar " },
       { "season": "2023/24", "clubName": "Hebar " },
       { "season": "2023/24", "clubName": "FK Panevezys", "apps": 31, "goals": 0 },
-      { "season": "2024/25", "clubName": "Hebar " },
+      { "season": "2024/25", "clubName": "Hebar ", "apps": 10, "goals": 1 },
       { "season": "2025/26", "clubName": "Hebar ", "apps": 9, "goals": 0 }
     ]
   },

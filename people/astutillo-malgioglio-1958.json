@@ -2,7 +2,7 @@
   "name": { "known": "Astutillo Malgioglio" },
   "born": "1958",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
@@ -24,8 +24,8 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 175,
         "balance": 156,
         "strength": 156,
@@ -33,30 +33,30 @@
         "elevation": 175,
         "reactions": 213,
         "flexibility": 175,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 137,
         "leadership": 137,
-        "flair": 23,
-        "determination": 175,
-        "aggression": 80,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 99,
         "bravery": 175,
-        "stability": 175,
-        "concentration": 194,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 175,
         "vision": 99,
-        "decisions": 175,
+        "decisions": 156,
         "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -64,7 +64,7 @@
         "shotStopping": 213,
         "handling": 194,
         "parrying": 194,
-        "aerialCommand": 175,
+        "aerialCommand": 194,
         "oneOnOnes": 213,
         "gkPositioning": 194,
         "distribution": 99,
@@ -72,22 +72,22 @@
         "penaltySaving": 175
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 99,
         "adaptability": 137,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1974/75", "club": "us-cremonese-1903" },
       { "season": "1975/76", "club": "bologna-1909" },
-      { "season": "1976/77", "club": "bologna-1909" },
+      { "season": "1976/77", "club": "bologna-1909", "apps": 1, "goals": 0 },
       { "season": "1977/78", "club": "brescia-1911", "apps": 29, "conceded": 29 },
       { "season": "1978/79", "club": "brescia-1911", "apps": 38, "conceded": 38 },
       { "season": "1979/80", "club": "brescia-1911", "apps": 38, "conceded": 25 },
@@ -95,7 +95,7 @@
       { "season": "1981/82", "club": "brescia-1911", "apps": 24, "conceded": 25 },
       { "season": "1982/83", "club": "pistoiese-fc-1921", "apps": 31, "conceded": 27 },
       { "season": "1983/84", "club": "roma-1927", "apps": 1, "goals": 0 },
-      { "season": "1984/85", "club": "roma-1927" },
+      { "season": "1984/85", "club": "roma-1927", "apps": 1, "goals": 0 },
       { "season": "1985/86", "club": "lazio-1900", "apps": 20, "conceded": 24 },
       { "season": "1986/87", "clubName": "Inter Milan", "apps": 1, "goals": 0 },
       { "season": "1987/88", "clubName": "Inter Milan", "apps": 4, "goals": 0 },

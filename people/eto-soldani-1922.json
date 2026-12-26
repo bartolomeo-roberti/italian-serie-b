@@ -2,32 +2,33 @@
   "name": { "known": "Eto Soldani" },
   "born": "1922",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 1950,
+    "stature": 137,
+    "primeYear": 1948,
     "mainClub": "ssc-napoli-1926",
     "attributes": {
       "technical": {
         "ballControl": 99,
-        "dribbling": 61,
-        "finishing": 42,
+        "dribbling": 80,
+        "finishing": 61,
         "longShots": 61,
         "shortPassing": 118,
         "longPassing": 99,
         "crossing": 80,
         "heading": 213,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 99,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
@@ -35,28 +36,28 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 156,
         "leadership": 137,
         "flair": 61,
-        "determination": 156,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 194,
-        "offTheBall": 61,
-        "anticipation": 156,
+        "offTheBall": 80,
+        "anticipation": 175,
         "vision": 99,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +73,20 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1939/40", "club": "pisa-sc-1909" },
-      { "season": "1940/41", "club": "pisa-sc-1909" },
+      { "season": "1939/40", "club": "pisa-sc-1909", "apps": 8, "goals": 0 },
+      { "season": "1940/41", "club": "pisa-sc-1909", "apps": 34 },
       { "season": "1941/42", "club": "pisa-sc-1909", "apps": 27, "goals": 1 },
       { "season": "1942/43", "club": "us-livorno-1915-1915", "apps": 9, "goals": 0 },
       { "season": "1945/46", "club": "us-livorno-1915-1915" },

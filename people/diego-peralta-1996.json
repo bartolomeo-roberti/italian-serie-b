@@ -2,7 +2,7 @@
   "name": { "known": "Diego Peralta" },
   "born": "1996",
   "nationality": "ITA",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -18,52 +18,52 @@
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 99,
+        "ballControl": 118,
+        "dribbling": 118,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 99,
-        "heading": 118,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 156,
-        "strength": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 156,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 99,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
+        "leadership": 99,
+        "flair": 99,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 194,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 118,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 137,
-        "anticipation": 137,
+        "anticipation": 118,
         "vision": 99,
-        "decisions": 118,
+        "decisions": 99,
         "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 156,
-        "gameManagement": 99
+        "gameReading": 99,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,32 +79,32 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "consistency": 99,
+        "ambition": 175,
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "2015/16", "club": "pisa-sc-1909", "apps": 25, "goals": 2 },
       { "season": "2016/17", "club": "pisa-sc-1909", "apps": 34, "goals": 0 },
-      { "season": "2017/18", "clubName": "Extremadura UD (- 2022)" },
-      { "season": "2017/18", "club": "pisa-sc-1909" },
-      { "season": "2018/19", "club": "novara-calcio-1908" },
-      { "season": "2018/19", "clubName": "Olbia Calcio 1905" },
+      { "season": "2017/18", "clubName": "Extremadura UD (- 2022)", "apps": 2, "goals": 0 },
+      { "season": "2017/18", "club": "pisa-sc-1909", "apps": 45, "goals": 0 },
+      { "season": "2018/19", "club": "novara-calcio-1908", "apps": 10, "goals": 1 },
+      { "season": "2018/19", "clubName": "Olbia Calcio 1905", "apps": 13, "goals": 2 },
       { "season": "2019/20", "club": "novara-calcio-1908", "apps": 24, "goals": 3 },
       { "season": "2020/21", "club": "ternana-calcio-1925", "apps": 28, "goals": 5 },
       { "season": "2021/22", "club": "ternana-calcio-1925", "apps": 16, "goals": 1 },
       { "season": "2022/23", "club": "calcio-foggia-1920-1920", "apps": 33, "goals": 4 },
-      { "season": "2023/24", "club": "catania-1908" },
-      { "season": "2023/24", "club": "calcio-foggia-1920-1920" },
+      { "season": "2023/24", "club": "catania-1908", "apps": 11, "goals": 0 },
+      { "season": "2023/24", "club": "calcio-foggia-1920-1920", "apps": 17, "goals": 1 },
       { "season": "2024/25", "clubName": "AC Trento", "apps": 31, "goals": 1 },
-      { "season": "2025/26", "club": "us-livorno-1915-1915" }
+      { "season": "2025/26", "club": "us-livorno-1915-1915", "apps": 24, "goals": 2 }
     ]
   },
   "sources": [

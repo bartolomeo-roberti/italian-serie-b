@@ -2,7 +2,7 @@
   "name": { "known": "David Milinković" },
   "born": "1994",
   "nationality": "FRA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -10,57 +10,57 @@
       { "position": "RFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2016,
-    "mainClub": "ternana-calcio-1925",
+    "stature": 80,
+    "primeYear": 2017,
+    "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 213,
-        "finishing": 156,
-        "longShots": 137,
-        "shortPassing": 156,
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 175,
+        "crossing": 137,
         "heading": 80,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 175,
-        "strength": 99,
-        "stamina": 175,
-        "elevation": 99,
-        "reactions": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 137,
-        "leadership": 80,
+        "leadership": 118,
         "flair": 213,
         "determination": 156,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
-        "offTheBall": 175,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 99
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,25 +78,25 @@
         "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2014/15", "club": "ternana-calcio-1925" },
-      { "season": "2015/16", "club": "u-s-salernitana-1919-1919" },
-      { "season": "2015/16", "club": "asd-lanciano-calcio-1920" },
+      { "season": "2014/15", "club": "ternana-calcio-1925", "apps": 3, "goals": 0 },
+      { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 9, "goals": 0 },
+      { "season": "2015/16", "club": "asd-lanciano-calcio-1920", "apps": 5, "goals": 0 },
       { "season": "2016/17", "club": "a-c-r-messina-1900", "apps": 34, "goals": 7 },
-      { "season": "2017/18", "clubName": "Heart of Midlothian FC" },
+      { "season": "2017/18", "clubName": "Heart of Midlothian FC", "apps": 24, "goals": 6 },
       { "season": "2018/19", "clubName": "Hull City", "apps": 8, "goals": 0 },
-      { "season": "2019/20", "clubName": "Vancouver Whitecaps FC" },
+      { "season": "2019/20", "clubName": "Vancouver Whitecaps FC", "apps": 13, "goals": 1 },
       { "season": "2020/21", "clubName": "Vancouver Whitecaps FC" },
-      { "season": "2021/22", "club": "a-c-r-messina-1900" }
+      { "season": "2021/22", "club": "a-c-r-messina-1900", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

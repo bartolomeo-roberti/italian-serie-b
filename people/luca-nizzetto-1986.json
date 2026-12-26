@@ -2,7 +2,7 @@
   "name": { "known": "Luca Nizzetto" },
   "born": "1986",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -11,26 +11,26 @@
       { "position": "LMF", "level": 2 }
     ],
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2013,
     "mainClub": "fc-trapani-1905-1905",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 194,
+        "dribbling": 156,
         "finishing": 137,
         "longShots": 213,
         "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
-        "heading": 118,
-        "tackling": 80,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 99,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 118,
         "stamina": 156,
@@ -40,16 +40,16 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
+        "composure": 175,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 194,
+        "flair": 175,
         "determination": 156,
         "aggression": 118,
-        "bravery": 118,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
@@ -57,10 +57,10 @@
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 213,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -83,14 +83,14 @@
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2005/06", "club": "feralpisalo-2009" },
-      { "season": "2006/07", "clubName": "U.S. Castelnuovo Garfagnana" },
+      { "season": "2006/07", "clubName": "U.S. Castelnuovo Garfagnana", "apps": 31, "goals": 3 },
       { "season": "2006/07", "clubName": "U.S. Olbia 1905" },
       { "season": "2007/08", "clubName": "A.C. Mezzocorona", "apps": 30, "goals": 9 },
       { "season": "2008/09", "club": "ac-legnano-1913", "apps": 33, "goals": 8 },
@@ -100,8 +100,8 @@
       { "season": "2012/13", "club": "us-cremonese-1903" },
       { "season": "2013/14", "club": "fc-trapani-1905-1905", "apps": 39, "goals": 4 },
       { "season": "2014/15", "club": "modena-f-c-1912", "apps": 35, "goals": 0 },
-      { "season": "2015/16", "club": "modena-f-c-1912" },
-      { "season": "2015/16", "club": "fc-trapani-1905-1905" },
+      { "season": "2015/16", "club": "modena-f-c-1912", "apps": 14, "goals": 0 },
+      { "season": "2015/16", "club": "fc-trapani-1905-1905", "apps": 22, "goals": 2 },
       { "season": "2016/17", "club": "fc-trapani-1905-1905", "apps": 36, "goals": 1 },
       { "season": "2017/18", "club": "virtus-entella-1914", "apps": 23, "goals": 0 },
       { "season": "2018/19", "club": "virtus-entella-1914", "apps": 26, "goals": 5 },

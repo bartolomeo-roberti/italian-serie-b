@@ -2,62 +2,62 @@
   "name": { "known": "Facundo González" },
   "born": "2003",
   "nationality": "URU",
-  "appearance": { "height": 193 },
+  "appearance": { "height": 193, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "left",
     "stature": 137,
-    "primeYear": 2023,
+    "primeYear": 2025,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 99,
+        "ballControl": 175,
+        "dribbling": 137,
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 61,
-        "heading": 213,
-        "tackling": 175,
-        "sliding": 156
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 99,
-        "balance": 137,
-        "strength": 194,
-        "stamina": 156,
-        "elevation": 213,
-        "reactions": 156,
-        "flexibility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 80,
+        "leadership": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 156,
-        "bravery": 194,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 99,
-        "anticipation": 156,
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
         "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,24 +72,24 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2020/21", "clubName": "Valencia Mestalla" },
+      { "season": "2020/21", "clubName": "Valencia Mestalla", "apps": 20, "goals": 0 },
       { "season": "2022/23", "clubName": "Valencia Mestalla", "apps": 17, "goals": 1 },
       { "season": "2023/24", "club": "u-c-sampdoria-1946", "apps": 28, "goals": 2 },
-      { "season": "2024/25", "clubName": "Feyenoord Rotterdam" },
-      { "season": "2025/26", "clubName": "Racing Santander" }
+      { "season": "2024/25", "clubName": "Feyenoord Rotterdam", "apps": 6, "goals": 0 },
+      { "season": "2025/26", "clubName": "Racing Santander", "apps": 27, "goals": 1 }
     ]
   },
   "sources": [

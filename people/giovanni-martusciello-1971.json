@@ -2,7 +2,7 @@
   "name": { "known": "Giovanni Martusciello" },
   "born": "1971",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -20,44 +20,44 @@
         "longPassing": 175,
         "crossing": 137,
         "heading": 99,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
         "balance": 156,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 137,
+        "leadership": 175,
         "flair": 118,
         "determination": 194,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
-        "offTheBall": 137,
+        "marking": 137,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 175,
+        "vision": 156,
         "decisions": 175,
-        "communication": 156,
-        "gameReading": 156,
+        "communication": 175,
+        "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -96,14 +96,14 @@
       { "season": "1996/97", "club": "empoli-fc-1920", "apps": 35, "goals": 4 },
       { "season": "1997/98", "club": "empoli-fc-1920", "apps": 23, "goals": 6 },
       { "season": "1998/99", "club": "empoli-fc-1920", "apps": 27, "goals": 0 },
-      { "season": "1999/00", "club": "empoli-fc-1920" },
-      { "season": "1999/00", "club": "genoa-cfc-1893" },
+      { "season": "1999/00", "club": "empoli-fc-1920", "apps": 4, "goals": 0 },
+      { "season": "1999/00", "club": "genoa-cfc-1893", "apps": 18, "goals": 1 },
       { "season": "2000/01", "club": "as-cittadella-1973", "apps": 20, "goals": 1 },
       { "season": "2001/02", "club": "as-cittadella-1973", "apps": 22, "goals": 2 },
       { "season": "2002/03", "club": "catania-1908", "apps": 28, "goals": 3 },
       { "season": "2003/04", "club": "us-sambenedettese-1923", "apps": 19, "goals": 1 },
       { "season": "2004/05", "club": "lucchese-1905-1905", "apps": 29, "goals": 1 },
-      { "season": "2005/06", "clubName": "U.S. Città di Pontedera S.S.D." }
+      { "season": "2005/06", "clubName": "U.S. Città di Pontedera S.S.D.", "apps": 22, "goals": 1 }
     ]
   },
   "coach": {

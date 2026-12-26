@@ -2,62 +2,62 @@
   "name": { "known": "Giovanni Passiglia" },
   "born": "1981",
   "nationality": "ITA",
-  "appearance": { "height": 177 },
+  "appearance": { "height": 177, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2005,
     "mainClub": "s-s-arezzo-1923",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 61,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 118,
-        "heading": 118,
+        "heading": 137,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
         "pace": 137,
-        "acceleration": 137,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 80,
+        "flair": 118,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 137,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,29 +79,29 @@
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1997/98", "club": "spezia-calcio-1906" },
+      { "season": "1997/98", "club": "spezia-calcio-1906", "apps": 1, "goals": 0 },
       { "season": "2000/01", "club": "s-s-arezzo-1923", "apps": 20, "goals": 0 },
       { "season": "2001/02", "club": "s-s-arezzo-1923", "apps": 17, "goals": 0 },
       { "season": "2002/03", "club": "ssc-ancona-1905", "apps": 2, "goals": 0 },
       { "season": "2003/04", "club": "s-s-arezzo-1923", "apps": 30, "goals": 3 },
-      { "season": "2003/04", "club": "ssc-ancona-1905" },
+      { "season": "2003/04", "club": "ssc-ancona-1905", "apps": 2, "goals": 0 },
       { "season": "2004/05", "club": "s-s-arezzo-1923", "apps": 33, "goals": 0 },
       { "season": "2005/06", "club": "s-s-arezzo-1923", "apps": 10, "goals": 0 },
       { "season": "2006/07", "club": "pisa-sc-1909", "apps": 27, "goals": 0 },
-      { "season": "2007/08", "club": "pisa-sc-1909" },
+      { "season": "2007/08", "club": "pisa-sc-1909", "apps": 7, "goals": 0 },
       { "season": "2007/08", "club": "lr-vicenza-1902", "apps": 10, "goals": 0 },
-      { "season": "2008/09", "clubName": "Vicenza Calcio" },
+      { "season": "2008/09", "clubName": "Vicenza Calcio", "apps": 10, "goals": 0 },
       { "season": "2008/09", "club": "a-c-perugia-calcio-1905", "apps": 24, "goals": 0 },
       { "season": "2009/10", "club": "lr-vicenza-1902", "apps": 18, "goals": 1 },
       { "season": "2010/11", "club": "pisa-sc-1909", "apps": 21, "goals": 1 },
       { "season": "2012/13", "clubName": "U.S. Poggibonsi", "apps": 20, "goals": 0 },
-      { "season": "2014/15", "clubName": "USD Lavagnese 1919" }
+      { "season": "2014/15", "clubName": "USD Lavagnese 1919", "apps": 13, "goals": 0 }
     ]
   },
   "sources": [

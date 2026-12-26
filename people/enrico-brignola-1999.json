@@ -2,7 +2,7 @@
   "name": { "known": "Enrico Brignola" },
   "born": "1999",
   "nationality": "ITA",
-  "appearance": { "height": 168 },
+  "appearance": { "height": 168, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -11,58 +11,58 @@
       { "position": "RAM", "level": 2 },
       { "position": "CFW", "level": 2 }
     ],
-    "foot": "left",
+    "foot": "right",
     "stature": 99,
     "primeYear": 2017,
-    "mainClub": "unione-sportiva-catanzaro-1927",
+    "mainClub": "benevento-calcio-1929",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 213,
-        "finishing": 99,
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 80,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 213,
         "balance": 156,
-        "strength": 99,
-        "stamina": 156,
-        "elevation": 99,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 118
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 99,
-        "flair": 175,
-        "determination": 156,
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 137,
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 118,
-        "marking": 61,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -83,8 +83,8 @@
         "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 99,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 156,
         "bigGameTemperament": 118
       }
@@ -96,7 +96,7 @@
       { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 0, "goals": 0 },
       { "season": "2020/21", "club": "frosinone-calcio-1928", "apps": 7, "goals": 1 },
       { "season": "2020/21", "club": "spal-1907", "apps": 9, "goals": 0 },
-      { "season": "2021/22", "club": "benevento-calcio-1929" },
+      { "season": "2021/22", "club": "benevento-calcio-1929", "apps": 23, "goals": 0 },
       { "season": "2022/23", "club": "cosenza-calcio-1914", "apps": 20, "goals": 2 },
       { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927", "apps": 17 },
       { "season": "2024/25", "club": "unione-sportiva-catanzaro-1927", "apps": 6, "goals": 0 },

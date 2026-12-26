@@ -2,62 +2,62 @@
   "name": { "known": "Antonio Čolak" },
   "born": "1993",
   "nationality": "CRO",
-  "appearance": { "height": 189 },
+  "appearance": { "height": 189, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2019,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 99,
         "finishing": 213,
-        "longShots": 156,
-        "shortPassing": 137,
+        "longShots": 175,
+        "shortPassing": 118,
         "longPassing": 99,
         "crossing": 99,
         "heading": 213,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
         "balance": 156,
         "strength": 194,
-        "stamina": 137,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 118,
+        "reactions": 194,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 99,
+        "composure": 175,
+        "workRate": 118,
         "leadership": 118,
-        "flair": 118,
-        "determination": 156,
+        "flair": 137,
+        "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 61,
+        "marking": 42,
         "offTheBall": 213,
         "anticipation": 194,
-        "vision": 99,
+        "vision": 118,
         "decisions": 156,
         "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,23 +73,23 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 99,
+        "professionalism": 156,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2011/12", "clubName": "Karlsruher SC II", "apps": 1, "goals": 1 },
-      { "season": "2012/13", "clubName": "1. FC Nürnberg II" },
+      { "season": "2012/13", "clubName": "1. FC Nürnberg II", "apps": 32, "goals": 13 },
       { "season": "2012/13", "clubName": "Karlsruher SC" },
-      { "season": "2013/14", "clubName": "1. FC Nürnberg II" },
-      { "season": "2013/14", "clubName": "1. FC Nürnberg" },
+      { "season": "2013/14", "clubName": "1. FC Nürnberg II", "apps": 26, "goals": 17 },
+      { "season": "2013/14", "clubName": "1. FC Nürnberg", "apps": 7, "goals": 0 },
       { "season": "2014/15", "clubName": "KS Lechia Gdańsk" },
       { "season": "2014/15", "clubName": "1. FC Nürnberg II" },
       { "season": "2014/15", "clubName": "1. FC Nürnberg" },
@@ -107,7 +107,7 @@
       { "season": "2022/23", "clubName": "Rangers F.C.", "apps": 24, "goals": 13 },
       { "season": "2023/24", "club": "parma-1913", "apps": 23, "goals": 3 },
       { "season": "2024/25", "club": "spezia-calcio-1906", "apps": 24, "goals": 1 },
-      { "season": "2025/26", "clubName": "Legia Warsaw" }
+      { "season": "2025/26", "clubName": "Legia Warsaw", "apps": 13, "goals": 3 }
     ]
   },
   "sources": [

@@ -2,7 +2,7 @@
   "name": { "known": "Marco Gori" },
   "born": "1965",
   "nationality": "ITA",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,52 +12,52 @@
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 42,
-        "dribbling": 42,
+        "ballControl": 80,
+        "dribbling": 61,
         "finishing": 61,
-        "longShots": 42,
-        "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 42,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 61,
-        "agility": 61,
-        "balance": 99,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 118,
         "strength": 213,
         "stamina": 118,
-        "elevation": 194,
+        "elevation": 137,
         "reactions": 99,
         "flexibility": 80,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
-        "composure": 99,
-        "workRate": 137,
-        "leadership": 80,
-        "flair": 23,
-        "determination": 137,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 99,
-        "concentration": 118,
+        "composure": 80,
+        "workRate": 118,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 118,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 80,
+        "concentration": 99,
         "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 194,
-        "offTheBall": 42,
+        "positioning": 99,
+        "marking": 118,
+        "offTheBall": 61,
         "anticipation": 99,
-        "vision": 42,
+        "vision": 61,
         "decisions": 80,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 118,
-        "gameManagement": 42
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 99,
         "professionalism": 99,
         "versatility": 80,
         "adaptability": 80,
-        "injuryResistance": 118,
+        "injuryResistance": 99,
         "sportsmanship": 99,
         "roleLearning": 80,
         "consistency": 80,
-        "ambition": 61,
-        "bigGameTemperament": 42
+        "ambition": 80,
+        "bigGameTemperament": 61
       }
     },
     "career": [
@@ -96,8 +96,8 @@
       { "season": "1991/92", "club": "mantova-1911-1911", "apps": 27, "goals": 3 },
       { "season": "1992/93", "club": "mantova-1911-1911", "apps": 23, "goals": 2 },
       { "season": "1993/94", "club": "mantova-1911-1911", "apps": 8, "goals": 0 },
-      { "season": "1994/95", "clubName": "SS Turris Calcio" },
-      { "season": "1995/96", "clubName": "U.S. Olbia 1905" },
+      { "season": "1994/95", "clubName": "SS Turris Calcio", "apps": 4, "goals": 0 },
+      { "season": "1995/96", "clubName": "U.S. Olbia 1905", "apps": 4, "goals": 0 },
       { "season": "1995/96", "club": "ac-pavia-1911-ssd-1911", "apps": 27, "goals": 2 }
     ]
   },

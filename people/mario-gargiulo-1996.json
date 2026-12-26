@@ -2,36 +2,36 @@
   "name": { "known": "Mario Gargiulo" },
   "born": "1996",
   "nationality": "ITA",
-  "appearance": { "height": 187 },
+  "appearance": { "height": 187, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 118,
     "primeYear": 2021,
-    "mainClub": "brescia-1911",
+    "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 118,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 80,
         "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
         "balance": 137,
-        "strength": 80,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 156,
+        "elevation": 99,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 137
       },
@@ -42,21 +42,21 @@
         "flair": 118,
         "determination": 213,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 137,
         "anticipation": 137,
-        "vision": 156,
+        "vision": 137,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 137,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 118,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,11 +94,11 @@
       { "season": "2019/20", "club": "as-cittadella-1973", "apps": 5, "goals": 0 },
       { "season": "2020/21", "club": "as-cittadella-1973", "apps": 0, "goals": 0 },
       { "season": "2021/22", "club": "lecce-1908", "apps": 32, "goals": 3 },
-      { "season": "2022/23", "club": "modena-f-c-1912" },
+      { "season": "2022/23", "club": "modena-f-c-1912", "apps": 12, "goals": 0 },
       { "season": "2022/23", "club": "pisa-sc-1909", "apps": 3, "goals": 1 },
       { "season": "2023/24", "club": "modena-f-c-1912", "apps": 3, "goals": 0 },
       { "season": "2024/25", "club": "cosenza-calcio-1914", "apps": 4, "goals": 0 },
-      { "season": "2025/26", "club": "campobasso-fc-1919" }
+      { "season": "2025/26", "club": "campobasso-fc-1919", "apps": 33, "goals": 3 }
     ]
   },
   "sources": [

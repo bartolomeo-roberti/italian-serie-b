@@ -2,7 +2,7 @@
   "name": { "known": "Dario Del Fabro" },
   "born": "1995",
   "nationality": "ITA",
-  "appearance": { "height": 189 },
+  "appearance": { "height": 189, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
+        "dribbling": 80,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
-        "balance": 137,
+        "balance": 156,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 213,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 99,
-        "flair": 80,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 80,
-        "anticipation": 137,
-        "vision": 99,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -94,15 +94,15 @@
       { "season": "2017/18", "club": "novara-calcio-1908", "apps": 19, "goals": 0 },
       { "season": "2018/19", "club": "us-cremonese-1903", "apps": 3, "goals": 1 },
       { "season": "2019/20", "clubName": "Juventus Next Gen" },
-      { "season": "2019/20", "clubName": "Kilmarnock FC" },
+      { "season": "2019/20", "clubName": "Kilmarnock FC", "apps": 22, "goals": 1 },
       { "season": "2020/21", "clubName": "ADO Den Haag" },
       { "season": "2021/22", "club": "as-cittadella-1973", "apps": 3, "goals": 0 },
       { "season": "2022/23", "club": "as-cittadella-1973", "apps": 10, "goals": 0 },
       { "season": "2023/24", "clubName": "Yverdon Sport FC", "apps": 31, "goals": 0 },
-      { "season": "2024/25", "club": "catania-1908" },
-      { "season": "2024/25", "club": "s-s-arezzo-1923" },
-      { "season": "2025/26", "clubName": "AZ Picerno" },
-      { "season": "2025/26", "clubName": "Giugliano Calcio 1928" }
+      { "season": "2024/25", "club": "catania-1908", "apps": 7, "goals": 0 },
+      { "season": "2024/25", "club": "s-s-arezzo-1923", "apps": 11, "goals": 0 },
+      { "season": "2025/26", "clubName": "AZ Picerno", "apps": 10, "goals": 1 },
+      { "season": "2025/26", "clubName": "Giugliano Calcio 1928", "apps": 11, "goals": 0 }
     ]
   },
   "sources": [

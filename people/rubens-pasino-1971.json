@@ -2,7 +2,7 @@
   "name": { "known": "Rubens Pasino" },
   "born": "1971",
   "nationality": "ITA",
-  "appearance": { "height": 167 },
+  "appearance": { "height": 167, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -16,51 +16,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 213,
+        "dribbling": 213,
+        "finishing": 175,
         "longShots": 213,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
         "heading": 80,
-        "tackling": 80,
+        "tackling": 99,
         "sliding": 118
       },
       "physical": {
         "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
+        "acceleration": 175,
+        "agility": 194,
         "balance": 175,
-        "strength": 137,
-        "stamina": 156,
+        "strength": 118,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 156,
-        "leadership": 156,
-        "flair": 194,
+        "leadership": 118,
+        "flair": 213,
         "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 61,
         "offTheBall": 194,
         "anticipation": 175,
         "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,14 +77,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -101,12 +101,12 @@
       { "season": "1999/00", "club": "f-c-crotone-1923", "apps": 32, "goals": 10 },
       { "season": "2000/01", "club": "modena-f-c-1912", "apps": 32, "goals": 8 },
       { "season": "2001/02", "club": "modena-f-c-1912", "apps": 32, "goals": 7 },
-      { "season": "2002/03", "club": "ssc-napoli-1926" },
+      { "season": "2002/03", "club": "ssc-napoli-1926", "apps": 19, "goals": 0 },
       { "season": "2003/04", "club": "ssc-napoli-1926", "apps": 22, "goals": 1 },
       { "season": "2004/05", "club": "modena-f-c-1912", "apps": 11, "goals": 0 },
-      { "season": "2005/06", "club": "pisa-sc-1909" },
+      { "season": "2005/06", "club": "pisa-sc-1909", "apps": 9, "goals": 2 },
       { "season": "2006/07", "club": "ac-monza-1912", "apps": 10, "goals": 2 },
-      { "season": "2007/08", "clubName": "A.S.D. Boca Pietri" },
+      { "season": "2007/08", "clubName": "A.S.D. Boca Pietri", "apps": 11, "goals": 2 },
       { "season": "2007/08", "clubName": "Pol. Virtus Castelfranco Calcio" },
       { "season": "2008/09", "clubName": "Pol. Virtus Castelfranco Calcio" }
     ]

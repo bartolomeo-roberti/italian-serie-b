@@ -2,7 +2,7 @@
   "name": { "known": "Stefano Bernini" },
   "born": "1936",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -11,56 +11,56 @@
     ],
     "foot": "right",
     "stature": 137,
-    "primeYear": 1960,
+    "primeYear": 1959,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 156,
-        "finishing": 175,
-        "longShots": 156,
+        "finishing": 156,
+        "longShots": 194,
         "shortPassing": 213,
-        "longPassing": 175,
+        "longPassing": 194,
         "crossing": 156,
-        "heading": 99,
+        "heading": 118,
         "tackling": 137,
         "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 137,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 118,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 156,
-        "flair": 156,
-        "determination": 175,
+        "flair": 175,
+        "determination": 194,
         "aggression": 137,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
         "marking": 118,
         "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 175,
+        "anticipation": 175,
+        "vision": 213,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -76,15 +76,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -98,7 +98,7 @@
       { "season": "1959/60", "club": "palermo-1900", "apps": 23, "goals": 4 },
       { "season": "1960/61", "club": "palermo-1900", "apps": 35, "goals": 7 },
       { "season": "1961/62", "club": "associazione-calcio-riunite-messina-1947", "apps": 36, "goals": 2 },
-      { "season": "1961/62", "club": "associazione-calcio-riunite-messina-1947" },
+      { "season": "1961/62", "club": "associazione-calcio-riunite-messina-1947", "apps": 36, "goals": 3 },
       { "season": "1962/63", "club": "novara-calcio-1908", "apps": 18, "goals": 2 },
       { "season": "1963/64", "club": "ac-monza-1912", "apps": 18, "goals": 0 },
       { "season": "1964/65", "club": "ac-monza-1912", "apps": 28, "goals": 0 },

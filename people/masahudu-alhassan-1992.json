@@ -2,24 +2,24 @@
   "name": { "known": "Masahudu Alhassan" },
   "born": "1992",
   "nationality": "GHA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "dark" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2014,
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 80,
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 156,
-        "heading": 99,
+        "crossing": 137,
+        "heading": 80,
         "tackling": 137,
         "sliding": 137
       },
@@ -28,24 +28,24 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 118,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 118,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 137,
+        "flair": 118,
         "determination": 156,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 137,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 118,
@@ -57,7 +57,7 @@
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +73,22 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
-        "versatility": 156,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2011/12", "club": "genoa-cfc-1893" },
+      { "season": "2011/12", "club": "genoa-cfc-1893", "apps": 4, "goals": 0 },
       { "season": "2012/13", "club": "novara-calcio-1908", "apps": 18, "goals": 1 },
       { "season": "2013/14", "club": "latina-calcio-1932-1945", "apps": 38, "goals": 1 },
-      { "season": "2014/15", "club": "latina-calcio-1932-1945" },
+      { "season": "2014/15", "club": "latina-calcio-1932-1945", "apps": 16, "goals": 1 },
       { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 11, "goals": 0 },
       { "season": "2016/17", "club": "a-c-perugia-calcio-1905", "apps": 3, "goals": 0 },
       { "season": "2017/18", "clubName": "KF Teuta" },

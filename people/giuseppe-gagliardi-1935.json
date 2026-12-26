@@ -2,6 +2,7 @@
   "name": { "known": "Giuseppe Gagliardi" },
   "born": "1935",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -12,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 137,
-        "finishing": 213,
+        "dribbling": 118,
+        "finishing": 175,
         "longShots": 137,
-        "shortPassing": 118,
+        "shortPassing": 99,
         "longPassing": 80,
-        "crossing": 118,
-        "heading": 118,
+        "crossing": 99,
+        "heading": 156,
         "tackling": 61,
-        "sliding": 118
+        "sliding": 61
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 175,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 137,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 137,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 118
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 156,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 42,
-        "offTheBall": 213,
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 175,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 80,
         "decisions": 118,
-        "communication": 118,
+        "communication": 99,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -71,12 +72,12 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
         "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
@@ -84,15 +85,15 @@
       }
     },
     "career": [
-      { "season": "1955/56", "club": "asd-fanfulla-1874" },
-      { "season": "1956/57", "clubName": "Foligno Calcio" },
+      { "season": "1955/56", "club": "asd-fanfulla-1874", "apps": 7, "goals": 0 },
+      { "season": "1956/57", "clubName": "Foligno Calcio", "apps": 18, "goals": 5 },
       { "season": "1957/58", "clubName": "Vicenza Calcio" },
-      { "season": "1958/59", "clubName": "Forlì F.C." },
+      { "season": "1958/59", "clubName": "Forlì F.C.", "apps": 38, "goals": 4 },
       { "season": "1959/60", "club": "ac-monza-1912", "apps": 29, "goals": 9 },
-      { "season": "1960/61", "club": "cagliari-1920" },
-      { "season": "1961/62", "club": "cagliari-1920" },
+      { "season": "1960/61", "club": "cagliari-1920", "apps": 12, "goals": 0 },
+      { "season": "1961/62", "club": "cagliari-1920", "apps": 34, "goals": 6 },
       { "season": "1962/63", "club": "cagliari-1920", "apps": 26, "goals": 0 },
-      { "season": "1963/64", "club": "pisa-sc-1909" }
+      { "season": "1963/64", "club": "pisa-sc-1909", "apps": 9, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,12 +2,12 @@
   "name": { "known": "Riccardo Gagliolo" },
   "born": "1990",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2018,
     "mainClub": "ac-carpi-1909",
     "attributes": {
@@ -15,18 +15,18 @@
         "ballControl": 137,
         "dribbling": 99,
         "finishing": 137,
-        "longShots": 137,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 156,
+        "longPassing": 175,
         "crossing": 137,
         "heading": 213,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
+        "agility": 99,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
@@ -39,7 +39,7 @@
         "composure": 156,
         "workRate": 175,
         "leadership": 194,
-        "flair": 99,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
@@ -48,9 +48,9 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
@@ -74,19 +74,19 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 194,
+        "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2009/10", "clubName": "A.S.D. Sanremese" },
-      { "season": "2010/11", "clubName": "A.S.D. Sanremese" },
+      { "season": "2010/11", "clubName": "A.S.D. Sanremese", "apps": 23, "goals": 1 },
       { "season": "2011/12", "clubName": "A.S.D. Imperia", "apps": 19, "goals": 0 },
       { "season": "2012/13", "club": "ac-carpi-1909", "apps": 7, "goals": 0 },
       { "season": "2013/14", "club": "ac-carpi-1909", "apps": 36, "goals": 3 },
@@ -99,8 +99,8 @@
       { "season": "2020/21", "club": "parma-1913", "apps": 28, "goals": 2 },
       { "season": "2021/22", "club": "parma-1913", "apps": 1, "goals": 0 },
       { "season": "2022/23", "club": "as-reggina-1914-1914", "apps": 30, "goals": 2 },
-      { "season": "2023/24", "clubName": "AEK Larnaca" },
-      { "season": "2023/24", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2023/24", "clubName": "AEK Larnaca", "apps": 6, "goals": 0 },
+      { "season": "2023/24", "club": "ascoli-calcio-1898-fc-1898", "apps": 1, "goals": 0 },
       { "season": "2024/25", "club": "ascoli-calcio-1898-fc-1898", "apps": 19, "goals": 0 }
     ]
   },

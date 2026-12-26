@@ -2,7 +2,7 @@
   "name": { "known": "Gianvito Misuraca" },
   "born": "1990",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -16,52 +16,52 @@
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
+        "ballControl": 156,
+        "dribbling": 194,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
         "heading": 61,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 213,
+        "acceleration": 213,
         "agility": 213,
-        "balance": 118,
+        "balance": 156,
         "strength": 80,
-        "stamina": 118,
-        "elevation": 61,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 99
+        "stamina": 156,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
       },
       "mental": {
         "composure": 118,
-        "workRate": 99,
-        "leadership": 80,
-        "flair": 213,
-        "determination": 137,
-        "aggression": 61,
-        "bravery": 80,
-        "stability": 99,
-        "concentration": 99,
-        "thinkingSpeed": 156
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 118,
-        "marking": 42,
-        "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
         "decisions": 118,
-        "communication": 99,
+        "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,16 +76,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 118,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 118,
-        "injuryResistance": 99,
-        "sportsmanship": 118,
-        "roleLearning": 99,
-        "consistency": 99,
-        "ambition": 118,
-        "bigGameTemperament": 80
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -95,7 +95,7 @@
       { "season": "2011/12", "club": "lr-vicenza-1902", "apps": 17, "goals": 1 },
       { "season": "2012/13", "club": "lr-vicenza-1902", "apps": 9, "goals": 1 },
       { "season": "2013/14", "club": "parma-1913" },
-      { "season": "2013/14", "clubName": "ND Gorica" },
+      { "season": "2013/14", "clubName": "ND Gorica", "apps": 30, "goals": 8 },
       { "season": "2014/15", "club": "pisa-sc-1909", "apps": 31, "goals": 3 },
       { "season": "2014/15", "club": "parma-1913" },
       { "season": "2015/16", "clubName": "Bassano Virtus 55 S.T.", "apps": 32, "goals": 6 },
@@ -108,7 +108,7 @@
       { "season": "2022/23", "clubName": "Fermana FC", "apps": 35, "goals": 2 },
       { "season": "2023/24", "clubName": "Fermana FC", "apps": 35, "goals": 4 },
       { "season": "2024/25", "clubName": "L'Aquila 1927", "apps": 31, "goals": 1 },
-      { "season": "2025/26", "clubName": "Giulianova Calcio" }
+      { "season": "2025/26", "clubName": "Giulianova Calcio", "apps": 34, "goals": 3 }
     ]
   },
   "sources": [

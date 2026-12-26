@@ -18,60 +18,61 @@
       { "position": "LDM", "level": 2 },
       { "position": "RDM", "level": 2 },
       { "position": "CAM", "level": 1 },
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CDF", "level": 1 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2022,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 61,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
         "longShots": 99,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
+        "pace": 118,
         "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "strength": 118,
+        "stamina": 194,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 80,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 99,
         "bravery": 156,
-        "stability": 156,
+        "stability": 175,
         "concentration": 194,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 156,
-        "offTheBall": 99,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 213,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,19 +88,19 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "2014/15", "clubName": "Ferencvárosi TC" },
+      { "season": "2014/15", "clubName": "Ferencvárosi TC", "apps": 1, "goals": 0 },
       { "season": "2015/16", "clubName": "Ferencvárosi TC", "apps": 25, "goals": 0 },
       { "season": "2016/17", "club": "bologna-1909", "apps": 25, "goals": 0 },
       { "season": "2017/18", "club": "bologna-1909", "apps": 12, "goals": 1 },
@@ -108,7 +109,7 @@
       { "season": "2020/21", "clubName": "Bristol City F.C.", "apps": 31, "goals": 2 },
       { "season": "2021/22", "club": "pisa-sc-1909", "apps": 34, "goals": 0 },
       { "season": "2022/23", "club": "pisa-sc-1909", "apps": 24, "goals": 0 },
-      { "season": "2023/24", "club": "pisa-sc-1909" },
+      { "season": "2023/24", "club": "pisa-sc-1909", "apps": 11, "goals": 0 },
       { "season": "2024/25", "club": "spezia-calcio-1906", "apps": 30, "goals": 0 },
       { "season": "2025/26", "club": "spezia-calcio-1906", "apps": 25, "goals": 0 }
     ]

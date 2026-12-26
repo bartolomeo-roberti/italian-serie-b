@@ -2,13 +2,13 @@
   "name": { "known": "Luciano Bertoni" },
   "born": "1942",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1974,
+    "primeYear": 1973,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
@@ -17,9 +17,9 @@
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
-        "longPassing": 42,
+        "longPassing": 61,
         "crossing": 7,
-        "heading": 23,
+        "heading": 7,
         "tackling": 7,
         "sliding": 7
       },
@@ -29,19 +29,19 @@
         "agility": 156,
         "balance": 137,
         "strength": 156,
-        "stamina": 118,
-        "elevation": 156,
+        "stamina": 137,
+        "elevation": 175,
         "reactions": 213,
-        "flexibility": 156,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
+        "composure": 175,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 23,
-        "determination": 156,
-        "aggression": 80,
+        "flair": 42,
+        "determination": 175,
+        "aggression": 118,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 7,
+        "marking": 23,
         "offTheBall": 7,
         "anticipation": 175,
         "vision": 61,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 213,
@@ -67,25 +67,25 @@
         "aerialCommand": 175,
         "oneOnOnes": 194,
         "gkPositioning": 175,
-        "distribution": 80,
-        "sweeping": 80,
-        "penaltySaving": 175
+        "distribution": 99,
+        "sweeping": 99,
+        "penaltySaving": 194
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 61,
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 80,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1963/64", "club": "atalanta-1907" },
+      { "season": "1963/64", "club": "atalanta-1907", "apps": 14, "goals": 0 },
       { "season": "1964/65", "club": "aurora-pro-patria-1919-1919", "apps": 12, "conceded": 9 },
       { "season": "1965/66", "club": "aurora-pro-patria-1919-1919", "apps": 12, "conceded": 25 },
       { "season": "1966/67", "club": "us-alessandria-calcio-1912-1912", "apps": 21, "conceded": 25 },

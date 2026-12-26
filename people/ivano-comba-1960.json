@@ -2,7 +2,7 @@
   "name": { "known": "Ivano Comba" },
   "born": "1960",
   "nationality": "ITA",
-  "appearance": { "height": 168 },
+  "appearance": { "height": 168, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,16 +12,16 @@
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 118,
         "dribbling": 99,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 213,
-        "longPassing": 156,
-        "crossing": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 99,
@@ -30,34 +30,34 @@
         "balance": 137,
         "strength": 118,
         "stamina": 213,
-        "elevation": 99,
-        "reactions": 137,
+        "elevation": 80,
+        "reactions": 118,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 213,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 80,
-        "determination": 156,
+        "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 99,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 99,
         "anticipation": 137,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 213,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +72,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 118,
         "bigGameTemperament": 99
       }
@@ -99,7 +99,7 @@
       { "season": "1989/90", "clubName": "San Frediano Rondinella S.S.", "apps": 27, "goals": 2 },
       { "season": "1990/91", "clubName": "S.S. Formia Calcio", "apps": 29, "goals": 0 },
       { "season": "1991/92", "clubName": "S.S. Formia Calcio", "apps": 34, "goals": 0 },
-      { "season": "1992/93", "clubName": "Pinerolo Football Club" }
+      { "season": "1992/93", "clubName": "Pinerolo Football Club", "apps": 28 }
     ]
   },
   "sources": [

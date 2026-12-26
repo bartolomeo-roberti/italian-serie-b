@@ -2,7 +2,7 @@
   "name": { "known": "Lorenzo Pasciuti" },
   "born": "1989",
   "nationality": "ITA",
-  "appearance": { "height": 172 },
+  "appearance": { "height": 172, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
@@ -18,50 +18,50 @@
       "technical": {
         "ballControl": 156,
         "dribbling": 137,
-        "finishing": 118,
+        "finishing": 99,
         "longShots": 118,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
-        "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 137,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
         "balance": 156,
-        "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 175,
+        "strength": 99,
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 194,
-        "flair": 99,
-        "determination": 213,
-        "aggression": 156,
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 175,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 175,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,22 +76,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2006/07", "club": "us-massese-1919-1919" },
+      { "season": "2006/07", "club": "us-massese-1919-1919", "apps": 2, "goals": 0 },
       { "season": "2007/08", "club": "us-massese-1919-1919" },
-      { "season": "2008/09", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "2008/09", "clubName": "A.S.D. Biellese 1902", "apps": 24, "goals": 8 },
       { "season": "2009/10", "club": "ac-carpi-1909" },
       { "season": "2009/10", "club": "pisa-sc-1909" },
       { "season": "2010/11", "club": "ac-carpi-1909", "apps": 28, "goals": 4 },
@@ -106,8 +106,8 @@
       { "season": "2019/20", "club": "carrarese-calcio-1908-1908", "apps": 20, "goals": 2 },
       { "season": "2020/21", "club": "carrarese-calcio-1908-1908", "apps": 27, "goals": 1 },
       { "season": "2021/22", "club": "carrarese-calcio-1908-1908", "apps": 25, "goals": 1 },
-      { "season": "2022/23", "club": "carrarese-calcio-1908-1908" },
-      { "season": "2022/23", "club": "us-grosseto-1912-1912" }
+      { "season": "2022/23", "club": "carrarese-calcio-1908-1908", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "us-grosseto-1912-1912", "apps": 3, "goals": 2 }
     ]
   },
   "sources": [

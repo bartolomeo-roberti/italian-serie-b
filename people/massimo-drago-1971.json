@@ -2,7 +2,7 @@
   "name": { "known": "Massimo Drago" },
   "born": "1971",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -14,35 +14,35 @@
       "technical": {
         "ballControl": 61,
         "dribbling": 42,
-        "finishing": 23,
+        "finishing": 42,
         "longShots": 42,
         "shortPassing": 80,
         "longPassing": 61,
         "crossing": 42,
-        "heading": 99,
+        "heading": 118,
         "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 80,
         "balance": 99,
-        "strength": 118,
-        "stamina": 137,
+        "strength": 194,
+        "stamina": 175,
         "elevation": 99,
         "reactions": 99,
         "flexibility": 80,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 80,
-        "workRate": 213,
-        "leadership": 99,
-        "flair": 23,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 42,
         "determination": 213,
         "aggression": 213,
-        "bravery": 175,
+        "bravery": 213,
         "stability": 99,
         "concentration": 99,
         "thinkingSpeed": 80
@@ -50,14 +50,14 @@
       "tactical": {
         "positioning": 99,
         "marking": 118,
-        "offTheBall": 42,
+        "offTheBall": 61,
         "anticipation": 99,
-        "vision": 42,
+        "vision": 61,
         "decisions": 80,
-        "communication": 80,
+        "communication": 99,
         "gameReading": 80,
         "tacticalDiscipline": 118,
-        "gameManagement": 61
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,24 +72,24 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 118,
-        "versatility": 80,
-        "adaptability": 80,
-        "injuryResistance": 99,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 99,
-        "roleLearning": 80,
-        "consistency": 80,
-        "ambition": 99,
-        "bigGameTemperament": 61
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 137,
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "1988/89", "club": "f-c-crotone-1923", "apps": 33, "goals": 0 },
       { "season": "1989/90", "club": "u-s-avellino-1912-1912" },
       { "season": "1990/91", "club": "u-s-avellino-1912-1912", "apps": 1, "goals": 0 },
-      { "season": "1991/92", "club": "asd-licata-calcio-1931" },
-      { "season": "1991/92", "clubName": "Vigor Lamezia" },
+      { "season": "1991/92", "club": "asd-licata-calcio-1931", "apps": 4, "goals": 0 },
+      { "season": "1991/92", "clubName": "Vigor Lamezia", "apps": 31, "goals": 3 },
       { "season": "1992/93", "club": "asd-licata-calcio-1931", "apps": 30, "goals": 1 },
       { "season": "1993/94", "club": "asd-licata-calcio-1931", "apps": 30, "goals": 0 },
       { "season": "1994/95", "club": "catania-1908" },

@@ -2,7 +2,7 @@
   "name": { "known": "Gennaro Olivieri" },
   "born": "1942",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 118,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
         "heading": 194,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 156,
         "leadership": 156,
-        "flair": 118,
-        "determination": 175,
+        "flair": 42,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "concentration": 194,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 156,
+        "offTheBall": 61,
+        "anticipation": 194,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +72,20 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1960/61", "club": "ss-juve-stabia-1907" },
+      { "season": "1960/61", "club": "ss-juve-stabia-1907", "apps": 34 },
       { "season": "1961/62", "club": "spal-1907", "apps": 11, "goals": 0 },
       { "season": "1962/63", "club": "spal-1907", "apps": 18, "goals": 0 },
       { "season": "1963/64", "club": "spal-1907", "apps": 31, "goals": 2 },
@@ -96,7 +96,7 @@
       { "season": "1968/69", "club": "a-c-perugia-calcio-1905", "apps": 28, "goals": 0 },
       { "season": "1969/70", "club": "u-s-salernitana-1919-1919", "apps": 26, "goals": 0 },
       { "season": "1970/71", "club": "u-s-salernitana-1919-1919", "apps": 35, "goals": 0 },
-      { "season": "1971/72", "clubName": "Nocerina 1910" },
+      { "season": "1971/72", "clubName": "Nocerina 1910", "apps": 32, "goals": 0 },
       { "season": "1972/73", "club": "ss-juve-stabia-1907", "apps": 32, "goals": 1 },
       { "season": "1973/74", "clubName": "Internapoli F.C." },
       { "season": "1973/74", "clubName": "S.S.D. Puteolana 1902 Internapoli" },

@@ -2,7 +2,7 @@
   "name": { "known": "Luca Ceccarelli" },
   "born": "1983",
   "nationality": "ITA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -12,52 +12,52 @@
     "mainClub": "virtus-entella-1914",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 137,
-        "heading": 156,
-        "tackling": 213,
-        "sliding": 175
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 99,
+        "tackling": 194,
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
-        "elevation": 156,
-        "reactions": 156,
-        "flexibility": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 118,
+        "leadership": 156,
+        "flair": 99,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 156,
+        "aggression": 175,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 194,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -90,7 +90,7 @@
       { "season": "2003/04", "clubName": "Inter Milan" },
       { "season": "2003/04", "club": "milan-1899" },
       { "season": "2003/04", "club": "spezia-calcio-1906", "apps": 12, "goals": 0 },
-      { "season": "2003/04", "club": "fermana-fc-1920" },
+      { "season": "2003/04", "club": "fermana-fc-1920", "apps": 12, "goals": 0 },
       { "season": "2004/05", "clubName": "Inter Milan" },
       { "season": "2004/05", "club": "aurora-pro-patria-1919-1919", "apps": 33, "goals": 1 },
       { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927", "apps": 37, "goals": 0 },
@@ -102,14 +102,14 @@
       { "season": "2010/11", "club": "hellas-verona-1903", "apps": 31, "goals": 0 },
       { "season": "2011/12", "club": "hellas-verona-1903", "apps": 26, "goals": 1 },
       { "season": "2012/13", "club": "hellas-verona-1903", "apps": 14, "goals": 1 },
-      { "season": "2013/14", "club": "siena-fc-1904" },
+      { "season": "2013/14", "club": "siena-fc-1904", "apps": 11, "goals": 0 },
       { "season": "2013/14", "club": "spezia-calcio-1906", "apps": 22, "goals": 1 },
       { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 20, "goals": 0 },
       { "season": "2015/16", "club": "virtus-entella-1914", "apps": 41, "goals": 0 },
       { "season": "2016/17", "club": "virtus-entella-1914", "apps": 34, "goals": 2 },
       { "season": "2017/18", "club": "virtus-entella-1914", "apps": 29, "goals": 1 },
       { "season": "2018/19", "club": "pistoiese-fc-1921" },
-      { "season": "2019/20", "club": "s-s-arezzo-1923" },
+      { "season": "2019/20", "club": "s-s-arezzo-1923", "apps": 9, "goals": 0 },
       { "season": "2020/21", "clubName": "US Pergolettese 1932", "apps": 23, "goals": 1 }
     ]
   },

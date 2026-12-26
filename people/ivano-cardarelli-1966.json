@@ -2,19 +2,19 @@
   "name": { "known": "Ivano Cardarelli" },
   "born": "1966",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1993,
+    "primeYear": 1992,
     "mainClub": "s-c-ravenna-sport-1913",
     "attributes": {
       "technical": {
         "ballControl": 80,
-        "dribbling": 61,
-        "finishing": 23,
+        "dribbling": 80,
+        "finishing": 42,
         "longShots": 42,
         "shortPassing": 99,
         "longPassing": 80,
@@ -24,19 +24,19 @@
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 99,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
         "balance": 137,
         "strength": 194,
         "stamina": 156,
         "elevation": 175,
-        "reactions": 156,
-        "flexibility": 118,
+        "reactions": 137,
+        "flexibility": 99,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 156,
         "leadership": 137,
         "flair": 42,
@@ -44,19 +44,19 @@
         "aggression": 175,
         "bravery": 175,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "concentration": 194,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
         "offTheBall": 61,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 80,
         "decisions": 118,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 99,
         "adaptability": 118,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 118,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
-      { "season": "1983/84", "clubName": "Foligno Calcio" },
+      { "season": "1983/84", "clubName": "Foligno Calcio", "apps": 1 },
       { "season": "1984/85", "clubName": "Foligno Calcio" },
       { "season": "1985/86", "clubName": "Foligno Calcio" },
       { "season": "1986/87", "clubName": "Foligno Calcio" },

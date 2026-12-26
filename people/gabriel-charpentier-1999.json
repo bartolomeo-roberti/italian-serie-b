@@ -2,7 +2,7 @@
   "name": { "known": "Gabriel Charpentier" },
   "born": "1999",
   "nationality": "CGO",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "dark" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -14,14 +14,14 @@
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
-        "finishing": 175,
-        "longShots": 137,
+        "finishing": 194,
+        "longShots": 156,
         "shortPassing": 118,
-        "longPassing": 61,
-        "crossing": 80,
+        "longPassing": 80,
+        "crossing": 99,
         "heading": 156,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
@@ -31,9 +31,9 @@
         "strength": 156,
         "stamina": 156,
         "elevation": 156,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
@@ -43,16 +43,16 @@
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 118,
+        "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 61,
-        "offTheBall": 213,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 99,
         "decisions": 137,
         "communication": 99,
         "gameReading": 118,
@@ -73,7 +73,7 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
@@ -86,15 +86,15 @@
     },
     "career": [
       { "season": "2018/19", "clubName": "FK Spartaks Jurmala" },
-      { "season": "2019/20", "club": "u-s-avellino-1912-1912" },
+      { "season": "2019/20", "club": "u-s-avellino-1912-1912", "apps": 15, "goals": 6 },
       { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898", "apps": 1, "goals": 0 },
       { "season": "2020/21", "club": "as-reggina-1914-1914", "apps": 1, "goals": 0 },
       { "season": "2021/22", "club": "frosinone-calcio-1928", "apps": 22, "goals": 10 },
       { "season": "2022/23", "club": "parma-1913", "apps": 8, "goals": 0 },
       { "season": "2023/24", "club": "parma-1913", "apps": 24, "goals": 4 },
       { "season": "2024/25", "club": "parma-1913", "apps": 10, "goals": 1 },
-      { "season": "2025/26", "clubName": "Cracovia" },
-      { "season": "2025/26", "clubName": "Cracovia II" },
+      { "season": "2025/26", "clubName": "Cracovia", "apps": 7, "goals": 2 },
+      { "season": "2025/26", "clubName": "Cracovia II", "apps": 1, "goals": 1 },
       { "season": "2026/27", "clubName": "FC Argeș" }
     ]
   },

@@ -2,62 +2,62 @@
   "name": { "known": "Filipe" },
   "born": "1987",
   "nationality": "BRA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2012,
+    "primeYear": 2011,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 156,
+        "dribbling": 194,
         "finishing": 80,
-        "longShots": 99,
+        "longShots": 118,
         "shortPassing": 213,
-        "longPassing": 156,
-        "crossing": 118,
+        "longPassing": 175,
+        "crossing": 156,
         "heading": 80,
         "tackling": 137,
         "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 213,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 175,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 194,
+        "composure": 175,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 137,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 118,
         "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 118,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -93,7 +93,7 @@
       { "season": "2012/13", "club": "varese-calcio-1910", "apps": 30, "goals": 1 },
       { "season": "2013/14", "club": "a-c-perugia-calcio-1905", "apps": 27, "goals": 1 },
       { "season": "2014/15", "club": "lecce-1908", "apps": 21, "goals": 0 },
-      { "season": "2015/16", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 1, "goals": 0 },
       { "season": "2016/17", "clubName": "Partizani Tirana" }
     ]
   },

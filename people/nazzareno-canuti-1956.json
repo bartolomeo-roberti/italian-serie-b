@@ -2,45 +2,45 @@
   "name": { "known": "Nazzareno Canuti" },
   "born": "1956",
   "nationality": "ITA",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 1979,
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 156,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 175,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 175,
         "reactions": 175,
-        "flexibility": 137,
-        "robustness": 194
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 175,
-        "flair": 99,
-        "determination": 194,
+        "flair": 80,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 175,
@@ -50,14 +50,14 @@
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 80,
         "anticipation": 194,
-        "vision": 137,
+        "vision": 118,
         "decisions": 175,
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,21 +72,21 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1974/75", "clubName": "Inter Milan" },
-      { "season": "1975/76", "clubName": "Inter Milan" },
+      { "season": "1974/75", "clubName": "Inter Milan", "apps": 1, "goals": 0 },
+      { "season": "1975/76", "clubName": "Inter Milan", "apps": 5, "goals": 0 },
       { "season": "1976/77", "clubName": "Inter Milan", "apps": 16, "goals": 1 },
       { "season": "1977/78", "clubName": "Inter Milan", "apps": 24, "goals": 0 },
       { "season": "1978/79", "clubName": "Inter Milan", "apps": 23, "goals": 0 },
@@ -99,7 +99,7 @@
       { "season": "1985/86", "club": "catania-1908", "apps": 29, "goals": 1 },
       { "season": "1986/87", "club": "catania-1908", "apps": 32, "goals": 1 },
       { "season": "1987/88", "club": "catania-1908", "apps": 19, "goals": 0 },
-      { "season": "1988/89", "clubName": "A.S.D. Solbiatese Calcio 1911" }
+      { "season": "1988/89", "clubName": "A.S.D. Solbiatese Calcio 1911", "apps": 30, "goals": 1 }
     ]
   },
   "sources": [

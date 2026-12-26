@@ -2,45 +2,45 @@
   "name": { "known": "Tijs Velthuis" },
   "born": "2002",
   "nationality": "NED",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "left",
-    "stature": 118,
+    "foot": "right",
+    "stature": 99,
     "primeYear": 2023,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 61,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 99,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 118,
+        "crossing": 80,
         "heading": 194,
-        "tackling": 156,
+        "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 137,
         "strength": 213,
         "stamina": 156,
         "elevation": 213,
         "reactions": 137,
-        "flexibility": 118,
+        "flexibility": 99,
         "robustness": 156
       },
       "mental": {
         "composure": 118,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 175,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 156,
         "aggression": 175,
         "bravery": 213,
         "stability": 137,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 118,
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 80,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 99,
         "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -91,8 +91,8 @@
       { "season": "2023/24", "clubName": "Sparta Rotterdam", "apps": 25, "goals": 0 },
       { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 8, "goals": 0 },
       { "season": "2024/25", "club": "sassuolo-1920" },
-      { "season": "2025/26", "clubName": "PEC Zwolle" },
-      { "season": "2025/26", "clubName": "Sparta Rotterdam" }
+      { "season": "2025/26", "clubName": "PEC Zwolle", "apps": 11, "goals": 0 },
+      { "season": "2025/26", "clubName": "Sparta Rotterdam", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

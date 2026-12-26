@@ -2,13 +2,13 @@
   "name": { "known": "Giovanni Pittalis" },
   "born": "1971",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1995,
+    "primeYear": 1994,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
@@ -16,11 +16,11 @@
         "dribbling": 99,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 118,
-        "tackling": 137,
+        "tackling": 156,
         "sliding": 137
       },
       "physical": {
@@ -33,10 +33,10 @@
         "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
@@ -44,8 +44,8 @@
         "aggression": 156,
         "bravery": 156,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
@@ -77,7 +77,7 @@
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
@@ -96,8 +96,8 @@
       { "season": "1997/98", "club": "lecce-1908", "apps": 1, "goals": 0 },
       { "season": "1998/99", "clubName": "A.S.D. Stuoie Baracca Lugo", "apps": 26, "goals": 2 },
       { "season": "1999/00", "clubName": "U.S. Tempio", "apps": 32, "goals": 1 },
-      { "season": "2000/01", "clubName": "U.S. Olbia 1905" },
-      { "season": "2001/02", "clubName": "U.S. Olbia 1905" },
+      { "season": "2000/01", "clubName": "U.S. Olbia 1905", "apps": 30, "goals": 5 },
+      { "season": "2001/02", "clubName": "U.S. Olbia 1905", "apps": 27, "goals": 4 },
       { "season": "2002/03", "clubName": "U.S. Olbia 1905", "apps": 30, "goals": 2 },
       { "season": "2003/04", "clubName": "U.S. Olbia 1905", "apps": 11, "goals": 0 }
     ]

@@ -2,29 +2,29 @@
   "name": { "known": "Valerio Mantovani" },
   "born": "1996",
   "nationality": "ITA",
-  "appearance": { "height": 184 },
+  "appearance": { "height": 184, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2024,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 118,
+        "finishing": 99,
         "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 80,
-        "heading": 213,
+        "heading": 194,
         "tackling": 194,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
+        "pace": 137,
         "acceleration": 118,
         "agility": 118,
         "balance": 156,
@@ -32,23 +32,23 @@
         "stamina": 175,
         "elevation": 194,
         "reactions": 175,
-        "flexibility": 118,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 175,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 118,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 194,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -56,8 +56,8 @@
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +72,14 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 137,
         "bigGameTemperament": 137
       }
@@ -91,7 +91,7 @@
       { "season": "2019/20", "club": "u-s-salernitana-1919-1919" },
       { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 16, "goals": 0 },
       { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912", "apps": 21, "goals": 1 },
-      { "season": "2022/23", "club": "ternana-calcio-1925" },
+      { "season": "2022/23", "club": "ternana-calcio-1925", "apps": 30, "goals": 1 },
       { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 15, "goals": 0 },
       { "season": "2024/25", "club": "ssc-bari-1908", "apps": 33, "goals": 1 },
       { "season": "2025/26", "club": "ssc-bari-1908", "apps": 14, "goals": 0 },

@@ -2,7 +2,7 @@
   "name": { "known": "Michele Troiano" },
   "born": "1985",
   "nationality": "ITA",
-  "appearance": { "height": 189 },
+  "appearance": { "height": 189, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 175,
+        "longShots": 213,
+        "shortPassing": 194,
         "longPassing": 156,
         "crossing": 137,
         "heading": 156,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 156,
-        "reactions": 175,
-        "flexibility": 118,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 213,
         "leadership": 213,
-        "flair": 80,
+        "flair": 99,
         "determination": 194,
-        "aggression": 175,
+        "aggression": 194,
         "bravery": 194,
-        "stability": 175,
-        "concentration": 175,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 175,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 194,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 175,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
@@ -88,7 +88,7 @@
       { "season": "2003/04", "club": "ac-monza-1912", "apps": 6, "goals": 0 },
       { "season": "2004/05", "club": "modena-f-c-1912", "apps": 21, "goals": 4 },
       { "season": "2005/06", "club": "modena-f-c-1912", "apps": 11, "goals": 0 },
-      { "season": "2006/07", "club": "modena-f-c-1912" },
+      { "season": "2006/07", "club": "modena-f-c-1912", "apps": 6, "goals": 0 },
       { "season": "2007/08", "club": "ac-chievoverona-1929", "apps": 13, "goals": 0 },
       { "season": "2008/09", "club": "modena-f-c-1912", "apps": 30, "goals": 3 },
       { "season": "2009/10", "club": "modena-f-c-1912", "apps": 33, "goals": 5 },
@@ -100,9 +100,9 @@
       { "season": "2015/16", "club": "virtus-entella-1914", "apps": 39, "goals": 6 },
       { "season": "2016/17", "club": "virtus-entella-1914", "apps": 33, "goals": 5 },
       { "season": "2017/18", "club": "virtus-entella-1914", "apps": 28, "goals": 4 },
-      { "season": "2018/19", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2018/19", "club": "ascoli-calcio-1898-fc-1898", "apps": 28, "goals": 0 },
       { "season": "2019/20", "club": "ascoli-calcio-1898-fc-1898", "apps": 18, "goals": 1 },
-      { "season": "2020/21", "clubName": "Juventus Next Gen" }
+      { "season": "2020/21", "clubName": "Juventus Next Gen", "apps": 19, "goals": 1 }
     ]
   },
   "sources": [

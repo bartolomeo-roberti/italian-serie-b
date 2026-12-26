@@ -2,7 +2,7 @@
   "name": { "known": "Roberto Merino" },
   "born": "1982",
   "nationality": "ESP",
-  "appearance": { "height": 167 },
+  "appearance": { "height": 167, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -13,36 +13,36 @@
     ],
     "foot": "right",
     "stature": 118,
-    "primeYear": 2009,
+    "primeYear": 2011,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 156,
-        "longShots": 156,
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
+        "longShots": 194,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
+        "crossing": 175,
         "heading": 80,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
         "pace": 156,
-        "acceleration": 156,
+        "acceleration": 175,
         "agility": 175,
-        "balance": 137,
-        "strength": 80,
+        "balance": 156,
+        "strength": 99,
         "stamina": 137,
         "elevation": 80,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 118,
         "leadership": 99,
         "flair": 213,
         "determination": 137,
@@ -62,7 +62,7 @@
         "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,34 +79,34 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 118,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 118,
         "sportsmanship": 118,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 99,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2000/01", "clubName": "RCD Mallorca B" },
+      { "season": "2000/01", "clubName": "RCD Mallorca B", "apps": 22, "goals": 0 },
       { "season": "2003/04", "clubName": "Atlético Malagueño", "apps": 8, "goals": 0 },
-      { "season": "2004/05", "clubName": "Servette FC" },
-      { "season": "2005/06", "clubName": "A.P.O. Akratitos Ano Liosia" },
-      { "season": "2005/06", "clubName": "Ciudad de Murcia" },
+      { "season": "2004/05", "clubName": "Servette FC", "apps": 12, "goals": 3 },
+      { "season": "2005/06", "clubName": "A.P.O. Akratitos Ano Liosia", "apps": 8, "goals": 0 },
+      { "season": "2005/06", "clubName": "Ciudad de Murcia", "apps": 8, "goals": 0 },
       { "season": "2006/07", "clubName": "Atromitos F.C.", "apps": 19, "goals": 6 },
       { "season": "2007/08", "clubName": "Atromitos F.C.", "apps": 11, "goals": 0 },
       { "season": "2008/09", "club": "u-s-salernitana-1919-1919", "apps": 9, "goals": 1 },
       { "season": "2009/10", "club": "u-s-salernitana-1919-1919", "apps": 25, "goals": 2 },
       { "season": "2010/11", "club": "u-s-salernitana-1919-1919" },
-      { "season": "2011/12", "club": "asd-nocerina-1910" },
-      { "season": "2012/13", "clubName": "Nocerina 1910" },
-      { "season": "2013/14", "clubName": "Deportes Tolima" },
-      { "season": "2013/14", "clubName": "Club Juan Aurich" },
+      { "season": "2011/12", "club": "asd-nocerina-1910", "apps": 16, "goals": 5 },
+      { "season": "2012/13", "clubName": "Nocerina 1910", "apps": 13, "goals": 3 },
+      { "season": "2013/14", "clubName": "Deportes Tolima", "apps": 8, "goals": 2 },
+      { "season": "2013/14", "clubName": "Club Juan Aurich", "apps": 12, "goals": 3 },
       { "season": "2014/15", "clubName": "CD Unión Comercio" },
-      { "season": "2015/16", "clubName": "Pattaya United F.C." },
-      { "season": "2016/17", "clubName": "SEF Torres 1903" }
+      { "season": "2015/16", "clubName": "Pattaya United F.C.", "apps": 11, "goals": 2 },
+      { "season": "2016/17", "clubName": "SEF Torres 1903", "apps": 2, "goals": 0 }
     ]
   },
   "sources": [

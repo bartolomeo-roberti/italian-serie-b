@@ -2,7 +2,7 @@
   "name": { "known": "Patryk Dziczek" },
   "born": "1998",
   "nationality": "POL",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
@@ -15,20 +15,20 @@
         "ballControl": 118,
         "dribbling": 118,
         "finishing": 118,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 99,
-        "heading": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 137,
         "tackling": 213,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
-        "balance": 137,
-        "strength": 156,
+        "balance": 156,
+        "strength": 175,
         "stamina": 213,
         "elevation": 137,
         "reactions": 137,
@@ -36,28 +36,28 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
+        "leadership": 156,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 175,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 175,
         "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -93,7 +93,7 @@
       { "season": "2019/20", "club": "u-s-salernitana-1919-1919", "apps": 20, "goals": 1 },
       { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 15, "goals": 0 },
       { "season": "2021/22", "club": "lazio-1900" },
-      { "season": "2022/23", "clubName": "Piast Gliwice" },
+      { "season": "2022/23", "clubName": "Piast Gliwice", "apps": 24, "goals": 3 },
       { "season": "2023/24", "clubName": "Piast Gliwice", "apps": 30, "goals": 8 },
       { "season": "2024/25", "clubName": "Piast Gliwice", "apps": 23, "goals": 0 },
       { "season": "2025/26", "clubName": "Piast Gliwice", "apps": 32, "goals": 4 },

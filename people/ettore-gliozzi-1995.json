@@ -2,33 +2,33 @@
   "name": { "known": "Ettore Gliozzi" },
   "born": "1995",
   "nationality": "ITA",
-  "appearance": { "height": 186 },
+  "appearance": { "height": 186, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 2022,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 213,
         "longShots": 156,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
-        "strength": 175,
+        "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 175,
@@ -38,26 +38,26 @@
       "mental": {
         "composure": 175,
         "workRate": 156,
-        "leadership": 137,
-        "flair": 137,
+        "leadership": 118,
+        "flair": 118,
         "determination": 175,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 80,
+        "positioning": 194,
+        "marking": 42,
         "offTheBall": 213,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 118,
         "decisions": 156,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,20 +74,20 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
+        "versatility": 118,
+        "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2012/13", "club": "sassuolo-1920" },
-      { "season": "2013/14", "club": "sassuolo-1920" },
-      { "season": "2014/15", "clubName": "Forlì FC" },
+      { "season": "2013/14", "club": "sassuolo-1920", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "clubName": "Forlì FC", "apps": 2, "goals": 0 },
       { "season": "2015/16", "club": "fc-sudtirol-1974", "apps": 29, "goals": 9 },
       { "season": "2016/17", "club": "fc-sudtirol-1974", "apps": 38, "goals": 15 },
       { "season": "2017/18", "club": "ac-cesena", "apps": 8, "goals": 0 },
@@ -98,7 +98,7 @@
       { "season": "2022/23", "club": "como-1907", "apps": 1, "goals": 0 },
       { "season": "2022/23", "club": "pisa-sc-1909", "apps": 21, "goals": 9 },
       { "season": "2023/24", "club": "modena-f-c-1912", "apps": 18, "goals": 1 },
-      { "season": "2023/24", "club": "pisa-sc-1909" },
+      { "season": "2023/24", "club": "pisa-sc-1909", "apps": 5, "goals": 0 },
       { "season": "2024/25", "club": "modena-f-c-1912", "apps": 23, "goals": 4 },
       { "season": "2025/26", "club": "modena-f-c-1912", "apps": 33, "goals": 11 }
     ]

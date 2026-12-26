@@ -2,6 +2,7 @@
   "name": { "known": "Livio Martinelli" },
   "born": "1923",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
@@ -15,72 +16,72 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 42,
+        "shortPassing": 23,
+        "longPassing": 23,
         "crossing": 7,
-        "heading": 23,
+        "heading": 7,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
         "pace": 61,
         "acceleration": 61,
-        "agility": 156,
+        "agility": 137,
         "balance": 137,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 175,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 137,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 61,
-        "determination": 175,
+        "determination": 156,
         "aggression": 99,
         "bravery": 175,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 175,
-        "vision": 99,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "vision": 80,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 213,
         "shotStopping": 213,
-        "handling": 194,
+        "handling": 213,
         "parrying": 194,
         "aerialCommand": 175,
         "oneOnOnes": 175,
-        "gkPositioning": 213,
+        "gkPositioning": 194,
         "distribution": 80,
-        "sweeping": 61,
+        "sweeping": 99,
         "penaltySaving": 156
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 99,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 61,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "roleLearning": 118,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -88,13 +89,13 @@
       { "season": "1942/43", "club": "a-c-reggiana-1919-1919" },
       { "season": "1943/44", "club": "a-c-reggiana-1919-1919" },
       { "season": "1944/45", "club": "a-c-reggiana-1919-1919" },
-      { "season": "1945/46", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1945/46", "club": "a-c-reggiana-1919-1919", "apps": 24, "goals": 0 },
       { "season": "1946/47", "club": "a-c-reggiana-1919-1919", "apps": 38, "goals": 0 },
       { "season": "1947/48", "club": "a-c-reggiana-1919-1919", "apps": 25, "goals": 0 },
       { "season": "1948/49", "club": "a-c-reggiana-1919-1919", "apps": 39, "conceded": 49 },
       { "season": "1949/50", "club": "a-c-reggiana-1919-1919", "apps": 22, "conceded": 42 },
       { "season": "1950/51", "club": "a-c-reggiana-1919-1919", "apps": 2, "conceded": 4 },
-      { "season": "1951/52", "club": "ac-carpi-1909" }
+      { "season": "1951/52", "club": "ac-carpi-1909", "apps": 32, "goals": 0 }
     ]
   },
   "sources": [

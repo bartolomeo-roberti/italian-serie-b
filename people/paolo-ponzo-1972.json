@@ -2,33 +2,33 @@
   "name": { "known": "Paolo Ponzo" },
   "born": "1972",
   "nationality": "ITA",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2002,
+    "stature": 175,
+    "primeYear": 2001,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 175,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
         "longPassing": 156,
         "crossing": 118,
-        "heading": 156,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 137,
-        "acceleration": 118,
+        "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
+        "strength": 156,
         "stamina": 213,
         "elevation": 137,
         "reactions": 156,
@@ -38,13 +38,13 @@
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 156,
+        "leadership": 194,
         "flair": 80,
-        "determination": 194,
+        "determination": 213,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 175,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
@@ -54,10 +54,10 @@
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 194,
         "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +72,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 194,
+        "professionalism": 194,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -94,7 +94,7 @@
       { "season": "1994/95", "clubName": "Montevarchi Calcio Aquila 1902", "apps": 32, "goals": 1 },
       { "season": "1995/96", "club": "ac-cesena", "apps": 35, "goals": 1 },
       { "season": "1996/97", "club": "ac-cesena", "apps": 36, "goals": 0 },
-      { "season": "1997/98", "club": "s-c-ravenna-sport-1913" },
+      { "season": "1997/98", "club": "s-c-ravenna-sport-1913", "apps": 4, "goals": 0 },
       { "season": "1997/98", "club": "a-c-reggiana-1919-1919", "apps": 16, "goals": 0 },
       { "season": "1998/99", "club": "a-c-reggiana-1919-1919", "apps": 26, "goals": 0 },
       { "season": "1999/00", "club": "ssd-savoia-1908-fc-1908", "apps": 15, "goals": 0 },

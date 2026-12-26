@@ -2,33 +2,33 @@
   "name": { "known": "Franco Florio" },
   "born": "1976",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2000,
+    "stature": 118,
+    "primeYear": 1999,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 118,
+        "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
         "agility": 137,
-        "balance": 118,
-        "strength": 80,
+        "balance": 137,
+        "strength": 118,
         "stamina": 213,
         "elevation": 118,
         "reactions": 137,
@@ -36,12 +36,12 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
         "determination": 213,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
         "stability": 137,
         "concentration": 137,
@@ -50,13 +50,13 @@
       "tactical": {
         "positioning": 118,
         "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,13 +73,13 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 118
       }
@@ -89,12 +89,12 @@
       { "season": "1994/95", "club": "cosenza-calcio-1914", "apps": 14, "goals": 0 },
       { "season": "1995/96", "club": "roma-1927" },
       { "season": "1996/97", "club": "cosenza-calcio-1914", "apps": 23, "goals": 2 },
-      { "season": "1997/98", "club": "calcio-foggia-1920-1920" },
+      { "season": "1997/98", "club": "calcio-foggia-1920-1920", "apps": 5, "goals": 0 },
       { "season": "1998/99", "club": "cosenza-calcio-1914" },
       { "season": "1999/00", "club": "ac-monza-1912", "apps": 28, "goals": 1 },
       { "season": "2000/01", "club": "ac-monza-1912", "apps": 30, "goals": 1 },
       { "season": "2001/02", "club": "ac-monza-1912" },
-      { "season": "2002/03", "club": "treviso-f-b-c-1993-1909" },
+      { "season": "2002/03", "club": "treviso-f-b-c-1993-1909", "apps": 9, "goals": 0 },
       { "season": "2007/08", "clubName": "City Rende Football Club" },
       { "season": "2008/09", "clubName": "City Rende Football Club" }
     ]

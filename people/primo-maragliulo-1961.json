@@ -2,62 +2,62 @@
   "name": { "known": "Primo Maragliulo" },
   "born": "1961",
   "nationality": "ITA",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1985,
+    "stature": 118,
+    "primeYear": 1984,
     "mainClub": "campobasso-fc-1919",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 213,
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 194,
         "longShots": 213,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 118
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 137,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
         "balance": 156,
-        "strength": 137,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 80,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 156,
-        "leadership": 137,
-        "flair": 194,
+        "leadership": 118,
+        "flair": 213,
         "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
+        "positioning": 137,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 175,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 137,
+        "versatility": 156,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -100,7 +100,7 @@
       { "season": "1991/92", "clubName": "US Siracusa", "apps": 32, "goals": 3 },
       { "season": "1992/93", "clubName": "US Siracusa", "apps": 26, "goals": 4 },
       { "season": "1993/94", "club": "spezia-calcio-1906", "apps": 29, "goals": 1 },
-      { "season": "1994/95", "clubName": "A.S.D. Nardò Calcio" }
+      { "season": "1994/95", "clubName": "A.S.D. Nardò Calcio", "apps": 25, "goals": 3 }
     ]
   },
   "coach": {

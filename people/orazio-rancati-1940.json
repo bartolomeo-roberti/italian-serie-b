@@ -2,7 +2,7 @@
   "name": { "known": "Orazio Rancati" },
   "born": "1940",
   "nationality": "ITA",
-  "appearance": { "height": 168 },
+  "appearance": { "height": 168, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -11,11 +11,11 @@
     ],
     "foot": "right",
     "stature": 118,
-    "primeYear": 1970,
+    "primeYear": 1968,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 156,
         "finishing": 213,
         "longShots": 213,
@@ -27,12 +27,12 @@
         "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 137,
+        "pace": 137,
+        "acceleration": 156,
         "agility": 156,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 156,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 137,
         "elevation": 118,
         "reactions": 175,
         "flexibility": 137,
@@ -40,10 +40,10 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 213,
-        "determination": 175,
+        "flair": 194,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
@@ -51,15 +51,15 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 80,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 175,
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 156,
         "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -75,22 +75,22 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1958/59", "clubName": "Inter Milan" },
       { "season": "1959/60", "clubName": "Inter Milan", "apps": 11, "goals": 4 },
-      { "season": "1960/61", "clubName": "Inter Milan" },
+      { "season": "1960/61", "clubName": "Inter Milan", "apps": 1, "goals": 0 },
       { "season": "1961/62", "club": "genoa-cfc-1893", "apps": 3, "goals": 0 },
       { "season": "1961/62", "club": "a-c-reggiana-1919-1919", "apps": 6, "goals": 1 },
       { "season": "1962/63", "clubName": "Civitanovese Calcio", "apps": 29, "goals": 2 },
@@ -98,12 +98,12 @@
       { "season": "1964/65", "club": "us-triestina-calcio-1918-1918", "apps": 13, "goals": 1 },
       { "season": "1965/66", "clubName": "AC Cesena", "apps": 28, "goals": 2 },
       { "season": "1966/67", "clubName": "AC Cesena", "apps": 30, "goals": 1 },
-      { "season": "1967/68", "clubName": "Imolese Calcio 1919" },
-      { "season": "1968/69", "clubName": "Imolese Calcio 1919" },
-      { "season": "1969/70", "club": "parma-1913" },
+      { "season": "1967/68", "clubName": "Imolese Calcio 1919", "apps": 35, "goals": 23 },
+      { "season": "1968/69", "clubName": "Imolese Calcio 1919", "apps": 30, "goals": 15 },
+      { "season": "1969/70", "club": "parma-1913", "apps": 33, "goals": 14 },
       { "season": "1970/71", "club": "parma-1913", "apps": 33, "goals": 19 },
       { "season": "1971/72", "club": "parma-1913", "apps": 30, "goals": 8 },
-      { "season": "1972/73", "clubName": "Asti Calcio Football Club S.r.l." },
+      { "season": "1972/73", "clubName": "Asti Calcio Football Club S.r.l.", "apps": 21, "goals": 1 },
       { "season": "1977/78", "clubName": "Sondrio Calcio" }
     ]
   },

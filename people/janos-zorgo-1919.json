@@ -2,6 +2,7 @@
   "name": { "known": "János Zörgő" },
   "born": "1919",
   "nationality": "HUN",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -11,14 +12,14 @@
     "mainClub": "ac-prato-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 118,
         "dribbling": 118,
-        "finishing": 137,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 213,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
         "tackling": 61,
         "sliding": 61
       },
@@ -26,37 +27,37 @@
         "pace": 118,
         "acceleration": 118,
         "agility": 118,
-        "balance": 137,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 194,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
+        "composure": 118,
+        "workRate": 213,
         "leadership": 118,
-        "flair": 118,
+        "flair": 99,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 213,
-        "stability": 137,
-        "concentration": 137,
+        "aggression": 118,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 118,
         "marking": 61,
-        "offTheBall": 175,
-        "anticipation": 137,
-        "vision": 118,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 99,
         "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
+        "communication": 99,
+        "gameReading": 99,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 175,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
@@ -80,13 +81,13 @@
         "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "1946/47", "clubName": "MŠK Žilina" },
       { "season": "1947/48", "club": "ac-prato-1908", "apps": 30, "goals": 5 },
-      { "season": "1948/49", "club": "ac-prato-1908" },
+      { "season": "1948/49", "club": "ac-prato-1908", "apps": 38, "goals": 6 },
       { "season": "1949/50", "club": "ac-prato-1908", "apps": 29, "goals": 4 },
       { "season": "1950/51", "club": "rimini-fc-1912" }
     ]

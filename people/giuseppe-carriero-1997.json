@@ -2,7 +2,7 @@
   "name": { "known": "Giuseppe Carriero" },
   "born": "1997",
   "nationality": "ITA",
-  "appearance": { "height": 177 },
+  "appearance": { "height": 177, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,51 +12,51 @@
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 99,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 118,
         "tackling": 156,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 137,
-        "balance": 156,
+        "balance": 137,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 118,
-        "flair": 118,
-        "determination": 175,
+        "flair": 80,
+        "determination": 213,
         "aggression": 137,
         "bravery": 156,
-        "stability": 156,
+        "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 137,
         "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 213,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,14 +72,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 118
       }
@@ -89,15 +89,15 @@
       { "season": "2015/16", "clubName": "Sporting Bellinzago", "apps": 34, "goals": 2 },
       { "season": "2016/17", "club": "casertana-fc-1908", "apps": 30, "goals": 2 },
       { "season": "2017/18", "club": "casertana-fc-1908", "apps": 30, "goals": 2 },
-      { "season": "2018/19", "club": "catania-1908" },
+      { "season": "2018/19", "club": "catania-1908", "apps": 15, "goals": 1 },
       { "season": "2019/20", "clubName": "SS Monopoli 1966", "apps": 29, "goals": 4 },
-      { "season": "2020/21", "club": "u-s-avellino-1912-1912" },
+      { "season": "2020/21", "club": "u-s-avellino-1912-1912", "apps": 15, "goals": 1 },
       { "season": "2021/22", "club": "u-s-avellino-1912-1912", "apps": 29, "goals": 3 },
       { "season": "2022/23", "club": "as-cittadella-1973", "apps": 33, "goals": 2 },
       { "season": "2023/24", "club": "as-cittadella-1973", "apps": 31, "goals": 2 },
       { "season": "2024/25", "club": "fc-trapani-1905-1905", "apps": 21, "goals": 0 },
-      { "season": "2025/26", "club": "u-s-salernitana-1919-1919" },
-      { "season": "2025/26", "club": "fc-trapani-1905-1905" }
+      { "season": "2025/26", "club": "u-s-salernitana-1919-1919", "apps": 14, "goals": 0 },
+      { "season": "2025/26", "club": "fc-trapani-1905-1905", "apps": 18, "goals": 0 }
     ]
   },
   "sources": [

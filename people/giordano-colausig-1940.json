@@ -2,7 +2,7 @@
   "name": { "known": "Giordano Colausig" },
   "born": "1940",
   "nationality": "ITA",
-  "appearance": { "height": 172 },
+  "appearance": { "height": 172, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -17,34 +17,34 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 175,
+        "crossing": 194,
         "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
-        "acceleration": 194,
-        "agility": 175,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 156,
         "strength": 118,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 99,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 99,
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
         "flair": 194,
-        "determination": 137,
+        "determination": 156,
         "aggression": 99,
         "bravery": 118,
         "stability": 137,
@@ -52,16 +52,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
+        "positioning": 118,
+        "marking": 61,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
-        "decisions": 118,
-        "communication": 118,
+        "decisions": 137,
+        "communication": 137,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -77,8 +77,8 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 156,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
@@ -89,10 +89,10 @@
       }
     },
     "career": [
-      { "season": "1961/62", "clubName": "Vicenza Calcio" },
-      { "season": "1962/63", "clubName": "Vicenza Calcio" },
-      { "season": "1963/64", "clubName": "Vicenza Calcio" },
-      { "season": "1964/65", "clubName": "Vicenza Calcio" },
+      { "season": "1961/62", "clubName": "Vicenza Calcio", "apps": 4, "goals": 1 },
+      { "season": "1962/63", "clubName": "Vicenza Calcio", "apps": 4, "goals": 0 },
+      { "season": "1963/64", "clubName": "Vicenza Calcio", "apps": 4, "goals": 0 },
+      { "season": "1964/65", "clubName": "Vicenza Calcio", "apps": 20, "goals": 1 },
       { "season": "1965/66", "clubName": "Vicenza Calcio", "apps": 29, "goals": 2 },
       { "season": "1966/67", "club": "roma-1927", "apps": 28, "goals": 2 },
       { "season": "1967/68", "clubName": "Inter Milan", "apps": 11, "goals": 0 },

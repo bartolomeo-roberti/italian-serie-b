@@ -2,30 +2,30 @@
   "name": { "known": "Roberto Bergamaschi" },
   "born": "1960",
   "nationality": "ITA",
-  "appearance": { "height": 179 },
+  "appearance": { "height": 179, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 175,
-    "primeYear": 1985,
+    "stature": 156,
+    "primeYear": 1982,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 137,
-        "finishing": 99,
-        "longShots": 137,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 99,
-        "heading": 137,
-        "tackling": 213,
-        "sliding": 194
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
         "balance": 156,
         "strength": 156,
@@ -33,30 +33,30 @@
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 175,
+        "leadership": 137,
         "flair": 99,
         "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 175,
-        "offTheBall": 137,
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 137,
+        "vision": 156,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -101,7 +101,7 @@
       { "season": "1990/91", "club": "a-c-reggiana-1919-1919", "apps": 34, "goals": 5 },
       { "season": "1991/92", "club": "spezia-calcio-1906", "apps": 33, "goals": 6 },
       { "season": "1992/93", "club": "spezia-calcio-1906", "apps": 29, "goals": 4 },
-      { "season": "1993/94", "club": "asd-fanfulla-1874" },
+      { "season": "1993/94", "club": "asd-fanfulla-1874", "apps": 10, "goals": 0 },
       { "season": "1994/95", "club": "spezia-calcio-1906", "apps": 20, "goals": 1 }
     ]
   },

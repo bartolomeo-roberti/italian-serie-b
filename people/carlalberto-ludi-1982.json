@@ -2,11 +2,11 @@
   "name": { "known": "Carlalberto Ludi" },
   "born": "1982",
   "nationality": "ITA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "right",
+    "foot": "left",
     "stature": 137,
     "primeYear": 2011,
     "mainClub": "novara-calcio-1908",
@@ -14,7 +14,7 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 80,
+        "finishing": 61,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
@@ -37,18 +37,18 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 156,
         "flair": 61,
         "determination": 194,
         "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
+        "bravery": 213,
+        "stability": 156,
         "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -57,7 +57,7 @@
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -89,7 +89,7 @@
       { "season": "2001/02", "club": "pisa-sc-1909", "apps": 3, "goals": 1 },
       { "season": "2002/03", "club": "a-c-reggiana-1919-1919" },
       { "season": "2003/04", "club": "ac-prato-1908", "apps": 21, "goals": 0 },
-      { "season": "2003/04", "clubName": "Unione Sportiva Brescello" },
+      { "season": "2003/04", "clubName": "Unione Sportiva Brescello", "apps": 8, "goals": 1 },
       { "season": "2004/05", "club": "fc-pro-vercelli-1892-1892", "apps": 21, "goals": 0 },
       { "season": "2005/06", "clubName": "Montevarchi Calcio Aquila 1902", "apps": 30, "goals": 2 },
       { "season": "2006/07", "club": "novara-calcio-1908", "apps": 21, "goals": 0 },

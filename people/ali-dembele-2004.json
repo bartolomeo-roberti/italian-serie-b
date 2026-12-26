@@ -2,7 +2,7 @@
   "name": { "known": "Ali Dembélé" },
   "born": "2004",
   "nationality": "FRA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "dark" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,52 +12,52 @@
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 118,
-        "finishing": 61,
-        "longShots": 61,
+        "finishing": 42,
+        "longShots": 42,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 80,
-        "heading": 194,
-        "tackling": 175,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
-        "balance": 175,
-        "strength": 213,
+        "balance": 156,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 194,
+        "elevation": 175,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 118,
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 99,
+        "flair": 99,
         "determination": 175,
         "aggression": 156,
         "bravery": 175,
-        "stability": 118,
+        "stability": 137,
         "concentration": 118,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
-        "offTheBall": 118,
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 80,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 80,
         "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,7 +87,7 @@
     "career": [
       { "season": "2023/24", "club": "venezia-1907", "apps": 14, "goals": 1 },
       { "season": "2024/25", "club": "torino", "apps": 15, "goals": 1 },
-      { "season": "2025/26", "club": "mantova-1911-1911" }
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

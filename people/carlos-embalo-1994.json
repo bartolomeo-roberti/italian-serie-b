@@ -2,7 +2,7 @@
   "name": { "known": "Carlos Embaló" },
   "born": "1994",
   "nationality": "POR",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "dark" },
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
@@ -13,7 +13,7 @@
       { "position": "RFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2015,
     "mainClub": "palermo-1900",
     "attributes": {
@@ -24,10 +24,10 @@
         "longShots": 99,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 156,
+        "crossing": 118,
         "heading": 118,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 99,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
@@ -35,35 +35,35 @@
         "agility": 194,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 118,
+        "stamina": 156,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 99,
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
         "flair": 194,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 118,
-        "concentration": 99,
-        "thinkingSpeed": 156
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
-        "offTheBall": 175,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -78,9 +78,9 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
@@ -91,24 +91,24 @@
       }
     },
     "career": [
-      { "season": "2012/13", "clubName": "G.D. Chaves" },
+      { "season": "2012/13", "clubName": "G.D. Chaves", "apps": 2, "goals": 0 },
       { "season": "2013/14", "club": "palermo-1900", "apps": 0, "goals": 0 },
       { "season": "2014/15", "club": "ac-carpi-1909", "apps": 3, "goals": 0 },
       { "season": "2015/16", "club": "brescia-1911", "apps": 40, "goals": 5 },
       { "season": "2016/17", "club": "palermo-1900", "apps": 12, "goals": 0 },
-      { "season": "2017/18", "club": "brescia-1911" },
+      { "season": "2017/18", "club": "brescia-1911", "apps": 12, "goals": 0 },
       { "season": "2017/18", "club": "palermo-1900", "apps": 16, "goals": 1 },
       { "season": "2018/19", "club": "cosenza-calcio-1914", "apps": 13, "goals": 2 },
       { "season": "2018/19", "club": "palermo-1900", "apps": 4, "goals": 0 },
-      { "season": "2019/20", "club": "cosenza-calcio-1914" },
-      { "season": "2019/20", "clubName": "K.A.S. Eupen" },
-      { "season": "2020/21", "clubName": "AD Alcorcón" },
-      { "season": "2020/21", "clubName": "KAS Eupen" },
+      { "season": "2019/20", "club": "cosenza-calcio-1914", "apps": 13, "goals": 2 },
+      { "season": "2019/20", "clubName": "K.A.S. Eupen", "apps": 1, "goals": 0 },
+      { "season": "2020/21", "clubName": "AD Alcorcón", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "clubName": "KAS Eupen", "apps": 8, "goals": 0 },
       { "season": "2021/22", "clubName": "AD Alcorcón", "apps": 7, "goals": 1 },
       { "season": "2022/23", "club": "as-cittadella-1973", "apps": 18, "goals": 0 },
       { "season": "2023/24", "club": "calcio-foggia-1920-1920", "apps": 16, "goals": 3 },
-      { "season": "2024/25", "clubName": "Ciliverghe Calcio" },
-      { "season": "2024/25", "clubName": "Scafatese Calcio 1922" },
+      { "season": "2024/25", "clubName": "Ciliverghe Calcio", "apps": 9, "goals": 1 },
+      { "season": "2024/25", "clubName": "Scafatese Calcio 1922", "apps": 3, "goals": 0 },
       { "season": "2025/26", "clubName": "Vigor Lamezia Calcio", "apps": 5, "goals": 0 }
     ]
   },

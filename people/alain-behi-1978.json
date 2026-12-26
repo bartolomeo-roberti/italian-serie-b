@@ -2,7 +2,7 @@
   "name": { "known": "Alain Behi" },
   "born": "1978",
   "nationality": "CIV",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "dark" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
@@ -12,48 +12,48 @@
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 137,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 137,
-        "acceleration": 118,
+        "acceleration": 137,
         "agility": 118,
         "balance": 137,
         "strength": 175,
         "stamina": 213,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 80,
-        "determination": 213,
-        "aggression": 194,
-        "bravery": 194,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 156,
+        "marking": 175,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 156,
+        "consistency": 137,
+        "ambition": 118,
         "bigGameTemperament": 118
       }
     },
@@ -98,9 +98,9 @@
       { "season": "2006/07", "clubName": "Athens Kallithea F.C.", "apps": 22, "goals": 4 },
       { "season": "2007/08", "clubName": "Athens Kallithea F.C." },
       { "season": "2008/09", "clubName": "PAS Giannina F.C." },
-      { "season": "2008/09", "clubName": "Randers FC" },
+      { "season": "2008/09", "clubName": "Randers FC", "apps": 5, "goals": 0 },
       { "season": "2009/10", "clubName": "Randers FC" },
-      { "season": "2010/11", "clubName": "Ashford Town (Middlesex) F.C." }
+      { "season": "2010/11", "clubName": "Ashford Town (Middlesex) F.C.", "apps": 26, "goals": 2 }
     ]
   },
   "sources": [

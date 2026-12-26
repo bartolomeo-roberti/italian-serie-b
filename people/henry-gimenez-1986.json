@@ -2,7 +2,7 @@
   "name": { "known": "Henry Giménez" },
   "born": "1986",
   "nationality": "URU",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -14,10 +14,10 @@
       "technical": {
         "ballControl": 156,
         "dribbling": 175,
-        "finishing": 213,
+        "finishing": 156,
         "longShots": 156,
         "shortPassing": 137,
-        "longPassing": 99,
+        "longPassing": 118,
         "crossing": 137,
         "heading": 137,
         "tackling": 61,
@@ -26,38 +26,38 @@
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
         "stamina": 156,
         "elevation": 137,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 156,
         "leadership": 118,
         "flair": 175,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 42,
-        "offTheBall": 213,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 137,
         "decisions": 137,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,16 +77,16 @@
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2005/06", "clubName": "Centro Atlético Fénix" },
-      { "season": "2005/06", "clubName": "Tacuarembó F.C." },
+      { "season": "2005/06", "clubName": "Centro Atlético Fénix", "apps": 13, "goals": 2 },
+      { "season": "2005/06", "clubName": "Tacuarembó F.C.", "apps": 26, "goals": 2 },
       { "season": "2006/07", "clubName": "Tacuarembó F.C." },
       { "season": "2007/08", "clubName": "Club Atlético River Plate", "apps": 27, "goals": 13 },
       { "season": "2008/09", "clubName": "Club Atlético River Plate", "apps": 25, "goals": 10 },
@@ -99,8 +99,8 @@
       { "season": "2014/15", "clubName": "Club Nacional de Football", "apps": 11, "goals": 1 },
       { "season": "2014/15", "club": "bologna-1909" },
       { "season": "2014/15", "clubName": "Club Nacional de Football", "apps": 11, "goals": 1 },
-      { "season": "2015/16", "clubName": "Club Universitario de Deportes" },
-      { "season": "2016/17", "clubName": "Mushuc Runa Sporting Club" },
+      { "season": "2015/16", "clubName": "Club Universitario de Deportes", "apps": 7, "goals": 0 },
+      { "season": "2016/17", "clubName": "Mushuc Runa Sporting Club", "apps": 5, "goals": 0 },
       { "season": "2017/18", "clubName": "Club Oriental", "apps": 20, "goals": 3 },
       { "season": "2018/19", "clubName": "CA Villa Teresa", "apps": 14, "goals": 0 }
     ]

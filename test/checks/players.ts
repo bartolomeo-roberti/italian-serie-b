@@ -5,6 +5,7 @@
 import { MIDPOINTS, type Doc } from '../../scripts/lib/almanac.ts'
 import { SUBATTRIBUTES } from '../../scripts/lib/dna.ts'
 import { lineOf, POSITIONS } from '../../scripts/lib/positionfix.ts'
+import { SKIN_TONES } from '../../scripts/lib/skintone.ts'
 
 export function checkPerson(person: Doc, clubIds: ReadonlySet<string>): string[] {
   if (!person || typeof person !== 'object' || Array.isArray(person)) return ['person is not an object']
@@ -149,6 +150,20 @@ export function checkPlayerPositions(doc: Doc): string[] {
     }
   }
   return problems
+}
+
+/** PLY-004: a player file's appearance carries one of the five skin tones. */
+export function checkSkinTones(doc: Doc): string[] {
+  if (!doc || typeof doc !== 'object' || Array.isArray(doc)) return ['person is not an object']
+  if (doc.player === undefined) return []
+  if (!doc.player || typeof doc.player !== 'object' || Array.isArray(doc.player)) return ['player is not an object']
+  const appearance =
+    doc.appearance && typeof doc.appearance === 'object' && !Array.isArray(doc.appearance) ? doc.appearance : null
+  const tone = appearance?.skinTone
+  if (typeof tone !== 'string' || !SKIN_TONES.includes(tone)) {
+    return [`appearance skinTone ${JSON.stringify(tone)} is not one of SKIN_TONES`]
+  }
+  return []
 }
 
 /** CAR-003: no career season starts after 2025 and a row with apps has apps from 0 to 70. */

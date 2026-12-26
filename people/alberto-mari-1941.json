@@ -2,60 +2,61 @@
   "name": { "known": "Alberto Mari" },
   "born": "1941",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 1966,
+    "stature": 118,
+    "primeYear": 1965,
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 194,
         "finishing": 137,
         "longShots": 213,
-        "shortPassing": 213,
-        "longPassing": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 137,
         "heading": 80,
-        "tackling": 118,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 137,
-        "balance": 156,
-        "strength": 137,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 118,
         "stamina": 156,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 156,
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 137,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
+        "positioning": 118,
+        "marking": 80,
         "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 213,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 137,
+        "versatility": 156,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,7 +95,7 @@
       { "season": "1967/68", "club": "lazio-1900", "apps": 7, "goals": 0 },
       { "season": "1967/68", "club": "lazio-1900", "apps": 7, "goals": 0 },
       { "season": "1968/69", "club": "us-sambenedettese-1923", "apps": 22, "goals": 7 },
-      { "season": "1969/70", "clubName": "Q3626957" }
+      { "season": "1969/70", "clubName": "Q3626957", "apps": 29, "goals": 5 }
     ]
   },
   "sources": [

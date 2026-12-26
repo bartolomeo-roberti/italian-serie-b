@@ -2,11 +2,12 @@
   "name": { "known": "Aristide Noseda" },
   "born": "1918",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1948,
     "mainClub": "como-1907",
     "attributes": {
@@ -14,34 +15,34 @@
         "ballControl": 175,
         "dribbling": 137,
         "finishing": 80,
-        "longShots": 118,
+        "longShots": 99,
         "shortPassing": 213,
-        "longPassing": 213,
-        "crossing": 156,
-        "heading": 137,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 118,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
         "strength": 156,
-        "stamina": 194,
-        "elevation": 137,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 213,
         "leadership": 175,
-        "flair": 137,
+        "flair": 118,
         "determination": 194,
         "aggression": 137,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 175
@@ -49,14 +50,14 @@
       "tactical": {
         "positioning": 156,
         "marking": 137,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 175,
         "vision": 194,
         "decisions": 194,
         "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -71,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -92,7 +93,7 @@
       { "season": "1942/43", "club": "palermo-1900" },
       { "season": "1943/44", "club": "palermo-1900" },
       { "season": "1944/45", "club": "palermo-1900" },
-      { "season": "1945/46", "club": "palermo-1900" },
+      { "season": "1945/46", "club": "palermo-1900", "apps": 17, "goals": 1 },
       { "season": "1946/47", "club": "como-1907", "apps": 39, "goals": 1 },
       { "season": "1947/48", "club": "como-1907", "apps": 33, "goals": 0 },
       { "season": "1948/49", "club": "como-1907", "apps": 18, "goals": 0 },

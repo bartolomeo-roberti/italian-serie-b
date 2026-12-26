@@ -2,6 +2,7 @@
   "name": { "known": "Vasco Puccioni" },
   "born": "1927",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -14,48 +15,48 @@
         "ballControl": 42,
         "dribbling": 42,
         "finishing": 23,
-        "longShots": 42,
+        "longShots": 23,
         "shortPassing": 61,
-        "longPassing": 61,
+        "longPassing": 42,
         "crossing": 42,
         "heading": 80,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 61
       },
       "physical": {
         "pace": 61,
         "acceleration": 61,
-        "agility": 61,
-        "balance": 80,
-        "strength": 99,
-        "stamina": 118,
-        "elevation": 80,
-        "reactions": 80,
-        "flexibility": 80,
-        "robustness": 99
+        "agility": 42,
+        "balance": 61,
+        "strength": 80,
+        "stamina": 61,
+        "elevation": 61,
+        "reactions": 61,
+        "flexibility": 42,
+        "robustness": 61
       },
       "mental": {
         "composure": 61,
         "workRate": 213,
         "leadership": 61,
-        "flair": 42,
+        "flair": 23,
         "determination": 213,
         "aggression": 99,
         "bravery": 213,
-        "stability": 80,
-        "concentration": 80,
-        "thinkingSpeed": 61
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 42
       },
       "tactical": {
         "positioning": 80,
         "marking": 80,
         "offTheBall": 42,
-        "anticipation": 80,
+        "anticipation": 61,
         "vision": 42,
-        "decisions": 61,
+        "decisions": 42,
         "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 80,
+        "gameReading": 42,
+        "tacticalDiscipline": 61,
         "gameManagement": 42
       },
       "goalkeeping": {
@@ -71,21 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 137,
-        "versatility": 61,
-        "adaptability": 80,
-        "injuryResistance": 99,
-        "sportsmanship": 137,
-        "roleLearning": 80,
-        "consistency": 61,
-        "ambition": 99,
-        "bigGameTemperament": 61
+        "naturalFitness": 61,
+        "professionalism": 80,
+        "versatility": 42,
+        "adaptability": 61,
+        "injuryResistance": 61,
+        "sportsmanship": 99,
+        "roleLearning": 61,
+        "consistency": 42,
+        "ambition": 61,
+        "bigGameTemperament": 42
       }
     },
     "career": [
       { "season": "1949/50", "clubName": "U.S. Città di Pontedera S.S.D." },
-      { "season": "1950/51", "club": "lucchese-1905-1905" },
+      { "season": "1950/51", "club": "lucchese-1905-1905", "apps": 5, "goals": 0 },
       { "season": "1951/52", "club": "lucchese-1905-1905" },
       { "season": "1952/53", "club": "lucchese-1905-1905", "apps": 1, "goals": 0 }
     ]

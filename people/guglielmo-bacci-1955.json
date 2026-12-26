@@ -2,7 +2,7 @@
   "name": { "known": "Guglielmo Bacci" },
   "born": "1955",
   "nationality": "ITA",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -12,52 +12,52 @@
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
+        "ballControl": 118,
+        "dribbling": 118,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
-        "heading": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 156,
         "strength": 175,
-        "stamina": 194,
+        "stamina": 175,
         "elevation": 156,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 175
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
+        "composure": 137,
+        "workRate": 194,
         "leadership": 137,
         "flair": 118,
         "determination": 194,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 194,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,28 +72,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1975/76", "club": "roma-1927", "apps": 5, "goals": 0 },
       { "season": "1976/77", "club": "roma-1927", "apps": 7, "goals": 0 },
-      { "season": "1977/78", "club": "roma-1927" },
+      { "season": "1977/78", "club": "roma-1927", "apps": 4, "goals": 1 },
       { "season": "1978/79", "club": "us-sambenedettese-1923", "apps": 19, "goals": 2 },
       { "season": "1979/80", "club": "us-sambenedettese-1923", "apps": 35, "goals": 3 },
       { "season": "1980/81", "club": "udinese-1896", "apps": 18, "goals": 0 },
       { "season": "1981/82", "club": "a-c-perugia-calcio-1905", "apps": 15, "goals": 1 },
       { "season": "1982/83", "club": "taranto-sport-1927", "apps": 24, "goals": 0 },
-      { "season": "1983/84", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1983/84", "club": "a-c-reggiana-1919-1919", "apps": 8, "goals": 0 },
       { "season": "1984/85", "clubName": "Nocerina 1910", "apps": 18, "goals": 0 },
       { "season": "1985/86", "club": "ternana-calcio-1925", "apps": 6, "goals": 0 }
     ]

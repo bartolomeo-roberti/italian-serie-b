@@ -2,7 +2,7 @@
   "name": { "known": "Paolo Monelli" },
   "born": "1963",
   "nationality": "ITA",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -17,16 +17,16 @@
         "finishing": 213,
         "longShots": 156,
         "shortPassing": 137,
-        "longPassing": 99,
-        "crossing": 118,
+        "longPassing": 118,
+        "crossing": 99,
         "heading": 213,
         "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 137,
-        "agility": 118,
+        "agility": 137,
         "balance": 156,
         "strength": 175,
         "stamina": 156,
@@ -36,26 +36,26 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 156,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 118,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 42,
         "offTheBall": 213,
-        "anticipation": 194,
+        "anticipation": 175,
         "vision": 118,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -100,8 +100,8 @@
       { "season": "1990/91", "club": "pescara-1936", "apps": 14, "goals": 4 },
       { "season": "1991/92", "club": "pescara-1936" },
       { "season": "1992/93", "club": "pescara-1936", "apps": 10, "goals": 0 },
-      { "season": "1993/94", "clubName": "Vicenza Calcio" },
-      { "season": "1993/94", "clubName": "A.S.D. Real S.M. Hyria Nola 2012" },
+      { "season": "1993/94", "clubName": "Vicenza Calcio", "apps": 10, "goals": 0 },
+      { "season": "1993/94", "clubName": "A.S.D. Real S.M. Hyria Nola 2012", "apps": 10, "goals": 2 },
       { "season": "1994/95", "clubName": "Associazione Calcio Crevalcore", "apps": 19, "goals": 2 },
       { "season": "1995/96", "clubName": "Pro Palazzolo", "apps": 25, "goals": 2 },
       { "season": "1997/98", "clubName": "U.S. Canzese" }

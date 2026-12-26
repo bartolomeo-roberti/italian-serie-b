@@ -2,7 +2,7 @@
   "name": { "known": "Franco Radaelli" },
   "born": "1935",
   "nationality": "ITA",
-  "appearance": { "height": 169 },
+  "appearance": { "height": 169, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -15,45 +15,45 @@
         "ballControl": 156,
         "dribbling": 137,
         "finishing": 80,
-        "longShots": 118,
+        "longShots": 99,
         "shortPassing": 213,
         "longPassing": 175,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 118,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
         "pace": 99,
-        "acceleration": 99,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 137,
+        "strength": 156,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 213,
         "leadership": 156,
-        "flair": 99,
+        "flair": 118,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 156,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 137,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 175,
-        "decisions": 175,
+        "vision": 156,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
@@ -74,18 +74,18 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1955/56", "clubName": "A.S.D. Calcio Ivrea" },
+      { "season": "1955/56", "clubName": "A.S.D. Calcio Ivrea", "apps": 32, "goals": 1 },
       { "season": "1956/57", "club": "associazione-calcio-riunite-messina-1947", "apps": 26, "goals": 0 },
       { "season": "1957/58", "club": "associazione-calcio-riunite-messina-1947", "apps": 30, "goals": 0 },
       { "season": "1958/59", "club": "associazione-calcio-riunite-messina-1947", "apps": 17, "goals": 0 },
@@ -98,8 +98,13 @@
       { "season": "1965/66", "club": "novara-calcio-1908", "apps": 34, "goals": 0 },
       { "season": "1966/67", "club": "novara-calcio-1908", "apps": 8, "goals": 0 },
       { "season": "1967/68", "club": "ac-pavia-1911-ssd-1911", "apps": 21, "goals": 0 },
-      { "season": "1968/69", "clubName": "ASD Akragas 2018" },
-      { "season": "1969/70", "clubName": "Associazione Sportiva Dilettantistica Città di Siderno 1911" }
+      { "season": "1968/69", "clubName": "ASD Akragas 2018", "apps": 21, "goals": 2 },
+      {
+        "season": "1969/70",
+        "clubName": "Associazione Sportiva Dilettantistica Città di Siderno 1911",
+        "apps": 24,
+        "goals": 1
+      }
     ]
   },
   "sources": [

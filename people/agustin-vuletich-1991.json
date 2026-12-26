@@ -2,19 +2,19 @@
   "name": { "known": "Agustín Vuletich" },
   "born": "1991",
   "nationality": "ARG",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "medium" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 80,
-    "primeYear": 2020,
+    "primeYear": 2021,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 137,
+        "dribbling": 99,
+        "finishing": 156,
         "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
@@ -24,26 +24,26 @@
         "sliding": 118
       },
       "physical": {
-        "pace": 99,
+        "pace": 156,
         "acceleration": 99,
-        "agility": 99,
+        "agility": 80,
         "balance": 137,
         "strength": 213,
-        "stamina": 137,
-        "elevation": 213,
-        "reactions": 137,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 156,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 194,
         "leadership": 118,
         "flair": 118,
-        "determination": 156,
+        "determination": 175,
         "aggression": 156,
         "bravery": 175,
-        "stability": 137,
+        "stability": 118,
         "concentration": 137,
         "thinkingSpeed": 118
       },
@@ -54,7 +54,7 @@
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
         "gameManagement": 118
@@ -72,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2010/11", "clubName": "CA Vélez Sarsfield" },
+      { "season": "2010/11", "clubName": "CA Vélez Sarsfield", "apps": 1, "goals": 1 },
       { "season": "2011/12", "clubName": "Club Atlético Vélez Sarsfield" },
       { "season": "2012/13", "clubName": "Club Atlético Vélez Sarsfield" },
       { "season": "2012/13", "clubName": "AC Bellinzona" },
@@ -99,10 +99,10 @@
       { "season": "2018/19", "club": "u-s-salernitana-1919-1919", "apps": 10, "goals": 0 },
       { "season": "2019/20", "club": "potenza-calcio" },
       { "season": "2020/21", "clubName": "Cúcuta Deportivo", "apps": 30, "goals": 10 },
-      { "season": "2021/22", "clubName": "Deportivo Independiente Medellín" },
+      { "season": "2021/22", "clubName": "Deportivo Independiente Medellín", "apps": 30, "goals": 10 },
       { "season": "2022/23", "clubName": "Deportivo Cali" },
-      { "season": "2023/24", "clubName": "Racing Club de Montevideo" },
-      { "season": "2024/25", "clubName": "FC UTA Arad" },
+      { "season": "2023/24", "clubName": "Racing Club de Montevideo", "apps": 10, "goals": 1 },
+      { "season": "2024/25", "clubName": "FC UTA Arad", "apps": 11, "goals": 2 },
       { "season": "2024/25", "clubName": "Gold Eagles" },
       { "season": "2025/26", "clubName": "Comunicaciones FC" }
     ]

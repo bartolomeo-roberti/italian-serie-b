@@ -2,26 +2,26 @@
   "name": { "known": "Fabian Tait" },
   "born": "1993",
   "nationality": "ITA",
-  "appearance": { "height": 186 },
+  "appearance": { "height": 186, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 175,
-    "primeYear": 2022,
+    "stature": 156,
+    "primeYear": 2023,
     "mainClub": "fc-sudtirol-1974",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 118,
-        "longShots": 118,
+        "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 137,
         "heading": 156,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
@@ -31,21 +31,21 @@
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 213,
         "leadership": 213,
-        "flair": 99,
+        "flair": 80,
         "determination": 194,
         "aggression": 156,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 175
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
@@ -54,7 +54,7 @@
         "anticipation": 175,
         "vision": 156,
         "decisions": 175,
-        "communication": 194,
+        "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 194,
         "gameManagement": 175
@@ -72,23 +72,23 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 194,
-        "versatility": 137,
-        "adaptability": 175,
-        "injuryResistance": 194,
-        "sportsmanship": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2010/11", "clubName": "AC Mezzocorona", "apps": 1, "goals": 0 },
       { "season": "2011/12", "clubName": "AC Mezzocorona", "apps": 31, "goals": 0 },
       { "season": "2012/13", "clubName": "AC Mezzocorona", "apps": 29, "goals": 3 },
-      { "season": "2013/14", "clubName": "Calcio Marano" },
+      { "season": "2013/14", "clubName": "Calcio Marano", "apps": 8, "goals": 0 },
       { "season": "2013/14", "clubName": "AC Mezzocorona" },
       { "season": "2014/15", "club": "fc-sudtirol-1974", "apps": 33, "goals": 0 },
       { "season": "2015/16", "club": "fc-sudtirol-1974", "apps": 26, "goals": 3 },

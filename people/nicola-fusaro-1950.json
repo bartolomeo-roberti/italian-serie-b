@@ -2,13 +2,13 @@
   "name": { "known": "Nicola Fusaro" },
   "born": "1950",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1977,
+    "primeYear": 1974,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
@@ -16,18 +16,18 @@
         "dribbling": 99,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 213,
+        "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 137,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
-        "balance": 137,
+        "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
@@ -36,28 +36,28 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 137,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
+        "vision": 137,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,8 +72,8 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
@@ -81,17 +81,17 @@
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1966/67", "club": "cosenza-calcio-1914", "apps": 3, "goals": 0 },
       { "season": "1967/68", "club": "cosenza-calcio-1914", "apps": 6, "goals": 1 },
       { "season": "1968/69", "club": "cosenza-calcio-1914", "apps": 18, "goals": 5 },
-      { "season": "1969/70", "club": "ac-monza-1912" },
+      { "season": "1969/70", "club": "ac-monza-1912", "apps": 26, "goals": 6 },
       { "season": "1970/71", "club": "cosenza-calcio-1914", "apps": 16, "goals": 0 },
       { "season": "1971/72", "club": "varese-calcio-1910" },
-      { "season": "1971/72", "clubName": "A.S.D.C. Verbania" },
+      { "season": "1971/72", "clubName": "A.S.D.C. Verbania", "apps": 24, "goals": 4 },
       { "season": "1972/73", "club": "varese-calcio-1910", "apps": 14, "goals": 1 },
       { "season": "1973/74", "club": "varese-calcio-1910", "apps": 31, "goals": 1 },
       { "season": "1974/75", "club": "varese-calcio-1910", "apps": 22, "goals": 0 },

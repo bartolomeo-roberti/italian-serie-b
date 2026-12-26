@@ -11,6 +11,7 @@ import { OUT, ROOT, args, commit, ratingOf, readJsonl, starsOf, type Change, typ
 import { levelKeeper } from './lib/anchors.ts'
 import { isFormation, readFormationFile } from './lib/coachforms.ts'
 import { POSITIONS, lineOf, readPositionFile, type PositionFix } from './lib/positionfix.ts'
+import { readSkinToneFile, type SkinToneEntry } from './lib/skintone.ts'
 
 const isObject = (value: unknown): value is Doc =>
   Boolean(value) && typeof value === 'object' && !Array.isArray(value)
@@ -97,6 +98,7 @@ export function personDoc(
   clubIds?: ReadonlySet<string>,
   coach?: Doc,
   fix?: PositionFix | null,
+  skinTone?: SkinToneEntry | null,
 ): Doc {
   if (!isObject(person)) throw new Error('person is not an object')
   if (!isObject(rating)) throw new Error(`person ${person.id ?? '(no id)'}: rating is not an object`)
@@ -131,6 +133,11 @@ export function personDoc(
     person.height <= 215
   ) {
     appearance = { height: person.height }
+  }
+
+  if (skinTone && (appearance?.skinTone === undefined || skinTone.from === 'owner')) {
+    appearance = appearance ?? {}
+    appearance.skinTone = skinTone.tone
   }
 
   const career = (Array.isArray(person.career) ? person.career : []).map((row: Doc, index: number) => {
@@ -204,6 +211,7 @@ async function run(): Promise<void> {
   const coaches = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'coaches.json'), 'utf8')) as Doc[]
   const coachFormations = readFormationFile(path.join(ROOT, 'research', 'coach-formations.json'))
   const positionFixes = readPositionFile(path.join(ROOT, 'research', 'position-fixes.json'))
+  const skinTones = readSkinToneFile(path.join(ROOT, 'research', 'skin-tones.json'))
   const coachRatingsById = new Map<string, Doc>()
   for (const record of readJsonl(path.join(OUT, 'coach-ratings.jsonl'))) {
     if (typeof record?.id === 'string') coachRatingsById.set(record.id, record)
@@ -256,7 +264,8 @@ async function run(): Promise<void> {
         ? coachProfile(coach, coachRating, clubIds, coachFormations[coach.id]?.formations)
         : undefined
     const fix = typeof person.id === 'string' ? positionFixes[person.id] : undefined
-    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds, profile, fix) })
+    const skinTone = typeof person.id === 'string' ? skinTones.get(person.id) : undefined
+    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds, profile, fix, skinTone) })
     writtenPersonIds.add(person.id)
   }
 

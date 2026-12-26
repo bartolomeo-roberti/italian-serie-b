@@ -2,7 +2,7 @@
   "name": { "known": "Gianluca Presicci" },
   "born": "1965",
   "nationality": "ITA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,52 +12,52 @@
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 80,
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 118,
+        "crossing": 80,
         "heading": 175,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 137,
-        "strength": 175,
+        "strength": 194,
         "stamina": 156,
-        "elevation": 156,
-        "reactions": 137,
+        "elevation": 175,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 213,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 118
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "offTheBall": 80,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,21 +73,21 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 175,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1983/84", "clubName": "Unione Sportiva Orbetello" },
       { "season": "1984/85", "clubName": "Unione Sportiva Orbetello" },
-      { "season": "1985/86", "clubName": "Real Cerretese" },
+      { "season": "1985/86", "clubName": "Real Cerretese", "apps": 29 },
       { "season": "1986/87", "club": "cosenza-calcio-1914", "apps": 6, "goals": 0 },
       { "season": "1987/88", "club": "cosenza-calcio-1914", "apps": 19, "goals": 0 },
       { "season": "1988/89", "club": "cosenza-calcio-1914", "apps": 23, "goals": 0 },
@@ -99,7 +99,7 @@
       { "season": "1994/95", "club": "bologna-1909", "apps": 30, "goals": 0 },
       { "season": "1995/96", "club": "s-s-arezzo-1923" },
       { "season": "1996/97", "club": "pisa-sc-1909" },
-      { "season": "1996/97", "clubName": "US Fiorenzuola 1922" },
+      { "season": "1996/97", "clubName": "US Fiorenzuola 1922", "apps": 6, "goals": 0 },
       { "season": "1997/98", "club": "us-livorno-1915-1915", "apps": 9, "goals": 0 }
     ]
   },

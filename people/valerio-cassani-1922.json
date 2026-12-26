@@ -2,6 +2,7 @@
   "name": { "known": "Valerio Cassani" },
   "born": "1922",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
@@ -14,52 +15,52 @@
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 213,
-        "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
-        "strength": 118,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 137,
         "leadership": 137,
-        "flair": 213,
-        "determination": 175,
+        "flair": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
-        "offTheBall": 194,
-        "anticipation": 175,
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
         "vision": 175,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 118,
-        "gameManagement": 137
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,9 +75,9 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
@@ -88,10 +89,10 @@
     },
     "career": [
       { "season": "1939/40", "club": "milan-1899" },
-      { "season": "1940/41", "club": "calcio-padova-1910" },
+      { "season": "1940/41", "club": "calcio-padova-1910", "apps": 24, "goals": 12 },
       { "season": "1941/42", "club": "calcio-padova-1910", "apps": 25, "goals": 16 },
       { "season": "1942/43", "club": "atalanta-1907", "apps": 15, "goals": 2 },
-      { "season": "1943/44", "club": "atalanta-1907" },
+      { "season": "1943/44", "club": "atalanta-1907", "apps": 11, "goals": 1 },
       { "season": "1945/46", "club": "atalanta-1907", "apps": 22, "goals": 1 },
       { "season": "1946/47", "club": "modena-f-c-1912", "apps": 35, "goals": 5 },
       { "season": "1947/48", "club": "modena-f-c-1912", "apps": 21, "goals": 2 },
@@ -100,7 +101,7 @@
       { "season": "1950/51", "club": "ssc-bari-1908", "apps": 12, "goals": 2 },
       { "season": "1950/51", "club": "u-s-salernitana-1919-1919", "apps": 2, "goals": 0 },
       { "season": "1952/53", "club": "genoa-cfc-1893", "apps": 9, "goals": 4 },
-      { "season": "1954/55", "club": "cavese-1919-1919" }
+      { "season": "1954/55", "club": "cavese-1919-1919", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

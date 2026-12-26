@@ -2,6 +2,7 @@
   "name": { "known": "Paolo Ferro" },
   "born": "1959",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -11,50 +12,50 @@
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 61,
-        "finishing": 213,
-        "longShots": 99,
-        "shortPassing": 61,
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 42,
         "longPassing": 42,
-        "crossing": 61,
-        "heading": 99,
-        "tackling": 42,
-        "sliding": 42
+        "crossing": 42,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 99,
-        "balance": 99,
-        "strength": 99,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 80,
+        "balance": 80,
+        "strength": 80,
         "stamina": 99,
-        "elevation": 99,
-        "reactions": 137,
-        "flexibility": 99,
-        "robustness": 99
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
       },
       "mental": {
-        "composure": 99,
-        "workRate": 137,
+        "composure": 61,
+        "workRate": 213,
         "leadership": 61,
         "flair": 80,
         "determination": 213,
         "aggression": 99,
-        "bravery": 137,
-        "stability": 80,
-        "concentration": 99,
-        "thinkingSpeed": 99
+        "bravery": 213,
+        "stability": 61,
+        "concentration": 61,
+        "thinkingSpeed": 61
       },
       "tactical": {
-        "positioning": 99,
+        "positioning": 61,
         "marking": 23,
-        "offTheBall": 213,
-        "anticipation": 137,
-        "vision": 61,
-        "decisions": 80,
+        "offTheBall": 80,
+        "anticipation": 61,
+        "vision": 42,
+        "decisions": 61,
         "communication": 61,
-        "gameReading": 61,
+        "gameReading": 42,
         "tacticalDiscipline": 61,
         "gameManagement": 42
       },
@@ -79,19 +80,19 @@
         "sportsmanship": 99,
         "roleLearning": 61,
         "consistency": 61,
-        "ambition": 137,
+        "ambition": 175,
         "bigGameTemperament": 61
       }
     },
     "career": [
       { "season": "1976/77", "club": "pescara-1936", "apps": 1, "goals": 0 },
-      { "season": "1977/78", "club": "pescara-1936" },
+      { "season": "1977/78", "club": "pescara-1936", "apps": 4, "goals": 1 },
       { "season": "1978/79", "clubName": "A.S.D. Francavilla", "apps": 23, "goals": 12 },
       { "season": "1979/80", "clubName": "A.S.D. Francavilla", "apps": 7, "goals": 2 },
       { "season": "1980/81", "club": "ssc-ancona-1905", "apps": 27, "goals": 7 },
       { "season": "1981/82", "club": "ssc-ancona-1905", "apps": 12, "goals": 0 },
       { "season": "1983/84", "club": "potenza-calcio", "apps": 25, "goals": 2 },
-      { "season": "1986/87", "clubName": "Celano F.C. Marsica" }
+      { "season": "1986/87", "clubName": "Celano F.C. Marsica", "apps": 28, "goals": 12 }
     ]
   },
   "sources": [

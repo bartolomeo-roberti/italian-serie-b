@@ -2,52 +2,53 @@
   "name": { "known": "Giacomo Grisa" },
   "born": "1929",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1954,
+    "primeYear": 1955,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 175,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 213,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 137,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 61,
         "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 137,
-        "strength": 175,
-        "stamina": 175,
-        "elevation": 194,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
+        "composure": 156,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 99,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 194,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 99,
         "marking": 61,
         "offTheBall": 213,
         "anticipation": 156,
@@ -56,7 +57,7 @@
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,8 +72,8 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
@@ -92,7 +93,7 @@
       { "season": "1955/56", "club": "associazione-calcio-riunite-messina-1947", "apps": 25, "goals": 6 },
       { "season": "1956/57", "club": "associazione-calcio-riunite-messina-1947", "apps": 27, "goals": 5 },
       { "season": "1957/58", "club": "associazione-calcio-riunite-messina-1947", "apps": 3, "goals": 0 },
-      { "season": "1958/59", "club": "lecce-1908" }
+      { "season": "1958/59", "club": "lecce-1908", "apps": 34, "goals": 8 }
     ]
   },
   "coach": {

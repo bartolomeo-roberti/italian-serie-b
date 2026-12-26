@@ -2,9 +2,10 @@
   "name": { "known": "Enrico Arienti" },
   "born": "1932",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
     "primeYear": 1959,
@@ -12,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
+        "dribbling": 80,
         "finishing": 61,
-        "longShots": 61,
+        "longShots": 99,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 99,
-        "heading": 137,
+        "crossing": 118,
+        "heading": 156,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
         "pace": 99,
-        "acceleration": 99,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
         "strength": 175,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 80,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 213,
+        "marking": 194,
         "offTheBall": 99,
-        "anticipation": 156,
-        "vision": 118,
+        "anticipation": 194,
+        "vision": 137,
         "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -71,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -93,7 +94,7 @@
       { "season": "1958/59", "club": "calcio-lecco-1912-1912", "apps": 36, "goals": 0 },
       { "season": "1959/60", "club": "calcio-lecco-1912-1912", "apps": 37, "goals": 0 },
       { "season": "1960/61", "club": "calcio-lecco-1912-1912", "apps": 24, "goals": 1 },
-      { "season": "1961/62", "club": "calcio-padova-1910" },
+      { "season": "1961/62", "club": "calcio-padova-1910", "apps": 17, "goals": 3 },
       { "season": "1962/63", "club": "calcio-padova-1910", "apps": 24, "goals": 1 },
       { "season": "1963/64", "club": "as-reggina-1914-1914", "apps": 13, "goals": 1 }
     ]

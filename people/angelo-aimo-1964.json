@@ -2,10 +2,10 @@
   "name": { "known": "Angelo Aimo" },
   "born": "1964",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
     "primeYear": 1990,
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 175,
         "crossing": 137,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 61
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
-        "balance": 118,
-        "strength": 99,
-        "stamina": 118,
-        "elevation": 80,
-        "reactions": 118,
-        "flexibility": 99,
-        "robustness": 99
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 118,
-        "leadership": 99,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 156,
-        "determination": 118,
-        "aggression": 80,
-        "bravery": 80,
-        "stability": 99,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 156,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 99
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 99,
-        "versatility": 118,
-        "adaptability": 99,
-        "injuryResistance": 99,
-        "sportsmanship": 99,
-        "roleLearning": 99,
-        "consistency": 99,
-        "ambition": 99,
-        "bigGameTemperament": 99
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -96,7 +96,7 @@
       { "season": "1990/91", "club": "cosenza-calcio-1914", "apps": 34, "goals": 4 },
       { "season": "1991/92", "club": "cosenza-calcio-1914", "apps": 23, "goals": 2 },
       { "season": "1992/93", "club": "como-1907", "apps": 19, "goals": 1 },
-      { "season": "1993/94", "clubName": "Viareggio Calcio" },
+      { "season": "1993/94", "clubName": "Viareggio Calcio", "apps": 18, "goals": 3 },
       { "season": "1994/95", "clubName": "F.C. Ponsacco 1920 S.S.D.", "apps": 25, "goals": 3 }
     ]
   },

@@ -2,59 +2,59 @@
   "name": { "known": "Simone Pavan" },
   "born": "1974",
   "nationality": "ITA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "right",
+    "foot": "left",
     "stature": 175,
     "primeYear": 1999,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 80,
+        "longPassing": 156,
+        "crossing": 118,
         "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
-        "balance": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 175,
         "strength": 194,
         "stamina": 175,
         "elevation": 175,
         "reactions": 175,
-        "flexibility": 118,
-        "robustness": 194
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 175,
-        "leadership": 194,
-        "flair": 61,
+        "leadership": 175,
+        "flair": 118,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 194,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 194,
-        "vision": 118,
+        "vision": 137,
         "decisions": 175,
-        "communication": 194,
+        "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
         "gameManagement": 175
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 137,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 175,
         "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -101,8 +101,8 @@
       { "season": "2005/06", "club": "u-c-sampdoria-1946", "apps": 19, "goals": 0 },
       { "season": "2006/07", "club": "us-livorno-1915-1915", "apps": 13, "goals": 0 },
       { "season": "2007/08", "club": "us-livorno-1915-1915", "apps": 16, "goals": 1 },
-      { "season": "2008/09", "club": "portogruaro-calcio-asd-1990" },
-      { "season": "2009/10", "clubName": "S.S.D. Calcio San Donà" },
+      { "season": "2008/09", "club": "portogruaro-calcio-asd-1990", "apps": 8, "goals": 0 },
+      { "season": "2009/10", "clubName": "S.S.D. Calcio San Donà", "apps": 24, "goals": 2 },
       { "season": "2010/11", "clubName": "Q4005296" },
       { "season": "2011/12", "clubName": "Q4005296" }
     ]

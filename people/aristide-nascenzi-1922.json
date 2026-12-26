@@ -2,6 +2,7 @@
   "name": { "known": "Aristide Nascenzi" },
   "born": "1922",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
@@ -11,35 +12,35 @@
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 7,
+        "ballControl": 23,
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 23,
+        "shortPassing": 42,
         "longPassing": 42,
         "crossing": 7,
-        "heading": 7,
+        "heading": 23,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
         "pace": 42,
-        "acceleration": 42,
+        "acceleration": 61,
         "agility": 99,
-        "balance": 118,
+        "balance": 99,
         "strength": 118,
-        "stamina": 99,
+        "stamina": 80,
         "elevation": 137,
-        "reactions": 194,
-        "flexibility": 137,
+        "reactions": 137,
+        "flexibility": 99,
         "robustness": 99
       },
       "mental": {
         "composure": 118,
         "workRate": 99,
-        "leadership": 61,
+        "leadership": 80,
         "flair": 23,
-        "determination": 118,
+        "determination": 137,
         "aggression": 61,
         "bravery": 137,
         "stability": 99,
@@ -47,40 +48,40 @@
         "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 118,
         "vision": 61,
         "decisions": 99,
-        "communication": 99,
+        "communication": 118,
         "gameReading": 99,
-        "tacticalDiscipline": 118,
-        "gameManagement": 61
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
-        "reflexes": 118,
-        "shotStopping": 118,
-        "handling": 99,
-        "parrying": 99,
+        "reflexes": 99,
+        "shotStopping": 99,
+        "handling": 80,
+        "parrying": 80,
         "aerialCommand": 61,
-        "oneOnOnes": 80,
-        "gkPositioning": 61,
-        "distribution": 7,
+        "oneOnOnes": 61,
+        "gkPositioning": 99,
+        "distribution": 23,
         "sweeping": 7,
-        "penaltySaving": 61
+        "penaltySaving": 42
       },
       "intangibles": {
         "naturalFitness": 99,
         "professionalism": 137,
-        "versatility": 42,
-        "adaptability": 99,
+        "versatility": 61,
+        "adaptability": 80,
         "injuryResistance": 99,
         "sportsmanship": 137,
         "roleLearning": 99,
         "consistency": 80,
         "ambition": 99,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -95,7 +96,7 @@
       { "season": "1947/48", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
       { "season": "1948/49", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
       { "season": "1949/50", "club": "us-livorno-1915-1915" },
-      { "season": "1950/51", "club": "us-grosseto-1912-1912" },
+      { "season": "1950/51", "club": "us-grosseto-1912-1912", "apps": 8, "goals": 0 },
       { "season": "1951/52", "club": "us-livorno-1915-1915", "apps": 3, "conceded": 5 }
     ]
   },

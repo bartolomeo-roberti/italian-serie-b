@@ -2,34 +2,35 @@
   "name": { "known": "Mario Sichel" },
   "born": "1927",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 1950,
     "mainClub": "asd-fanfulla-1874",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 118,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
-        "heading": 118,
+        "heading": 137,
         "tackling": 156,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
         "pace": 118,
         "acceleration": 118,
         "agility": 118,
         "balance": 137,
-        "strength": 137,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
         "robustness": 156
@@ -37,25 +38,25 @@
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 80,
-        "determination": 213,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 194,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 175,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 213,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,7 +77,7 @@
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
@@ -84,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "1944/45", "club": "como-1907" },
+      { "season": "1944/45", "club": "como-1907", "apps": 11, "goals": 3 },
       { "season": "1949/50", "club": "asd-fanfulla-1874", "apps": 30, "goals": 1 },
       { "season": "1950/51", "club": "asd-fanfulla-1874", "apps": 22, "goals": 0 },
       { "season": "1951/52", "club": "us-livorno-1915-1915" }

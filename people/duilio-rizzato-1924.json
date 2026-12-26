@@ -2,6 +2,7 @@
   "name": { "known": "Duilio Rizzato" },
   "born": "1924",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -11,52 +12,52 @@
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 137,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 99,
-        "crossing": 118,
-        "heading": 175,
+        "crossing": 99,
+        "heading": 213,
         "tackling": 61,
         "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
         "reactions": 175,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
-        "leadership": 99,
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 137,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 213,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 118,
+        "decisions": 156,
+        "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 137,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -90,8 +91,8 @@
       { "season": "1952/53", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" },
       { "season": "1953/54", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" },
       { "season": "1954/55", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" },
-      { "season": "1955/56", "club": "us-sambenedettese-1923" },
-      { "season": "1956/57", "club": "empoli-fc-1920" }
+      { "season": "1955/56", "club": "us-sambenedettese-1923", "apps": 21, "goals": 9 },
+      { "season": "1956/57", "club": "empoli-fc-1920", "apps": 24, "goals": 7 }
     ]
   },
   "sources": [

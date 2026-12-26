@@ -20,32 +20,32 @@
       "technical": {
         "ballControl": 137,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 80,
+        "longPassing": 156,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 80,
+        "flair": 118,
         "determination": 175,
         "aggression": 175,
         "bravery": 194,
@@ -56,14 +56,14 @@
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +78,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -95,8 +95,8 @@
       { "season": "2017/18", "clubName": "CSKA Sofia", "apps": 4, "goals": 0 },
       { "season": "2018/19", "clubName": "CSKA Sofia", "apps": 18, "goals": 0 },
       { "season": "2019/20", "clubName": "CSKA Sofia", "apps": 17, "goals": 1 },
-      { "season": "2020/21", "club": "bologna-1909" },
-      { "season": "2020/21", "clubName": "CSKA Sofia" },
+      { "season": "2020/21", "club": "bologna-1909", "apps": 5, "goals": 0 },
+      { "season": "2020/21", "clubName": "CSKA Sofia", "apps": 16, "goals": 2 },
       { "season": "2021/22", "club": "ac-monza-1912", "apps": 6, "goals": 0 },
       { "season": "2022/23", "club": "ac-monza-1912", "apps": 9, "goals": 0 },
       { "season": "2023/24", "club": "us-cremonese-1903", "apps": 31, "goals": 1 },

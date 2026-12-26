@@ -2,7 +2,7 @@
   "name": { "known": "Lorenzo Rossetti" },
   "born": "1980",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -13,15 +13,15 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
+        "longShots": 118,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 118,
         "heading": 137,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
@@ -32,23 +32,23 @@
         "stamina": 213,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 80,
-        "determination": 213,
+        "flair": 118,
+        "determination": 194,
         "aggression": 175,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 156,
         "offTheBall": 118,
         "anticipation": 156,
@@ -56,7 +56,7 @@
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 213,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -74,10 +74,10 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
@@ -86,7 +86,7 @@
     },
     "career": [
       { "season": "1999/00", "club": "milan-1899" },
-      { "season": "2000/01", "clubName": "U.S. Viterbese 1908" },
+      { "season": "2000/01", "clubName": "U.S. Viterbese 1908", "apps": 30, "goals": 2 },
       { "season": "2000/01", "club": "milan-1899" },
       { "season": "2001/02", "club": "calcio-padova-1910", "apps": 27, "goals": 1 },
       { "season": "2001/02", "club": "milan-1899" },
@@ -96,8 +96,8 @@
       { "season": "2004/05", "club": "ac-cesena", "apps": 30, "goals": 1 },
       { "season": "2005/06", "club": "ac-cesena", "apps": 10, "goals": 0 },
       { "season": "2006/07", "club": "us-triestina-calcio-1918-1918", "apps": 26, "goals": 1 },
-      { "season": "2007/08", "club": "s-c-ravenna-sport-1913" },
-      { "season": "2007/08", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "2007/08", "club": "s-c-ravenna-sport-1913", "apps": 22, "goals": 1 },
+      { "season": "2007/08", "club": "us-triestina-calcio-1918-1918", "apps": 11, "goals": 2 },
       { "season": "2008/09", "club": "s-c-ravenna-sport-1913", "apps": 29, "goals": 0 },
       { "season": "2009/10", "club": "s-c-ravenna-sport-1913", "apps": 30, "goals": 1 },
       { "season": "2010/11", "club": "s-c-ravenna-sport-1913" },

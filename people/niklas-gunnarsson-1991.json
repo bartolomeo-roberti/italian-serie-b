@@ -2,7 +2,7 @@
   "name": { "known": "Niklas Gunnarsson" },
   "born": "1991",
   "nationality": "NOR",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -12,16 +12,16 @@
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 137,
-        "heading": 175,
+        "heading": 213,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
         "pace": 156,
@@ -29,8 +29,8 @@
         "agility": 137,
         "balance": 156,
         "strength": 213,
-        "stamina": 213,
-        "elevation": 175,
+        "stamina": 175,
+        "elevation": 194,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
@@ -39,8 +39,8 @@
         "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 80,
-        "determination": 194,
+        "flair": 99,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
@@ -48,14 +48,14 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 99,
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 156,
-        "gameReading": 137,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
@@ -88,19 +88,19 @@
       { "season": "2011/12", "clubName": "Odds BK", "apps": 22, "goals": 1 },
       { "season": "2012/13", "clubName": "Odds BK", "apps": 26, "goals": 2 },
       { "season": "2013/14", "clubName": "Vålerenga Fotball Elite", "apps": 29, "goals": 2 },
-      { "season": "2014/15", "clubName": "Vålerenga Fotball" },
-      { "season": "2015/16", "clubName": "IF Elfsborg" },
+      { "season": "2014/15", "clubName": "Vålerenga Fotball", "apps": 29, "goals": 2 },
+      { "season": "2015/16", "clubName": "IF Elfsborg", "apps": 11, "goals": 1 },
       { "season": "2016/17", "clubName": "Hibernian F.C.", "apps": 22, "goals": 0 },
       { "season": "2017/18", "clubName": "Djurgårdens IF", "apps": 20, "goals": 0 },
       { "season": "2018/19", "club": "palermo-1900" },
       { "season": "2019/20", "clubName": "Strømsgodset IF", "apps": 26, "goals": 0 },
       { "season": "2020/21", "clubName": "Strømsgodset IF", "apps": 19, "goals": 0 },
-      { "season": "2020/21", "clubName": "Strømsgodset IF II" },
+      { "season": "2020/21", "clubName": "Strømsgodset IF II", "apps": 1, "goals": 1 },
       { "season": "2021/22", "clubName": "Strømsgodset IF", "apps": 22, "goals": 1 },
-      { "season": "2022/23", "clubName": "IFK Norrköping" },
-      { "season": "2023/24", "clubName": "Yverdon Sport FC" },
+      { "season": "2022/23", "clubName": "IFK Norrköping", "apps": 8, "goals": 0 },
+      { "season": "2023/24", "clubName": "Yverdon Sport FC", "apps": 21, "goals": 0 },
       { "season": "2024/25", "clubName": "Neuchâtel Xamax FCS", "apps": 11, "goals": 0 },
-      { "season": "2024/25", "clubName": "Yverdon Sport FC" }
+      { "season": "2024/25", "clubName": "Yverdon Sport FC", "apps": 13, "goals": 0 }
     ]
   },
   "sources": [

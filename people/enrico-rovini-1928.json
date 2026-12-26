@@ -2,60 +2,61 @@
   "name": { "known": "Enrico Rovini" },
   "born": "1928",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 99,
     "primeYear": 1949,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 156,
-        "tackling": 156,
-        "sliding": 156
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 137,
-        "strength": 156,
-        "stamina": 194,
-        "elevation": 156,
-        "reactions": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 118,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 80,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 99,
+        "offTheBall": 137,
         "anticipation": 137,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,7 +74,7 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
@@ -84,11 +85,11 @@
       }
     },
     "career": [
-      { "season": "1947/48", "club": "empoli-fc-1920" },
+      { "season": "1947/48", "club": "empoli-fc-1920", "apps": 3, "goals": 1 },
       { "season": "1948/49", "club": "empoli-fc-1920", "apps": 32, "goals": 1 },
       { "season": "1949/50", "club": "empoli-fc-1920", "apps": 17, "goals": 0 },
-      { "season": "1950/51", "club": "empoli-fc-1920" },
-      { "season": "1952/53", "club": "empoli-fc-1920" }
+      { "season": "1950/51", "club": "empoli-fc-1920", "apps": 30, "goals": 1 },
+      { "season": "1952/53", "club": "empoli-fc-1920", "apps": 8, "goals": 0 }
     ]
   },
   "sources": [

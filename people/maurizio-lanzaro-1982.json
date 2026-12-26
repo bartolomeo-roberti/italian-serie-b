@@ -2,13 +2,13 @@
   "name": { "known": "Maurizio Lanzaro" },
   "born": "1982",
   "nationality": "ITA",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2007,
+    "primeYear": 2008,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
@@ -16,22 +16,22 @@
         "dribbling": 99,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 137,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 99,
-        "heading": 175,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 175,
-        "reactions": 175,
+        "elevation": 194,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
@@ -39,25 +39,25 @@
         "composure": 156,
         "workRate": 175,
         "leadership": 156,
-        "flair": 80,
+        "flair": 99,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 194,
-        "thinkingSpeed": 137
+        "concentration": 213,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 175,
+        "offTheBall": 80,
+        "anticipation": 194,
         "vision": 118,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,22 +72,22 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1998/99", "club": "roma-1927" },
-      { "season": "1999/00", "club": "roma-1927" },
-      { "season": "2000/01", "club": "roma-1927" },
+      { "season": "1998/99", "club": "roma-1927", "apps": 1, "goals": 0 },
+      { "season": "1999/00", "club": "roma-1927", "apps": 1, "goals": 0 },
+      { "season": "2000/01", "club": "roma-1927", "apps": 1, "goals": 0 },
       { "season": "2001/02", "club": "palermo-1900", "apps": 14, "goals": 0 },
       { "season": "2002/03", "club": "cosenza-calcio-1914", "apps": 27, "goals": 0 },
       { "season": "2003/04", "club": "empoli-fc-1920", "apps": 8, "goals": 0 },

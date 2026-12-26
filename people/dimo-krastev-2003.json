@@ -2,7 +2,7 @@
   "name": { "known": "Dimo Krastev" },
   "born": "2003",
   "nationality": "BUL",
-  "appearance": { "height": 195 },
+  "appearance": { "height": 195, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,52 +12,52 @@
     "mainClub": "feralpisalo-2009",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 61,
-        "heading": 194,
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
         "tackling": 137,
-        "sliding": 118
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 99,
         "balance": 137,
         "strength": 213,
         "stamina": 137,
         "elevation": 213,
-        "reactions": 99,
+        "reactions": 118,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 80,
+        "composure": 118,
         "workRate": 137,
-        "leadership": 61,
-        "flair": 42,
-        "determination": 137,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 80,
-        "concentration": 99,
-        "thinkingSpeed": 80
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 118,
-        "offTheBall": 42,
-        "anticipation": 80,
-        "vision": 61,
-        "decisions": 80,
-        "communication": 61,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 42
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,20 +75,20 @@
         "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 99,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 61,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927", "apps": 2, "goals": 0 },
       { "season": "2023/24", "club": "feralpisalo-2009", "apps": 3, "goals": 0 },
       { "season": "2024/25", "club": "ternana-calcio-1925", "apps": 2, "goals": 0 },
-      { "season": "2025/26", "clubName": "Spartak Varna" }
+      { "season": "2025/26", "clubName": "Spartak Varna", "apps": 17, "goals": 2 }
     ]
   },
   "sources": [

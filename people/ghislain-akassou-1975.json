@@ -2,7 +2,7 @@
   "name": { "known": "Ghislain Akassou" },
   "born": "1975",
   "nationality": "CIV",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "dark" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -25,38 +25,38 @@
       },
       "physical": {
         "pace": 137,
-        "acceleration": 118,
+        "acceleration": 137,
         "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 175,
-        "elevation": 213,
+        "stamina": 156,
+        "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 175,
         "leadership": 137,
         "flair": 118,
-        "determination": 175,
+        "determination": 194,
         "aggression": 194,
-        "bravery": 194,
+        "bravery": 213,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 194,
         "offTheBall": 118,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 118,
         "decisions": 137,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,7 +74,7 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
@@ -96,7 +96,7 @@
       { "season": "2003/04", "club": "siena-fc-1904" },
       { "season": "2004/05", "club": "ac-prato-1908", "apps": 23, "goals": 3 },
       { "season": "2005/06", "club": "latina-calcio-1932-1945" },
-      { "season": "2006/07", "club": "us-sambenedettese-1923" }
+      { "season": "2006/07", "club": "us-sambenedettese-1923", "apps": 2, "goals": 1 }
     ]
   },
   "sources": [

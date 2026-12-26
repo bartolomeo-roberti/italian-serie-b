@@ -2,6 +2,7 @@
   "name": { "known": "Alfio Michelucci" },
   "born": "1922",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,18 +14,18 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 137,
         "strength": 194,
@@ -35,25 +36,25 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 156,
         "leadership": 137,
         "flair": 118,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 194,
+        "aggression": 175,
+        "bravery": 213,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
         "gameManagement": 137
@@ -84,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "1946/47", "club": "siena-fc-1904" },
+      { "season": "1946/47", "club": "siena-fc-1904", "apps": 37, "goals": 0 },
       { "season": "1947/48", "club": "siena-fc-1904", "apps": 31, "goals": 0 },
       { "season": "1948/49", "club": "pisa-sc-1909", "apps": 35, "goals": 0 },
       { "season": "1949/50", "club": "pisa-sc-1909", "apps": 18, "goals": 0 },

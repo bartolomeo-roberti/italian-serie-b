@@ -2,7 +2,7 @@
   "name": { "known": "César Meza Colli" },
   "born": "1991",
   "nationality": "PAR",
-  "appearance": { "height": 172 },
+  "appearance": { "height": 172, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -12,56 +12,56 @@
     ],
     "foot": "left",
     "stature": 61,
-    "primeYear": 2017,
+    "primeYear": 2021,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 175,
         "dribbling": 213,
-        "finishing": 99,
-        "longShots": 80,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
         "heading": 61,
         "tackling": 42,
-        "sliding": 61
+        "sliding": 42
       },
       "physical": {
         "pace": 194,
-        "acceleration": 213,
+        "acceleration": 194,
         "agility": 213,
-        "balance": 118,
-        "strength": 99,
-        "stamina": 118,
-        "elevation": 80,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 61,
         "reactions": 118,
-        "flexibility": 118,
-        "robustness": 99
+        "flexibility": 137,
+        "robustness": 80
       },
       "mental": {
-        "composure": 80,
-        "workRate": 99,
+        "composure": 99,
+        "workRate": 80,
         "leadership": 61,
-        "flair": 194,
-        "determination": 118,
-        "aggression": 80,
+        "flair": 213,
+        "determination": 99,
+        "aggression": 61,
         "bravery": 80,
         "stability": 80,
         "concentration": 80,
-        "thinkingSpeed": 99
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 80,
         "marking": 42,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 99,
-        "vision": 99,
+        "vision": 118,
         "decisions": 80,
-        "communication": 61,
+        "communication": 80,
         "gameReading": 80,
         "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,21 +76,21 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 99,
         "professionalism": 99,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 99,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 80,
         "sportsmanship": 99,
         "roleLearning": 99,
-        "consistency": 80,
+        "consistency": 61,
         "ambition": 118,
         "bigGameTemperament": 61
       }
     },
     "career": [
       { "season": "2009/10", "club": "ac-cesena" },
-      { "season": "2011/12", "clubName": "AC Cesena" },
+      { "season": "2011/12", "clubName": "AC Cesena", "apps": 2, "goals": 0 },
       { "season": "2012/13", "clubName": "AC Cesena" },
       { "season": "2012/13", "clubName": "Deportivo Alavés" },
       { "season": "2012/13", "club": "ac-pavia-1911-ssd-1911", "apps": 17, "goals": 3 },
@@ -106,8 +106,8 @@
       { "season": "2020/21", "clubName": "Shamakhi FK", "apps": 19, "goals": 2 },
       { "season": "2021/22", "clubName": "Neftchi Baku PFC", "apps": 24, "goals": 4 },
       { "season": "2022/23", "clubName": "Neftchi Baku PFC", "apps": 17, "goals": 2 },
-      { "season": "2023/24", "clubName": "Zira FC" },
-      { "season": "2024/25", "clubName": "Araz PFK" }
+      { "season": "2023/24", "clubName": "Zira FC", "apps": 6, "goals": 1 },
+      { "season": "2024/25", "clubName": "Araz PFK", "apps": 17, "goals": 0 }
     ]
   },
   "sources": [

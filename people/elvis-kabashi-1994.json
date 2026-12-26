@@ -2,7 +2,7 @@
   "name": { "known": "Elvis Kabashi" },
   "born": "1994",
   "nationality": "ALB",
-  "appearance": { "height": 177 },
+  "appearance": { "height": 177, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,52 +12,52 @@
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 118,
+        "longShots": 80,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 99,
-        "tackling": 137,
+        "heading": 118,
+        "tackling": 156,
         "sliding": 137
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 118,
-        "balance": 118,
+        "agility": 137,
+        "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 118,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 99,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 99,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 99,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,34 +72,34 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2013/14", "club": "pescara-1936" },
+      { "season": "2013/14", "club": "pescara-1936", "apps": 1, "goals": 0 },
       { "season": "2014/15", "club": "juventus-1897" },
-      { "season": "2014/15", "clubName": "FC Den Bosch" },
+      { "season": "2014/15", "clubName": "FC Den Bosch", "apps": 20, "goals": 2 },
       { "season": "2015/16", "club": "juventus-1897" },
-      { "season": "2015/16", "clubName": "U.S. Città di Pontedera S.S.D." },
+      { "season": "2015/16", "clubName": "U.S. Città di Pontedera S.S.D.", "apps": 26, "goals": 3 },
       { "season": "2016/17", "club": "juventus-1897", "apps": 29, "goals": 7 },
-      { "season": "2017/18", "clubName": "U.S. Viterbese 1908" },
-      { "season": "2018/19", "club": "us-livorno-1915-1915" },
-      { "season": "2019/20", "clubName": "FC Dinamo Bucharest" },
+      { "season": "2017/18", "clubName": "U.S. Viterbese 1908", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "club": "us-livorno-1915-1915", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "clubName": "FC Dinamo Bucharest", "apps": 3, "goals": 0 },
       { "season": "2020/21", "clubName": "AC Renate", "apps": 35, "goals": 6 },
       { "season": "2021/22", "club": "como-1907", "apps": 19, "goals": 0 },
       { "season": "2022/23", "club": "como-1907", "apps": 2, "goals": 0 },
       { "season": "2023/24", "club": "a-c-reggiana-1919-1919", "apps": 26, "goals": 1 },
       { "season": "2024/25", "club": "a-c-reggiana-1919-1919", "apps": 16, "goals": 0 },
-      { "season": "2025/26", "clubName": "US Città di Pontedera" }
+      { "season": "2025/26", "clubName": "US Città di Pontedera", "apps": 11, "goals": 1 }
     ]
   },
   "sources": [

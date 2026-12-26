@@ -2,6 +2,7 @@
   "name": { "known": "Claudio Nitti" },
   "born": "1968",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -11,51 +12,51 @@
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 213,
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 194,
         "longShots": 156,
-        "shortPassing": 137,
+        "shortPassing": 80,
         "longPassing": 80,
         "crossing": 99,
-        "heading": 99,
-        "tackling": 61,
-        "sliding": 61
+        "heading": 156,
+        "tackling": 23,
+        "sliding": 23
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 137,
-        "elevation": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 156,
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 118,
         "determination": 213,
-        "aggression": 137,
-        "bravery": 137,
+        "aggression": 175,
+        "bravery": 213,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
-        "offTheBall": 213,
+        "marking": 23,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 80,
         "decisions": 137,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 99
       },
       "goalkeeping": {
@@ -71,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,15 +91,15 @@
       { "season": "1990/91", "club": "modena-f-c-1912", "apps": 27, "goals": 6 },
       { "season": "1991/92", "club": "ac-cesena", "apps": 7, "goals": 1 },
       { "season": "1992/93", "club": "taranto-sport-1927", "apps": 12, "goals": 0 },
-      { "season": "1993/94", "club": "a-c-perugia-calcio-1905" },
+      { "season": "1993/94", "club": "a-c-perugia-calcio-1905", "apps": 31, "goals": 12 },
       { "season": "1993/94", "club": "ac-carpi-1909", "apps": 24, "goals": 10 },
-      { "season": "1994/95", "clubName": "US Fiorenzuola 1922" },
+      { "season": "1994/95", "clubName": "US Fiorenzuola 1922", "apps": 23, "goals": 4 },
       { "season": "1995/96", "clubName": "US Fiorenzuola 1922", "apps": 26, "goals": 5 },
-      { "season": "1996/97", "club": "modena-f-c-1912" },
+      { "season": "1996/97", "club": "modena-f-c-1912", "apps": 19, "goals": 0 },
       { "season": "1996/97", "club": "fermana-fc-1920", "apps": 18, "goals": 0 },
       { "season": "1997/98", "clubName": "A.C. Lumezzane", "apps": 13, "goals": 1 },
       { "season": "1998/99", "clubName": "A.C. Lumezzane", "apps": 17, "goals": 1 },
-      { "season": "2000/01", "clubName": "Pol. Virtus Castelfranco Calcio" }
+      { "season": "2000/01", "clubName": "Pol. Virtus Castelfranco Calcio", "apps": 16, "goals": 2 }
     ]
   },
   "sources": [

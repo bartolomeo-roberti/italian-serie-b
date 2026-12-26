@@ -198,7 +198,7 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 **Approach:** Push the workflow of `ci-pending` to the working repository and add it to the public one, as soon as the credentials can create workflow files.
 
 **Tasks:**
-- [ ] Give the pushing credentials the `workflow` scope
+- [ ] Give the pushing credentials the `workflow` scope (the owner runs `GH_CONFIG_DIR=$HOME/.config/gh-bartolomeo gh auth refresh -h github.com -s workflow`)
 - [ ] Push `ci-pending` to the working repository and add `.github/workflows/ci.yml` and its test to the public repository
 - [ ] Test: security — CI runs the security flow and gitleaks on the full history, and is green on both repositories
 - [ ] Commit & push
@@ -414,7 +414,7 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 
 **Done when:** the counts of rows without appearances and of missing seasons before and after are written here, with what is left and what it would take. Released in `v0.4.3` (see M17).
 
-### M20: Extend the search-grounded career pass as far as the key allows, release v0.4.4 🔄
+### M20: Extend the search-grounded career pass as far as the key allows, release v0.4.4 ✅
 
 **Why:** M19 left 38,824 career rows without appearances; the search pass covered the 700 players of the highest stature, and the key's balance ($14.28 on 2026-12-26, with $10 kept back) pays for about 350 more queries. The other two keys are empty until 1 January.
 
@@ -423,15 +423,80 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 **Tasks:**
 - [x] Queue the next players by stature and run the answers within the balance
 - [x] Apply, rate again the changed players, rebuild, validate, three flows
-- [~] Release `v0.4.4`
+- [x] Release `v0.4.4`
 
 **Result:** 400 queries for the next 399 players by stature ($4.25 at list price) filled 982 rows of 334 players; no row that already had a figure changed. Rows without appearances: 38,824 before, 37,842 of 123,733 (30.6%) after. The searches add no seasons, so 4,183 stay missing for 2,022 players. The 334 players were rated again. 6,353 players with such rows have not been searched: about $67 at list price. The key has $9.32 left, so the searches stop here.
 
+**Published:** `v0.4.4` is `81129cbb` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 31,965,121 bytes, identical to `build/almanac.json` at the tag.
+
 **Done when:** the rows filled and the rows left are written here, and `v0.4.4` is the latest release.
+
+### M21: Search the careers of the remaining 6,353 players 🔄
+
+**Why:** 37,842 of 123,733 career rows have no appearances (`v0.4.4`), and 6,353 players with such rows have not been searched.
+
+**Approach:** The pass of M20 on the rest of the queue, by stature. It costs about $67 at list price; the `writing` key had $9.32 left on 2026-12-26 and the other two keys are empty until 1 January 2027. The 1,100 answers already paid for are in `scripts/out/career-answers.jsonl` (git-ignored, on this machine only): used as the output file, `coach-forms.ts answer` skips them.
+
+**Interrupted once:** on 2026-12-26 the OpenRouter account ran out of credit after 2,092 of the 6,353 queries. The owner topped it up the same day and the run resumed from the saved answers. The run now stops on the account's credit as well as on the key's limit.
+
+**Tasks:**
+- [x] Choose with the owner the key and the amount to spend: `writing`, whose limit now leaves $100.28, for the whole queue
+- [x] Queue the players by stature with `career-review.ts queue` and answer within that amount
+- [~] Apply, rate again the changed players, rebuild, validate, three flows, game check
+- [ ] Release the next version
+
+**Result:** all 6,353 queries answered (about $67 at list price); 12,562 rows of 4,841 players filled, no existing figure changed. Rows without appearances: 37,842 before, 25,280 of 123,733 (20.4%) after. 4,841 players rated again; the 413 whose stature moved by a star or more were rated twice more and keep the median, which changed 228 of them.
+
+**Done when:** the rows filled and the rows left are written here, and the release is the latest one.
+
+### M22: Find the seasons still missing from the careers
+
+**Why:** 2,022 players have 4,183 seasons missing between their first and last career row. The searches of M20 and M21 fill rows that exist and add none.
+
+**Approach:** Take a sample of missing seasons, search each one, and count how many were played at a club and how many were seasons without a league game. The sample gives the yield and the price of the full pass; the owner decides on those figures.
+
+**Tasks:**
+- [ ] Search a sample of 50 missing seasons and write here the yield and the price of the full pass
+- [ ] If the owner approves: add the rows found, rate again the changed players, rebuild, validate, three flows
+- [ ] Release the next version
+
+**Done when:** the yield of the sample is written here, and the rows are released or the pass is declined with its reason.
+
+### M23: Read the game's balance run on v0.4.4
+
+**Why:** On v0.3.0 the game measured more injuries (36.9 against 32.1) and more hat-tricks (21.3 against 16.4 per 380 matches) than on the official almanac. M16 changed the goalkeepers and M17 to M20 the coaches, positions and careers; no run has been read since. The game's session was told of `v0.4.4` on 2026-12-26.
+
+**Approach:** The run and any change to the game's rules belong to Football Reborn. This plan takes only what the run traces to the almanac's data.
+
+**Tasks:**
+- [ ] Write here the injuries, hat-tricks and goals a match of the run on `v0.4.4`
+- [ ] Open a milestone for each difference that comes from the almanac's data
+
+**Done when:** the figures are written here and each difference is assigned to the almanac or to the game.
+
+### M24: Give every player a skin tone 🔄
+
+**Why:** 7,278 of 8,155 players have no `skinTone` (877 have one, copied from All-Time Legends). For them the game draws a tone from the clone's seed with worldwide weights and ignores the nationality: applied to the names of the 5,888 Italians without a tone, that draw makes 843 (14%) dark or very dark, against 3 of the 522 Italians with a tone. The owner saw it on Domenico Doardo.
+
+**Approach:** Four steps, each player taking the first that answers: his tone in All-Time Legends, matched by Wikidata item (2 more players); his photo, from the second source or from Wikidata, read on contact sheets; a text model that answers only when it knows the player (needs OpenRouter credit); the commonest tone of his nation where nearly all its legends share one. A player none of them settles is listed for the owner. The photos are only looked at: they stay out of both repositories. `write-people.ts` writes the tone from `research/skin-tones.json`, which records the step that gave it.
+
+**Tasks:**
+- [x] The owner approves the approach, with All-Time Legends first and the photos
+- [x] Download the photos, paced, foreign players first
+- [x] Read the photos of 50 players with a known tone; write here how many agree
+- [x] Run it on the 7,278 players and show the owner the dark and very dark Italians and the unsettled ones
+- [x] Pirlo's positions follow All-Time Legends (corrected there on 2026-12-26): `CMF` 4, `CAM` 3, `CDF` 1, in `research/position-fixes.json`; the rebuild below writes them
+- [x] Test: conformance — every player has a valid `skinTone`
+- [~] Rebuild, validate, three flows, game check, release
+
+**Result so far:** the 7,278 missing tones are in `research/skin-tones.json`: 2,664 from a photo read by two vision models, 131 from the text model or a known background, 4,483 from the commonest tone of the nation. On 137 photos of players with a known tone the first model matched 105 and was one step away on 29. The text model calls light players darker than they are (17 of 25 Brazilians it called dark are light in their photo), so its answer is not used where at least 80% of a nation's players are light, unless it says dark. 40 Italians are medium, dark or very dark; the 47 borderline ones were checked by eye.
+
+**Done when:** no player's tone is drawn by the game, and the counts by step are written here.
 
 ## Out of scope
 
-- Prose, honours and trophies, referees, nations files, and appearance for players other than the 713.
+- Estimated formations for the 349 coaches without evidence: the format already gives them the formations of their era.
+- Prose, honours and trophies, referees, nations files, and hair, beard and build for players other than the legends (skin tone is M24).
 - A file for any club that has not played Serie B.
 - Moving the area to `club.area` (needs format 1.2; item G357 of the game's plan).
 - Changes to `open-football-almanac` or to Football Reborn.

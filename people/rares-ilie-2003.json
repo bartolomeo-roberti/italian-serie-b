@@ -2,7 +2,7 @@
   "name": { "known": "Rareș Ilie" },
   "born": "2003",
   "nationality": "ROU",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -12,57 +12,57 @@
       { "position": "LFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2021,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 118,
+        "finishing": 137,
         "longShots": 118,
         "shortPassing": 194,
-        "longPassing": 175,
+        "longPassing": 156,
         "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 156,
+        "pace": 175,
         "acceleration": 194,
         "agility": 213,
-        "balance": 194,
-        "strength": 80,
-        "stamina": 137,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 156,
         "elevation": 80,
         "reactions": 156,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
-        "leadership": 99,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 213,
-        "determination": 137,
-        "aggression": 99,
-        "bravery": 99,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
         "marking": 80,
         "offTheBall": 156,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 194,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,22 +77,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 118,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2020/21", "clubName": "FC Rapid București", "apps": 14, "goals": 2 },
       { "season": "2021/22", "clubName": "FC Rapid București", "apps": 27, "goals": 2 },
-      { "season": "2022/23", "clubName": "OGC Nice" },
+      { "season": "2022/23", "clubName": "OGC Nice", "apps": 4, "goals": 0 },
       { "season": "2023/24", "clubName": "OGC Nice" },
       { "season": "2023/24", "clubName": "Maccabi Tel Aviv F.C." },
       { "season": "2023/24", "clubName": "FC Lausanne-Sport", "apps": 29, "goals": 3 },

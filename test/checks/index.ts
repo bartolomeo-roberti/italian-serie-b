@@ -10,6 +10,7 @@ import {
   checkPerson,
   checkPlayerPositions,
   checkRatings,
+  checkSkinTones,
   checkStatureCounts,
 } from './players.ts'
 import { checkSourceEntry } from './sources.ts'
@@ -88,6 +89,10 @@ export const CHECKS: Record<string, CheckRunner> = {
   'PLY-003': (almanac) =>
     sorted(players(almanac.people)).flatMap(([id, doc]) =>
       checkPlayerPositions(doc).map((problem) => `people/${id}.json: ${problem}`),
+    ),
+  'PLY-004': (almanac) =>
+    sorted(players(almanac.people)).flatMap(([id, doc]) =>
+      checkSkinTones(doc).map((problem) => `people/${id}.json: ${problem}`),
     ),
   'COA-001': (almanac) => {
     const clubIds = new Set(almanac.clubs.keys())

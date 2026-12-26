@@ -2,7 +2,7 @@
   "name": { "known": "Carlo Pinsoglio" },
   "born": "1990",
   "nationality": "ITA",
-  "appearance": { "height": 192 },
+  "appearance": { "height": 192, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
@@ -13,12 +13,12 @@
     "attributes": {
       "technical": {
         "ballControl": 42,
-        "dribbling": 7,
+        "dribbling": 23,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 80,
-        "longPassing": 99,
-        "crossing": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
+        "crossing": 7,
         "heading": 7,
         "tackling": 7,
         "sliding": 7
@@ -26,37 +26,37 @@
       "physical": {
         "pace": 61,
         "acceleration": 80,
-        "agility": 175,
-        "balance": 156,
+        "agility": 194,
+        "balance": 137,
         "strength": 156,
         "stamina": 137,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 42,
-        "determination": 175,
+        "flair": 61,
+        "determination": 194,
         "aggression": 99,
         "bravery": 175,
         "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 7,
-        "offTheBall": 7,
-        "anticipation": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 194,
         "vision": 99,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 175,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -65,30 +65,30 @@
         "handling": 194,
         "parrying": 194,
         "aerialCommand": 175,
-        "oneOnOnes": 213,
+        "oneOnOnes": 194,
         "gkPositioning": 194,
-        "distribution": 137,
-        "sweeping": 156,
-        "penaltySaving": 175
+        "distribution": 118,
+        "sweeping": 118,
+        "penaltySaving": 156
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 99,
-        "adaptability": 137,
+        "professionalism": 213,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2009/10", "club": "juventus-1897" },
       { "season": "2010/11", "club": "juventus-1897" },
-      { "season": "2010/11", "clubName": "Viareggio Calcio" },
-      { "season": "2011/12", "club": "pescara-1936" },
+      { "season": "2010/11", "clubName": "Viareggio Calcio", "apps": 27, "goals": 0 },
+      { "season": "2011/12", "club": "pescara-1936", "apps": 5, "goals": 0 },
       { "season": "2011/12", "club": "lr-vicenza-1902", "apps": 3, "goals": 0 },
       { "season": "2012/13", "club": "lr-vicenza-1902", "apps": 20, "conceded": 28 },
       { "season": "2013/14", "club": "modena-f-c-1912", "apps": 36, "goals": 0 },

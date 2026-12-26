@@ -2,26 +2,26 @@
   "name": { "known": "Kristoffer Askildsen" },
   "born": "2001",
   "nationality": "NOR",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2025,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 137,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 213,
+        "longPassing": 156,
         "crossing": 118,
         "heading": 80,
-        "tackling": 213,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 156,
@@ -33,7 +33,7 @@
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
@@ -41,21 +41,21 @@
         "leadership": 118,
         "flair": 118,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 137,
+        "marking": 80,
         "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 137,
+        "anticipation": 137,
+        "vision": 156,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -79,16 +79,16 @@
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2017/18", "clubName": "Stabæk Fotball" },
+      { "season": "2017/18", "clubName": "Stabæk Fotball", "apps": 1, "goals": 0 },
       { "season": "2017/18", "clubName": "Stabæk Fotball II", "apps": 20, "goals": 1 },
       { "season": "2018/19", "clubName": "Stabæk Fotball", "apps": 14, "goals": 1 },
-      { "season": "2019/20", "clubName": "Stabæk Fotball" },
+      { "season": "2019/20", "clubName": "Stabæk Fotball", "apps": 14, "goals": 1 },
       { "season": "2020/21", "club": "u-c-sampdoria-1946", "apps": 6, "goals": 0 },
       { "season": "2021/22", "club": "u-c-sampdoria-1946", "apps": 19, "goals": 0 },
       { "season": "2022/23", "club": "lecce-1908", "apps": 21, "goals": 0 },

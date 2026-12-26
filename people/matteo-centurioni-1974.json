@@ -2,19 +2,19 @@
   "name": { "known": "Matteo Centurioni" },
   "born": "1974",
   "nationality": "ITA",
-  "appearance": { "height": 187 },
+  "appearance": { "height": 187, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2003,
+    "primeYear": 2001,
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 118,
+        "finishing": 80,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
@@ -24,12 +24,12 @@
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 156,
+        "balance": 175,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
         "reactions": 175,
         "flexibility": 118,
@@ -38,14 +38,14 @@
       "mental": {
         "composure": 175,
         "workRate": 175,
-        "leadership": 213,
-        "flair": 118,
+        "leadership": 194,
+        "flair": 80,
         "determination": 194,
         "aggression": 194,
         "bravery": 194,
         "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "concentration": 213,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
@@ -72,21 +72,21 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 194,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "roleLearning": 175,
+        "consistency": 194,
         "ambition": 156,
         "bigGameTemperament": 175
       }
     },
     "career": [
       { "season": "1993/94", "club": "venezia-1907" },
-      { "season": "1993/94", "clubName": "US Corsico" },
+      { "season": "1993/94", "clubName": "US Corsico", "apps": 32, "goals": 1 },
       { "season": "1994/95", "club": "venezia-1907", "apps": 6, "goals": 0 },
       { "season": "1995/96", "club": "lecce-1908", "apps": 17, "goals": 0 },
       { "season": "1996/97", "club": "lecce-1908", "apps": 16, "goals": 0 },
@@ -100,7 +100,7 @@
       { "season": "2004/05", "club": "modena-f-c-1912", "apps": 34, "goals": 3 },
       { "season": "2005/06", "club": "modena-f-c-1912", "apps": 31, "goals": 0 },
       { "season": "2006/07", "club": "modena-f-c-1912", "apps": 23, "goals": 1 },
-      { "season": "2007/08", "club": "s-c-ravenna-sport-1913" },
+      { "season": "2007/08", "club": "s-c-ravenna-sport-1913", "apps": 4, "goals": 0 },
       { "season": "2008/09", "club": "novara-calcio-1908", "apps": 23, "goals": 2 },
       { "season": "2009/10", "club": "novara-calcio-1908", "apps": 14, "goals": 1 },
       { "season": "2010/11", "club": "novara-calcio-1908", "apps": 27, "goals": 1 },

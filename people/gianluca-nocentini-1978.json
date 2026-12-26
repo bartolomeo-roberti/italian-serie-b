@@ -2,7 +2,7 @@
   "name": { "known": "Gianluca Nocentini" },
   "born": "1978",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -16,48 +16,48 @@
         "dribbling": 80,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 80,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 99,
         "balance": 137,
-        "strength": 194,
+        "strength": 175,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 61,
+        "leadership": 156,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 80,
-        "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,7 +99,7 @@
       { "season": "2006/07", "clubName": "A.S.D. SanGiovanniValdarno", "apps": 27, "goals": 0 },
       { "season": "2007/08", "club": "lucchese-1905-1905", "apps": 31, "goals": 1 },
       { "season": "2008/09", "club": "frosinone-calcio-1928", "apps": 33, "goals": 0 },
-      { "season": "2009/10", "club": "as-cittadella-1973" },
+      { "season": "2009/10", "club": "as-cittadella-1973", "apps": 15, "goals": 0 },
       { "season": "2010/11", "club": "as-cittadella-1973", "apps": 29, "goals": 1 },
       { "season": "2011/12", "club": "sorrento-calcio-1945-1945", "apps": 14, "goals": 0 },
       { "season": "2012/13", "club": "sorrento-calcio-1945-1945", "apps": 22, "goals": 1 },

@@ -2,26 +2,26 @@
   "name": { "known": "Antonio Bocchetti" },
   "born": "1980",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "left",
+    "foot": "right",
     "stature": 156,
     "primeYear": 2008,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 80,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
@@ -30,10 +30,10 @@
         "balance": 156,
         "strength": 194,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
@@ -52,7 +52,7 @@
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 194,
-        "vision": 137,
+        "vision": 118,
         "decisions": 156,
         "communication": 175,
         "gameReading": 194,
@@ -73,13 +73,13 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 156,
+        "professionalism": 175,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -100,12 +100,12 @@
       { "season": "2008/09", "club": "frosinone-calcio-1928", "apps": 36, "goals": 0 },
       { "season": "2009/10", "club": "frosinone-calcio-1928", "apps": 40, "goals": 0 },
       { "season": "2010/11", "club": "frosinone-calcio-1928" },
-      { "season": "2010/11", "club": "sassuolo-1920" },
+      { "season": "2010/11", "club": "sassuolo-1920", "apps": 11, "goals": 0 },
       { "season": "2011/12", "club": "pescara-1936", "apps": 15, "goals": 0 },
       { "season": "2012/13", "club": "pescara-1936", "apps": 24, "goals": 0 },
       { "season": "2013/14", "club": "pescara-1936", "apps": 29, "goals": 0 },
-      { "season": "2014/15", "clubName": "Paganese Calcio 1926" },
-      { "season": "2014/15", "club": "u-s-salernitana-1919-1919" },
+      { "season": "2014/15", "clubName": "Paganese Calcio 1926", "apps": 19, "goals": 0 },
+      { "season": "2014/15", "club": "u-s-salernitana-1919-1919", "apps": 1, "goals": 0 },
       { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 27, "goals": 1 }
     ]
   },

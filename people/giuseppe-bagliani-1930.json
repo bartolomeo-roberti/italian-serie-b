@@ -2,6 +2,7 @@
   "name": { "known": "Giuseppe Bagliani" },
   "born": "1930",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
@@ -12,15 +13,15 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
+        "dribbling": 99,
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
         "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 137,
@@ -39,24 +40,24 @@
         "workRate": 213,
         "leadership": 137,
         "flair": 118,
-        "determination": 213,
+        "determination": 175,
         "aggression": 175,
         "bravery": 175,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 194,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,27 +72,27 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1949/50", "club": "us-alessandria-calcio-1912-1912", "apps": 19, "goals": 0 },
-      { "season": "1950/51", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1950/51", "club": "us-alessandria-calcio-1912-1912", "apps": 8, "goals": 0 },
       { "season": "1951/52", "club": "us-alessandria-calcio-1912-1912" },
-      { "season": "1952/53", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1952/53", "club": "us-alessandria-calcio-1912-1912", "apps": 26, "goals": 0 },
       { "season": "1953/54", "club": "us-alessandria-calcio-1912-1912", "apps": 29, "goals": 0 },
       { "season": "1954/55", "club": "us-alessandria-calcio-1912-1912", "apps": 10, "goals": 0 },
       { "season": "1955/56", "clubName": "AS Siracusa" },
-      { "season": "1956/57", "clubName": "AS Siracusa" }
+      { "season": "1956/57", "clubName": "AS Siracusa", "apps": 22, "goals": 0 }
     ]
   },
   "sources": [

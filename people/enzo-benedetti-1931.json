@@ -2,18 +2,19 @@
   "name": { "known": "Enzo Benedetti" },
   "born": "1931",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 1959,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 80,
-        "finishing": 61,
+        "finishing": 42,
         "longShots": 61,
         "shortPassing": 175,
         "longPassing": 156,
@@ -23,25 +24,25 @@
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
         "stamina": 194,
-        "elevation": 137,
-        "reactions": 175,
-        "flexibility": 137,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 175,
+        "leadership": 194,
         "flair": 118,
         "determination": 194,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 175,
         "concentration": 213,
         "thinkingSpeed": 156
@@ -56,7 +57,7 @@
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,20 +73,20 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
+        "professionalism": 194,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
-      { "season": "1951/52", "club": "spezia-calcio-1906" },
-      { "season": "1952/53", "club": "latina-calcio-1932-1945" },
+      { "season": "1951/52", "club": "spezia-calcio-1906", "apps": 24, "goals": 0 },
+      { "season": "1952/53", "club": "latina-calcio-1932-1945", "apps": 23, "goals": 0 },
       { "season": "1955/56", "club": "palermo-1900", "apps": 25, "goals": 0 },
       { "season": "1956/57", "club": "palermo-1900", "apps": 34, "goals": 0 },
       { "season": "1957/58", "club": "palermo-1900", "apps": 27, "goals": 0 },

@@ -2,7 +2,7 @@
   "name": { "known": "Luca Antei" },
   "born": "1992",
   "nationality": "ITA",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -17,23 +17,23 @@
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
         "agility": 118,
         "balance": 156,
-        "strength": 194,
+        "strength": 213,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
@@ -44,8 +44,8 @@
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
@@ -72,26 +72,26 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2011/12", "club": "us-grosseto-1912-1912", "apps": 21, "goals": 1 },
-      { "season": "2012/13", "club": "sassuolo-1920" },
+      { "season": "2012/13", "club": "sassuolo-1920", "apps": 2, "goals": 0 },
       { "season": "2013/14", "club": "sassuolo-1920", "apps": 22, "goals": 0 },
       { "season": "2014/15", "club": "sassuolo-1920", "apps": 8, "goals": 0 },
       { "season": "2015/16", "club": "sassuolo-1920", "apps": 5, "goals": 0 },
       { "season": "2016/17", "club": "sassuolo-1920", "apps": 15, "goals": 1 },
-      { "season": "2017/18", "club": "benevento-calcio-1929" },
+      { "season": "2017/18", "club": "benevento-calcio-1929", "apps": 8, "goals": 0 },
       { "season": "2018/19", "club": "benevento-calcio-1929", "apps": 17, "goals": 0 },
       { "season": "2019/20", "club": "benevento-calcio-1929", "apps": 15, "goals": 0 },
       { "season": "2020/21", "club": "pescara-1936", "apps": 0, "goals": 0 }

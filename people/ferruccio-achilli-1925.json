@@ -2,6 +2,7 @@
   "name": { "known": "Ferruccio Achilli" },
   "born": "1925",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -11,52 +12,52 @@
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 137,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 118,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
-        "strength": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
-        "flexibility": 118,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 99,
-        "determination": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
         "aggression": 137,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,25 +73,25 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 118,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1947/48", "club": "lecce-1908", "apps": 20, "goals": 0 },
       { "season": "1948/49", "club": "lecce-1908", "apps": 31, "goals": 0 },
-      { "season": "1949/50", "club": "lecce-1908" },
+      { "season": "1949/50", "club": "lecce-1908", "apps": 15, "goals": 2 },
       { "season": "1950/51", "club": "ssc-bari-1908", "apps": 24, "goals": 3 },
       { "season": "1951/52", "club": "ssc-bari-1908", "apps": 8, "goals": 0 },
-      { "season": "1952/53", "club": "ssc-bari-1908" },
-      { "season": "1953/54", "club": "lecce-1908" }
+      { "season": "1952/53", "club": "ssc-bari-1908", "apps": 23, "goals": 5 },
+      { "season": "1953/54", "club": "lecce-1908", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

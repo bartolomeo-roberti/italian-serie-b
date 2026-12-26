@@ -2,37 +2,37 @@
   "name": { "known": "Daniel Wolf" },
   "born": "1985",
   "nationality": "AUT",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
     "stature": 99,
-    "primeYear": 2009,
+    "primeYear": 2008,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 99,
-        "finishing": 80,
+        "finishing": 61,
         "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 118,
+        "longPassing": 137,
         "crossing": 99,
         "heading": 118,
         "tackling": 156,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 118,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 118,
-        "flexibility": 118,
+        "flexibility": 99,
         "robustness": 137
       },
       "mental": {
@@ -41,22 +41,22 @@
         "leadership": 118,
         "flair": 80,
         "determination": 213,
-        "aggression": 137,
-        "bravery": 137,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 118,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
-        "marking": 137,
+        "marking": 118,
         "offTheBall": 99,
-        "anticipation": 137,
+        "anticipation": 118,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 99
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 175,
+        "versatility": 118,
+        "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -101,7 +101,7 @@
       { "season": "2013/14", "clubName": "TSV Hartberg", "apps": 13, "goals": 2 },
       { "season": "2014/15", "clubName": "TSV Hartberg" },
       { "season": "2014/15", "clubName": "SC Austria Lustenau", "apps": 23, "goals": 0 },
-      { "season": "2015/16", "clubName": "SC Wiener Neustadt" },
+      { "season": "2015/16", "clubName": "SC Wiener Neustadt", "apps": 23, "goals": 1 },
       { "season": "2016/17", "clubName": "SC Ritzing (-2024)", "apps": 25, "goals": 5 },
       { "season": "2017/18", "clubName": "FC Mauerwerk (-2025)", "apps": 26, "goals": 3 },
       { "season": "2018/19", "clubName": "SC Ritzing (-2024)", "apps": 26, "goals": 2 },

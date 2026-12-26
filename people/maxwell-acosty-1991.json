@@ -2,7 +2,7 @@
   "name": { "known": "Maxwell Acosty" },
   "born": "1991",
   "nationality": "GHA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "dark" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -16,52 +16,52 @@
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 213,
-        "finishing": 99,
-        "longShots": 118,
+        "finishing": 156,
+        "longShots": 137,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 137,
-        "heading": 80,
+        "crossing": 156,
+        "heading": 99,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 118
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
+        "pace": 213,
+        "acceleration": 213,
         "agility": 194,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 99,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 137
+        "balance": 175,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 137,
-        "leadership": 99,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 194,
-        "determination": 137,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 99,
-        "thinkingSpeed": 137
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 118,
-        "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 99
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,15 +76,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -97,16 +97,16 @@
       { "season": "2013/14", "club": "ac-carpi-1909", "apps": 12, "goals": 0 },
       { "season": "2014/15", "club": "modena-f-c-1912", "apps": 17, "goals": 1 },
       { "season": "2015/16", "club": "latina-calcio-1932-1945", "apps": 33, "goals": 6 },
-      { "season": "2016/17", "club": "f-c-crotone-1923" },
-      { "season": "2016/17", "club": "latina-calcio-1932-1945" },
-      { "season": "2017/18", "clubName": "HNK Rijeka" },
+      { "season": "2016/17", "club": "f-c-crotone-1923", "apps": 11, "goals": 0 },
+      { "season": "2016/17", "club": "latina-calcio-1932-1945", "apps": 14, "goals": 2 },
+      { "season": "2017/18", "clubName": "HNK Rijeka", "apps": 22, "goals": 6 },
       { "season": "2018/19", "clubName": "HNK Rijeka", "apps": 29, "goals": 7 },
       { "season": "2019/20", "clubName": "FC Anyang", "apps": 19, "goals": 7 },
-      { "season": "2019/20", "clubName": "HNK Rijeka" },
+      { "season": "2019/20", "clubName": "HNK Rijeka", "apps": 22, "goals": 3 },
       { "season": "2020/21", "clubName": "FC Anyang", "apps": 15, "goals": 5 },
       { "season": "2021/22", "clubName": "FC Anyang", "apps": 32, "goals": 7 },
       { "season": "2022/23", "clubName": "Suwon Samsung Bluewings", "apps": 20, "goals": 2 },
-      { "season": "2024/25", "clubName": "AC Tuttocuoio" }
+      { "season": "2024/25", "clubName": "AC Tuttocuoio", "apps": 6, "goals": 1 }
     ]
   },
   "sources": [

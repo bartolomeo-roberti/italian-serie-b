@@ -2,61 +2,62 @@
   "name": { "known": "Livio Spaggiari" },
   "born": "1924",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 1948,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
+        "ballControl": 80,
+        "dribbling": 80,
         "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 213,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 194,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
+        "pace": 118,
         "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
-        "strength": 194,
-        "stamina": 156,
-        "elevation": 194,
-        "reactions": 175,
-        "flexibility": 118,
-        "robustness": 175
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 118
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 156,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
-        "offTheBall": 118,
+        "positioning": 175,
+        "marking": 213,
+        "offTheBall": 80,
         "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 156,
-        "gameReading": 156,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 118,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1940/41", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1940/41", "club": "a-c-reggiana-1919-1919", "apps": 2, "goals": 0 },
       { "season": "1941/42", "club": "a-c-reggiana-1919-1919", "apps": 26, "goals": 0 },
       { "season": "1942/43", "club": "a-c-reggiana-1919-1919" },
       { "season": "1943/44", "club": "a-c-reggiana-1919-1919" },
@@ -96,7 +97,7 @@
       { "season": "1949/50", "club": "casertana-fc-1908" },
       { "season": "1950/51", "club": "ssc-ancona-1905", "apps": 25, "goals": 0 },
       { "season": "1951/52", "club": "piacenza-1919", "apps": 3, "goals": 1 },
-      { "season": "1952/53", "club": "piacenza-1919" }
+      { "season": "1952/53", "club": "piacenza-1919", "apps": 2, "goals": 0 }
     ]
   },
   "sources": [

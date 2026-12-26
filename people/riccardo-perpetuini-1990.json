@@ -2,62 +2,62 @@
   "name": { "known": "Riccardo Perpetuini" },
   "born": "1990",
   "nationality": "ITA",
-  "appearance": { "height": 177 },
+  "appearance": { "height": 177, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 99,
+    "stature": 80,
     "primeYear": 2013,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 61,
-        "tackling": 80,
-        "sliding": 80
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
         "agility": 137,
         "balance": 118,
-        "strength": 80,
-        "stamina": 175,
+        "strength": 99,
+        "stamina": 213,
         "elevation": 80,
         "reactions": 137,
-        "flexibility": 118,
-        "robustness": 118
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
         "composure": 118,
         "workRate": 213,
         "leadership": 99,
-        "flair": 137,
+        "flair": 118,
         "determination": 213,
-        "aggression": 99,
-        "bravery": 118,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 118,
-        "marking": 61,
-        "offTheBall": 137,
+        "marking": 99,
+        "offTheBall": 99,
         "anticipation": 118,
-        "vision": 137,
+        "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,29 +72,29 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 80
+        "bigGameTemperament": 99
       }
     },
     "career": [
-      { "season": "2008/09", "club": "lazio-1900" },
+      { "season": "2008/09", "club": "lazio-1900", "apps": 1, "goals": 0 },
       { "season": "2009/10", "club": "f-c-crotone-1923", "apps": 1, "goals": 0 },
-      { "season": "2010/11", "club": "f-c-crotone-1923" },
-      { "season": "2011/12", "club": "calcio-foggia-1920-1920" },
+      { "season": "2010/11", "club": "f-c-crotone-1923", "apps": 9, "goals": 0 },
+      { "season": "2011/12", "club": "calcio-foggia-1920-1920", "apps": 21, "goals": 0 },
       { "season": "2012/13", "club": "u-s-salernitana-1919-1919", "apps": 29, "goals": 4 },
       { "season": "2013/14", "club": "u-s-salernitana-1919-1919" },
       { "season": "2013/14", "club": "lazio-1900" },
       { "season": "2014/15", "clubName": "L'Aquila Calcio 1927", "apps": 10, "goals": 0 },
-      { "season": "2015/16", "club": "us-cremonese-1903" },
-      { "season": "2016/17", "club": "mantova-1911-1911" }
+      { "season": "2015/16", "club": "us-cremonese-1903", "apps": 14, "goals": 0 },
+      { "season": "2016/17", "club": "mantova-1911-1911", "apps": 12, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,62 +2,62 @@
   "name": { "known": "Robin Simović" },
   "born": "1991",
   "nationality": "SWE",
-  "appearance": { "height": 199 },
+  "appearance": { "height": 199, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 118,
+    "stature": 61,
     "primeYear": 2016,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 213,
-        "longShots": 137,
+        "finishing": 137,
+        "longShots": 99,
         "shortPassing": 80,
-        "longPassing": 118,
-        "crossing": 118,
+        "longPassing": 61,
+        "crossing": 61,
         "heading": 213,
-        "tackling": 61,
-        "sliding": 118
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 137,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 80,
+        "balance": 99,
         "strength": 213,
         "stamina": 137,
         "elevation": 194,
-        "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "reactions": 118,
+        "flexibility": 80,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 156,
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 61,
+        "determination": 137,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "bravery": 213,
+        "stability": 99,
+        "concentration": 80,
+        "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "positioning": 118,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 42
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 99,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 137,
+        "bigGameTemperament": 61
       }
     },
     "career": [
@@ -95,12 +95,12 @@
       { "season": "2016/17", "clubName": "Nagoya Grampus", "apps": 40, "goals": 18 },
       { "season": "2017/18", "clubName": "RB Omiya Ardija", "apps": 26, "goals": 6 },
       { "season": "2018/19", "clubName": "RB Omiya Ardija", "apps": 27, "goals": 8 },
-      { "season": "2019/20", "club": "us-livorno-1915-1915" },
+      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 2, "goals": 0 },
       { "season": "2020/21", "clubName": "Varbergs BoIS", "apps": 20, "goals": 3 },
       { "season": "2021/22", "clubName": "Varbergs BoIS", "apps": 24, "goals": 7 },
       { "season": "2022/23", "clubName": "Jeonnam Dragons", "apps": 8, "goals": 0 },
-      { "season": "2023/24", "clubName": "Beerschot VA" },
-      { "season": "2023/24", "clubName": "NK Rudes" }
+      { "season": "2023/24", "clubName": "Beerschot VA", "apps": 3, "goals": 0 },
+      { "season": "2023/24", "clubName": "NK Rudes", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

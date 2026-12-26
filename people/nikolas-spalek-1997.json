@@ -2,7 +2,7 @@
   "name": { "known": "Nikolas Špalek" },
   "born": "1997",
   "nationality": "SVK",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -12,19 +12,19 @@
       { "position": "RMF", "level": 2 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 2016,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 137,
         "longShots": 137,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 137,
-        "heading": 99,
+        "crossing": 156,
+        "heading": 80,
         "tackling": 80,
         "sliding": 80
       },
@@ -33,24 +33,24 @@
         "acceleration": 213,
         "agility": 194,
         "balance": 156,
-        "strength": 99,
+        "strength": 80,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
-        "workRate": 118,
+        "workRate": 156,
         "leadership": 99,
-        "flair": 194,
-        "determination": 137,
+        "flair": 175,
+        "determination": 156,
         "aggression": 99,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
@@ -81,18 +81,18 @@
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
+        "roleLearning": 118,
+        "consistency": 99,
         "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2013/14", "clubName": "FC Nitra" },
-      { "season": "2014/15", "clubName": "FC Spartak Trnava" },
-      { "season": "2014/15", "clubName": "FC Nitra" },
+      { "season": "2014/15", "clubName": "FC Spartak Trnava", "apps": 14, "goals": 0 },
+      { "season": "2014/15", "clubName": "FC Nitra", "apps": 12, "goals": 0 },
       { "season": "2015/16", "clubName": "MŠK Žilina", "apps": 27, "goals": 5 },
       { "season": "2016/17", "clubName": "MSK Zilina", "apps": 31, "goals": 9 },
       { "season": "2016/17", "clubName": "MSK Zilina B" },
@@ -101,11 +101,11 @@
       { "season": "2019/20", "club": "brescia-1911", "apps": 25, "goals": 2 },
       { "season": "2020/21", "club": "brescia-1911", "apps": 25, "goals": 2 },
       { "season": "2021/22", "club": "brescia-1911", "apps": 9, "goals": 1 },
-      { "season": "2022/23", "clubName": "MTK Budapest" },
-      { "season": "2022/23", "clubName": "FK TSC Backa Topola" },
+      { "season": "2022/23", "clubName": "MTK Budapest", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "clubName": "FK TSC Backa Topola", "apps": 4, "goals": 0 },
       { "season": "2023/24", "clubName": "MTK Budapest", "apps": 11, "goals": 0 },
-      { "season": "2024/25", "clubName": "KFC Komarno" },
-      { "season": "2025/26", "clubName": "Giulianova Calcio" },
+      { "season": "2024/25", "clubName": "KFC Komarno", "apps": 16, "goals": 1 },
+      { "season": "2025/26", "clubName": "Giulianova Calcio", "apps": 6, "goals": 0 },
       { "season": "2025/26", "clubName": "FC Obermais" }
     ]
   },

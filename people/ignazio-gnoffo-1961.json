@@ -2,22 +2,22 @@
   "name": { "known": "Ignazio Gnoffo" },
   "born": "1961",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1987,
+    "primeYear": 1986,
     "mainClub": "asd-licata-calcio-1931",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
+        "dribbling": 118,
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 213,
         "tackling": 194,
@@ -29,9 +29,9 @@
         "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 118,
         "robustness": 175
       },
@@ -39,7 +39,7 @@
         "composure": 156,
         "workRate": 175,
         "leadership": 156,
-        "flair": 118,
+        "flair": 99,
         "determination": 194,
         "aggression": 175,
         "bravery": 213,
@@ -48,7 +48,7 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -72,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
@@ -86,7 +86,12 @@
     },
     "career": [
       { "season": "1981/82", "club": "palermo-1900" },
-      { "season": "1982/83", "clubName": "Enna Calcio Società Cooperativa Sportiva Dilettantistica" },
+      {
+        "season": "1982/83",
+        "clubName": "Enna Calcio Società Cooperativa Sportiva Dilettantistica",
+        "apps": 28,
+        "goals": 3
+      },
       { "season": "1983/84", "club": "asd-licata-calcio-1931", "apps": 8, "goals": 0 },
       { "season": "1984/85", "club": "asd-licata-calcio-1931", "apps": 3, "goals": 0 },
       { "season": "1985/86", "club": "asd-licata-calcio-1931", "apps": 20, "goals": 0 },

@@ -2,7 +2,7 @@
   "name": { "known": "Giuseppe Aurelio" },
   "born": "2000",
   "nationality": "ITA",
-  "appearance": { "height": 186 },
+  "appearance": { "height": 186, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
@@ -12,51 +12,51 @@
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 175,
-        "finishing": 137,
-        "longShots": 137,
+        "finishing": 156,
+        "longShots": 156,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 213,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 175,
         "balance": 156,
         "strength": 99,
         "stamina": 194,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 194,
         "leadership": 137,
-        "flair": 156,
+        "flair": 175,
         "determination": 175,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
+        "positioning": 137,
+        "marking": 99,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,7 +73,7 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
@@ -85,8 +85,8 @@
       }
     },
     "career": [
-      { "season": "2020/21", "club": "ac-cesena" },
-      { "season": "2020/21", "clubName": "Imolese Calcio 1919" },
+      { "season": "2020/21", "club": "ac-cesena", "apps": 3, "goals": 0 },
+      { "season": "2020/21", "clubName": "Imolese Calcio 1919", "apps": 18, "goals": 2 },
       { "season": "2021/22", "club": "as-gubbio-1910-1913", "apps": 17, "goals": 1 },
       { "season": "2022/23", "club": "palermo-1900", "apps": 9, "goals": 1 },
       { "season": "2023/24", "club": "palermo-1900", "apps": 26, "goals": 1 },

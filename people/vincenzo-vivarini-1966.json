@@ -2,53 +2,54 @@
   "name": { "known": "Vincenzo Vivarini" },
   "born": "1966",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 80,
+    "stature": 61,
     "primeYear": 1989,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
         "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 156,
-        "longShots": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 99,
         "shortPassing": 80,
         "longPassing": 61,
         "crossing": 80,
-        "heading": 118,
-        "tackling": 42,
-        "sliding": 42
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 80,
-        "balance": 99,
-        "strength": 137,
-        "stamina": 118,
-        "elevation": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
         "reactions": 118,
         "flexibility": 99,
-        "robustness": 99
+        "robustness": 118
       },
       "mental": {
         "composure": 99,
-        "workRate": 137,
+        "workRate": 213,
         "leadership": 99,
-        "flair": 80,
-        "determination": 194,
-        "aggression": 99,
-        "bravery": 118,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
         "stability": 99,
         "concentration": 99,
         "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 23,
+        "positioning": 118,
+        "marking": 42,
         "offTheBall": 137,
         "anticipation": 118,
         "vision": 80,
@@ -71,23 +72,23 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 213,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 99,
         "adaptability": 118,
         "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
         "consistency": 80,
-        "ambition": 213,
-        "bigGameTemperament": 80
+        "ambition": 137,
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "1988/89", "clubName": "Celano FC Marsica" },
       { "season": "1988/89", "clubName": "FC Turris 1944" },
       { "season": "1989/90", "clubName": "FC Turris 1944", "apps": 32, "goals": 13 },
-      { "season": "1990/91", "club": "cosenza-calcio-1914" },
+      { "season": "1990/91", "club": "cosenza-calcio-1914", "apps": 5, "goals": 0 },
       { "season": "1991/92", "clubName": "USC Baracca Lugo 1909", "apps": 29, "goals": 0 },
       { "season": "1992/93", "clubName": "AS Gualdo Casacastalda", "apps": 10, "goals": 3 }
     ]

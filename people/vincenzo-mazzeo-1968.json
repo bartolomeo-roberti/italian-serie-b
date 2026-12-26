@@ -2,7 +2,7 @@
   "name": { "known": "Vincenzo Mazzeo" },
   "born": "1968",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -10,14 +10,14 @@
       { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 1996,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 194,
+        "dribbling": 213,
+        "finishing": 213,
         "longShots": 213,
         "shortPassing": 175,
         "longPassing": 156,
@@ -27,40 +27,40 @@
         "sliding": 80
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
         "balance": 156,
-        "strength": 99,
-        "stamina": 175,
-        "elevation": 118,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
-        "leadership": 156,
+        "workRate": 137,
+        "leadership": 118,
         "flair": 194,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 194,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 175,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -92,8 +92,8 @@
       { "season": "1987/88", "clubName": "S.S.D. Casarano Calcio", "apps": 31, "goals": 8 },
       { "season": "1988/89", "clubName": "S.S.D. Casarano Calcio", "apps": 20, "goals": 1 },
       { "season": "1989/90", "club": "hellas-verona-1903", "apps": 6, "goals": 0 },
-      { "season": "1990/91", "clubName": "S.S.D. Casarano Calcio" },
-      { "season": "1990/91", "clubName": "Trento Calcio 1921" },
+      { "season": "1990/91", "clubName": "S.S.D. Casarano Calcio", "apps": 2, "goals": 0 },
+      { "season": "1990/91", "clubName": "Trento Calcio 1921", "apps": 21, "goals": 0 },
       { "season": "1991/92", "clubName": "Vigor Lamezia", "apps": 14, "goals": 2 },
       { "season": "1992/93", "clubName": "Vigor Lamezia", "apps": 27, "goals": 9 },
       { "season": "1993/94", "club": "a-c-perugia-calcio-1905", "apps": 24, "goals": 3 },

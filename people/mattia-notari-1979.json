@@ -2,20 +2,20 @@
   "name": { "known": "Mattia Notari" },
   "born": "1979",
   "nationality": "ITA",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2007,
+    "primeYear": 2006,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 80,
-        "longShots": 61,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 80,
@@ -24,11 +24,11 @@
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 99,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
@@ -38,26 +38,26 @@
       "mental": {
         "composure": 156,
         "workRate": 156,
-        "leadership": 175,
+        "leadership": 156,
         "flair": 80,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 175,
+        "stability": 156,
         "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
+        "offTheBall": 80,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -86,7 +86,7 @@
     },
     "career": [
       { "season": "1998/99", "club": "catania-1908" },
-      { "season": "1998/99", "clubName": "U.S.D. Atletico Catania" },
+      { "season": "1998/99", "clubName": "U.S.D. Atletico Catania", "apps": 18, "goals": 0 },
       { "season": "1999/00", "club": "novara-calcio-1908", "apps": 20, "goals": 0 },
       { "season": "2000/01", "club": "novara-calcio-1908", "apps": 17, "goals": 0 },
       { "season": "2001/02", "club": "novara-calcio-1908", "apps": 20, "goals": 0 },

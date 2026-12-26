@@ -2,62 +2,62 @@
   "name": { "known": "Marko Mitrović" },
   "born": "1992",
   "nationality": "SWE",
-  "appearance": { "height": 190 },
+  "appearance": { "height": 190, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 2013,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 156,
-        "longShots": 118,
+        "finishing": 99,
+        "longShots": 99,
         "shortPassing": 118,
         "longPassing": 99,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
-        "agility": 80,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 137,
         "strength": 213,
         "stamina": 137,
         "elevation": 213,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 137,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 118,
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,21 +79,21 @@
         "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 118,
+        "consistency": 99,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "2011/12", "clubName": "Chelsea F.C." },
       { "season": "2012/13", "club": "brescia-1911", "apps": 22, "goals": 2 },
       { "season": "2013/14", "club": "brescia-1911", "apps": 7, "goals": 1 },
-      { "season": "2015/16", "clubName": "FC Eindhoven" },
-      { "season": "2016/17", "clubName": "Randers FC" },
-      { "season": "2016/17", "clubName": "Sönderjyske Fodbold" },
+      { "season": "2015/16", "clubName": "FC Eindhoven", "apps": 3, "goals": 1 },
+      { "season": "2016/17", "clubName": "Randers FC", "apps": 10, "goals": 0 },
+      { "season": "2016/17", "clubName": "Sönderjyske Fodbold", "apps": 9, "goals": 1 },
       { "season": "2017/18", "clubName": "Sönderjyske Fodbold", "apps": 3, "goals": 0 },
-      { "season": "2018/19", "clubName": "FK Dinamo Vranje (1947 - 2022)" },
-      { "season": "2018/19", "clubName": "FK Radnicki Nis" }
+      { "season": "2018/19", "clubName": "FK Dinamo Vranje (1947 - 2022)", "apps": 7, "goals": 1 },
+      { "season": "2018/19", "clubName": "FK Radnicki Nis", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

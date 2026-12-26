@@ -2,13 +2,13 @@
   "name": { "known": "Fabio Calcaterra" },
   "born": "1965",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 156,
-    "primeYear": 1990,
+    "stature": 175,
+    "primeYear": 1989,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
@@ -16,9 +16,9 @@
         "dribbling": 118,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 175,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 156,
         "tackling": 213,
         "sliding": 194
@@ -26,7 +26,7 @@
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 175,
@@ -38,21 +38,21 @@
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 80,
+        "leadership": 156,
+        "flair": 99,
         "determination": 175,
         "aggression": 156,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
@@ -72,14 +72,14 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -99,8 +99,8 @@
       { "season": "1993/94", "club": "ac-cesena", "apps": 35, "goals": 4 },
       { "season": "1994/95", "club": "ac-cesena", "apps": 27, "goals": 0 },
       { "season": "1995/96", "club": "spal-1907", "apps": 23, "goals": 4 },
-      { "season": "1996/97", "clubName": "Forlì F.C." },
-      { "season": "1996/97", "clubName": "A.S.D. Casacastalda" },
+      { "season": "1996/97", "clubName": "Forlì F.C.", "apps": 20, "goals": 0 },
+      { "season": "1996/97", "clubName": "A.S.D. Casacastalda", "apps": 1, "goals": 0 },
       { "season": "1997/98", "club": "catania-1908", "apps": 14, "goals": 0 },
       { "season": "1998/99", "clubName": "U.S. Pergolettese 1932", "apps": 15, "goals": 0 }
     ]

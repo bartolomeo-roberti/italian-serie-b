@@ -2,48 +2,48 @@
   "name": { "known": "Gianbattista Scugugia" },
   "born": "1970",
   "nationality": "ITA",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1994,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 156,
         "flair": 118,
-        "determination": 194,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
+        "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 137
       },
@@ -56,7 +56,7 @@
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -75,17 +75,17 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 175,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1987/88", "clubName": "U.S. Olbia 1905" },
+      { "season": "1987/88", "clubName": "U.S. Olbia 1905", "apps": 6, "goals": 0 },
       { "season": "1988/89", "clubName": "AC Cesena", "apps": 3, "goals": 0 },
       { "season": "1989/90", "clubName": "AC Cesena", "apps": 3, "goals": 0 },
       { "season": "1990/91", "club": "a-c-perugia-calcio-1905", "apps": 22, "goals": 0 },
@@ -98,7 +98,7 @@
       { "season": "1997/98", "club": "cagliari-1920", "apps": 8, "goals": 4 },
       { "season": "1998/99", "club": "siena-fc-1904" },
       { "season": "1999/00", "club": "pistoiese-fc-1921", "apps": 20, "goals": 1 },
-      { "season": "2000/01", "clubName": "AS Lodigiani Calcio 1972" },
+      { "season": "2000/01", "clubName": "AS Lodigiani Calcio 1972", "apps": 19, "goals": 1 },
       { "season": "2001/02", "clubName": "Aglianese Calcio 1923" },
       { "season": "2002/03", "clubName": "Aglianese Calcio 1923", "apps": 26, "goals": 0 },
       { "season": "2003/04", "clubName": "A.S.D. SanGiovanniValdarno", "apps": 30, "goals": 5 },
@@ -110,7 +110,7 @@
       { "season": "2011/12", "clubName": "Calcio Budoni", "apps": 24, "goals": 1 },
       { "season": "2012/13", "clubName": "Calcio Budoni" },
       { "season": "2013/14", "clubName": "Tre Fiori Football Club" },
-      { "season": "2014/15", "clubName": "ASD Romagna Centro" }
+      { "season": "2014/15", "clubName": "ASD Romagna Centro", "apps": 18, "goals": 1 }
     ]
   },
   "sources": [

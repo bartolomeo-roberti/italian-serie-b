@@ -2,6 +2,7 @@
   "name": { "known": "Fulvio Mosca" },
   "born": "1935",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
@@ -9,7 +10,7 @@
       { "position": "CAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 1958,
     "mainClub": "fc-valdagno",
     "attributes": {
@@ -18,21 +19,21 @@
         "dribbling": 156,
         "finishing": 213,
         "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 80,
-        "sliding": 118
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 156,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 118,
+        "stamina": 156,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 156
@@ -40,26 +41,26 @@
       "mental": {
         "composure": 175,
         "workRate": 156,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 175,
         "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
         "marking": 80,
         "offTheBall": 213,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -96,7 +97,7 @@
       { "season": "1960/61", "club": "palermo-1900", "apps": 27, "goals": 2 },
       { "season": "1961/62", "club": "palermo-1900", "apps": 10, "goals": 1 },
       { "season": "1962/63", "club": "ac-monza-1912", "apps": 10, "goals": 3 },
-      { "season": "1964/65", "club": "portogruaro-calcio-asd-1990" }
+      { "season": "1964/65", "club": "portogruaro-calcio-asd-1990", "apps": 11, "goals": 2 }
     ]
   },
   "sources": [

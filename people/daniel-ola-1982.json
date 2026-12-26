@@ -2,62 +2,62 @@
   "name": { "known": "Daniel Ola" },
   "born": "1982",
   "nationality": "GHA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "dark" },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "CDF",
     "foot": "right",
     "stature": 99,
     "primeYear": 2006,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 80,
         "dribbling": 80,
-        "finishing": 80,
+        "finishing": 61,
         "longShots": 80,
         "shortPassing": 99,
         "longPassing": 99,
         "crossing": 99,
-        "heading": 137,
-        "tackling": 137,
+        "heading": 194,
+        "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 118,
-        "balance": 118,
-        "strength": 156,
-        "stamina": 156,
-        "elevation": 137,
-        "reactions": 118,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 99,
-        "workRate": 137,
-        "leadership": 99,
+        "workRate": 194,
+        "leadership": 118,
         "flair": 80,
-        "determination": 137,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 99,
-        "concentration": 99,
-        "thinkingSpeed": 99
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 118,
         "marking": 137,
-        "offTheBall": 80,
-        "anticipation": 99,
+        "offTheBall": 99,
+        "anticipation": 118,
         "vision": 80,
         "decisions": 99,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 99,
-        "versatility": 118,
-        "adaptability": 99,
-        "injuryResistance": 118,
-        "sportsmanship": 99,
-        "roleLearning": 80,
-        "consistency": 80,
-        "ambition": 99,
-        "bigGameTemperament": 99
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,15 +94,15 @@
       { "season": "2005/06", "club": "ac-cesena" },
       { "season": "2006/07", "club": "ac-cesena", "apps": 13, "goals": 0 },
       { "season": "2007/08", "club": "ac-cesena", "apps": 29, "goals": 1 },
-      { "season": "2009/10", "clubName": "Botev Plovdiv" },
+      { "season": "2009/10", "clubName": "Botev Plovdiv", "apps": 6, "goals": 0 },
       { "season": "2010/11", "clubName": "Persebaya Surabaya", "apps": 32, "goals": 4 },
       { "season": "2011/12", "clubName": "FC Jūrmala" },
       { "season": "2012/13", "clubName": "FC Daugava", "apps": 27, "goals": 2 },
       { "season": "2013/14", "clubName": "FC Daugava" },
-      { "season": "2014/15", "clubName": "FC UTA Arad" },
+      { "season": "2014/15", "clubName": "FC UTA Arad", "apps": 6, "goals": 0 },
       { "season": "2014/15", "club": "fidelis-andria-2018-1920", "apps": 15, "goals": 1 },
       { "season": "2015/16", "clubName": "A.S. Bisceglie Calcio 1913", "apps": 31, "goals": 0 },
-      { "season": "2016/17", "clubName": "AZ Picerno" }
+      { "season": "2016/17", "clubName": "AZ Picerno", "apps": 10, "goals": 0 }
     ]
   },
   "sources": [

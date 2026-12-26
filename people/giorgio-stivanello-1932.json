@@ -2,7 +2,7 @@
   "name": { "known": "Giorgio Stivanello" },
   "born": "1932",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -12,43 +12,43 @@
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 213,
-        "longShots": 175,
+        "longShots": 137,
         "shortPassing": 137,
-        "longPassing": 80,
-        "crossing": 118,
+        "longPassing": 118,
+        "crossing": 137,
         "heading": 213,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
-        "balance": 175,
-        "strength": 194,
+        "balance": 156,
+        "strength": 175,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 194,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
-        "workRate": 118,
+        "workRate": 137,
         "leadership": 137,
         "flair": 156,
-        "determination": 194,
+        "determination": 175,
         "aggression": 137,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 156,
         "marking": 61,
         "offTheBall": 213,
         "anticipation": 194,
@@ -72,14 +72,14 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
       }
@@ -95,7 +95,7 @@
       { "season": "1958/59", "club": "juventus-1897", "apps": 23, "goals": 3 },
       { "season": "1959/60", "club": "juventus-1897", "apps": 5, "goals": 2 },
       { "season": "1960/61", "club": "juventus-1897" },
-      { "season": "1960/61", "club": "lazio-1900" },
+      { "season": "1960/61", "club": "lazio-1900", "apps": 5, "goals": 1 },
       { "season": "1961/62", "club": "juventus-1897", "apps": 3, "goals": 0 },
       { "season": "1962/63", "club": "venezia-1907", "apps": 7, "goals": 2 },
       { "season": "1963/64", "clubName": "S.S.D. Jesina Calcio" }

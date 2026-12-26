@@ -2,13 +2,13 @@
   "name": { "known": "Louise Essengue Parfait" },
   "born": "1990",
   "nationality": "CMR",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "dark" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2011,
+    "stature": 137,
+    "primeYear": 2012,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
@@ -16,16 +16,16 @@
         "dribbling": 118,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 99,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 156,
-        "tackling": 175,
-        "sliding": 156
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 175
       },
       "physical": {
         "pace": 137,
-        "acceleration": 118,
+        "acceleration": 137,
         "agility": 118,
         "balance": 156,
         "strength": 213,
@@ -33,30 +33,30 @@
         "elevation": 156,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 118,
         "workRate": 194,
         "leadership": 118,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 213,
-        "bravery": 194,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 175,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 156,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
         "decisions": 118,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,7 +74,7 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
@@ -89,9 +89,9 @@
       { "season": "2010/11", "club": "f-c-crotone-1923", "apps": 14, "goals": 0 },
       { "season": "2011/12", "club": "ascoli-calcio-1898-fc-1898", "apps": 31, "goals": 2 },
       { "season": "2012/13", "club": "ac-cesena", "apps": 20, "goals": 0 },
-      { "season": "2013/14", "club": "ac-cesena" },
-      { "season": "2014/15", "clubName": "FC Chiasso" },
-      { "season": "2014/15", "club": "pisa-sc-1909" },
+      { "season": "2013/14", "club": "ac-cesena", "apps": 20, "goals": 0 },
+      { "season": "2014/15", "clubName": "FC Chiasso", "apps": 25, "goals": 2 },
+      { "season": "2014/15", "club": "pisa-sc-1909", "apps": 13, "goals": 0 },
       { "season": "2018/19", "clubName": "Persikabo 1973", "apps": 31, "goals": 3 },
       { "season": "2018/19", "clubName": "Sileks Kratovo", "apps": 16, "goals": 3 }
     ]

@@ -12,6 +12,7 @@ import {
   checkPerson,
   checkPlayerPositions,
   checkRatings,
+  checkSkinTones,
   checkStatureCounts,
 } from '../checks/players.ts'
 import { checkSourceEntry } from '../checks/sources.ts'
@@ -444,10 +445,23 @@ test('CAR-003 rejects a season starting after 2026 and apps over 70', () => {
   assert.ok(manyApps.length > 0, 'expected apps 71 to fail')
 })
 
+test('PLY-004 accepts every one of the five tones and a person without a player profile', () => {
+  for (const tone of ['very-light', 'light', 'medium', 'dark', 'very-dark']) {
+    assert.deepEqual(checkSkinTones({ appearance: { skinTone: tone }, player: {} }), [], tone)
+  }
+  assert.deepEqual(checkSkinTones({ coach: { stature: 137 } }), [])
+})
+
+test('PLY-004 rejects a missing and an unknown skin tone', () => {
+  assert.ok(checkSkinTones({ appearance: { height: 180 }, player: {} }).length > 0, 'expected missing tone to fail')
+  assert.ok(checkSkinTones({ player: {} }).length > 0, 'expected missing appearance to fail')
+  assert.ok(checkSkinTones({ appearance: { skinTone: 'pale' }, player: {} }).length > 0, 'expected unknown tone to fail')
+})
+
 test('the player checks skip a person who is a coach and never a player', () => {
   const coach = { name: { known: 'A Coach' }, born: '1950', nationality: 'ITA', coach: { stature: 137, spells: [{ team: 'x', from: 1990, to: 1991 }] } }
   const almanac = { manifest: {}, people: new Map([['a-coach-1950', coach]]), clubs: new Map() }
-  for (const id of ['PLY-001', 'PLY-003', 'CAR-001', 'CAR-002', 'CAR-003', 'GAM-001']) {
+  for (const id of ['PLY-001', 'PLY-003', 'PLY-004', 'CAR-001', 'CAR-002', 'CAR-003', 'GAM-001']) {
     assert.deepEqual(CHECKS[id](almanac), [], id)
   }
 })

@@ -2,60 +2,61 @@
   "name": { "known": "Hans Colberg" },
   "born": "1921",
   "nationality": "DEN",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1948,
+    "primeYear": 1949,
     "mainClub": "lucchese-1905-1905",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 156,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 118,
         "shortPassing": 213,
         "longPassing": 194,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 118,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 137,
         "balance": 156,
         "strength": 137,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 213,
-        "workRate": 175,
-        "leadership": 194,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
         "flair": 137,
         "determination": 175,
-        "aggression": 99,
-        "bravery": 137,
-        "stability": 175,
-        "concentration": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 99,
-        "offTheBall": 118,
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
         "anticipation": 156,
         "vision": 213,
         "decisions": 175,
         "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -71,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -93,7 +94,7 @@
       { "season": "1948/49", "clubName": "Boldklubben Frem" },
       { "season": "1949/50", "clubName": "Boldklubben Frem" },
       { "season": "1950/51", "club": "lucchese-1905-1905", "apps": 26, "goals": 1 },
-      { "season": "1951/52", "club": "lucchese-1905-1905" },
+      { "season": "1951/52", "club": "lucchese-1905-1905", "apps": 20, "goals": 0 },
       { "season": "1952/53", "club": "lucchese-1905-1905", "apps": 22, "goals": 0 }
     ]
   },

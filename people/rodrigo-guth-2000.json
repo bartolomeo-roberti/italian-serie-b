@@ -2,7 +2,7 @@
   "name": { "known": "Rodrigo Guth" },
   "born": "2000",
   "nationality": "BRA",
-  "appearance": { "height": 191 },
+  "appearance": { "height": 191, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,38 +13,38 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
+        "dribbling": 80,
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 213,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 213,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 99,
+        "agility": 118,
         "balance": 156,
-        "strength": 194,
-        "stamina": 156,
-        "elevation": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 213,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 156,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 118,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -52,12 +52,12 @@
         "marking": 194,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 156,
+        "vision": 118,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,17 +81,17 @@
         "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2020/21", "club": "pescara-1936" },
+      { "season": "2020/21", "club": "pescara-1936", "apps": 24, "goals": 0 },
       { "season": "2021/22", "clubName": "NEC Nijmegen", "apps": 20, "goals": 1 },
       { "season": "2022/23", "clubName": "Fortuna Sittard", "apps": 34, "goals": 1 },
       { "season": "2023/24", "clubName": "Fortuna Sittard", "apps": 32, "goals": 3 },
       { "season": "2024/25", "clubName": "Fortuna Sittard", "apps": 31, "goals": 3 },
       { "season": "2024/25", "clubName": "CA Talleres" },
-      { "season": "2025/26", "clubName": "CA Talleres" }
+      { "season": "2025/26", "clubName": "CA Talleres", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

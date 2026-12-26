@@ -2,41 +2,41 @@
   "name": { "known": "Gustavo Aprile" },
   "born": "1988",
   "nationality": "URU",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "medium" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 99,
     "primeYear": 2012,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 137,
+        "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 80,
         "heading": 118,
         "tackling": 175,
-        "sliding": 175
+        "sliding": 156
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
@@ -45,18 +45,18 @@
         "bravery": 175,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 156,
         "offTheBall": 118,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 137,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -97,7 +97,7 @@
       { "season": "2017/18", "clubName": "CA Atenas de San Carlos" },
       { "season": "2017/18", "clubName": "Club Social y Atlético Guillermo Brown" },
       { "season": "2018/19", "clubName": "Esporte Clube Juventude", "apps": 16, "goals": 0 },
-      { "season": "2018/19", "club": "us-massese-1919-1919" },
+      { "season": "2018/19", "club": "us-massese-1919-1919", "apps": 6, "goals": 0 },
       { "season": "2020/21", "clubName": "Deportivo Villa Española", "apps": 11, "goals": 0 }
     ]
   },

@@ -2,7 +2,7 @@
   "name": { "known": "Nicolas Galazzi" },
   "born": "2000",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -17,51 +17,51 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
+        "dribbling": 137,
         "finishing": 118,
         "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 99,
+        "heading": 80,
         "tackling": 118,
         "sliding": 118
       },
       "physical": {
         "pace": 137,
-        "acceleration": 156,
+        "acceleration": 137,
         "agility": 156,
-        "balance": 137,
+        "balance": 156,
         "strength": 118,
         "stamina": 213,
         "elevation": 99,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 156,
+        "leadership": 137,
+        "flair": 137,
         "determination": 213,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 99,
         "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,14 +76,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 137
       }
@@ -93,7 +93,7 @@
       { "season": "2019/20", "clubName": "ASD Carpaneto Chero", "apps": 23, "goals": 2 },
       { "season": "2020/21", "club": "piacenza-1919", "apps": 34, "goals": 2 },
       { "season": "2021/22", "club": "us-triestina-calcio-1918-1918", "apps": 28, "goals": 4 },
-      { "season": "2021/22", "club": "venezia-1907" },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 1, "goals": 0 },
       { "season": "2022/23", "club": "brescia-1911", "apps": 27, "goals": 2 },
       { "season": "2023/24", "club": "brescia-1911", "apps": 33, "goals": 3 },
       { "season": "2024/25", "club": "brescia-1911", "apps": 23, "goals": 1 },

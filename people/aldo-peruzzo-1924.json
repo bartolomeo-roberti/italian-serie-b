@@ -2,61 +2,62 @@
   "name": { "known": "Aldo Peruzzo" },
   "born": "1924",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
     "foot": "right",
-    "stature": 61,
+    "stature": 80,
     "primeYear": 1947,
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
+        "pace": 80,
         "acceleration": 118,
-        "agility": 99,
-        "balance": 99,
-        "strength": 99,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
         "stamina": 137,
-        "elevation": 80,
-        "reactions": 99,
-        "flexibility": 99,
-        "robustness": 118
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
-        "composure": 99,
-        "workRate": 213,
-        "leadership": 99,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 213,
-        "stability": 99,
-        "concentration": 80,
-        "thinkingSpeed": 99
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 61,
-        "offTheBall": 118,
-        "anticipation": 99,
-        "vision": 99,
-        "decisions": 80,
-        "communication": 99,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 99,
-        "consistency": 80,
-        "ambition": 137,
-        "bigGameTemperament": 80
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1942/43", "clubName": "F.S. Sestrese Calcio 1919" },
+      { "season": "1942/43", "clubName": "F.S. Sestrese Calcio 1919", "apps": 29, "goals": 8 },
       { "season": "1945/46", "clubName": "F.S. Sestrese Calcio 1919" },
       { "season": "1946/47", "club": "a-c-reggiana-1919-1919", "apps": 31, "goals": 6 },
       { "season": "1947/48", "club": "a-c-reggiana-1919-1919", "apps": 24, "goals": 6 },
@@ -93,7 +94,7 @@
       { "season": "1951/52", "club": "ac-pavia-1911-ssd-1911", "apps": 21, "goals": 6 },
       { "season": "1952/53", "clubName": "U.S. Sestri Levante" },
       { "season": "1953/54", "clubName": "U.S. Sestri Levante" },
-      { "season": "1954/55", "clubName": "F.S. Sestrese Calcio 1919" }
+      { "season": "1954/55", "clubName": "F.S. Sestrese Calcio 1919", "apps": 25, "goals": 9 }
     ]
   },
   "sources": [

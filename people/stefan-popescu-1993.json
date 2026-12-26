@@ -2,59 +2,59 @@
   "name": { "known": "Ștefan Popescu" },
   "born": "1993",
   "nationality": "ROU",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
     "stature": 137,
-    "primeYear": 2015,
+    "primeYear": 2016,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 156,
+        "dribbling": 137,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 213,
+        "crossing": 175,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 194,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 137,
+        "flair": 118,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 156,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 118,
         "decisions": 137,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
         "gameManagement": 118
@@ -72,26 +72,26 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2011/12", "clubName": "AC Cesena" },
       { "season": "2012/13", "clubName": "Olympique de Marseille" },
-      { "season": "2013/14", "clubName": "A.C. Ajaccio" },
+      { "season": "2013/14", "clubName": "A.C. Ajaccio", "apps": 6, "goals": 0 },
       { "season": "2014/15", "club": "ternana-calcio-1925", "apps": 26, "goals": 0 },
       { "season": "2015/16", "club": "modena-f-c-1912", "apps": 12, "goals": 0 },
       { "season": "2016/17", "club": "modena-f-c-1912", "apps": 33, "goals": 3 },
-      { "season": "2017/18", "club": "u-s-salernitana-1919-1919" }
+      { "season": "2017/18", "club": "u-s-salernitana-1919-1919", "apps": 11, "goals": 0 }
     ]
   },
   "sources": [

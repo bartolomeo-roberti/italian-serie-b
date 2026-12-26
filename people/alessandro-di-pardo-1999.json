@@ -2,37 +2,37 @@
   "name": { "known": "Alessandro Di Pardo" },
   "born": "1999",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2023,
+    "primeYear": 2024,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 80,
+        "dribbling": 156,
+        "finishing": 61,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 156,
-        "sliding": 156
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 156,
+        "agility": 175,
         "balance": 137,
         "strength": 99,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
@@ -43,15 +43,15 @@
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 118,
+        "stability": 137,
         "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 118,
+        "marking": 118,
         "offTheBall": 137,
-        "anticipation": 137,
+        "anticipation": 118,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
@@ -72,9 +72,9 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
@@ -87,14 +87,14 @@
     "career": [
       { "season": "2018/19", "clubName": "Juventus Next Gen", "apps": 25, "goals": 1 },
       { "season": "2019/20", "clubName": "Juventus Next Gen", "apps": 19, "goals": 0 },
-      { "season": "2020/21", "club": "juventus-1897" },
+      { "season": "2020/21", "club": "juventus-1897", "apps": 4, "goals": 0 },
       { "season": "2020/21", "clubName": "Juventus Next Gen", "apps": 18, "goals": 1 },
       { "season": "2021/22", "club": "cosenza-calcio-1914", "apps": 13, "goals": 0 },
-      { "season": "2021/22", "club": "lr-vicenza-1902" },
+      { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 15, "goals": 1 },
       { "season": "2022/23", "club": "cagliari-1920", "apps": 16, "goals": 0 },
       { "season": "2023/24", "club": "cagliari-1920", "apps": 15, "goals": 0 },
       { "season": "2024/25", "club": "modena-f-c-1912", "apps": 25, "goals": 2 },
-      { "season": "2025/26", "club": "u-c-sampdoria-1946" }
+      { "season": "2025/26", "club": "u-c-sampdoria-1946", "apps": 16, "goals": 1 }
     ]
   },
   "sources": [

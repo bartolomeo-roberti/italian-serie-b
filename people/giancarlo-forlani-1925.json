@@ -2,6 +2,7 @@
   "name": { "known": "Giancarlo Forlani" },
   "born": "1925",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -15,9 +16,9 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 194,
+        "dribbling": 175,
         "finishing": 213,
-        "longShots": 194,
+        "longShots": 175,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 137,
@@ -26,40 +27,40 @@
         "sliding": 80
       },
       "physical": {
-        "pace": 137,
+        "pace": 156,
         "acceleration": 156,
         "agility": 175,
-        "balance": 156,
+        "balance": 175,
         "strength": 137,
-        "stamina": 175,
-        "elevation": 118,
-        "reactions": 194,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 137,
+        "composure": 175,
+        "workRate": 118,
         "leadership": 137,
-        "flair": 194,
+        "flair": 175,
         "determination": 175,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 61,
         "offTheBall": 213,
-        "anticipation": 213,
+        "anticipation": 194,
         "vision": 156,
         "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +75,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -89,8 +90,8 @@
     "career": [
       { "season": "1943/44", "club": "mantova-1911-1911" },
       { "season": "1944/45", "club": "mantova-1911-1911" },
-      { "season": "1945/46", "club": "mantova-1911-1911" },
-      { "season": "1946/47", "club": "mantova-1911-1911" },
+      { "season": "1945/46", "club": "mantova-1911-1911", "apps": 3, "goals": 0 },
+      { "season": "1946/47", "club": "mantova-1911-1911", "apps": 21, "goals": 4 },
       { "season": "1947/48", "club": "pistoiese-fc-1921", "apps": 19, "goals": 2 },
       { "season": "1948/49", "club": "a-c-reggiana-1919-1919", "apps": 31, "goals": 13 },
       { "season": "1949/50", "club": "a-c-reggiana-1919-1919", "apps": 24, "goals": 6 },

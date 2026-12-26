@@ -2,7 +2,7 @@
   "name": { "known": "Stefano Moreo" },
   "born": "1993",
   "nationality": "ITA",
-  "appearance": { "height": 191 },
+  "appearance": { "height": 191, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -12,7 +12,7 @@
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 99,
         "finishing": 137,
         "longShots": 118,
@@ -21,7 +21,7 @@
         "crossing": 118,
         "heading": 213,
         "tackling": 118,
-        "sliding": 99
+        "sliding": 118
       },
       "physical": {
         "pace": 99,
@@ -38,25 +38,25 @@
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 118,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 118,
-        "offTheBall": 175,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -92,7 +92,7 @@
       { "season": "2015/16", "clubName": "Teramo Calcio 1913", "apps": 33, "goals": 6 },
       { "season": "2016/17", "club": "venezia-1907", "apps": 32, "goals": 10 },
       { "season": "2017/18", "club": "palermo-1900", "apps": 15, "goals": 0 },
-      { "season": "2017/18", "club": "venezia-1907" },
+      { "season": "2017/18", "club": "venezia-1907", "apps": 20, "goals": 3 },
       { "season": "2018/19", "club": "palermo-1900", "apps": 31, "goals": 6 },
       { "season": "2019/20", "club": "empoli-fc-1920", "apps": 15, "goals": 0 },
       { "season": "2020/21", "club": "empoli-fc-1920", "apps": 31, "goals": 4 },

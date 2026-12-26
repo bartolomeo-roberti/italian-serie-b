@@ -2,62 +2,62 @@
   "name": { "known": "Vasyl Pryima" },
   "born": "1991",
   "nationality": "UKR",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2014,
+    "primeYear": 2013,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 118,
+        "dribbling": 118,
+        "finishing": 80,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 137,
         "strength": 213,
-        "stamina": 175,
-        "elevation": 194,
-        "reactions": 156,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
-        "leadership": 137,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 118,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
+        "positioning": 156,
+        "marking": 175,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 137,
         "vision": 118,
         "decisions": 137,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -96,8 +96,8 @@
       { "season": "2016/17", "club": "frosinone-calcio-1928", "apps": 18, "goals": 1 },
       { "season": "2017/18", "clubName": "FC Zorya Luhansk", "apps": 9, "goals": 1 },
       { "season": "2018/19", "clubName": "Shakhter Soligorsk (- 2025)", "apps": 5, "goals": 0 },
-      { "season": "2018/19", "clubName": "Zorya Lugansk" },
-      { "season": "2019/20", "clubName": "FC Shakhtyor Salihorsk" },
+      { "season": "2018/19", "clubName": "Zorya Lugansk", "apps": 5, "goals": 0 },
+      { "season": "2019/20", "clubName": "FC Shakhtyor Salihorsk", "apps": 6, "goals": 0 },
       { "season": "2020/21", "clubName": "FC Karpaty Lviv" },
       { "season": "2020/21", "clubName": "FC Chornomorets Odesa", "apps": 6, "goals": 0 }
     ]

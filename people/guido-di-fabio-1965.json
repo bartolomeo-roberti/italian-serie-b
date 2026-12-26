@@ -2,12 +2,12 @@
   "name": { "known": "Guido Di Fabio" },
   "born": "1965",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1990,
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
@@ -18,46 +18,46 @@
         "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 213,
-        "sliding": 194
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
+        "agility": 99,
         "balance": 137,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 137,
-        "reactions": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 156,
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 80,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 194,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 194,
+        "positioning": 156,
+        "marking": 137,
         "offTheBall": 99,
-        "anticipation": 194,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -105,8 +105,8 @@
       { "season": "1998/99", "club": "fermana-fc-1920", "apps": 31, "goals": 1 },
       { "season": "1999/00", "club": "fermana-fc-1920", "apps": 35, "goals": 2 },
       { "season": "2000/01", "club": "fermana-fc-1920", "apps": 31, "goals": 3 },
-      { "season": "2001/02", "club": "pescara-1936" },
-      { "season": "2001/02", "clubName": "Fermana FC" },
+      { "season": "2001/02", "club": "pescara-1936", "apps": 16, "goals": 2 },
+      { "season": "2001/02", "clubName": "Fermana FC", "apps": 16, "goals": 0 },
       { "season": "2002/03", "club": "pescara-1936", "apps": 27, "goals": 1 },
       { "season": "2003/04", "clubName": "S.S. Chieti Calcio", "apps": 27, "goals": 0 }
     ]

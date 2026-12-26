@@ -2,26 +2,26 @@
   "name": { "known": "Urano Navarrini" },
   "born": "1945",
   "nationality": "ITA",
-  "appearance": { "height": 168 },
+  "appearance": { "height": 168, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1972,
+    "primeYear": 1971,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 194,
         "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
@@ -29,7 +29,7 @@
         "agility": 194,
         "balance": 175,
         "strength": 99,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 194,
+        "flair": 175,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 61,
-        "offTheBall": 175,
+        "marking": 80,
+        "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -88,7 +88,7 @@
       { "season": "1964/65", "club": "pistoiese-fc-1921", "apps": 18, "goals": 1 },
       { "season": "1965/66", "club": "milan-1899", "apps": 1, "goals": 0 },
       { "season": "1966/67", "club": "savona-fbc-1907", "apps": 22, "goals": 4 },
-      { "season": "1967/68", "club": "savona-fbc-1907" },
+      { "season": "1967/68", "club": "savona-fbc-1907", "apps": 24, "goals": 0 },
       { "season": "1968/69", "club": "taranto-sport-1927", "apps": 2, "goals": 0 },
       { "season": "1969/70", "clubName": "A.S.D.C. Verbania", "apps": 36, "goals": 5 },
       { "season": "1970/71", "club": "novara-calcio-1908", "apps": 17, "goals": 0 },

@@ -2,7 +2,7 @@
   "name": { "known": "Sofian Kiyine" },
   "born": "1997",
   "nationality": "MAR",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "medium" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -12,16 +12,16 @@
       { "position": "LAM", "level": 2 }
     ],
     "foot": "left",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2020,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 213,
         "finishing": 156,
         "longShots": 213,
-        "shortPassing": 156,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 175,
         "heading": 80,
@@ -30,15 +30,15 @@
       },
       "physical": {
         "pace": 175,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 118,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 99,
+        "elevation": 80,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
@@ -55,13 +55,13 @@
       "tactical": {
         "positioning": 137,
         "marking": 80,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -80,8 +80,8 @@
         "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
@@ -90,19 +90,19 @@
       }
     },
     "career": [
-      { "season": "2016/17", "club": "ac-chievoverona-1929" },
+      { "season": "2016/17", "club": "ac-chievoverona-1929", "apps": 7, "goals": 0 },
       { "season": "2017/18", "club": "u-s-salernitana-1919-1919", "apps": 23, "goals": 2 },
       { "season": "2018/19", "club": "ac-chievoverona-1929", "apps": 23, "goals": 0 },
       { "season": "2019/20", "club": "u-s-salernitana-1919-1919", "apps": 34, "goals": 10 },
       { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 13, "goals": 0 },
-      { "season": "2021/22", "club": "venezia-1907" },
-      { "season": "2022/23", "clubName": "Oud-Heverlee Leuven" },
-      { "season": "2022/23", "clubName": "Oud-Heverlee Leuven U23" },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 26, "goals": 1 },
+      { "season": "2022/23", "clubName": "Oud-Heverlee Leuven", "apps": 20, "goals": 2 },
+      { "season": "2022/23", "clubName": "Oud-Heverlee Leuven U23", "apps": 1, "goals": 0 },
       { "season": "2023/24", "clubName": "Oud-Heverlee Leuven", "apps": 7, "goals": 0 },
-      { "season": "2024/25", "club": "calcio-foggia-1920-1920" },
-      { "season": "2024/25", "club": "us-triestina-calcio-1918-1918" },
-      { "season": "2025/26", "clubName": "RRC Stockay Saint-Georges S/M" },
-      { "season": "2025/26", "club": "us-triestina-calcio-1918-1918" }
+      { "season": "2024/25", "club": "calcio-foggia-1920-1920", "apps": 9, "goals": 0 },
+      { "season": "2024/25", "club": "us-triestina-calcio-1918-1918", "apps": 3, "goals": 0 },
+      { "season": "2025/26", "clubName": "RRC Stockay Saint-Georges S/M", "apps": 12, "goals": 1 },
+      { "season": "2025/26", "club": "us-triestina-calcio-1918-1918", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

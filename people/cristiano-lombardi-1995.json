@@ -2,7 +2,7 @@
   "name": { "known": "Cristiano Lombardi" },
   "born": "1995",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -12,25 +12,25 @@
     ],
     "foot": "right",
     "stature": 118,
-    "primeYear": 2016,
+    "primeYear": 2019,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 194,
-        "finishing": 137,
-        "longShots": 118,
+        "finishing": 156,
+        "longShots": 137,
         "shortPassing": 137,
-        "longPassing": 99,
+        "longPassing": 118,
         "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 213,
         "balance": 156,
         "strength": 99,
         "stamina": 156,
@@ -45,23 +45,23 @@
         "leadership": 99,
         "flair": 194,
         "determination": 156,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 61,
-        "offTheBall": 156,
+        "offTheBall": 175,
         "anticipation": 137,
         "vision": 137,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,21 +78,21 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 99,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "2014/15", "club": "fc-trapani-1905-1905", "apps": 13, "goals": 0 },
       { "season": "2015/16", "club": "ssc-ancona-1905", "apps": 25, "goals": 4 },
       { "season": "2016/17", "club": "lazio-1900", "apps": 18, "goals": 1 },
-      { "season": "2017/18", "club": "benevento-calcio-1929" },
+      { "season": "2017/18", "club": "benevento-calcio-1929", "apps": 17, "goals": 0 },
       { "season": "2018/19", "club": "venezia-1907", "apps": 10, "goals": 0 },
       { "season": "2019/20", "club": "u-s-salernitana-1919-1919", "apps": 21, "goals": 5 },
       { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 3, "goals": 0 },

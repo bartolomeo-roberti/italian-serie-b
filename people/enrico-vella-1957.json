@@ -2,34 +2,35 @@
   "name": { "known": "Enrico Vella" },
   "born": "1957",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 1983,
+    "primeYear": 1982,
     "mainClub": "lazio-1900",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
         "finishing": 137,
-        "longShots": 156,
+        "longShots": 175,
         "shortPassing": 213,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 99,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 80,
         "tackling": 137,
-        "sliding": 137
+        "sliding": 118
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
         "agility": 156,
         "balance": 156,
-        "strength": 137,
+        "strength": 99,
         "stamina": 213,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -37,9 +38,9 @@
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 137,
-        "determination": 194,
+        "determination": 175,
         "aggression": 137,
         "bravery": 156,
         "stability": 156,
@@ -47,13 +48,13 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 99,
+        "positioning": 137,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 156,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 137
@@ -85,8 +86,8 @@
     },
     "career": [
       { "season": "1975/76", "club": "genoa-cfc-1893" },
-      { "season": "1976/77", "clubName": "U.S. Sestri Levante" },
-      { "season": "1977/78", "clubName": "A.S.D. Sanremese" },
+      { "season": "1976/77", "clubName": "U.S. Sestri Levante", "apps": 30, "goals": 0 },
+      { "season": "1977/78", "clubName": "A.S.D. Sanremese", "apps": 16, "goals": 2 },
       { "season": "1978/79", "clubName": "A.S.D. Sanremese", "apps": 31, "goals": 4 },
       { "season": "1979/80", "clubName": "A.S.D. Sanremese", "apps": 32, "goals": 10 },
       { "season": "1980/81", "club": "u-c-sampdoria-1946", "apps": 29, "goals": 0 },

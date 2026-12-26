@@ -2,6 +2,7 @@
   "name": { "known": "Vincenzo Montefusco" },
   "born": "1945",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -11,16 +12,16 @@
     "mainClub": "ssc-napoli-1926",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 99,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
         "longShots": 137,
         "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "longPassing": 213,
+        "crossing": 156,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 99,
@@ -28,35 +29,35 @@
         "agility": 137,
         "balance": 156,
         "strength": 137,
-        "stamina": 194,
+        "stamina": 156,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
+        "workRate": 175,
         "leadership": 156,
         "flair": 137,
-        "determination": 194,
-        "aggression": 137,
+        "determination": 175,
+        "aggression": 118,
         "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
+        "marking": 118,
         "offTheBall": 137,
         "anticipation": 175,
         "vision": 213,
         "decisions": 194,
         "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,13 +73,13 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -95,8 +96,8 @@
       { "season": "1970/71", "club": "calcio-foggia-1920-1920", "apps": 26, "goals": 2 },
       { "season": "1970/71", "club": "ssc-napoli-1926" },
       { "season": "1971/72", "club": "ssc-napoli-1926", "apps": 22, "goals": 1 },
-      { "season": "1972/73", "clubName": "Vicenza Calcio" },
-      { "season": "1972/73", "club": "ssc-napoli-1926" },
+      { "season": "1972/73", "clubName": "Vicenza Calcio", "apps": 26, "goals": 1 },
+      { "season": "1972/73", "club": "ssc-napoli-1926", "apps": 28, "goals": 1 },
       { "season": "1973/74", "club": "ssc-napoli-1926", "apps": 5, "goals": 0 },
       { "season": "1974/75", "club": "taranto-sport-1927", "apps": 16, "goals": 2 },
       { "season": "1975/76", "club": "ssc-napoli-1926" },

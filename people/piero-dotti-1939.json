@@ -2,7 +2,7 @@
   "name": { "known": "Piero Dotti" },
   "born": "1939",
   "nationality": "ITA",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -13,38 +13,38 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
+        "dribbling": 99,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
-        "heading": 175,
+        "longPassing": 156,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 156,
         "flair": 99,
-        "determination": 175,
+        "determination": 213,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 175,
-        "concentration": 213,
+        "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 194,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
         "bigGameTemperament": 175
       }
     },
@@ -97,8 +97,8 @@
       { "season": "1968/69", "club": "atalanta-1907", "apps": 16, "goals": 0 },
       { "season": "1969/70", "club": "atalanta-1907", "apps": 9, "goals": 0 },
       { "season": "1970/71", "club": "venezia-1907", "apps": 22, "goals": 0 },
-      { "season": "1970/71", "club": "aurora-pro-patria-1919-1919" },
-      { "season": "1971/72", "club": "venezia-1907" }
+      { "season": "1970/71", "club": "aurora-pro-patria-1919-1919", "apps": 11, "goals": 0 },
+      { "season": "1971/72", "club": "venezia-1907", "apps": 36, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,62 +2,62 @@
   "name": { "known": "Rodrigo Possebon" },
   "born": "1989",
   "nationality": "ITA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 80,
+    "stature": 42,
     "primeYear": 2008,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 175,
-        "finishing": 118,
-        "longShots": 118,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 213,
         "longPassing": 194,
         "crossing": 137,
-        "heading": 118,
-        "tackling": 42,
-        "sliding": 118
+        "heading": 61,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 99,
+        "acceleration": 118,
         "agility": 156,
         "balance": 137,
-        "strength": 61,
+        "strength": 80,
         "stamina": 118,
-        "elevation": 118,
+        "elevation": 80,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 80
       },
       "mental": {
-        "composure": 137,
-        "workRate": 118,
-        "leadership": 118,
+        "composure": 156,
+        "workRate": 99,
+        "leadership": 61,
         "flair": 156,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 80,
+        "stability": 99,
         "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 42,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 175,
+        "positioning": 99,
+        "marking": 61,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 213,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
       }
     },
     "career": [
@@ -93,11 +93,11 @@
       { "season": "2010/11", "clubName": "Santos F.C.", "apps": 8, "goals": 0 },
       { "season": "2011/12", "club": "lr-vicenza-1902", "apps": 0, "goals": 0 },
       { "season": "2012/13", "clubName": "Vicenza Calcio" },
-      { "season": "2012/13", "clubName": "Criciúma Esporte Clube" },
-      { "season": "2013/14", "clubName": "Mirassol Futebol Clube" },
-      { "season": "2013/14", "clubName": "Esporte Clube Juventude" },
-      { "season": "2014/15", "clubName": "Clube Náutico Capibaribe" },
-      { "season": "2016/17", "clubName": "União Recreativa dos Trabalhadores" }
+      { "season": "2012/13", "clubName": "Criciúma Esporte Clube", "apps": 9, "goals": 0 },
+      { "season": "2013/14", "clubName": "Mirassol Futebol Clube", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "clubName": "Esporte Clube Juventude", "apps": 7, "goals": 0 },
+      { "season": "2014/15", "clubName": "Clube Náutico Capibaribe", "apps": 2, "goals": 0 },
+      { "season": "2016/17", "clubName": "União Recreativa dos Trabalhadores", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,41 +2,42 @@
   "name": { "known": "Luigi Poli" },
   "born": "1930",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
     "foot": "right",
-    "stature": 80,
+    "stature": 99,
     "primeYear": 1954,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
+        "ballControl": 175,
+        "dribbling": 175,
         "finishing": 213,
         "longShots": 213,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
-        "heading": 118,
+        "crossing": 137,
+        "heading": 99,
         "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 118,
+        "pace": 137,
         "acceleration": 137,
-        "agility": 175,
-        "balance": 156,
+        "agility": 156,
+        "balance": 137,
         "strength": 118,
-        "stamina": 80,
+        "stamina": 118,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
+        "reactions": 137,
+        "flexibility": 137,
         "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 80,
+        "workRate": 118,
         "leadership": 118,
         "flair": 213,
         "determination": 137,
@@ -47,8 +48,8 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
+        "positioning": 118,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 175,
@@ -71,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
@@ -80,13 +81,13 @@
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1950/51", "club": "hellas-verona-1903", "apps": 3, "goals": 0 },
       { "season": "1952/53", "club": "hellas-verona-1903", "apps": 12, "goals": 3 },
-      { "season": "1953/54", "club": "hellas-verona-1903" },
+      { "season": "1953/54", "club": "hellas-verona-1903", "apps": 4, "goals": 1 },
       { "season": "1954/55", "club": "hellas-verona-1903", "apps": 21, "goals": 3 },
       { "season": "1955/56", "club": "hellas-verona-1903", "apps": 8, "goals": 1 },
       { "season": "1956/57", "club": "hellas-verona-1903", "apps": 3, "goals": 1 }

@@ -2,7 +2,7 @@
   "name": { "known": "Václav Koloušek" },
   "born": "1976",
   "nationality": "CZE",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -17,28 +17,28 @@
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 194,
+        "ballControl": 194,
+        "dribbling": 175,
         "finishing": 156,
         "longShots": 213,
         "shortPassing": 194,
-        "longPassing": 175,
+        "longPassing": 213,
         "crossing": 175,
         "heading": 80,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 194,
-        "balance": 175,
-        "strength": 99,
-        "stamina": 156,
-        "elevation": 99,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 80,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
         "composure": 175,
@@ -56,13 +56,13 @@
         "positioning": 137,
         "marking": 61,
         "offTheBall": 156,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 213,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -77,22 +77,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 118,
         "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1993/94", "clubName": "FK Mladá Boleslav" },
+      { "season": "1993/94", "clubName": "FK Mladá Boleslav", "apps": 19, "goals": 4 },
       { "season": "1995/96", "clubName": "Dukla Prague" },
-      { "season": "1996/97", "clubName": "FK Příbram" },
+      { "season": "1996/97", "clubName": "FK Příbram", "apps": 27, "goals": 18 },
       { "season": "1997/98", "club": "u-s-salernitana-1919-1919", "apps": 18, "goals": 1 },
       { "season": "1998/99", "club": "u-s-salernitana-1919-1919", "apps": 8, "goals": 1 },
       { "season": "1999/00", "club": "fermana-fc-1920" },

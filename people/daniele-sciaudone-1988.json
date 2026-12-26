@@ -2,26 +2,26 @@
   "name": { "known": "Daniele Sciaudone" },
   "born": "1988",
   "nationality": "ITA",
-  "appearance": { "height": 183 },
+  "appearance": { "height": 183, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2013,
+    "primeYear": 2016,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 137,
         "finishing": 118,
-        "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 99,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
@@ -30,17 +30,17 @@
         "balance": 156,
         "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 194,
-        "flair": 118,
-        "determination": 194,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
@@ -49,12 +49,12 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
-        "offTheBall": 156,
+        "marking": 137,
+        "offTheBall": 137,
         "anticipation": 156,
         "vision": 156,
         "decisions": 156,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 156
@@ -72,21 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2005/06", "clubName": "Tritium Calcio 1908" },
-      { "season": "2006/07", "clubName": "Tritium Calcio 1908" },
+      { "season": "2005/06", "clubName": "Tritium Calcio 1908", "apps": 24, "goals": 1 },
+      { "season": "2006/07", "clubName": "Tritium Calcio 1908", "apps": 24, "goals": 1 },
       { "season": "2007/08", "club": "taranto-sport-1927", "apps": 3, "goals": 0 },
       { "season": "2008/09", "club": "taranto-sport-1927", "apps": 21, "goals": 1 },
       { "season": "2009/10", "clubName": "Foligno Calcio", "apps": 31, "goals": 7 },
@@ -95,9 +95,9 @@
       { "season": "2012/13", "club": "ssc-bari-1908", "apps": 35, "goals": 4 },
       { "season": "2013/14", "club": "ssc-bari-1908", "apps": 40, "goals": 5 },
       { "season": "2014/15", "club": "ssc-bari-1908", "apps": 19, "goals": 2 },
-      { "season": "2014/15", "club": "catania-1908" },
+      { "season": "2014/15", "club": "catania-1908", "apps": 18, "goals": 2 },
       { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 16, "goals": 0 },
-      { "season": "2015/16", "club": "spezia-calcio-1906" },
+      { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 21, "goals": 3 },
       { "season": "2016/17", "club": "spezia-calcio-1906", "apps": 31, "goals": 2 },
       { "season": "2017/18", "club": "novara-calcio-1908", "apps": 33, "goals": 1 },
       { "season": "2018/19", "club": "cosenza-calcio-1914", "apps": 16, "goals": 5 },
@@ -105,8 +105,8 @@
       { "season": "2020/21", "club": "cosenza-calcio-1914", "apps": 35, "goals": 1 },
       { "season": "2021/22", "club": "a-c-reggiana-1919-1919", "apps": 36, "goals": 2 },
       { "season": "2022/23", "club": "a-c-reggiana-1919-1919", "apps": 14, "goals": 0 },
-      { "season": "2023/24", "clubName": "Calcio Brusaporto" },
-      { "season": "2023/24", "club": "fidelis-andria-2018-1920" }
+      { "season": "2023/24", "clubName": "Calcio Brusaporto", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "club": "fidelis-andria-2018-1920", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

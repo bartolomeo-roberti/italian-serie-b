@@ -2,6 +2,7 @@
   "name": { "known": "Michael Hatz" },
   "born": "1970",
   "nationality": "AUT",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,35 +13,35 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 118,
+        "dribbling": 118,
+        "finishing": 80,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 80,
+        "crossing": 118,
         "heading": 213,
         "tackling": 213,
         "sliding": 175
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 194,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 156,
         "flair": 118,
-        "determination": 194,
-        "aggression": 175,
+        "determination": 175,
+        "aggression": 194,
         "bravery": 194,
         "stability": 156,
         "concentration": 156,
@@ -48,15 +49,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 194,
+        "marking": 213,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 137,
+        "professionalism": 156,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -93,7 +94,7 @@
       { "season": "1996/97", "club": "a-c-reggiana-1919-1919", "apps": 25, "goals": 0 },
       { "season": "1997/98", "club": "a-c-reggiana-1919-1919", "apps": 1, "goals": 0 },
       { "season": "1998/99", "club": "lecce-1908" },
-      { "season": "1998/99", "clubName": "SK Rapid Wien" },
+      { "season": "1998/99", "clubName": "SK Rapid Wien", "apps": 27, "goals": 1 },
       { "season": "1999/00", "clubName": "SK Rapid Wien", "apps": 25, "goals": 3 },
       { "season": "2000/01", "clubName": "SK Rapid Wien", "apps": 30, "goals": 0 },
       { "season": "2001/02", "clubName": "Admira Wacker", "apps": 28, "goals": 1 },

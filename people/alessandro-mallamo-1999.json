@@ -2,7 +2,7 @@
   "name": { "known": "Alessandro Mallamo" },
   "born": "1999",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,52 +12,52 @@
     "mainClub": "fc-sudtirol-1974",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 99,
-        "longShots": 99,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 80,
-        "tackling": 118,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 156,
-        "balance": 137,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 175,
         "strength": 80,
-        "stamina": 156,
-        "elevation": 80,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 118
+        "stamina": 194,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 99,
-        "flair": 137,
-        "determination": 213,
-        "aggression": 99,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 99,
-        "offTheBall": 137,
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
         "anticipation": 137,
         "vision": 156,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 213,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 175,
-        "roleLearning": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
         "consistency": 118,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -92,7 +92,7 @@
       { "season": "2022/23", "club": "ssc-bari-1908", "apps": 27, "goals": 0 },
       { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 10, "goals": 0 },
       { "season": "2024/25", "club": "fc-sudtirol-1974", "apps": 12, "goals": 1 },
-      { "season": "2025/26", "club": "fc-sudtirol-1974" }
+      { "season": "2025/26", "club": "fc-sudtirol-1974", "apps": 10, "goals": 0 }
     ]
   },
   "sources": [

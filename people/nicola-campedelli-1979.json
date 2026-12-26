@@ -2,7 +2,7 @@
   "name": { "known": "Nicola Campedelli" },
   "born": "1979",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -13,15 +13,15 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 137,
+        "dribbling": 137,
+        "finishing": 156,
         "longShots": 175,
         "shortPassing": 213,
-        "longPassing": 194,
+        "longPassing": 213,
         "crossing": 156,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 99,
@@ -30,33 +30,33 @@
         "balance": 156,
         "strength": 137,
         "stamina": 194,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
-        "leadership": 175,
-        "flair": 156,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 156,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 213,
         "decisions": 175,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -72,22 +72,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1997/98", "clubName": "AC Cesena" },
       { "season": "1998/99", "clubName": "AC Cesena" },
-      { "season": "1998/99", "clubName": "S.S.D. Castel San Pietro Terme Calcio" },
+      { "season": "1998/99", "clubName": "S.S.D. Castel San Pietro Terme Calcio", "apps": 32, "goals": 3 },
       { "season": "1999/00", "club": "ac-cesena", "apps": 34, "goals": 4 },
       { "season": "2000/01", "club": "u-s-salernitana-1919-1919", "apps": 33, "goals": 2 },
       { "season": "2001/02", "club": "u-s-salernitana-1919-1919", "apps": 35, "goals": 2 },

@@ -2,23 +2,23 @@
   "name": { "known": "Paolino Stanzial" },
   "born": "1948",
   "nationality": "ITA",
-  "appearance": { "height": 172 },
+  "appearance": { "height": 172, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1974,
+    "primeYear": 1973,
     "mainClub": "taranto-sport-1927",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 118,
         "dribbling": 80,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
@@ -27,37 +27,37 @@
         "pace": 137,
         "acceleration": 118,
         "agility": 118,
-        "balance": 137,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 156,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 156
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 80,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 80,
-        "anticipation": 137,
-        "vision": 99,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -95,7 +95,7 @@
       { "season": "1974/75", "club": "taranto-sport-1927", "apps": 33, "goals": 1 },
       { "season": "1975/76", "club": "lucchese-1905-1905", "apps": 37, "goals": 0 },
       { "season": "1976/77", "club": "piacenza-1919", "apps": 36, "goals": 1 },
-      { "season": "1977/78", "club": "piacenza-1919" }
+      { "season": "1977/78", "club": "piacenza-1919", "apps": 36, "goals": 1 }
     ]
   },
   "sources": [

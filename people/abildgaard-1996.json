@@ -21,25 +21,25 @@
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
-        "finishing": 80,
-        "longShots": 118,
+        "finishing": 118,
+        "longShots": 137,
         "shortPassing": 175,
-        "longPassing": 175,
+        "longPassing": 213,
         "crossing": 118,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
-        "balance": 175,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
         "strength": 213,
         "stamina": 194,
-        "elevation": 213,
+        "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 175
@@ -47,25 +47,25 @@
       "mental": {
         "composure": 156,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 118,
         "determination": 175,
-        "aggression": 194,
-        "bravery": 194,
-        "stability": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
+        "positioning": 175,
+        "marking": 156,
         "offTheBall": 118,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 156,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -82,15 +82,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -98,12 +98,12 @@
       { "season": "2016/17", "clubName": "Aalborg BK", "apps": 7, "goals": 0 },
       { "season": "2017/18", "clubName": "Aalborg BK", "apps": 10, "goals": 0 },
       { "season": "2018/19", "clubName": "Aalborg BK", "apps": 23, "goals": 1 },
-      { "season": "2019/20", "clubName": "Aalborg BK" },
-      { "season": "2019/20", "clubName": "Rubin Kazan" },
+      { "season": "2019/20", "clubName": "Aalborg BK", "apps": 11, "goals": 1 },
+      { "season": "2019/20", "clubName": "Rubin Kazan", "apps": 11, "goals": 0 },
       { "season": "2020/21", "clubName": "Rubin Kazan", "apps": 28, "goals": 0 },
       { "season": "2021/22", "clubName": "Rubin Kazan", "apps": 20, "goals": 1 },
-      { "season": "2022/23", "clubName": "Celtic FC" },
-      { "season": "2022/23", "club": "hellas-verona-1903" },
+      { "season": "2022/23", "clubName": "Celtic FC", "apps": 6, "goals": 0 },
+      { "season": "2022/23", "club": "hellas-verona-1903", "apps": 13, "goals": 1 },
       { "season": "2023/24", "club": "como-1907", "apps": 28, "goals": 2 },
       { "season": "2024/25", "club": "pisa-sc-1909", "apps": 24, "goals": 0 },
       { "season": "2025/26", "club": "u-c-sampdoria-1946", "apps": 29, "goals": 1 }

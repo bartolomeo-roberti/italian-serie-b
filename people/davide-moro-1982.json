@@ -2,22 +2,22 @@
   "name": { "known": "Davide Moro" },
   "born": "1982",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 175,
-    "primeYear": 2013,
+    "primeYear": 2012,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 99,
+        "dribbling": 137,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 137,
         "heading": 137,
         "tackling": 175,
@@ -25,12 +25,12 @@
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
+        "acceleration": 99,
         "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
@@ -39,7 +39,7 @@
         "composure": 156,
         "workRate": 213,
         "leadership": 194,
-        "flair": 80,
+        "flair": 118,
         "determination": 194,
         "aggression": 156,
         "bravery": 175,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
         "communication": 175,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,8 +78,8 @@
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 213,
+        "roleLearning": 175,
+        "consistency": 194,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -99,10 +99,10 @@
       { "season": "2011/12", "club": "empoli-fc-1920", "apps": 37, "goals": 0 },
       { "season": "2012/13", "club": "empoli-fc-1920", "apps": 39, "goals": 3 },
       { "season": "2013/14", "club": "empoli-fc-1920", "apps": 20, "goals": 1 },
-      { "season": "2014/15", "club": "empoli-fc-1920" },
+      { "season": "2014/15", "club": "empoli-fc-1920", "apps": 4, "goals": 0 },
       { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 37, "goals": 0 },
       { "season": "2016/17", "club": "u-s-salernitana-1919-1919", "apps": 1, "goals": 0 },
-      { "season": "2017/18", "club": "us-cremonese-1903" }
+      { "season": "2017/18", "club": "us-cremonese-1903", "apps": 18, "goals": 2 }
     ]
   },
   "sources": [

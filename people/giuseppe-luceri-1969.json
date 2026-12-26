@@ -2,7 +2,7 @@
   "name": { "known": "Giuseppe Luceri" },
   "born": "1969",
   "nationality": "ITA",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
+        "dribbling": 118,
+        "finishing": 80,
         "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 156,
-        "tackling": 156,
-        "sliding": 156
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 137,
-        "strength": 156,
+        "strength": 194,
         "stamina": 156,
-        "elevation": 137,
-        "reactions": 137,
+        "elevation": 194,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 61,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 213,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 194,
+        "marking": 213,
         "offTheBall": 118,
-        "anticipation": 137,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,7 +99,7 @@
       { "season": "1997/98", "club": "ssc-ancona-1905", "apps": 24, "goals": 0 },
       { "season": "1999/00", "clubName": "A.S. Fasano", "apps": 18, "goals": 1 },
       { "season": "2000/01", "club": "as-gubbio-1910-1913", "apps": 19, "goals": 1 },
-      { "season": "2002/03", "clubName": "F.C.D. Pro Vasto" },
+      { "season": "2002/03", "clubName": "F.C.D. Pro Vasto", "apps": 13, "goals": 1 },
       { "season": "2004/05", "clubName": "A.S.D. Nardò Calcio" },
       { "season": "2005/06", "clubName": "A.S. Bisceglie Calcio 1913" },
       { "season": "2007/08", "clubName": "Unione Sportiva Dilettantistica Audace Cerignola" },

@@ -2,7 +2,7 @@
   "name": { "known": "Enrico Pionetti" },
   "born": "1955",
   "nationality": "ITA",
-  "appearance": { "height": 191 },
+  "appearance": { "height": 191, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
@@ -24,32 +24,32 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 80,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 156,
         "balance": 137,
         "strength": 156,
-        "stamina": 99,
-        "elevation": 156,
+        "stamina": 137,
+        "elevation": 175,
         "reactions": 194,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 137,
         "leadership": 137,
-        "flair": 23,
+        "flair": 42,
         "determination": 175,
-        "aggression": 80,
+        "aggression": 99,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 7,
+        "marking": 23,
         "offTheBall": 7,
         "anticipation": 175,
         "vision": 61,
@@ -67,8 +67,8 @@
         "aerialCommand": 175,
         "oneOnOnes": 213,
         "gkPositioning": 194,
-        "distribution": 80,
-        "sweeping": 61,
+        "distribution": 99,
+        "sweeping": 118,
         "penaltySaving": 175
       },
       "intangibles": {
@@ -85,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "1973/74", "club": "u-c-sampdoria-1946" },
+      { "season": "1973/74", "club": "u-c-sampdoria-1946", "apps": 1, "goals": 0 },
       { "season": "1974/75", "club": "u-c-sampdoria-1946" },
       { "season": "1975/76", "club": "u-c-sampdoria-1946" },
       { "season": "1976/77", "club": "u-c-sampdoria-1946" },

@@ -13,60 +13,61 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "otherPositions": [
-      { "position": "CMF", "level": 3 }
+      { "position": "CMF", "level": 3 },
+      { "position": "CDF", "level": 1 }
     ],
     "foot": "left",
     "stature": 118,
-    "primeYear": 2020,
-    "mainClub": "venezia-1907",
+    "primeYear": 2022,
+    "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 137,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "shortPassing": 213,
+        "longPassing": 156,
         "crossing": 137,
         "heading": 80,
         "tackling": 118,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 137,
         "strength": 80,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 80,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 99
       },
       "mental": {
-        "composure": 175,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 194,
-        "aggression": 118,
-        "bravery": 118,
+        "composure": 194,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,16 +82,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 213,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 118,
-        "sportsmanship": 194,
-        "roleLearning": 175,
-        "consistency": 137,
-        "ambition": 213,
-        "bigGameTemperament": 137
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -98,12 +99,12 @@
       { "season": "2017/18", "clubName": "Stabæk Fotball", "apps": 11, "goals": 0 },
       { "season": "2018/19", "clubName": "Stabæk Fotball", "apps": 29, "goals": 4 },
       { "season": "2019/20", "clubName": "Stabæk Fotball", "apps": 24, "goals": 5 },
-      { "season": "2020/21", "clubName": "Stabæk Fotball" },
-      { "season": "2021/22", "clubName": "CSKA Moscow" },
-      { "season": "2021/22", "club": "u-s-salernitana-1919-1919" },
+      { "season": "2020/21", "clubName": "Stabæk Fotball", "apps": 13, "goals": 2 },
+      { "season": "2021/22", "clubName": "CSKA Moscow", "apps": 8, "goals": 1 },
+      { "season": "2021/22", "club": "u-s-salernitana-1919-1919", "apps": 11, "goals": 0 },
       { "season": "2022/23", "club": "u-s-salernitana-1919-1919", "apps": 24, "goals": 0 },
-      { "season": "2023/24", "club": "u-s-salernitana-1919-1919" },
-      { "season": "2024/25", "club": "frosinone-calcio-1928" },
+      { "season": "2023/24", "club": "u-s-salernitana-1919-1919", "apps": 12, "goals": 0 },
+      { "season": "2024/25", "club": "frosinone-calcio-1928", "apps": 12, "goals": 3 },
       { "season": "2025/26", "club": "venezia-1907", "apps": 11, "goals": 0 },
       { "season": "2026/27", "club": "venezia-1907" }
     ]

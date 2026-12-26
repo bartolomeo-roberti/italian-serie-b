@@ -2,13 +2,13 @@
   "name": { "known": "Leonardo Migliónico" },
   "born": "1980",
   "nationality": "URU",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 156,
-    "primeYear": 2008,
+    "stature": 137,
+    "primeYear": 2009,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
@@ -18,29 +18,29 @@
         "longShots": 118,
         "shortPassing": 156,
         "longPassing": 156,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 80,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
-        "acceleration": 194,
+        "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 99,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
+        "workRate": 175,
         "leadership": 137,
         "flair": 137,
-        "determination": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 156,
         "stability": 156,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 156,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
@@ -97,7 +97,7 @@
       { "season": "2012/13", "club": "lecce-1908" },
       { "season": "2012/13", "clubName": "Racing Club", "apps": 9, "goals": 0 },
       { "season": "2013/14", "clubName": "Racing Club", "apps": 9, "goals": 0 },
-      { "season": "2014/15", "clubName": "Club Atlético 3 de Febrero" }
+      { "season": "2014/15", "clubName": "Club Atlético 3 de Febrero", "apps": 7, "goals": 1 }
     ]
   },
   "sources": [

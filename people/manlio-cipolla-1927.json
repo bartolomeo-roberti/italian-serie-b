@@ -2,29 +2,30 @@
   "name": { "known": "Manlio Cipolla" },
   "born": "1927",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1949,
+    "primeYear": 1947,
     "mainClub": "us-alessandria-calcio-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 175,
+        "dribbling": 156,
         "finishing": 156,
         "longShots": 213,
         "shortPassing": 213,
-        "longPassing": 156,
+        "longPassing": 175,
         "crossing": 137,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 137,
+        "pace": 99,
+        "acceleration": 118,
         "agility": 137,
         "balance": 137,
         "strength": 118,
@@ -32,31 +33,31 @@
         "elevation": 118,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
         "workRate": 137,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 137,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 42,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 213,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,19 +74,19 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1943/44", "clubName": "Inter Milan" },
-      { "season": "1945/46", "clubName": "Inter Milan" },
+      { "season": "1945/46", "clubName": "Inter Milan", "apps": 1, "goals": 0 },
       { "season": "1946/47", "club": "como-1907", "apps": 38, "goals": 8 },
       { "season": "1947/48", "club": "como-1907", "apps": 22, "goals": 3 },
       { "season": "1948/49", "club": "a-c-perugia-calcio-1905" },

@@ -2,6 +2,7 @@
   "name": { "known": "Marino Bergamasco" },
   "born": "1925",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 118,
         "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
-        "balance": 156,
-        "strength": 175,
+        "balance": 137,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 80,
         "determination": 213,
-        "aggression": 175,
+        "aggression": 137,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,18 +74,18 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1945/46", "club": "siena-fc-1904" },
+      { "season": "1945/46", "club": "siena-fc-1904", "apps": 19, "goals": 2 },
       { "season": "1946/47", "club": "us-triestina-calcio-1918-1918", "apps": 17, "goals": 1 },
       { "season": "1947/48", "clubName": "A.S. Pro Gorizia", "apps": 32, "goals": 3 },
       { "season": "1949/50", "club": "udinese-1896", "apps": 32, "goals": 2 },
@@ -93,7 +94,7 @@
       { "season": "1952/53", "club": "fc-valdagno", "apps": 9, "goals": 0 },
       { "season": "1953/54", "club": "fc-valdagno" },
       { "season": "1954/55", "club": "ac-pavia-1911-ssd-1911", "apps": 10, "goals": 0 },
-      { "season": "1956/57", "club": "pistoiese-fc-1921" }
+      { "season": "1956/57", "club": "pistoiese-fc-1921", "apps": 12, "goals": 2 }
     ]
   },
   "coach": {

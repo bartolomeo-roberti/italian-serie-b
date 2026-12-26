@@ -2,7 +2,7 @@
   "name": { "known": "Francesco Renzetti" },
   "born": "1988",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
@@ -12,23 +12,23 @@
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 137,
+        "dribbling": 137,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 213,
         "heading": 99,
-        "tackling": 175,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 156,
         "balance": 156,
-        "strength": 137,
+        "strength": 118,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
@@ -36,28 +36,28 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 137,
         "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,20 +73,20 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
+        "consistency": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2004/05", "club": "genoa-cfc-1893" },
-      { "season": "2005/06", "club": "genoa-cfc-1893" },
+      { "season": "2005/06", "club": "genoa-cfc-1893", "apps": 1, "goals": 0 },
       { "season": "2006/07", "club": "lucchese-1905-1905", "apps": 27, "goals": 0 },
       { "season": "2007/08", "club": "lucchese-1905-1905", "apps": 25, "goals": 0 },
       { "season": "2008/09", "club": "u-c-albinoleffe-1998", "apps": 39, "goals": 1 },
@@ -101,7 +101,7 @@
       { "season": "2017/18", "club": "us-cremonese-1903", "apps": 38, "goals": 0 },
       { "season": "2018/19", "club": "us-cremonese-1903", "apps": 16, "goals": 0 },
       { "season": "2019/20", "club": "ac-chievoverona-1929", "apps": 17, "goals": 0 },
-      { "season": "2019/20", "club": "us-cremonese-1903" },
+      { "season": "2019/20", "club": "us-cremonese-1903", "apps": 6, "goals": 0 },
       { "season": "2020/21", "club": "ac-chievoverona-1929", "apps": 30, "goals": 0 },
       { "season": "2021/22", "club": "modena-f-c-1912", "apps": 14, "goals": 0 },
       { "season": "2022/23", "club": "modena-f-c-1912", "apps": 18, "goals": 0 }

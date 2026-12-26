@@ -2,26 +2,26 @@
   "name": { "known": "Moustapha Seck" },
   "born": "1996",
   "nationality": "ESP",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "dark" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 2023,
-    "mainClub": "empoli-fc-1920",
+    "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 137,
-        "finishing": 80,
-        "longShots": 80,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 137
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
@@ -29,35 +29,35 @@
         "agility": 175,
         "balance": 156,
         "strength": 137,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 118,
-        "workRate": 194,
-        "leadership": 118,
+        "workRate": 175,
+        "leadership": 99,
         "flair": 118,
         "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 118,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 118,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 118,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 99,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,28 +72,28 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 194,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 99
       }
     },
     "career": [
-      { "season": "2016/17", "club": "ac-carpi-1909" },
+      { "season": "2016/17", "club": "ac-carpi-1909", "apps": 3, "goals": 0 },
       { "season": "2017/18", "club": "empoli-fc-1920", "apps": 6, "goals": 0 },
       { "season": "2018/19", "clubName": "Almere City FC", "apps": 27, "goals": 0 },
-      { "season": "2019/20", "club": "us-livorno-1915-1915" },
+      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 11, "goals": 0 },
       { "season": "2020/21", "clubName": "Leixões SC" },
       { "season": "2021/22", "clubName": "Leixões SC", "apps": 32, "goals": 1 },
       { "season": "2022/23", "clubName": "Portimonense SAD", "apps": 29, "goals": 0 },
       { "season": "2023/24", "clubName": "Portimonense SAD", "apps": 19, "goals": 0 },
-      { "season": "2024/25", "clubName": "Neftchi PFK" },
+      { "season": "2024/25", "clubName": "Neftchi PFK", "apps": 4, "goals": 0 },
       { "season": "2024/25", "clubName": "Portimonense SAD" },
       { "season": "2025/26", "clubName": "Neftchi PFK", "apps": 30, "goals": 0 }
     ]

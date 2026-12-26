@@ -2,7 +2,7 @@
   "name": { "known": "Aly Mallé" },
   "born": "1998",
   "nationality": "MLI",
-  "appearance": { "height": 176 },
+  "appearance": { "height": 176, "skinTone": "dark" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -19,52 +19,52 @@
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 213,
-        "finishing": 61,
-        "longShots": 61,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 118,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 232,
+        "acceleration": 232,
         "agility": 194,
         "balance": 137,
-        "strength": 118,
+        "strength": 99,
         "stamina": 137,
-        "elevation": 118,
+        "elevation": 80,
         "reactions": 137,
-        "flexibility": 137,
-        "robustness": 118
+        "flexibility": 156,
+        "robustness": 99
       },
       "mental": {
-        "composure": 118,
+        "composure": 80,
         "workRate": 118,
-        "leadership": 118,
+        "leadership": 61,
         "flair": 175,
         "determination": 118,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "aggression": 99,
+        "bravery": 80,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 137,
+        "positioning": 99,
+        "marking": 61,
+        "offTheBall": 156,
         "anticipation": 118,
         "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 80,
-        "gameManagement": 118
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -80,29 +80,29 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 99,
         "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 99,
+        "consistency": 80,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 80
       }
     },
     "career": [
-      { "season": "2016/17", "clubName": "Granada CF" },
+      { "season": "2016/17", "clubName": "Granada CF", "apps": 11, "goals": 0 },
       { "season": "2017/18", "club": "udinese-1896" },
       { "season": "2018/19", "club": "udinese-1896" },
       { "season": "2019/20", "club": "udinese-1896" },
       { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898" },
-      { "season": "2021/22", "clubName": "Erzurumspor FK" },
+      { "season": "2021/22", "clubName": "Erzurumspor FK", "apps": 21, "goals": 2 },
       { "season": "2022/23", "clubName": "Ankara Keciörengücü" },
       { "season": "2022/23", "clubName": "Yeni Malatyaspor" },
-      { "season": "2023/24", "clubName": "SC Otelul Galati" },
+      { "season": "2023/24", "clubName": "SC Otelul Galati", "apps": 13, "goals": 1 },
       { "season": "2024/25", "clubName": "SC Oțelul Galați" },
-      { "season": "2025/26", "clubName": "Sivasspor" }
+      { "season": "2025/26", "clubName": "Sivasspor", "apps": 25, "goals": 0 }
     ]
   },
   "sources": [

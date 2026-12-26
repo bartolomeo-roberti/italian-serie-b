@@ -2,7 +2,7 @@
   "name": { "known": "Felice Centofanti" },
   "born": "1969",
   "nationality": "ITA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -14,50 +14,50 @@
       "technical": {
         "ballControl": 99,
         "dribbling": 99,
-        "finishing": 137,
+        "finishing": 156,
         "longShots": 213,
-        "shortPassing": 137,
-        "longPassing": 156,
-        "crossing": 194,
-        "heading": 80,
-        "tackling": 156,
-        "sliding": 156
+        "shortPassing": 99,
+        "longPassing": 137,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 175,
         "acceleration": 156,
         "agility": 137,
-        "balance": 137,
-        "strength": 137,
+        "balance": 156,
+        "strength": 175,
         "stamina": 213,
-        "elevation": 80,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
-        "leadership": 137,
+        "workRate": 194,
+        "leadership": 156,
         "flair": 137,
-        "determination": 175,
+        "determination": 194,
         "aggression": 194,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 156,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 137,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 118,
         "decisions": 137,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -97,14 +97,14 @@
       { "season": "1994/95", "club": "ssc-ancona-1905", "apps": 27, "goals": 4 },
       { "season": "1995/96", "clubName": "Inter Milan", "apps": 9, "goals": 1 },
       { "season": "1996/97", "club": "genoa-cfc-1893", "apps": 34, "goals": 5 },
-      { "season": "1997/98", "club": "genoa-cfc-1893" },
-      { "season": "1997/98", "club": "s-c-ravenna-sport-1913" },
+      { "season": "1997/98", "club": "genoa-cfc-1893", "apps": 4, "goals": 0 },
+      { "season": "1997/98", "club": "s-c-ravenna-sport-1913", "apps": 25, "goals": 3 },
       { "season": "1998/99", "club": "s-c-ravenna-sport-1913", "apps": 17, "goals": 1 },
       { "season": "1999/00", "club": "s-c-ravenna-sport-1913", "apps": 26, "goals": 3 },
       { "season": "2000/01", "club": "calcio-padova-1910", "apps": 29, "goals": 14 },
       { "season": "2001/02", "club": "calcio-padova-1910", "apps": 28, "goals": 7 },
       { "season": "2002/03", "club": "calcio-padova-1910", "apps": 8, "goals": 1 },
-      { "season": "2004/05", "clubName": "Bassano Virtus 55 S.T." }
+      { "season": "2004/05", "clubName": "Bassano Virtus 55 S.T.", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

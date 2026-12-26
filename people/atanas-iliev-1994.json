@@ -2,7 +2,7 @@
   "name": { "known": "Atanas Iliev" },
   "born": "1994",
   "nationality": "BUL",
-  "appearance": { "height": 189 },
+  "appearance": { "height": 189, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
@@ -12,52 +12,52 @@
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 213,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 194,
         "longShots": 156,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 213,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 118,
-        "balance": 137,
-        "strength": 194,
+        "agility": 137,
+        "balance": 156,
+        "strength": 213,
         "stamina": 156,
-        "elevation": 194,
+        "elevation": 213,
         "reactions": 175,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 118,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 137,
         "determination": 194,
-        "aggression": 137,
-        "bravery": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 61,
-        "offTheBall": 213,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 118,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,20 +74,20 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 99,
-        "adaptability": 118,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 175,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "Cherno More Varna" },
-      { "season": "2012/13", "clubName": "PFC Cherno More Varna" },
-      { "season": "2013/14", "clubName": "PFC Cherno More Varna" },
+      { "season": "2011/12", "clubName": "Cherno More Varna", "apps": 2, "goals": 1 },
+      { "season": "2012/13", "clubName": "PFC Cherno More Varna", "apps": 4, "goals": 0 },
+      { "season": "2013/14", "clubName": "PFC Cherno More Varna", "apps": 9, "goals": 1 },
       { "season": "2014/15", "clubName": "PFC Dobrudzha Dobrich", "apps": 28, "goals": 17 },
       { "season": "2015/16", "clubName": "PFC Montana", "apps": 30, "goals": 5 },
       { "season": "2016/17", "clubName": "Montana", "apps": 20, "goals": 4 },
@@ -96,9 +96,9 @@
       { "season": "2019/20", "clubName": "Montana", "apps": 20, "goals": 14 },
       { "season": "2020/21", "clubName": "Botev Plovdiv", "apps": 28, "goals": 16 },
       { "season": "2021/22", "club": "ascoli-calcio-1898-fc-1898", "apps": 29, "goals": 2 },
-      { "season": "2022/23", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2022/23", "club": "ascoli-calcio-1898-fc-1898", "apps": 19, "goals": 2 },
       { "season": "2023/24", "clubName": "Cherno More Varna", "apps": 34, "goals": 12 },
-      { "season": "2024/25", "clubName": "Anorthosis Famagusta" },
+      { "season": "2024/25", "clubName": "Anorthosis Famagusta", "apps": 19, "goals": 4 },
       { "season": "2025/26", "clubName": "CSKA 1948", "apps": 33, "goals": 6 }
     ]
   },

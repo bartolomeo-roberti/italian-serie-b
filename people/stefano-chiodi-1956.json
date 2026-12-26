@@ -2,26 +2,26 @@
   "name": { "known": "Stefano Chiodi" },
   "born": "1956",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 194,
-    "primeYear": 1978,
+    "stature": 175,
+    "primeYear": 1979,
     "mainClub": "lazio-1900",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 118,
+        "dribbling": 137,
         "finishing": 213,
         "longShots": 175,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 99,
         "heading": 213,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
@@ -29,15 +29,15 @@
         "agility": 156,
         "balance": 175,
         "strength": 194,
-        "stamina": 156,
-        "elevation": 194,
+        "stamina": 99,
+        "elevation": 213,
         "reactions": 194,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 194,
-        "workRate": 137,
+        "workRate": 99,
         "leadership": 137,
         "flair": 156,
         "determination": 175,
@@ -49,7 +49,7 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 61,
+        "marking": 80,
         "offTheBall": 213,
         "anticipation": 194,
         "vision": 137,
@@ -72,21 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 175
       }
     },
     "career": [
       { "season": "1974/75", "club": "bologna-1909" },
-      { "season": "1974/75", "clubName": "S.S. Teramo Calcio" },
+      { "season": "1974/75", "clubName": "S.S. Teramo Calcio", "apps": 28, "goals": 8 },
       { "season": "1975/76", "club": "bologna-1909", "apps": 22, "goals": 8 },
       { "season": "1976/77", "club": "bologna-1909", "apps": 25, "goals": 5 },
       { "season": "1977/78", "club": "bologna-1909", "apps": 25, "goals": 5 },
@@ -96,8 +96,8 @@
       { "season": "1981/82", "club": "bologna-1909", "apps": 15, "goals": 1 },
       { "season": "1982/83", "club": "lazio-1900", "apps": 10, "goals": 0 },
       { "season": "1983/84", "club": "ac-prato-1908", "apps": 28, "goals": 9 },
-      { "season": "1984/85", "clubName": "Società Sportiva Calcio Campania" },
-      { "season": "1985/86", "club": "rimini-fc-1912" },
+      { "season": "1984/85", "clubName": "Società Sportiva Calcio Campania", "apps": 17, "goals": 4 },
+      { "season": "1985/86", "club": "rimini-fc-1912", "apps": 7, "goals": 1 },
       { "season": "1986/87", "club": "rimini-fc-1912" },
       { "season": "1986/87", "clubName": "Pinerolo Football Club" },
       { "season": "1987/88", "clubName": "A.S.D. Stuoie Baracca Lugo" }

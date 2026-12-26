@@ -2,61 +2,61 @@
   "name": { "known": "Anderson Luiz" },
   "born": "1974",
   "nationality": "BRA",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "medium" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 2003,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 213,
+        "longShots": 99,
+        "shortPassing": 175,
         "longPassing": 175,
-        "crossing": 118,
-        "heading": 80,
+        "crossing": 99,
+        "heading": 156,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
-        "balance": 156,
-        "strength": 156,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 194,
         "stamina": 213,
-        "elevation": 80,
-        "reactions": 137,
-        "flexibility": 118,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 99,
-        "anticipation": 137,
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
         "vision": 137,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 194,
         "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -98,13 +98,13 @@
       { "season": "2002/03", "club": "venezia-1907", "apps": 32, "goals": 2 },
       { "season": "2003/04", "club": "venezia-1907", "apps": 41, "goals": 3 },
       { "season": "2004/05", "club": "venezia-1907", "apps": 33, "goals": 5 },
-      { "season": "2005/06", "club": "brescia-1911" },
-      { "season": "2006/07", "club": "calcio-padova-1910" },
+      { "season": "2005/06", "club": "brescia-1911", "apps": 7, "goals": 0 },
+      { "season": "2006/07", "club": "calcio-padova-1910", "apps": 13, "goals": 1 },
       { "season": "2006/07", "club": "ssc-ancona-1905", "apps": 22, "goals": 1 },
       { "season": "2007/08", "club": "ssc-ancona-1905", "apps": 27, "goals": 1 },
       { "season": "2008/09", "club": "ssc-ancona-1905", "apps": 6, "goals": 0 },
       { "season": "2009/10", "club": "potenza-calcio", "apps": 6, "goals": 0 },
-      { "season": "2010/11", "clubName": "Criciúma Esporte Clube" }
+      { "season": "2010/11", "clubName": "Criciúma Esporte Clube", "apps": 2, "goals": 0 }
     ]
   },
   "sources": [

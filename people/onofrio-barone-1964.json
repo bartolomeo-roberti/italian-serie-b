@@ -2,7 +2,7 @@
   "name": { "known": "Onofrio Barone" },
   "born": "1964",
   "nationality": "ITA",
-  "appearance": { "height": 168 },
+  "appearance": { "height": 168, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,16 +12,16 @@
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 99,
-        "longShots": 137,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 213,
+        "longPassing": 194,
         "crossing": 156,
-        "heading": 137,
-        "tackling": 194,
-        "sliding": 175
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
@@ -36,28 +36,28 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 213,
         "leadership": 175,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 175,
         "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
         "marking": 156,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 175,
-        "vision": 156,
+        "vision": 194,
         "decisions": 175,
         "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 175,
         "consistency": 175,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },
@@ -104,8 +104,8 @@
       { "season": "1997/98", "club": "palermo-1900", "apps": 20, "goals": 3 },
       { "season": "1998/99", "club": "fc-trapani-1905-1905", "apps": 24, "goals": 1 },
       { "season": "1999/00", "club": "fc-trapani-1905-1905", "apps": 31, "goals": 0 },
-      { "season": "2000/01", "clubName": "Internapoli F.C." },
-      { "season": "2000/01", "clubName": "S.S.D. Puteolana 1902 Internapoli" },
+      { "season": "2000/01", "clubName": "Internapoli F.C.", "apps": 28, "goals": 0 },
+      { "season": "2000/01", "clubName": "S.S.D. Puteolana 1902 Internapoli", "apps": 28, "goals": 0 },
       { "season": "2001/02", "club": "campobasso-fc-1919", "apps": 27, "goals": 1 },
       { "season": "2002/03", "clubName": "Nocerina 1910", "apps": 33, "goals": 2 },
       { "season": "2003/04", "club": "casertana-fc-1908" },

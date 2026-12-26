@@ -2,7 +2,7 @@
   "name": { "known": "Roberto La Paz" },
   "born": "1919",
   "nationality": "URU",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -10,57 +10,57 @@
       { "position": "CFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 80,
-    "primeYear": 1949,
+    "stature": 137,
+    "primeYear": 1950,
     "mainClub": "ssc-napoli-1926",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 118,
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 175,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 61,
+        "crossing": 137,
+        "heading": 80,
         "tackling": 80,
-        "sliding": 61
+        "sliding": 80
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 156,
-        "balance": 137,
-        "strength": 80,
-        "stamina": 99,
-        "elevation": 61,
-        "reactions": 118,
-        "flexibility": 137,
-        "robustness": 99
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 99,
-        "leadership": 80,
-        "flair": 175,
-        "determination": 118,
-        "aggression": 61,
-        "bravery": 80,
-        "stability": 118,
-        "concentration": 99,
-        "thinkingSpeed": 137
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 42,
-        "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 156,
-        "decisions": 118,
-        "communication": 99,
-        "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,16 +75,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 118,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 80,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 80,
-        "ambition": 118,
-        "bigGameTemperament": 80
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -94,8 +94,8 @@
       { "season": "1947/48", "club": "ssc-napoli-1926", "apps": 17, "goals": 4 },
       { "season": "1948/49", "club": "ssc-napoli-1926", "apps": 15, "goals": 2 },
       { "season": "1949/50", "club": "ssc-napoli-1926", "apps": 1, "goals": 0 },
-      { "season": "1950/51", "clubName": "Montpellier Hérault Sport Club" },
-      { "season": "1951/52", "clubName": "AS Monaco FC" },
+      { "season": "1950/51", "clubName": "Montpellier Hérault Sport Club", "apps": 14, "goals": 9 },
+      { "season": "1951/52", "clubName": "AS Monaco FC", "apps": 13, "goals": 3 },
       { "season": "1952/53", "clubName": "Olympique de Marseille" }
     ]
   },

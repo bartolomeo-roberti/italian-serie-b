@@ -2,6 +2,7 @@
   "name": { "known": "Adriano Novellini" },
   "born": "1948",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -15,32 +16,32 @@
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
+        "ballControl": 175,
+        "dribbling": 175,
         "finishing": 156,
-        "longShots": 175,
+        "longShots": 213,
         "shortPassing": 213,
-        "longPassing": 194,
+        "longPassing": 175,
         "crossing": 156,
-        "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 118
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 175,
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
         "strength": 118,
         "stamina": 156,
-        "elevation": 80,
+        "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 137,
         "flair": 194,
         "determination": 156,
@@ -53,13 +54,13 @@
       "tactical": {
         "positioning": 156,
         "marking": 80,
-        "offTheBall": 175,
+        "offTheBall": 156,
         "anticipation": 175,
         "vision": 213,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -77,14 +78,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -93,12 +94,12 @@
       { "season": "1969/70", "club": "atalanta-1907", "apps": 36, "goals": 8 },
       { "season": "1970/71", "club": "juventus-1897", "apps": 9, "goals": 1 },
       { "season": "1971/72", "club": "juventus-1897", "apps": 11, "goals": 1 },
-      { "season": "1972/73", "club": "bologna-1909" },
+      { "season": "1972/73", "club": "bologna-1909", "apps": 20, "goals": 2 },
       { "season": "1973/74", "club": "bologna-1909", "apps": 13, "goals": 4 },
       { "season": "1974/75", "club": "cagliari-1920", "apps": 17, "goals": 2 },
       { "season": "1975/76", "club": "palermo-1900", "apps": 30, "goals": 2 },
       { "season": "1976/77", "club": "palermo-1900", "apps": 24, "goals": 4 },
-      { "season": "1978/79", "clubName": "Iglesias Calcio" },
+      { "season": "1978/79", "clubName": "Iglesias Calcio", "apps": 20, "goals": 6 },
       { "season": "1979/80", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" },
       { "season": "1980/81", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" },
       { "season": "1982/83", "clubName": "Carbonia Calcio", "apps": 30, "goals": 4 }

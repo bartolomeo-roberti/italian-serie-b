@@ -2,6 +2,7 @@
   "name": { "known": "Andrea Salvadori" },
   "born": "1961",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -12,19 +13,19 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "dribbling": 80,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 175,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
         "strength": 175,
@@ -38,16 +39,16 @@
         "composure": 156,
         "workRate": 156,
         "leadership": 137,
-        "flair": 99,
+        "flair": 118,
         "determination": 175,
         "aggression": 175,
-        "bravery": 213,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -73,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,7 +100,7 @@
       { "season": "1990/91", "club": "catania-1908", "apps": 20, "goals": 1 },
       { "season": "1991/92", "club": "catania-1908", "apps": 8, "goals": 0 },
       { "season": "1992/93", "club": "ac-prato-1908", "apps": 22, "goals": 0 },
-      { "season": "1993/94", "clubName": "Società Sportiva Signa 1914" }
+      { "season": "1993/94", "clubName": "Società Sportiva Signa 1914", "apps": 22, "goals": 0 }
     ]
   },
   "sources": [

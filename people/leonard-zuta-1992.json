@@ -2,7 +2,7 @@
   "name": { "known": "Leonard Zuta" },
   "born": "1992",
   "nationality": "MKD",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
@@ -12,51 +12,51 @@
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 156,
-        "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 213,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
-        "acceleration": 213,
+        "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 99,
+        "strength": 118,
         "stamina": 194,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 137,
+        "flair": 156,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 137,
-        "anticipation": 137,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 118,
         "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,33 +76,33 @@
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2011/12", "clubName": "BK Häcken", "apps": 1, "goals": 0 },
       { "season": "2012/13", "clubName": "BK Häcken", "apps": 16, "goals": 0 },
       { "season": "2013/14", "clubName": "BK Häcken", "apps": 19, "goals": 0 },
-      { "season": "2014/15", "clubName": "BK Häcken" },
-      { "season": "2015/16", "clubName": "HNK Rijeka" },
+      { "season": "2014/15", "clubName": "BK Häcken", "apps": 19, "goals": 0 },
+      { "season": "2015/16", "clubName": "HNK Rijeka", "apps": 26, "goals": 0 },
       { "season": "2016/17", "clubName": "HNK Rijeka", "apps": 35, "goals": 0 },
       { "season": "2017/18", "clubName": "HNK Rijeka", "apps": 35, "goals": 2 },
-      { "season": "2018/19", "clubName": "HNK Rijeka" },
-      { "season": "2018/19", "clubName": "Konyaspor" },
-      { "season": "2019/20", "clubName": "BK Häcken" },
+      { "season": "2018/19", "clubName": "HNK Rijeka", "apps": 13, "goals": 0 },
+      { "season": "2018/19", "clubName": "Konyaspor", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "clubName": "BK Häcken", "apps": 17, "goals": 1 },
       { "season": "2020/21", "club": "lecce-1908", "apps": 17, "goals": 0 },
       { "season": "2021/22", "clubName": "Vålerenga Fotball Elite", "apps": 23, "goals": 2 },
       { "season": "2021/22", "clubName": "Vålerenga Fotball II" },
       { "season": "2022/23", "clubName": "IF Brommapojkarna" },
       { "season": "2022/23", "clubName": "Vålerenga Fotball Elite" },
-      { "season": "2023/24", "clubName": "IF Brommapojkarna" },
+      { "season": "2023/24", "clubName": "IF Brommapojkarna", "apps": 10, "goals": 0 },
       { "season": "2024/25", "clubName": "HNK Sibenik", "apps": 28, "goals": 1 },
-      { "season": "2025/26", "clubName": "Slaven Belupo Koprivnica" }
+      { "season": "2025/26", "clubName": "Slaven Belupo Koprivnica", "apps": 20, "goals": 2 }
     ]
   },
   "sources": [

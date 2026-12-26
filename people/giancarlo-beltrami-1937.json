@@ -2,12 +2,12 @@
   "name": { "known": "Giancarlo Beltrami" },
   "born": "1937",
   "nationality": "ITA",
-  "appearance": { "height": 174 },
+  "appearance": { "height": 174, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1964,
     "mainClub": "hellas-verona-1903",
     "attributes": {
@@ -19,13 +19,13 @@
         "shortPassing": 213,
         "longPassing": 194,
         "crossing": 137,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 137,
         "balance": 156,
         "strength": 156,
@@ -36,11 +36,11 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 213,
         "leadership": 156,
-        "flair": 118,
-        "determination": 175,
+        "flair": 99,
+        "determination": 194,
         "aggression": 137,
         "bravery": 156,
         "stability": 175,
@@ -52,7 +52,7 @@
         "marking": 137,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 194,
+        "vision": 175,
         "decisions": 175,
         "communication": 175,
         "gameReading": 175,
@@ -80,17 +80,17 @@
         "sportsmanship": 175,
         "roleLearning": 156,
         "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1957/58", "club": "milan-1899" },
+      { "season": "1957/58", "club": "milan-1899", "apps": 1, "goals": 0 },
       { "season": "1958/59", "club": "hellas-verona-1903", "apps": 24, "goals": 1 },
       { "season": "1959/60", "club": "hellas-verona-1903", "apps": 35, "goals": 1 },
       { "season": "1960/61", "clubName": "F.C. Bolzano 1996", "apps": 27, "goals": 1 },
       { "season": "1961/62", "club": "cosenza-calcio-1914", "apps": 28, "goals": 2 },
-      { "season": "1962/63", "club": "us-livorno-1915-1915" },
+      { "season": "1962/63", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
       { "season": "1962/63", "club": "varese-calcio-1910" },
       { "season": "1963/64", "club": "varese-calcio-1910", "apps": 36, "goals": 0 },
       { "season": "1964/65", "club": "varese-calcio-1910", "apps": 29, "goals": 0 },

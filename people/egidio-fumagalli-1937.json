@@ -2,26 +2,26 @@
   "name": { "known": "Egidio Fumagalli" },
   "born": "1937",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 1960,
+    "stature": 137,
+    "primeYear": 1964,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 213,
         "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 99,
@@ -29,21 +29,21 @@
         "agility": 137,
         "balance": 156,
         "strength": 137,
-        "stamina": 213,
-        "elevation": 99,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
         "aggression": 118,
         "bravery": 137,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
@@ -51,12 +51,12 @@
         "positioning": 137,
         "marking": 99,
         "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 194,
+        "anticipation": 156,
+        "vision": 175,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -74,12 +74,12 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
@@ -92,7 +92,7 @@
       { "season": "1960/61", "club": "lazio-1900", "apps": 15, "goals": 2 },
       { "season": "1961/62", "club": "novara-calcio-1908", "apps": 21, "goals": 3 },
       { "season": "1962/63", "club": "u-s-salernitana-1919-1919", "apps": 9, "goals": 0 },
-      { "season": "1963/64", "club": "lazio-1900" },
+      { "season": "1963/64", "club": "lazio-1900", "apps": 23, "goals": 1 },
       { "season": "1964/65", "club": "frosinone-calcio-1928" },
       { "season": "1966/67", "club": "frosinone-calcio-1928", "apps": 28, "goals": 1 }
     ]

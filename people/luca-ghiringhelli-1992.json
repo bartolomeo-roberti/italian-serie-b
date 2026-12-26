@@ -2,7 +2,7 @@
   "name": { "known": "Luca Ghiringhelli" },
   "born": "1992",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -12,25 +12,25 @@
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 61,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 118,
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 99,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 137,
-        "strength": 118,
-        "stamina": 175,
-        "elevation": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -39,25 +39,25 @@
         "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 80,
-        "determination": 213,
+        "flair": 99,
+        "determination": 175,
         "aggression": 156,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 175,
-        "offTheBall": 99,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
@@ -99,7 +99,7 @@
       { "season": "2022/23", "club": "ternana-calcio-1925", "apps": 13, "goals": 1 },
       { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 5, "goals": 0 },
       { "season": "2024/25", "club": "novara-calcio-1908", "apps": 21, "goals": 0 },
-      { "season": "2025/26", "club": "ac-pavia-1911-ssd-1911" }
+      { "season": "2025/26", "club": "ac-pavia-1911-ssd-1911", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

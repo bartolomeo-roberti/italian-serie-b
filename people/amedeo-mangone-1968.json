@@ -2,7 +2,7 @@
   "name": { "known": "Amedeo Mangone" },
   "born": "1968",
   "nationality": "ITA",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,47 +13,47 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 61,
+        "dribbling": 80,
         "finishing": 42,
         "longShots": 61,
         "shortPassing": 137,
         "longPassing": 156,
         "crossing": 80,
-        "heading": 213,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 80,
+        "pace": 137,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 156,
+        "balance": 175,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 118,
-        "robustness": 175
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 194
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 175,
         "flair": 61,
         "determination": 194,
-        "aggression": 194,
+        "aggression": 175,
         "bravery": 194,
         "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 80,
         "anticipation": 194,
-        "vision": 137,
-        "decisions": 156,
+        "vision": 99,
+        "decisions": 175,
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -99,11 +99,11 @@
       { "season": "1998/99", "club": "bologna-1909", "apps": 28, "goals": 0 },
       { "season": "1999/00", "club": "roma-1927", "apps": 25, "goals": 0 },
       { "season": "2000/01", "club": "roma-1927", "apps": 11, "goals": 0 },
-      { "season": "2001/02", "club": "parma-1913" },
+      { "season": "2001/02", "club": "parma-1913", "apps": 1, "goals": 0 },
       { "season": "2002/03", "club": "piacenza-1919", "apps": 28, "goals": 0 },
       { "season": "2002/03", "club": "brescia-1911" },
       { "season": "2003/04", "club": "piacenza-1919", "apps": 36, "goals": 0 },
-      { "season": "2004/05", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2004/05", "club": "unione-sportiva-catanzaro-1927", "apps": 4, "goals": 0 },
       { "season": "2004/05", "club": "piacenza-1919", "apps": 10, "goals": 0 },
       { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927" }
     ]

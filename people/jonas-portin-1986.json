@@ -2,7 +2,7 @@
   "name": { "known": "Jonas Portin" },
   "born": "1986",
   "nationality": "FIN",
-  "appearance": { "height": 189 },
+  "appearance": { "height": 189, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,50 +13,50 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
+        "dribbling": 61,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 156,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 137,
         "strength": 213,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 61,
-        "determination": 194,
+        "flair": 118,
+        "determination": 175,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 213,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 213,
-        "offTheBall": 80,
-        "anticipation": 175,
-        "vision": 99,
-        "decisions": 156,
-        "communication": 156,
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -89,7 +89,7 @@
       { "season": "2005/06", "clubName": "FF Jaro", "apps": 24, "goals": 0 },
       { "season": "2006/07", "clubName": "FF Jaro", "apps": 25, "goals": 1 },
       { "season": "2007/08", "clubName": "FF Jaro", "apps": 24, "goals": 1 },
-      { "season": "2008/09", "clubName": "FF Jaro" },
+      { "season": "2008/09", "clubName": "FF Jaro", "apps": 9, "goals": 0 },
       { "season": "2009/10", "club": "ascoli-calcio-1898-fc-1898", "apps": 34, "goals": 0 },
       { "season": "2010/11", "club": "calcio-padova-1910", "apps": 10, "goals": 0 },
       { "season": "2011/12", "club": "calcio-padova-1910", "apps": 4, "goals": 1 },

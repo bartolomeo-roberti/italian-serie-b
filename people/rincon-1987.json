@@ -2,7 +2,7 @@
   "name": { "known": "Rincón" },
   "born": "1987",
   "nationality": "BRA",
-  "appearance": { "height": 186 },
+  "appearance": { "height": 186, "skinTone": "dark" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 156,
+        "dribbling": 175,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 175,
         "heading": 99,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 137,
-        "stamina": 194,
-        "elevation": 137,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 118,
         "flair": 137,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 175,
         "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -77,11 +77,11 @@
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,7 +91,7 @@
       { "season": "2007/08", "club": "empoli-fc-1920" },
       { "season": "2008/09", "club": "ssc-ancona-1905", "apps": 27, "goals": 1 },
       { "season": "2009/10", "club": "piacenza-1919", "apps": 33, "goals": 1 },
-      { "season": "2010/11", "club": "us-grosseto-1912-1912" },
+      { "season": "2010/11", "club": "us-grosseto-1912-1912", "apps": 15, "goals": 0 },
       { "season": "2011/12", "club": "us-grosseto-1912-1912" },
       { "season": "2011/12", "clubName": "ES Troyes AC" },
       { "season": "2012/13", "clubName": "ESTAC Troyes", "apps": 19, "goals": 0 },
@@ -101,7 +101,7 @@
       { "season": "2015/16", "clubName": "ESTAC Troyes B" },
       { "season": "2017/18", "clubName": "Stade Lavallois" },
       { "season": "2018/19", "clubName": "Stade Lavallois", "apps": 6, "goals": 0 },
-      { "season": "2019/20", "clubName": "KSV Roeselare (-2020)" }
+      { "season": "2019/20", "clubName": "KSV Roeselare (-2020)", "apps": 2, "goals": 0 }
     ]
   },
   "sources": [

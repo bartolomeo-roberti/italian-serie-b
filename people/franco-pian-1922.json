@@ -2,32 +2,32 @@
   "name": { "known": "Franco Pian" },
   "born": "1922",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1949,
     "mainClub": "ac-legnano-1913",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 61,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
-        "balance": 175,
+        "balance": 156,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
@@ -37,9 +37,9 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
-        "leadership": 175,
-        "flair": 118,
+        "workRate": 194,
+        "leadership": 194,
+        "flair": 99,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
@@ -50,14 +50,14 @@
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 99,
         "anticipation": 194,
-        "vision": 118,
+        "vision": 137,
         "decisions": 175,
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -74,18 +74,18 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 194,
         "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 175,
+        "roleLearning": 175,
+        "consistency": 194,
         "ambition": 175,
         "bigGameTemperament": 175
       }
     },
     "career": [
-      { "season": "1941/42", "club": "spal-1907" },
+      { "season": "1941/42", "club": "spal-1907", "apps": 21, "goals": 1 },
       { "season": "1942/43", "clubName": "A.S. Pro Gorizia" },
       { "season": "1946/47", "clubName": "AS Pro Gorizia", "apps": 39, "goals": 0 },
       { "season": "1947/48", "clubName": "Inter Milan", "apps": 30, "goals": 0 },
@@ -97,7 +97,7 @@
       { "season": "1953/54", "club": "ac-legnano-1913", "apps": 28, "goals": 0 },
       { "season": "1954/55", "club": "ac-legnano-1913", "apps": 34, "goals": 0 },
       { "season": "1955/56", "club": "ac-legnano-1913", "apps": 27, "goals": 0 },
-      { "season": "1956/57", "clubName": "A.S.D. Biellese 1902" }
+      { "season": "1956/57", "clubName": "A.S.D. Biellese 1902", "apps": 13, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,62 +2,62 @@
   "name": { "known": "Fahem Benaïssa-Yahia" },
   "born": "2001",
   "nationality": "FRA",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 80,
-    "primeYear": 2024,
+    "stature": 99,
+    "primeYear": 2025,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 118,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 99,
-        "longPassing": 99,
-        "crossing": 99,
-        "heading": 118,
-        "tackling": 118,
-        "sliding": 118
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 213,
         "balance": 156,
-        "strength": 137,
-        "stamina": 175,
+        "strength": 118,
+        "stamina": 194,
         "elevation": 137,
-        "reactions": 118,
-        "flexibility": 137,
-        "robustness": 118
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 80,
-        "workRate": 156,
-        "leadership": 61,
-        "flair": 99,
-        "determination": 137,
+        "composure": 118,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 99,
-        "concentration": 99,
-        "thinkingSpeed": 99
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 99,
-        "offTheBall": 118,
-        "anticipation": 99,
-        "vision": 80,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 61
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
+        "versatility": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 80,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -89,10 +89,10 @@
       { "season": "2020/21", "clubName": "Reims Révélations" },
       { "season": "2021/22", "clubName": "Reims Révélations", "apps": 20, "goals": 1 },
       { "season": "2022/23", "clubName": "Lyon - La Duchère", "apps": 30, "goals": 2 },
-      { "season": "2023/24", "clubName": "Casa Pia AC" },
-      { "season": "2023/24", "clubName": "FC Villefranche-Beaujolais" },
+      { "season": "2023/24", "clubName": "Casa Pia AC", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "clubName": "FC Villefranche-Beaujolais", "apps": 11, "goals": 1 },
       { "season": "2024/25", "clubName": "Casa Pia AC", "apps": 8, "goals": 1 },
-      { "season": "2025/26", "club": "mantova-1911-1911" }
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 13, "goals": 1 }
     ]
   },
   "sources": [

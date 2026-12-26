@@ -2,62 +2,62 @@
   "name": { "known": "Ângelo" },
   "born": "1981",
   "nationality": "BRA",
-  "appearance": { "height": 175 },
+  "appearance": { "height": 175, "skinTone": "dark" },
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
-    "foot": "left",
+    "mainPosition": "RDF",
+    "foot": "right",
     "stature": 156,
-    "primeYear": 2009,
+    "primeYear": 2008,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 99,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 80,
         "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 156,
-        "tackling": 156,
-        "sliding": 156
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 137,
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
         "strength": 156,
-        "stamina": 175,
+        "stamina": 213,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
+        "composure": 156,
+        "workRate": 213,
         "leadership": 137,
-        "flair": 99,
-        "determination": 175,
+        "flair": 137,
+        "determination": 156,
         "aggression": 156,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 118,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
@@ -89,9 +89,9 @@
       { "season": "2000/01", "clubName": "S.C. Corinthians Paulista", "apps": 12, "goals": 1 },
       { "season": "2001/02", "clubName": "S.C. Corinthians Paulista", "apps": 4, "goals": 0 },
       { "season": "2002/03", "clubName": "AD São Caetano (SP)", "apps": 12, "goals": 0 },
-      { "season": "2003/04", "clubName": "Associação Desportiva São Caetano" },
-      { "season": "2004/05", "clubName": "Criciúma Esporte Clube" },
-      { "season": "2005/06", "club": "f-c-crotone-1923" },
+      { "season": "2003/04", "clubName": "Associação Desportiva São Caetano", "apps": 13, "goals": 0 },
+      { "season": "2004/05", "clubName": "Criciúma Esporte Clube", "apps": 15, "goals": 1 },
+      { "season": "2005/06", "club": "f-c-crotone-1923", "apps": 12, "goals": 0 },
       { "season": "2006/07", "club": "lecce-1908", "apps": 19, "goals": 1 },
       { "season": "2007/08", "club": "lecce-1908", "apps": 32, "goals": 2 },
       { "season": "2008/09", "club": "lecce-1908", "apps": 10, "goals": 0 },
@@ -104,7 +104,7 @@
       { "season": "2015/16", "club": "calcio-foggia-1920-1920", "apps": 31, "goals": 2 },
       { "season": "2016/17", "club": "calcio-foggia-1920-1920", "apps": 20, "goals": 1 },
       { "season": "2017/18", "clubName": "Matera 1933", "apps": 25, "goals": 0 },
-      { "season": "2018/19", "clubName": "FBC Gravina" }
+      { "season": "2018/19", "clubName": "FBC Gravina", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

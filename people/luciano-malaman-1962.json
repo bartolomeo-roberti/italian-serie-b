@@ -2,6 +2,7 @@
   "name": { "known": "Luciano Malaman" },
   "born": "1962",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -13,14 +14,14 @@
       "technical": {
         "ballControl": 137,
         "dribbling": 137,
-        "finishing": 156,
-        "longShots": 213,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 137,
@@ -32,30 +33,30 @@
         "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 118,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
-        "offTheBall": 156,
+        "marking": 137,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 118,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -88,7 +89,7 @@
       { "season": "1979/80", "clubName": "Rovigo Calcio" },
       { "season": "1980/81", "club": "spal-1907" },
       { "season": "1981/82", "club": "spal-1907", "apps": 19, "goals": 2 },
-      { "season": "1982/83", "club": "u-s-avellino-1912-1912" },
+      { "season": "1982/83", "club": "u-s-avellino-1912-1912", "apps": 1, "goals": 0 },
       { "season": "1983/84", "club": "palermo-1900", "apps": 28, "goals": 0 },
       { "season": "1984/85", "club": "cavese-1919-1919", "apps": 23, "goals": 1 },
       { "season": "1985/86", "club": "cavese-1919-1919", "apps": 27, "goals": 1 },

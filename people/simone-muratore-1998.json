@@ -2,61 +2,61 @@
   "name": { "known": "Simone Muratore" },
   "born": "1998",
   "nationality": "ITA",
-  "appearance": { "height": 186 },
+  "appearance": { "height": 186, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 2020,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 156,
-        "finishing": 118,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
         "longShots": 118,
         "shortPassing": 213,
         "longPassing": 175,
-        "crossing": 137,
+        "crossing": 118,
         "heading": 80,
-        "tackling": 99,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
         "balance": 137,
         "strength": 80,
         "stamina": 137,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 137,
         "robustness": 118
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 137,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 137,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 99,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
+        "positioning": 118,
+        "marking": 99,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 213,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,7 +76,7 @@
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 118,
@@ -85,10 +85,10 @@
       }
     },
     "career": [
-      { "season": "2018/19", "clubName": "Juventus F.C. Next Gen" },
-      { "season": "2019/20", "club": "juventus-1897" },
+      { "season": "2018/19", "clubName": "Juventus F.C. Next Gen", "apps": 34, "goals": 2 },
+      { "season": "2019/20", "club": "juventus-1897", "apps": 4, "goals": 0 },
       { "season": "2020/21", "club": "a-c-reggiana-1919-1919", "apps": 25, "goals": 2 },
-      { "season": "2021/22", "clubName": "CD Tondela" }
+      { "season": "2021/22", "clubName": "CD Tondela", "apps": 2, "goals": 0 }
     ]
   },
   "sources": [

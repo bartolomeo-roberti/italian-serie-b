@@ -2,7 +2,7 @@
   "name": { "known": "Leonardo Sernicola" },
   "born": "1997",
   "nationality": "ITA",
-  "appearance": { "height": 187 },
+  "appearance": { "height": 187, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
@@ -17,21 +17,21 @@
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 156,
+        "longPassing": 137,
         "crossing": 194,
-        "heading": 99,
-        "tackling": 175,
+        "heading": 118,
+        "tackling": 156,
         "sliding": 175
       },
       "physical": {
         "pace": 213,
-        "acceleration": 194,
+        "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 137,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 156,
+        "elevation": 137,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 175
       },
@@ -39,17 +39,17 @@
         "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 137,
+        "flair": 156,
         "determination": 175,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 137,
@@ -57,7 +57,7 @@
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,9 +76,9 @@
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
@@ -89,7 +89,7 @@
       { "season": "2016/17", "club": "ternana-calcio-1925" },
       { "season": "2017/18", "clubName": "Matera 1933", "apps": 34, "goals": 3 },
       { "season": "2018/19", "club": "sassuolo-1920", "apps": 1, "goals": 0 },
-      { "season": "2019/20", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2019/20", "club": "ascoli-calcio-1898-fc-1898", "apps": 14, "goals": 0 },
       { "season": "2019/20", "club": "virtus-entella-1914", "apps": 5, "goals": 1 },
       { "season": "2020/21", "club": "spal-1907", "apps": 29, "goals": 0 },
       { "season": "2021/22", "club": "us-cremonese-1903", "apps": 22, "goals": 0 },
@@ -97,7 +97,7 @@
       { "season": "2023/24", "club": "us-cremonese-1903", "apps": 36 },
       { "season": "2024/25", "club": "us-cremonese-1903", "apps": 18, "goals": 2 },
       { "season": "2024/25", "club": "pisa-sc-1909", "apps": 13, "goals": 1 },
-      { "season": "2025/26", "club": "spezia-calcio-1906" }
+      { "season": "2025/26", "club": "spezia-calcio-1906", "apps": 20, "goals": 1 }
     ]
   },
   "sources": [

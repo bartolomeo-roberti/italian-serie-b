@@ -2,7 +2,7 @@
   "name": { "known": "Emmanuel Ledesma" },
   "born": "1988",
   "nationality": "ARG",
-  "appearance": { "height": 182 },
+  "appearance": { "height": 182, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
@@ -12,28 +12,28 @@
       { "position": "RAM", "level": 2 }
     ],
     "foot": "left",
-    "stature": 137,
+    "stature": 99,
     "primeYear": 2018,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 156,
         "dribbling": 194,
-        "finishing": 156,
+        "finishing": 137,
         "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 194,
+        "shortPassing": 156,
+        "longPassing": 156,
         "crossing": 213,
         "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 175,
-        "balance": 156,
-        "strength": 80,
+        "balance": 137,
+        "strength": 99,
         "stamina": 137,
         "elevation": 99,
         "reactions": 156,
@@ -41,24 +41,24 @@
         "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
-        "leadership": 118,
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 99,
         "flair": 213,
-        "determination": 156,
+        "determination": 137,
         "aggression": 99,
-        "bravery": 118,
+        "bravery": 99,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 118,
-        "marking": 42,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 175,
-        "decisions": 137,
+        "marking": 80,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 156,
+        "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 99,
@@ -79,14 +79,14 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 118,
-        "versatility": 156,
-        "adaptability": 137,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 118,
         "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 99,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "ambition": 137,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -98,20 +98,20 @@
       { "season": "2011/12", "clubName": "Walsall F.C." },
       { "season": "2012/13", "clubName": "Middlesbrough F.C.", "apps": 28, "goals": 2 },
       { "season": "2013/14", "clubName": "Rotherham United F.C.", "apps": 27, "goals": 6 },
-      { "season": "2014/15", "clubName": "Brighton & Hove Albion" },
-      { "season": "2014/15", "clubName": "Middlesbrough FC" },
-      { "season": "2014/15", "clubName": "Rotherham United" },
+      { "season": "2014/15", "clubName": "Brighton & Hove Albion", "apps": 4, "goals": 0 },
+      { "season": "2014/15", "clubName": "Middlesbrough FC", "apps": 1, "goals": 0 },
+      { "season": "2014/15", "clubName": "Rotherham United", "apps": 7, "goals": 1 },
       { "season": "2015/16", "clubName": "Brighton & Hove Albion F.C." },
       { "season": "2015/16", "clubName": "Rotherham United F.C." },
       { "season": "2016/17", "clubName": "Brentford F.C." },
       { "season": "2016/17", "clubName": "Panetolikos F.C." },
       { "season": "2017/18", "clubName": "FC Cincinnati", "apps": 31, "goals": 16 },
       { "season": "2018/19", "clubName": "FC Cincinnati", "apps": 26, "goals": 6 },
-      { "season": "2019/20", "clubName": "FC Cincinnati" },
-      { "season": "2020/21", "clubName": "Indy Eleven" },
-      { "season": "2020/21", "clubName": "SJK Seinäjoki" },
+      { "season": "2019/20", "clubName": "FC Cincinnati", "apps": 26, "goals": 6 },
+      { "season": "2020/21", "clubName": "Indy Eleven", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "clubName": "SJK Seinäjoki", "apps": 7, "goals": 1 },
       { "season": "2021/22", "clubName": "AC Barnechea" },
-      { "season": "2022/23", "clubName": "Las Vegas Lights FC" }
+      { "season": "2022/23", "clubName": "Las Vegas Lights FC", "apps": 16, "goals": 1 }
     ]
   },
   "sources": [

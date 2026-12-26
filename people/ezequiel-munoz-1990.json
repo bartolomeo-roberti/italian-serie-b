@@ -2,33 +2,33 @@
   "name": { "known": "Ezequiel Muñoz" },
   "born": "1990",
   "nationality": "ARG",
-  "appearance": { "height": 185 },
+  "appearance": { "height": 185, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 175,
-    "primeYear": 2013,
+    "primeYear": 2014,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 99,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 80,
         "heading": 213,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 175,
         "elevation": 194,
         "reactions": 175,
@@ -43,7 +43,7 @@
         "determination": 175,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 137
       },
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,7 +91,7 @@
       { "season": "2011/12", "club": "palermo-1900", "apps": 19, "goals": 1 },
       { "season": "2012/13", "club": "palermo-1900", "apps": 32, "goals": 0 },
       { "season": "2013/14", "club": "palermo-1900", "apps": 33, "goals": 3 },
-      { "season": "2014/15", "club": "palermo-1900" },
+      { "season": "2014/15", "club": "palermo-1900", "apps": 13, "goals": 1 },
       { "season": "2015/16", "club": "u-c-sampdoria-1946" },
       { "season": "2015/16", "club": "genoa-cfc-1893", "apps": 18, "goals": 0 },
       { "season": "2016/17", "club": "genoa-cfc-1893", "apps": 31, "goals": 0 },

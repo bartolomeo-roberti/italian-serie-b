@@ -2,7 +2,7 @@
   "name": { "known": "Pietro Biagini" },
   "born": "1952",
   "nationality": "ITA",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -12,52 +12,52 @@
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 137,
         "balance": 156,
-        "strength": 156,
+        "strength": 194,
         "stamina": 213,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 80,
-        "determination": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 156,
+        "marking": 175,
         "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -97,7 +97,7 @@
       { "season": "1980/81", "club": "brescia-1911", "apps": 24, "goals": 1 },
       { "season": "1981/82", "club": "cavese-1919-1919", "apps": 19, "goals": 2 },
       { "season": "1982/83", "club": "taranto-sport-1927", "apps": 18, "goals": 4 },
-      { "season": "1983/84", "club": "a-c-reggiana-1919-1919" },
+      { "season": "1983/84", "club": "a-c-reggiana-1919-1919", "apps": 19, "goals": 0 },
       { "season": "1984/85", "clubName": "ASD Akragas 2018", "apps": 8, "goals": 1 }
     ]
   },

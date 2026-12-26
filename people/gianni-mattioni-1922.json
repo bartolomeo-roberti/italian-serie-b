@@ -2,13 +2,13 @@
   "name": { "known": "Gianni Mattioni" },
   "born": "1922",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 61,
-    "primeYear": 1948,
+    "stature": 80,
+    "primeYear": 1949,
     "mainClub": "us-1913-seregno-calcio-1913",
     "attributes": {
       "technical": {
@@ -16,7 +16,7 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
+        "shortPassing": 23,
         "longPassing": 42,
         "crossing": 7,
         "heading": 7,
@@ -24,64 +24,64 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 137,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 137,
-        "elevation": 137,
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 118,
         "reactions": 194,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 137,
-        "workRate": 137,
-        "leadership": 99,
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 80,
         "flair": 23,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "determination": 118,
+        "aggression": 61,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 99,
         "marking": 7,
         "offTheBall": 7,
-        "anticipation": 137,
-        "vision": 61,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "anticipation": 118,
+        "vision": 42,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
       },
       "goalkeeping": {
-        "reflexes": 99,
-        "shotStopping": 99,
-        "handling": 99,
-        "parrying": 80,
-        "aerialCommand": 23,
+        "reflexes": 156,
+        "shotStopping": 156,
+        "handling": 137,
+        "parrying": 137,
+        "aerialCommand": 61,
         "oneOnOnes": 80,
         "gkPositioning": 61,
         "distribution": 7,
         "sweeping": 7,
-        "penaltySaving": 42
+        "penaltySaving": 61
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 118,
+        "professionalism": 118,
         "versatility": 61,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "adaptability": 80,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
       }
     },
     "career": [
@@ -90,12 +90,12 @@
       { "season": "1941/42", "club": "milan-1899" },
       { "season": "1942/43", "clubName": "Valle d'Aosta Calcio" },
       { "season": "1943/44", "club": "milan-1899" },
-      { "season": "1945/46", "club": "milan-1899" },
+      { "season": "1945/46", "club": "milan-1899", "apps": 1 },
       { "season": "1946/47", "club": "us-1913-seregno-calcio-1913", "apps": 10, "goals": 0 },
       { "season": "1947/48", "club": "milan-1899", "apps": 1, "goals": 0 },
       { "season": "1948/49", "club": "us-1913-seregno-calcio-1913", "apps": 14, "goals": 0 },
       { "season": "1949/50", "club": "pro-sesto-1913-1913", "apps": 4, "conceded": 9 },
-      { "season": "1950/51", "club": "pro-sesto-1913-1913" }
+      { "season": "1950/51", "club": "pro-sesto-1913-1913", "apps": 10 }
     ]
   },
   "sources": [

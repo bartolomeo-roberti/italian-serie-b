@@ -2,62 +2,62 @@
   "name": { "known": "Luciano Delfino" },
   "born": "1932",
   "nationality": "ITA",
-  "appearance": { "height": 170 },
+  "appearance": { "height": 170, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 1956,
+    "stature": 137,
+    "primeYear": 1955,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 118,
         "acceleration": 118,
         "agility": 118,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 194,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 137,
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 213,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -95,8 +95,8 @@
       { "season": "1957/58", "club": "genoa-cfc-1893", "apps": 22, "goals": 1 },
       { "season": "1958/59", "club": "genoa-cfc-1893", "apps": 22, "goals": 0 },
       { "season": "1959/60", "club": "udinese-1896", "apps": 3, "goals": 0 },
-      { "season": "1960/61", "club": "savona-fbc-1907" },
-      { "season": "1961/62", "club": "ternana-calcio-1925" }
+      { "season": "1960/61", "club": "savona-fbc-1907", "apps": 8, "goals": 1 },
+      { "season": "1961/62", "club": "ternana-calcio-1925", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

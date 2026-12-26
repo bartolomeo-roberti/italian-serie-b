@@ -2,7 +2,7 @@
   "name": { "known": "Kleis Bozhanaj" },
   "born": "2001",
   "nationality": "ALB",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
@@ -10,57 +10,57 @@
       { "position": "CMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2024,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 213,
+        "pace": 156,
+        "acceleration": 175,
         "agility": 194,
         "balance": 175,
-        "strength": 99,
+        "strength": 80,
         "stamina": 156,
-        "elevation": 80,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 175,
-        "robustness": 118
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 137,
-        "leadership": 99,
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 213,
-        "determination": 137,
-        "aggression": 99,
-        "bravery": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 61,
         "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,23 +76,23 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2021/22", "clubName": "Casa Pia AC" },
+      { "season": "2021/22", "clubName": "Casa Pia AC", "apps": 2, "goals": 0 },
       { "season": "2022/23", "club": "carrarese-calcio-1908-1908", "apps": 33, "goals": 5 },
       { "season": "2023/24", "club": "modena-f-c-1912", "apps": 21, "goals": 3 },
       { "season": "2024/25", "club": "modena-f-c-1912", "apps": 28, "goals": 2 },
-      { "season": "2025/26", "club": "carrarese-calcio-1908-1908" },
+      { "season": "2025/26", "club": "carrarese-calcio-1908-1908", "apps": 12, "goals": 0 },
       { "season": "2025/26", "club": "a-c-reggiana-1919-1919", "apps": 12, "goals": 0 }
     ]
   },

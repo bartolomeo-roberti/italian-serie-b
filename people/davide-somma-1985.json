@@ -2,61 +2,61 @@
   "name": { "known": "Davide Somma" },
   "born": "1985",
   "nationality": "RSA",
-  "appearance": { "height": 181 },
+  "appearance": { "height": 181, "skinTone": "dark" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 118,
+    "stature": 80,
     "primeYear": 2010,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 118,
         "dribbling": 118,
         "finishing": 213,
-        "longShots": 156,
-        "shortPassing": 118,
+        "longShots": 137,
+        "shortPassing": 80,
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 118
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
         "agility": 137,
         "balance": 137,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 194,
-        "reactions": 175,
-        "flexibility": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
+        "composure": 137,
+        "workRate": 137,
         "leadership": 118,
         "flair": 118,
-        "determination": 175,
-        "aggression": 118,
+        "determination": 156,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 137,
         "marking": 61,
         "offTheBall": 213,
-        "anticipation": 194,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
@@ -80,22 +80,22 @@
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2004/05", "club": "a-c-perugia-calcio-1905" },
-      { "season": "2005/06", "clubName": "F.C.D. Pro Vasto" },
-      { "season": "2006/07", "clubName": "F.C.D. Pro Vasto" },
-      { "season": "2007/08", "clubName": "U.S. Olbia 1905" },
-      { "season": "2008/09", "clubName": "San Jose Earthquakes" },
-      { "season": "2009/10", "clubName": "Chesterfield F.C." },
+      { "season": "2005/06", "clubName": "F.C.D. Pro Vasto", "apps": 20, "goals": 2 },
+      { "season": "2006/07", "clubName": "F.C.D. Pro Vasto", "apps": 19, "goals": 0 },
+      { "season": "2007/08", "clubName": "U.S. Olbia 1905", "apps": 15, "goals": 1 },
+      { "season": "2008/09", "clubName": "San Jose Earthquakes", "apps": 4, "goals": 0 },
+      { "season": "2009/10", "clubName": "Chesterfield F.C.", "apps": 3, "goals": 0 },
       { "season": "2009/10", "clubName": "Leeds United F.C." },
-      { "season": "2010/11", "clubName": "Leeds United F.C." },
-      { "season": "2010/11", "clubName": "Lincoln City F.C." },
-      { "season": "2011/12", "clubName": "Leeds United F.C." },
-      { "season": "2012/13", "clubName": "Leeds United F.C." }
+      { "season": "2010/11", "clubName": "Leeds United F.C.", "apps": 18, "goals": 7 },
+      { "season": "2010/11", "clubName": "Lincoln City F.C.", "apps": 14, "goals": 9 },
+      { "season": "2011/12", "clubName": "Leeds United F.C.", "apps": 11, "goals": 4 },
+      { "season": "2012/13", "clubName": "Leeds United F.C.", "apps": 4, "goals": 1 }
     ]
   },
   "sources": [

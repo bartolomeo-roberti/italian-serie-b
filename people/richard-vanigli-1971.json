@@ -2,61 +2,61 @@
   "name": { "known": "Richard Vanigli" },
   "born": "1971",
   "nationality": "ITA",
-  "appearance": { "height": 177 },
+  "appearance": { "height": 177, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2003,
+    "primeYear": 2002,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
+        "agility": 99,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 175,
-        "flair": 118,
+        "flair": 61,
         "determination": 194,
-        "aggression": 194,
+        "aggression": 175,
         "bravery": 194,
         "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "concentration": 213,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 80,
         "anticipation": 194,
-        "vision": 137,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -92,7 +92,7 @@
       { "season": "1994/95", "club": "cosenza-calcio-1914", "apps": 35, "goals": 0 },
       { "season": "1995/96", "club": "cosenza-calcio-1914", "apps": 25, "goals": 0 },
       { "season": "1996/97", "club": "lecce-1908", "apps": 22, "goals": 0 },
-      { "season": "1997/98", "club": "acd-castel-di-sangro-cep-1953-1953" },
+      { "season": "1997/98", "club": "acd-castel-di-sangro-cep-1953-1953", "apps": 23, "goals": 0 },
       { "season": "1998/99", "club": "us-livorno-1915-1915", "apps": 27, "goals": 1 },
       { "season": "1999/00", "club": "us-livorno-1915-1915", "apps": 29, "goals": 0 },
       { "season": "2000/01", "club": "us-livorno-1915-1915", "apps": 32, "goals": 2 },
@@ -104,8 +104,8 @@
       { "season": "2006/07", "club": "empoli-fc-1920", "apps": 22, "goals": 0 },
       { "season": "2007/08", "club": "empoli-fc-1920", "apps": 13, "goals": 0 },
       { "season": "2008/09", "club": "ssc-ancona-1905", "apps": 25, "goals": 2 },
-      { "season": "2009/10", "clubName": "Forlì F.C." },
-      { "season": "2010/11", "clubName": "Forlì F.C." },
+      { "season": "2009/10", "clubName": "Forlì F.C.", "apps": 24, "goals": 0 },
+      { "season": "2010/11", "clubName": "Forlì F.C.", "apps": 21, "goals": 1 },
       { "season": "2011/12", "clubName": "Forlì F.C.", "apps": 21, "goals": 1 }
     ]
   },

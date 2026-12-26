@@ -2,22 +2,22 @@
   "name": { "known": "Davide Bolognesi" },
   "born": "1970",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1990,
+    "primeYear": 1991,
     "mainClub": "ss-barletta-1922-1922",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
-        "finishing": 80,
+        "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 118,
         "tackling": 156,
@@ -26,17 +26,17 @@
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
-        "strength": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
         "stamina": 213,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 118,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 80,
@@ -45,7 +45,7 @@
         "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
@@ -53,8 +53,8 @@
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
-        "decisions": 118,
-        "communication": 118,
+        "decisions": 137,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
         "gameManagement": 118
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -92,7 +92,7 @@
       { "season": "1992/93", "club": "casertana-fc-1908", "apps": 8, "goals": 0 },
       { "season": "1993/94", "club": "ac-prato-1908", "apps": 8, "goals": 0 },
       { "season": "1994/95", "club": "ac-prato-1908", "apps": 14, "goals": 1 },
-      { "season": "1995/96", "clubName": "U.S. Olbia 1905" },
+      { "season": "1995/96", "clubName": "U.S. Olbia 1905", "apps": 26, "goals": 1 },
       { "season": "1996/97", "clubName": "U.S. Olbia 1905", "apps": 30, "goals": 3 },
       { "season": "1997/98", "clubName": "U.S. Olbia 1905", "apps": 24, "goals": 3 },
       { "season": "1998/99", "club": "cavese-1919-1919", "apps": 12, "goals": 1 },

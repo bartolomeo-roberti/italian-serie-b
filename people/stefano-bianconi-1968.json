@@ -2,30 +2,30 @@
   "name": { "known": "Stefano Bianconi" },
   "born": "1968",
   "nationality": "ITA",
-  "appearance": { "height": 188 },
+  "appearance": { "height": 188, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1997,
+    "stature": 156,
+    "primeYear": 1996,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
+        "dribbling": 80,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
         "crossing": 118,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
         "strength": 194,
@@ -40,15 +40,15 @@
         "workRate": 175,
         "leadership": 156,
         "flair": 118,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 194,
@@ -74,12 +74,12 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -95,13 +95,13 @@
       { "season": "1998/99", "club": "empoli-fc-1920", "apps": 33, "goals": 1 },
       { "season": "1999/00", "club": "empoli-fc-1920" },
       { "season": "2000/01", "club": "empoli-fc-1920", "apps": 17, "goals": 1 },
-      { "season": "2001/02", "club": "pisa-sc-1909" },
+      { "season": "2001/02", "club": "pisa-sc-1909", "apps": 27, "goals": 1 },
       { "season": "2002/03", "club": "us-grosseto-1912-1912", "apps": 21, "goals": 2 },
       { "season": "2003/04", "clubName": "U.S. Viterbese 1908", "apps": 31, "goals": 1 },
       { "season": "2004/05", "club": "ssc-bari-1908", "apps": 16, "goals": 0 },
-      { "season": "2005/06", "club": "potenza-calcio" },
+      { "season": "2005/06", "club": "potenza-calcio", "apps": 13, "goals": 0 },
       { "season": "2006/07", "clubName": "U.S. Viterbese 1908" },
-      { "season": "2006/07", "club": "brindisi-fc-1912" }
+      { "season": "2006/07", "club": "brindisi-fc-1912", "apps": 15, "goals": 0 }
     ]
   },
   "sources": [

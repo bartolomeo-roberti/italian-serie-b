@@ -2,6 +2,7 @@
   "name": { "known": "Luciano Pacco" },
   "born": "1941",
   "nationality": "ITA",
+  "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
@@ -15,48 +16,48 @@
         "dribbling": 137,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 194,
+        "shortPassing": 213,
         "longPassing": 175,
         "crossing": 137,
         "heading": 80,
-        "tackling": 137,
-        "sliding": 137
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 137,
-        "balance": 156,
-        "strength": 137,
+        "agility": 156,
+        "balance": 175,
+        "strength": 156,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 156,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
         "vision": 175,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -74,13 +75,13 @@
         "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,7 +95,7 @@
       { "season": "1966/67", "club": "u-s-salernitana-1919-1919", "apps": 29, "goals": 0 },
       { "season": "1967/68", "club": "u-s-salernitana-1919-1919", "apps": 35, "goals": 3 },
       { "season": "1968/69", "club": "u-s-salernitana-1919-1919", "apps": 35, "goals": 0 },
-      { "season": "1969/70", "club": "u-s-salernitana-1919-1919" }
+      { "season": "1969/70", "club": "u-s-salernitana-1919-1919", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

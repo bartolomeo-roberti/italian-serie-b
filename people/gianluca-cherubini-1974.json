@@ -2,32 +2,32 @@
   "name": { "known": "Gianluca Cherubini" },
   "born": "1974",
   "nationality": "ITA",
-  "appearance": { "height": 184 },
+  "appearance": { "height": 184, "skinTone": "light" },
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2000,
+    "primeYear": 1997,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 118,
+        "dribbling": 80,
         "finishing": 61,
-        "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 137,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 137,
-        "balance": 156,
+        "agility": 118,
+        "balance": 137,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
@@ -38,8 +38,8 @@
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 80,
+        "leadership": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 175,
         "bravery": 175,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 175,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,11 +77,11 @@
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -100,7 +100,7 @@
       { "season": "2003/04", "clubName": "S.S. Chieti Calcio", "apps": 26, "goals": 0 },
       { "season": "2004/05", "clubName": "S.E.F. Torres 1903", "apps": 28, "goals": 1 },
       { "season": "2005/06", "clubName": "Giulianova Calcio", "apps": 30, "goals": 0 },
-      { "season": "2008/09", "clubName": "S.S. Chieti Calcio" }
+      { "season": "2008/09", "clubName": "S.S. Chieti Calcio", "apps": 9 }
     ]
   },
   "sources": [

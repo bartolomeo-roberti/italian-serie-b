@@ -2,7 +2,7 @@
   "name": { "known": "Cristian Adami" },
   "born": "1976",
   "nationality": "ITA",
-  "appearance": { "height": 179 },
+  "appearance": { "height": 179, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
@@ -13,31 +13,31 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 118,
-        "longShots": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 175,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 118,
         "balance": 156,
-        "strength": 194,
+        "strength": 175,
         "stamina": 156,
         "elevation": 175,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
         "flair": 118,
         "determination": 175,
@@ -56,7 +56,7 @@
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -75,7 +75,7 @@
         "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -85,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "1993/94", "club": "pro-sesto-1913-1913" },
+      { "season": "1993/94", "club": "pro-sesto-1913-1913", "apps": 10, "goals": 2 },
       { "season": "1994/95", "club": "pro-sesto-1913-1913", "apps": 15, "goals": 0 },
       { "season": "1995/96", "club": "pro-sesto-1913-1913", "apps": 31, "goals": 0 },
       { "season": "1996/97", "club": "pro-sesto-1913-1913", "apps": 33, "goals": 2 },
@@ -96,7 +96,7 @@
       { "season": "2001/02", "club": "lr-vicenza-1902", "apps": 22, "goals": 0 },
       { "season": "2002/03", "club": "venezia-1907", "apps": 15, "goals": 0 },
       { "season": "2003/04", "club": "torino", "apps": 22, "goals": 0 },
-      { "season": "2003/04", "club": "lr-vicenza-1902" },
+      { "season": "2003/04", "club": "lr-vicenza-1902", "apps": 22, "goals": 0 },
       { "season": "2004/05", "club": "lr-vicenza-1902", "apps": 4 },
       { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927", "apps": 13, "goals": 0 },
       { "season": "2006/07", "club": "portogruaro-calcio-asd-1990", "apps": 16, "goals": 0 },

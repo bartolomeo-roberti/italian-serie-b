@@ -2,7 +2,7 @@
   "name": { "known": "Marco Zambelli" },
   "born": "1985",
   "nationality": "ITA",
-  "appearance": { "height": 180 },
+  "appearance": { "height": 180, "skinTone": "light" },
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
@@ -12,37 +12,37 @@
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 137,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 194,
-        "heading": 99,
+        "crossing": 156,
+        "heading": 137,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
         "balance": 156,
-        "strength": 118,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
         "leadership": 156,
-        "flair": 118,
+        "flair": 99,
         "determination": 194,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 156
@@ -50,9 +50,9 @@
       "tactical": {
         "positioning": 175,
         "marking": 175,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 137,
+        "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 213,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -98,7 +98,7 @@
       { "season": "2014/15", "club": "brescia-1911", "apps": 38, "goals": 0 },
       { "season": "2015/16", "club": "empoli-fc-1920", "apps": 18, "goals": 0 },
       { "season": "2016/17", "club": "empoli-fc-1920", "apps": 10, "goals": 0 },
-      { "season": "2017/18", "club": "calcio-foggia-1920-1920" },
+      { "season": "2017/18", "club": "calcio-foggia-1920-1920", "apps": 13, "goals": 1 },
       { "season": "2018/19", "club": "calcio-foggia-1920-1920", "apps": 19, "goals": 0 },
       { "season": "2019/20", "club": "feralpisalo-2009", "apps": 18, "goals": 0 }
     ]

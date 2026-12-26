@@ -2,62 +2,62 @@
   "name": { "known": "Mario Pasquina" },
   "born": "1939",
   "nationality": "ITA",
-  "appearance": { "height": 178 },
+  "appearance": { "height": 178, "skinTone": "light" },
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 1963,
     "mainClub": "us-alessandria-calcio-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 156,
-        "finishing": 213,
+        "finishing": 232,
         "longShots": 175,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 137,
-        "heading": 156,
-        "tackling": 42,
-        "sliding": 42
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 156,
-        "balance": 156,
-        "strength": 156,
-        "stamina": 156,
-        "elevation": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 175,
         "reactions": 194,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
+        "composure": 194,
+        "workRate": 175,
         "leadership": 137,
         "flair": 156,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
         "marking": 42,
-        "offTheBall": 194,
-        "anticipation": 175,
+        "offTheBall": 213,
+        "anticipation": 213,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -93,7 +93,7 @@
       { "season": "1964/65", "club": "calcio-padova-1910", "apps": 21, "goals": 5 },
       { "season": "1965/66", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 7 },
       { "season": "1966/67", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 8 },
-      { "season": "1967/68", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1967/68", "club": "us-alessandria-calcio-1912-1912", "apps": 17, "goals": 3 },
       { "season": "1968/69", "club": "fc-valdagno" },
       { "season": "1970/71", "clubName": "Associazione Calcio Audace" }
     ]
