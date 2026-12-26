@@ -7,14 +7,14 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1986,
+    "stature": 156,
+    "primeYear": 1985,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 80,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
         "longShots": 118,
         "shortPassing": 175,
         "longPassing": 156,
@@ -24,8 +24,8 @@
         "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
         "strength": 156,
@@ -38,11 +38,11 @@
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 175,
-        "flair": 118,
-        "determination": 213,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 175,
         "aggression": 156,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 156
@@ -52,11 +52,11 @@
         "marking": 156,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 156,
+        "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 213,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -75,32 +75,32 @@
         "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "1977/78", "clubName": "Casale FBC" },
-      { "season": "1978/79", "clubName": "Casale FBC" },
+      { "season": "1977/78", "clubName": "Casale FBC", "apps": 29, "goals": 2 },
+      { "season": "1978/79", "clubName": "Casale FBC", "apps": 20, "goals": 0 },
       { "season": "1979/80", "club": "u-s-avellino-1912-1912" },
       { "season": "1979/80", "club": "cavese-1919-1919", "apps": 6, "goals": 0 },
       { "season": "1980/81", "club": "spezia-calcio-1906", "apps": 29, "goals": 0 },
-      { "season": "1981/82", "clubName": "Forlì F.C." },
-      { "season": "1982/83", "clubName": "Forlì F.C." },
+      { "season": "1981/82", "clubName": "Forlì F.C.", "apps": 21, "goals": 3 },
+      { "season": "1982/83", "clubName": "Forlì F.C.", "apps": 30, "goals": 1 },
       { "season": "1983/84", "club": "us-cremonese-1903", "apps": 25, "goals": 1 },
       { "season": "1984/85", "club": "empoli-fc-1920", "apps": 25, "goals": 1 },
       { "season": "1985/86", "club": "empoli-fc-1920", "apps": 36, "goals": 4 },
       { "season": "1986/87", "club": "empoli-fc-1920", "apps": 26, "goals": 1 },
       { "season": "1987/88", "club": "empoli-fc-1920", "apps": 12, "goals": 0 },
       { "season": "1988/89", "club": "brescia-1911", "apps": 10, "goals": 0 },
-      { "season": "1989/90", "club": "associazione-calcio-riunite-messina-1947" },
-      { "season": "1990/91", "clubName": "A.S.D. Francavilla" },
-      { "season": "1991/92", "clubName": "SS Turris Calcio" }
+      { "season": "1989/90", "club": "associazione-calcio-riunite-messina-1947", "apps": 24, "goals": 2 },
+      { "season": "1990/91", "clubName": "A.S.D. Francavilla", "apps": 21, "goals": 2 },
+      { "season": "1991/92", "clubName": "SS Turris Calcio", "apps": 31, "goals": 3 }
     ]
   },
   "sources": [

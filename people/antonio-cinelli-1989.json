@@ -5,32 +5,32 @@
   "appearance": { "height": 178 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2014,
+    "primeYear": 2015,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 156,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 137,
         "balance": 156,
-        "strength": 156,
-        "stamina": 194,
-        "elevation": 137,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -41,22 +41,22 @@
         "leadership": 137,
         "flair": 80,
         "determination": 213,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 156,
+        "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 137,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 137,
         "vision": 137,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -91,13 +91,18 @@
       { "season": "2010/11", "club": "sassuolo-1920", "apps": 5, "goals": 0 },
       { "season": "2011/12", "club": "sassuolo-1920" },
       { "season": "2012/13", "club": "lr-vicenza-1902", "apps": 15, "goals": 0 },
-      { "season": "2013/14", "clubName": "Vicenza Calcio" },
+      { "season": "2013/14", "clubName": "Vicenza Calcio", "apps": 25, "goals": 3 },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 40, "goals": 1 },
       { "season": "2015/16", "club": "cagliari-1920", "apps": 12, "goals": 1 },
       { "season": "2015/16", "club": "lr-vicenza-1902", "apps": 21, "goals": 1 },
       { "season": "2016/17", "club": "ac-cesena" },
       { "season": "2017/18", "club": "us-cremonese-1903", "apps": 16, "goals": 0 },
-      { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 20, "goals": 0 }
+      { "season": "2018/19", "club": "lr-vicenza-1902" },
+      { "season": "2019/20", "club": "lr-vicenza-1902", "apps": 24, "goals": 4 },
+      { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 20, "goals": 0 },
+      { "season": "2021/22", "club": "unione-sportiva-catanzaro-1927", "apps": 28, "goals": 0 },
+      { "season": "2022/23", "club": "unione-sportiva-catanzaro-1927", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "clubName": "Sangiuliano City" }
     ]
   },
   "sources": [

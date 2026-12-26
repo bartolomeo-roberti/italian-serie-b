@@ -5,31 +5,34 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
-    "primeYear": 1960,
+    "primeYear": 1964,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 156,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 194,
-        "heading": 80,
-        "tackling": 99,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
-        "strength": 80,
-        "stamina": 213,
-        "elevation": 99,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 175
@@ -38,25 +41,25 @@
         "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 175,
-        "determination": 194,
-        "aggression": 118,
-        "bravery": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
-        "offTheBall": 213,
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 156,
+        "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +74,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -88,8 +91,8 @@
       { "season": "1958/59", "club": "brescia-1911", "apps": 25, "goals": 3 },
       { "season": "1959/60", "club": "brescia-1911", "apps": 28, "goals": 0 },
       { "season": "1960/61", "club": "brescia-1911", "apps": 34, "goals": 7 },
-      { "season": "1961/62", "club": "u-c-sampdoria-1946" },
-      { "season": "1962/63", "club": "catania-1908" },
+      { "season": "1961/62", "club": "u-c-sampdoria-1946", "apps": 7, "goals": 0 },
+      { "season": "1962/63", "club": "catania-1908", "apps": 25, "goals": 0 },
       { "season": "1963/64", "club": "ac-monza-1912", "apps": 19, "goals": 4 },
       { "season": "1964/65", "club": "ac-monza-1912", "apps": 26, "goals": 2 },
       { "season": "1965/66", "club": "ac-monza-1912", "apps": 32, "goals": 10 },

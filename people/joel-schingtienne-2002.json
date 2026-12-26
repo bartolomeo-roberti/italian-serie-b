@@ -14,29 +14,29 @@
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 42,
-        "longShots": 61,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 80,
+        "crossing": 99,
         "heading": 194,
-        "tackling": 156,
+        "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 156,
-        "balance": 175,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
         "strength": 213,
         "stamina": 156,
-        "elevation": 194,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "elevation": 213,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 156,
         "leadership": 118,
         "flair": 118,
@@ -44,16 +44,16 @@
         "aggression": 156,
         "bravery": 175,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 137,
+        "marking": 175,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 137,
@@ -76,16 +76,20 @@
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2022/23", "clubName": "Oud-Heverlee Leuven" },
+      { "season": "2022/23", "clubName": "Oud-Heverlee Leuven U23", "apps": 22, "goals": 1 },
       { "season": "2023/24", "clubName": "Oud-Heverlee Leuven", "apps": 25, "goals": 1 },
+      { "season": "2024/25", "clubName": "Oud-Heverlee Leuven" },
+      { "season": "2024/25", "club": "venezia-1907" },
       { "season": "2025/26", "club": "venezia-1907", "apps": 29, "goals": 1 }
     ]
   },

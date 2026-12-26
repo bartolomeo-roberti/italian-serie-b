@@ -13,31 +13,31 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
+        "dribbling": 80,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 99,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 175,
-        "elevation": 194,
+        "stamina": 156,
+        "elevation": 213,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 137,
         "flair": 118,
         "determination": 175,
@@ -45,7 +45,7 @@
         "bravery": 194,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 175,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -90,7 +90,7 @@
       { "season": "2003/04", "club": "as-cittadella-1973" },
       { "season": "2004/05", "clubName": "A.S.D. Biellese 1902" },
       { "season": "2005/06", "club": "as-cittadella-1973", "apps": 26, "goals": 0 },
-      { "season": "2006/07", "clubName": "A.C. Cuneo 1905 Olmo" },
+      { "season": "2006/07", "clubName": "A.C. Cuneo 1905 Olmo", "apps": 18, "goals": 1 },
       { "season": "2007/08", "clubName": "Casale FBC" },
       { "season": "2008/09", "clubName": "FC Metz", "apps": 19, "goals": 0 },
       { "season": "2009/10", "clubName": "Denizlispor", "apps": 26, "goals": 1 },

@@ -7,29 +7,29 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 2012,
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
+        "ballControl": 80,
+        "dribbling": 80,
         "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
+        "pace": 118,
         "acceleration": 118,
         "agility": 118,
         "balance": 137,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 137,
@@ -37,15 +37,15 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
-        "leadership": 118,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 118,
         "determination": 194,
-        "aggression": 175,
+        "aggression": 213,
         "bravery": 213,
         "stability": 137,
-        "concentration": 99,
-        "thinkingSpeed": 118
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
@@ -54,7 +54,7 @@
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 118
@@ -77,7 +77,7 @@
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
@@ -99,7 +99,13 @@
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 6, "goals": 0 },
       { "season": "2015/16", "club": "latina-calcio-1932-1945", "apps": 7, "goals": 0 },
       { "season": "2016/17", "club": "fc-trapani-1905-1905" },
-      { "season": "2017/18", "club": "calcio-foggia-1920-1920", "apps": 1, "goals": 0 }
+      { "season": "2017/18", "club": "calcio-foggia-1920-1920", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "unione-sportiva-catanzaro-1927", "apps": 19, "goals": 2 },
+      { "season": "2019/20", "clubName": "ASDC Gozzano" },
+      { "season": "2019/20", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2020/21", "clubName": "Casarano Calcio" },
+      { "season": "2021/22", "club": "ssd-citta-di-acireale-1946-1946", "apps": 25, "goals": 4 },
+      { "season": "2022/23", "clubName": "Matera 1933", "apps": 7, "goals": 2 }
     ]
   },
   "sources": [

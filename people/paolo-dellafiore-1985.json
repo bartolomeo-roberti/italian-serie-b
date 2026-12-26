@@ -8,12 +8,12 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2007,
+    "primeYear": 2014,
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
+        "ballControl": 118,
+        "dribbling": 80,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 137,
@@ -24,40 +24,40 @@
         "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
+        "composure": 137,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
+        "positioning": 175,
+        "marking": 213,
         "offTheBall": 99,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -103,7 +103,11 @@
       { "season": "2014/15", "club": "latina-calcio-1932-1945", "apps": 36, "goals": 2 },
       { "season": "2015/16", "club": "latina-calcio-1932-1945", "apps": 40, "goals": 1 },
       { "season": "2016/17", "club": "latina-calcio-1932-1945", "apps": 36, "goals": 2 },
-      { "season": "2017/18", "club": "a-c-perugia-calcio-1905" }
+      { "season": "2017/18", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2018/19", "clubName": "Paganese Calcio 1926" },
+      { "season": "2019/20", "club": "mantova-1911-1911" },
+      { "season": "2020/21", "clubName": "Sona Calcio", "apps": 18, "goals": 1 },
+      { "season": "2021/22", "clubName": "Real Calepina FC" }
     ]
   },
   "sources": [

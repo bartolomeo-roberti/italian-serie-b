@@ -7,27 +7,27 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2011,
+    "stature": 137,
+    "primeYear": 2013,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 137,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
         "heading": 99,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
-        "balance": 156,
+        "balance": 175,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 213,
         "leadership": 118,
         "flair": 137,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
         "marking": 137,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
+        "consistency": 118,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -95,7 +95,17 @@
       { "season": "2013/14", "club": "calcio-padova-1910", "apps": 30, "goals": 0 },
       { "season": "2014/15", "club": "modena-f-c-1912" },
       { "season": "2014/15", "club": "varese-calcio-1910", "apps": 11, "goals": 0 },
-      { "season": "2015/16", "club": "modena-f-c-1912", "apps": 14, "goals": 0 }
+      { "season": "2015/16", "club": "modena-f-c-1912", "apps": 14, "goals": 0 },
+      { "season": "2016/17", "club": "modena-f-c-1912", "apps": 2, "goals": 0 },
+      { "season": "2017/18", "clubName": "Varesina Calcio", "apps": 29, "goals": 5 },
+      { "season": "2018/19", "club": "a-c-reggiana-1919-1919", "apps": 24, "goals": 2 },
+      { "season": "2019/20", "club": "ssd-savoia-1908-fc-1908", "apps": 23, "goals": 3 },
+      { "season": "2020/21", "clubName": "AC Trento", "apps": 27, "goals": 1 },
+      { "season": "2021/22", "clubName": "AC Trento", "apps": 28, "goals": 0 },
+      { "season": "2022/23", "clubName": "AC Trento", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "clubName": "Cjarlins Muzane", "apps": 16, "goals": 1 },
+      { "season": "2024/25", "clubName": "SS Cittadella Modena", "apps": 24, "goals": 2 },
+      { "season": "2025/26", "clubName": "Sanremese Calcio", "apps": 20, "goals": 2 }
     ]
   },
   "sources": [

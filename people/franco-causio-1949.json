@@ -20,6 +20,11 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 250,
     "primeYear": 1977,

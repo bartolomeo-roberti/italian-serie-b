@@ -12,22 +12,22 @@
     "mainClub": "unione-sportiva-catanzaro-1927",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 118,
         "dribbling": 80,
         "finishing": 61,
         "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 80,
-        "heading": 175,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 99,
-        "balance": 137,
+        "agility": 118,
+        "balance": 156,
         "strength": 175,
         "stamina": 156,
         "elevation": 175,
@@ -39,24 +39,24 @@
         "composure": 137,
         "workRate": 156,
         "leadership": 137,
-        "flair": 61,
+        "flair": 99,
         "determination": 175,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 213,
         "offTheBall": 80,
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -79,7 +79,7 @@
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 137
       }
@@ -95,7 +95,7 @@
       { "season": "1990/91", "club": "ternana-calcio-1925", "apps": 30, "goals": 4 },
       { "season": "1991/92", "club": "ternana-calcio-1925", "apps": 29, "goals": 1 },
       { "season": "1992/93", "club": "ternana-calcio-1925", "apps": 5, "goals": 0 },
-      { "season": "1993/94", "clubName": "F.C. Ponsacco 1920 S.S.D." }
+      { "season": "1993/94", "clubName": "F.C. Ponsacco 1920 S.S.D.", "apps": 10, "goals": 1 }
     ]
   },
   "sources": [

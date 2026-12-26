@@ -6,7 +6,7 @@ export const LLM_MODEL = process.env.LLM_MODEL || 'deepseek/deepseek-v4.1-flash-
 const DEFAULT_MODEL = 'deepseek/deepseek-v4.1-flash-1214'
 const TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS) || 300_000
 
-interface Usage {
+export interface Usage {
   prompt_tokens: number
   completion_tokens: number
 }
@@ -83,6 +83,70 @@ export async function ask(
         ? data.usage.completion_tokens
         : 0
     return { text, usage: { prompt_tokens: promptTokens, completion_tokens: completionTokens } }
+  } catch (e) {
+    console.error(`  call failed: ${errorText(e)}`)
+    return null
+  }
+}
+
+/** The search-grounded model's answer, with the URLs it cited, or null when the call fails or the text is empty. */
+export async function askSonar(
+  prompt: string,
+  options: { model?: string; maxTokens?: number } = {},
+  fetchImpl: typeof fetch = fetch,
+): Promise<{ text: string; sources: string[]; usage: Usage } | null> {
+  try {
+    const res = await fetchImpl('https://openrouter.ai/api/v1/chat/completions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${process.env.OPENROUTER_API_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: options.model ?? (process.env.SONAR_MODEL || 'perplexity/sonar-pro'),
+        temperature: 0.1,
+        max_tokens: options.maxTokens ?? 1500,
+        messages: [{ role: 'user', content: prompt }],
+      }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    })
+    if (!res.ok) {
+      console.error(`  OpenRouter ${res.status}`)
+      return null
+    }
+    const data = (await res.json()) as {
+      choices?: {
+        message?: { content?: unknown; annotations?: unknown }
+        finish_reason?: unknown
+      }[]
+      citations?: unknown
+      usage?: { prompt_tokens?: unknown; completion_tokens?: unknown }
+    }
+    const text = data.choices?.[0]?.message?.content
+    if (data.choices?.[0]?.finish_reason === 'length') console.error('  answer cut at max_tokens')
+    if (typeof text !== 'string' || text.trim() === '') return null
+    const sources: string[] = []
+    const addSource = (value: unknown) => {
+      if (typeof value === 'string' && value && !sources.includes(value)) sources.push(value)
+    }
+    const annotations = data.choices?.[0]?.message?.annotations
+    if (Array.isArray(annotations)) {
+      for (const annotation of annotations) {
+        if (annotation && typeof annotation === 'object') addSource((annotation as { url_citation?: { url?: unknown } }).url_citation?.url)
+      }
+    }
+    if (Array.isArray(data.citations)) {
+      for (const citation of data.citations) {
+        if (typeof citation === 'string') addSource(citation)
+        else if (citation && typeof citation === 'object') addSource((citation as { url?: unknown }).url)
+      }
+    }
+    const promptTokens =
+      typeof data.usage?.prompt_tokens === 'number' && Number.isFinite(data.usage.prompt_tokens)
+        ? data.usage.prompt_tokens
+        : 0
+    const completionTokens =
+      typeof data.usage?.completion_tokens === 'number' && Number.isFinite(data.usage.completion_tokens)
+        ? data.usage.completion_tokens
+        : 0
+    return { text, sources, usage: { prompt_tokens: promptTokens, completion_tokens: completionTokens } }
   } catch (e) {
     console.error(`  call failed: ${errorText(e)}`)
     return null

@@ -13,24 +13,24 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
+        "dribbling": 99,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 80,
-        "heading": 194,
-        "tackling": 213,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
-        "balance": 137,
-        "strength": 175,
+        "balance": 156,
+        "strength": 213,
         "stamina": 156,
-        "elevation": 194,
+        "elevation": 213,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 156
@@ -39,21 +39,21 @@
         "composure": 137,
         "workRate": 156,
         "leadership": 118,
-        "flair": 80,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 194,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 175,
+        "bravery": 175,
         "stability": 137,
-        "concentration": 213,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
+        "marking": 194,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
@@ -81,11 +81,11 @@
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2023/24", "club": "genoa-cfc-1893" },
+      { "season": "2023/24", "club": "genoa-cfc-1893", "apps": 37, "goals": 0 },
       { "season": "2024/25", "club": "brescia-1911", "apps": 20, "goals": 1 },
       { "season": "2025/26", "club": "frosinone-calcio-1928", "apps": 35, "goals": 1 }
     ]

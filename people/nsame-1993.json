@@ -8,39 +8,39 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 213,
-    "primeYear": 2017,
+    "primeYear": 2019,
     "mainClub": "como-1907",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 156,
-        "finishing": 213,
+        "finishing": 232,
         "longShots": 175,
         "shortPassing": 137,
         "longPassing": 99,
         "crossing": 118,
         "heading": 213,
-        "tackling": 42,
-        "sliding": 42
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 156,
         "balance": 175,
-        "strength": 194,
+        "strength": 213,
         "stamina": 175,
         "elevation": 194,
         "reactions": 194,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
         "workRate": 156,
         "leadership": 137,
         "flair": 156,
-        "determination": 194,
+        "determination": 175,
         "aggression": 137,
         "bravery": 156,
         "stability": 156,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 42,
+        "marking": 61,
         "offTheBall": 194,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 137,
         "decisions": 156,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,28 +72,38 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2011/12", "clubName": "Angers SCO", "apps": 1, "goals": 0 },
       { "season": "2012/13", "clubName": "Angers SCO" },
       { "season": "2013/14", "clubName": "Angers SCO" },
-      { "season": "2013/14", "clubName": "USJA Carquefou" },
+      { "season": "2013/14", "clubName": "USJA Carquefou", "apps": 22, "goals": 0 },
       { "season": "2014/15", "clubName": "Angers SCO" },
       { "season": "2014/15", "clubName": "Amiens SC", "apps": 34, "goals": 7 },
       { "season": "2015/16", "clubName": "Angers SCO", "apps": 5, "goals": 0 },
-      { "season": "2016/17", "clubName": "Servette FC" },
+      { "season": "2016/17", "clubName": "Servette FC", "apps": 31, "goals": 23 },
       { "season": "2017/18", "clubName": "BSC Young Boys", "apps": 31, "goals": 13 },
-      { "season": "2023/24", "club": "como-1907", "apps": 8, "goals": 0 }
+      { "season": "2018/19", "clubName": "BSC Young Boys", "apps": 31, "goals": 15 },
+      { "season": "2019/20", "clubName": "BSC Young Boys", "apps": 32, "goals": 32 },
+      { "season": "2020/21", "clubName": "BSC Young Boys", "apps": 30, "goals": 19 },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 11, "goals": 1 },
+      { "season": "2022/23", "clubName": "BSC Young Boys", "apps": 33, "goals": 21 },
+      { "season": "2023/24", "club": "como-1907", "apps": 8, "goals": 0 },
+      { "season": "2024/25", "clubName": "Legia Warszawa", "apps": 6, "goals": 1 },
+      { "season": "2024/25", "clubName": "FC St. Gallen 1879", "apps": 13, "goals": 2 },
+      { "season": "2025/26", "clubName": "Legia Warsaw II" },
+      { "season": "2025/26", "clubName": "Legia Warszawa", "apps": 10, "goals": 5 }
     ]
   },
   "sources": [

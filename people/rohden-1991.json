@@ -12,21 +12,24 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 2021,
+    "primeYear": 2022,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 99,
         "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 175,
         "sliding": 156
       },
       "physical": {
@@ -34,19 +37,19 @@
         "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 137,
-        "stamina": 194,
+        "strength": 156,
+        "stamina": 213,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 194,
-        "leadership": 137,
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 156,
         "flair": 80,
-        "determination": 156,
+        "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
@@ -55,14 +58,14 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 137,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 213,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -79,25 +82,36 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2010/11", "clubName": "Skövde AIK" },
       { "season": "2011/12", "clubName": "IF Elfsborg", "apps": 22, "goals": 3 },
       { "season": "2011/12", "clubName": "Skövde AIK" },
+      { "season": "2012/13", "clubName": "IF Elfsborg", "apps": 28, "goals": 4 },
+      { "season": "2013/14", "clubName": "IF Elfsborg", "apps": 28, "goals": 5 },
+      { "season": "2014/15", "clubName": "IF Elfsborg", "apps": 27, "goals": 7 },
+      { "season": "2015/16", "clubName": "IF Elfsborg" },
+      { "season": "2016/17", "club": "f-c-crotone-1923", "apps": 34, "goals": 1 },
+      { "season": "2017/18", "club": "f-c-crotone-1923", "apps": 26, "goals": 2 },
       { "season": "2018/19", "club": "f-c-crotone-1923", "apps": 7, "goals": 1 },
       { "season": "2019/20", "club": "frosinone-calcio-1928", "apps": 25, "goals": 2 },
       { "season": "2020/21", "club": "frosinone-calcio-1928", "apps": 32, "goals": 2 },
       { "season": "2021/22", "club": "frosinone-calcio-1928", "apps": 22, "goals": 2 },
-      { "season": "2022/23", "club": "frosinone-calcio-1928", "apps": 33, "goals": 3 }
+      { "season": "2022/23", "club": "frosinone-calcio-1928", "apps": 33, "goals": 3 },
+      { "season": "2023/24", "clubName": "Fatih Karagümrük", "apps": 34, "goals": 4 },
+      { "season": "2024/25", "clubName": "AEK Larnaca", "apps": 22, "goals": 1 },
+      { "season": "2025/26", "clubName": "AEK Larnaca", "apps": 18, "goals": 3 },
+      { "season": "2025/26", "clubName": "IF Elfsborg" }
     ]
   },
   "sources": [

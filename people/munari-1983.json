@@ -12,43 +12,46 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
-    "primeYear": 2009,
+    "primeYear": 2010,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
         "finishing": 137,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 156,
         "crossing": 99,
-        "heading": 194,
-        "tackling": 194,
+        "heading": 156,
+        "tackling": 175,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
-        "strength": 194,
+        "strength": 175,
         "stamina": 213,
-        "elevation": 175,
-        "reactions": 156,
+        "elevation": 156,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 175,
-        "flair": 80,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 156
@@ -58,11 +61,11 @@
         "marking": 137,
         "offTheBall": 175,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 156,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -79,7 +82,7 @@
       },
       "intangibles": {
         "naturalFitness": 194,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
         "injuryResistance": 175,
@@ -87,7 +90,7 @@
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -108,6 +111,8 @@
       { "season": "2014/15", "club": "parma-1913" },
       { "season": "2014/15", "clubName": "Watford F.C." },
       { "season": "2015/16", "club": "cagliari-1920", "apps": 20, "goals": 2 },
+      { "season": "2016/17", "club": "cagliari-1920" },
+      { "season": "2016/17", "club": "parma-1913" },
       { "season": "2017/18", "club": "parma-1913", "apps": 27, "goals": 1 },
       { "season": "2018/19", "club": "hellas-verona-1903", "apps": 2, "goals": 0 }
     ]

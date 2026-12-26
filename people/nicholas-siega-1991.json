@@ -6,9 +6,13 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
-    "foot": "left",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
+    "foot": "right",
     "stature": 99,
-    "primeYear": 2018,
+    "primeYear": 2015,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
@@ -16,11 +20,11 @@
         "dribbling": 156,
         "finishing": 80,
         "longShots": 118,
-        "shortPassing": 137,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 175,
         "heading": 80,
-        "tackling": 118,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
@@ -28,32 +32,32 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 80,
-        "stamina": 194,
+        "strength": 118,
+        "stamina": 175,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 213,
         "leadership": 118,
         "flair": 156,
-        "determination": 175,
+        "determination": 156,
         "aggression": 118,
-        "bravery": 118,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
         "marking": 118,
         "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
@@ -72,19 +76,25 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2010/11", "clubName": "Città di Casale", "apps": 25, "goals": 3 },
+      { "season": "2011/12", "clubName": "Città di Casale", "apps": 30, "goals": 2 },
+      { "season": "2012/13", "clubName": "Città di Casale", "apps": 32, "goals": 5 },
+      { "season": "2013/14", "club": "aurora-pro-patria-1919-1919", "apps": 27, "goals": 2 },
+      { "season": "2014/15", "club": "a-c-reggiana-1919-1919", "apps": 34, "goals": 4 },
+      { "season": "2015/16", "club": "a-c-reggiana-1919-1919", "apps": 34, "goals": 6 },
       { "season": "2016/17", "club": "lr-vicenza-1902", "apps": 19, "goals": 1 },
       { "season": "2017/18", "club": "as-cittadella-1973", "apps": 10, "goals": 1 },
       { "season": "2018/19", "club": "as-cittadella-1973", "apps": 26, "goals": 0 },
@@ -92,7 +102,9 @@
       { "season": "2020/21", "club": "pisa-sc-1909", "apps": 0, "goals": 0 },
       { "season": "2021/22", "club": "pisa-sc-1909", "apps": 9, "goals": 0 },
       { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 14, "goals": 0 },
-      { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 1, "goals": 0 }
+      { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "clubName": "AC Renate", "apps": 27, "goals": 0 },
+      { "season": "2025/26", "club": "ac-chievoverona-1929" }
     ]
   },
   "sources": [

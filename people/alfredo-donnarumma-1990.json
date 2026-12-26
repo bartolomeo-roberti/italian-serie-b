@@ -12,44 +12,44 @@
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 99,
         "finishing": 232,
-        "longShots": 156,
-        "shortPassing": 137,
+        "longShots": 175,
+        "shortPassing": 156,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 156,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 213,
-        "workRate": 175,
+        "composure": 194,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 156,
+        "flair": 137,
         "determination": 194,
         "aggression": 118,
-        "bravery": 137,
-        "stability": 175,
+        "bravery": 156,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 213,
-        "marking": 61,
+        "marking": 118,
         "offTheBall": 213,
         "anticipation": 194,
         "vision": 137,
@@ -57,7 +57,7 @@
         "communication": 137,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 194,
         "versatility": 118,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 194,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -90,18 +90,21 @@
       { "season": "2011/12", "club": "catania-1908" },
       { "season": "2012/13", "club": "como-1907", "apps": 30, "goals": 13 },
       { "season": "2012/13", "club": "catania-1908" },
-      { "season": "2012/13", "clubName": "Lanciano Calcio 1920" },
+      { "season": "2012/13", "clubName": "Lanciano Calcio 1920", "apps": 10, "goals": 0 },
       { "season": "2013/14", "club": "as-cittadella-1973", "apps": 20, "goals": 3 },
       { "season": "2014/15", "club": "pescara-1936" },
-      { "season": "2014/15", "clubName": "S.S. Teramo Calcio" },
+      { "season": "2014/15", "clubName": "S.S. Teramo Calcio", "apps": 37, "goals": 22 },
       { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 38, "goals": 12 },
       { "season": "2016/17", "club": "u-s-salernitana-1919-1919", "apps": 29, "goals": 6 },
       { "season": "2017/18", "club": "empoli-fc-1920", "apps": 38, "goals": 23 },
       { "season": "2018/19", "club": "brescia-1911", "apps": 32, "goals": 25 },
+      { "season": "2019/20", "club": "brescia-1911", "apps": 31, "goals": 7 },
       { "season": "2020/21", "club": "brescia-1911", "apps": 24, "goals": 7 },
       { "season": "2021/22", "club": "ternana-calcio-1925", "apps": 32, "goals": 14 },
       { "season": "2022/23", "club": "ternana-calcio-1925", "apps": 21, "goals": 1 },
-      { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927", "apps": 20 }
+      { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927", "apps": 20 },
+      { "season": "2024/25", "club": "ternana-calcio-1925", "apps": 17, "goals": 2 },
+      { "season": "2025/26", "clubName": "FC Lumezzane", "apps": 13, "goals": 0 }
     ]
   },
   "sources": [

@@ -5,59 +5,59 @@
   "appearance": { "height": 182 },
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
-    "foot": "left",
+    "mainPosition": "RDF",
+    "foot": "right",
     "stature": 156,
     "primeYear": 2006,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 42,
-        "longShots": 61,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 99,
         "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 156,
+        "longPassing": 118,
+        "crossing": 137,
         "heading": 156,
-        "tackling": 194,
+        "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
         "strength": 156,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
         "flair": 80,
-        "determination": 213,
-        "aggression": 156,
+        "determination": 194,
+        "aggression": 175,
         "bravery": 175,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 175,
+        "marking": 213,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +73,22 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1996/97", "clubName": "Atletico Roma F.C." },
-      { "season": "1997/98", "clubName": "Atletico Roma F.C." },
-      { "season": "1998/99", "clubName": "Atletico Roma F.C." },
-      { "season": "1999/00", "clubName": "Atletico Roma F.C." },
+      { "season": "1997/98", "clubName": "Atletico Roma F.C.", "apps": 31, "goals": 0 },
+      { "season": "1998/99", "clubName": "Atletico Roma F.C.", "apps": 30, "goals": 1 },
+      { "season": "1999/00", "clubName": "Atletico Roma F.C.", "apps": 29, "goals": 0 },
       { "season": "2000/01", "club": "fermana-fc-1920", "apps": 31, "goals": 0 },
       { "season": "2001/02", "club": "fermana-fc-1920", "apps": 29, "goals": 0 },
       { "season": "2002/03", "club": "ascoli-calcio-1898-fc-1898", "apps": 31, "goals": 0 },
@@ -99,8 +99,8 @@
       { "season": "2006/07", "club": "ssc-napoli-1926", "apps": 33, "goals": 0 },
       { "season": "2007/08", "club": "ssc-napoli-1926", "apps": 29, "goals": 0 },
       { "season": "2008/09", "club": "palermo-1900" },
-      { "season": "2009/10", "clubName": "PAOK FC" },
-      { "season": "2010/11", "clubName": "PAOK FC" }
+      { "season": "2009/10", "clubName": "PAOK FC", "apps": 12, "goals": 0 },
+      { "season": "2010/11", "clubName": "PAOK FC", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

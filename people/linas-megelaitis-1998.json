@@ -5,10 +5,10 @@
   "appearance": { "height": 178 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 61,
-    "primeYear": 2016,
+    "primeYear": 2023,
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
@@ -19,43 +19,43 @@
         "shortPassing": 118,
         "longPassing": 99,
         "crossing": 80,
-        "heading": 42,
-        "tackling": 99,
-        "sliding": 80
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
         "balance": 99,
-        "strength": 80,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 61,
+        "elevation": 99,
         "reactions": 99,
         "flexibility": 99,
-        "robustness": 99
+        "robustness": 137
       },
       "mental": {
         "composure": 80,
         "workRate": 213,
-        "leadership": 61,
-        "flair": 80,
+        "leadership": 80,
+        "flair": 61,
         "determination": 213,
-        "aggression": 99,
-        "bravery": 118,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 99,
         "concentration": 99,
-        "thinkingSpeed": 99
+        "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 61,
+        "positioning": 118,
+        "marking": 99,
         "offTheBall": 80,
         "anticipation": 99,
-        "vision": 99,
+        "vision": 80,
         "decisions": 80,
         "communication": 80,
-        "gameReading": 80,
+        "gameReading": 99,
         "tacticalDiscipline": 118,
         "gameManagement": 61
       },
@@ -72,20 +72,30 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 99,
-        "sportsmanship": 137,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
         "roleLearning": 99,
         "consistency": 80,
-        "ambition": 137,
+        "ambition": 99,
         "bigGameTemperament": 61
       }
     },
     "career": [
-      { "season": "2016/17", "club": "latina-calcio-1932-1945" }
+      { "season": "2016/17", "club": "latina-calcio-1932-1945" },
+      { "season": "2017/18", "club": "lecce-1908", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "clubName": "Sicula Leonzio" },
+      { "season": "2019/20", "club": "as-gubbio-1910-1913" },
+      { "season": "2019/20", "clubName": "Sicula Leonzio" },
+      { "season": "2020/21", "club": "as-gubbio-1910-1913", "apps": 29, "goals": 0 },
+      { "season": "2021/22", "clubName": "Vigor Campagnano GialloBlu", "apps": 32, "goals": 2 },
+      { "season": "2022/23", "clubName": "Vigor Campagnano GialloBlu", "apps": 30, "goals": 0 },
+      { "season": "2023/24", "club": "rimini-fc-1912", "apps": 34, "goals": 0 },
+      { "season": "2024/25", "club": "rimini-fc-1912", "apps": 33, "goals": 0 },
+      { "season": "2025/26", "club": "a-c-perugia-calcio-1905" }
     ]
   },
   "sources": [

@@ -7,15 +7,15 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1977,
     "mainClub": "rimini-fc-1912",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
@@ -24,26 +24,26 @@
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 118,
         "agility": 118,
         "balance": 156,
-        "strength": 175,
-        "stamina": 156,
+        "strength": 194,
+        "stamina": 175,
         "elevation": 175,
-        "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 137,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 175,
         "flair": 118,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
+        "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 137
       },
@@ -51,13 +51,13 @@
         "positioning": 213,
         "marking": 213,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 118,
-        "decisions": 137,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -96,7 +96,7 @@
       { "season": "1976/77", "club": "rimini-fc-1912", "apps": 31, "goals": 0 },
       { "season": "1977/78", "club": "rimini-fc-1912", "apps": 31, "goals": 0 },
       { "season": "1978/79", "club": "rimini-fc-1912", "apps": 18, "goals": 0 },
-      { "season": "1979/80", "clubName": "A.S.D. Igea Virtus Barcellona" },
+      { "season": "1979/80", "clubName": "A.S.D. Igea Virtus Barcellona", "apps": 7, "goals": 1 },
       { "season": "1980/81", "club": "rimini-fc-1912", "apps": 3, "goals": 0 }
     ]
   },

@@ -5,58 +5,58 @@
   "appearance": { "height": 175 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1977,
+    "primeYear": 1974,
     "mainClub": "brindisi-fc-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 175,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 118,
+        "heading": 137,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 137,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
         "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
         "leadership": 137,
         "flair": 80,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 118,
-        "anticipation": 118,
+        "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 118,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,10 +91,10 @@
       { "season": "1975/76", "club": "brindisi-fc-1912", "apps": 30, "goals": 1 },
       { "season": "1976/77", "club": "u-s-avellino-1912-1912", "apps": 15, "goals": 0 },
       { "season": "1977/78", "club": "cavese-1919-1919", "apps": 35, "goals": 2 },
-      { "season": "1978/79", "clubName": "A.S.D. Gallipoli Calcio" },
+      { "season": "1978/79", "clubName": "A.S.D. Gallipoli Calcio", "apps": 15, "goals": 0 },
       { "season": "1979/80", "club": "ssc-ancona-1905", "apps": 33, "goals": 2 },
-      { "season": "1980/81", "clubName": "S.S. Maceratese 1922" },
-      { "season": "1981/82", "clubName": "S.S. Maceratese 1922" },
+      { "season": "1980/81", "clubName": "S.S. Maceratese 1922", "apps": 31, "goals": 0 },
+      { "season": "1981/82", "clubName": "S.S. Maceratese 1922", "apps": 32, "goals": 2 },
       { "season": "1982/83", "clubName": "Gioventù Brindisi Calcio", "apps": 22, "goals": 1 }
     ]
   },

@@ -7,36 +7,36 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 99,
+    "stature": 61,
     "primeYear": 2010,
     "mainClub": "pistoiese-fc-1921",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 156,
-        "finishing": 213,
-        "longShots": 137,
+        "finishing": 137,
+        "longShots": 118,
         "shortPassing": 118,
-        "longPassing": 99,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 118,
         "tackling": 42,
         "sliding": 118
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 213,
         "balance": 156,
         "strength": 118,
         "stamina": 137,
-        "elevation": 118,
-        "reactions": 156,
+        "elevation": 137,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 118,
         "leadership": 118,
         "flair": 175,
@@ -48,10 +48,10 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 80,
         "marking": 42,
-        "offTheBall": 213,
-        "anticipation": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
@@ -73,11 +73,11 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
+        "professionalism": 118,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
@@ -85,6 +85,7 @@
       }
     },
     "career": [
+      { "season": "1998/99", "clubName": "FC Nantes" },
       { "season": "1999/00", "club": "pistoiese-fc-1921" },
       { "season": "2000/01", "club": "pistoiese-fc-1921" },
       { "season": "2002/03", "clubName": "Club Atlético Huracán" },
@@ -92,12 +93,15 @@
       { "season": "2005/06", "clubName": "San Martín de Mendoza" },
       { "season": "2005/06", "clubName": "SC Young Fellows Juventus" },
       { "season": "2006/07", "clubName": "A.S.D. SanGiovanniValdarno" },
+      { "season": "2008/09", "clubName": "Santiago Morning", "apps": 13, "goals": 5 },
       { "season": "2009/10", "clubName": "Santiago Morning", "apps": 31, "goals": 13 },
       { "season": "2010/11", "clubName": "Santiago Morning", "apps": 18, "goals": 3 },
       { "season": "2011/12", "clubName": "Santiago Morning", "apps": 3, "goals": 1 },
-      { "season": "2012/13", "clubName": "Cobreloa" },
+      { "season": "2012/13", "clubName": "Cobreloa", "apps": 1, "goals": 0 },
       { "season": "2013/14", "clubName": "Deportes Copiapó" },
-      { "season": "2014/15", "clubName": "San Luis de Quillota" }
+      { "season": "2014/15", "clubName": "San Luis de Quillota" },
+      { "season": "2015/16", "clubName": "Deportes Temuco", "apps": 12, "goals": 7 },
+      { "season": "2016/17", "clubName": "Rangers de Talca", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

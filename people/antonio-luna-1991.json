@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 118,
-    "primeYear": 2015,
+    "stature": 175,
+    "primeYear": 2016,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
+        "ballControl": 156,
+        "dribbling": 175,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
         "crossing": 194,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 137
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 156,
+        "balance": 175,
         "strength": 99,
-        "stamina": 175,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
-        "leadership": 118,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 118,
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
         "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -96,9 +96,16 @@
       { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 4, "goals": 0 },
       { "season": "2015/16", "club": "spezia-calcio-1906" },
       { "season": "2015/16", "clubName": "SD Eibar", "apps": 15, "goals": 0 },
-      { "season": "2022/23", "clubName": "Volos N.F.C." },
-      { "season": "2023/24", "clubName": "Volos N.F.C." },
-      { "season": "2024/25", "clubName": "FC Dinamo Bucharest" }
+      { "season": "2016/17", "clubName": "SD Eibar", "apps": 26, "goals": 1 },
+      { "season": "2017/18", "clubName": "Levante UD", "apps": 23, "goals": 0 },
+      { "season": "2018/19", "clubName": "Levante UD", "apps": 16, "goals": 0 },
+      { "season": "2019/20", "clubName": "Rayo Vallecano", "apps": 21, "goals": 0 },
+      { "season": "2020/21", "clubName": "Girona FC", "apps": 19, "goals": 0 },
+      { "season": "2021/22", "clubName": "FC Cartagena", "apps": 12, "goals": 1 },
+      { "season": "2022/23", "clubName": "Volos N.F.C.", "apps": 23, "goals": 2 },
+      { "season": "2023/24", "clubName": "Volos N.F.C.", "apps": 20, "goals": 0 },
+      { "season": "2024/25", "clubName": "FC Dinamo Bucharest" },
+      { "season": "2025/26", "clubName": "Antequera CF", "apps": 11, "goals": 0 }
     ]
   },
   "sources": [

@@ -5,59 +5,59 @@
   "appearance": { "height": 179 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 1993,
+    "stature": 137,
+    "primeYear": 1995,
     "mainClub": "ssd-citta-di-acireale-1946-1946",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 118,
         "dribbling": 99,
         "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 156,
-        "sliding": 137
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
-        "strength": 137,
-        "stamina": 194,
-        "elevation": 99,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 137,
         "workRate": 213,
         "leadership": 156,
         "flair": 80,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 175,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
         "anticipation": 175,
-        "vision": 213,
-        "decisions": 194,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,20 +76,20 @@
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1986/87", "clubName": "S.S.D. Jesina Calcio" },
-      { "season": "1987/88", "clubName": "S.S.D. Jesina Calcio" },
-      { "season": "1988/89", "clubName": "S.S.D. Jesina Calcio" },
-      { "season": "1989/90", "clubName": "S.S.D. Puteolana 1902 Internapoli" },
-      { "season": "1990/91", "clubName": "S.S.D. Puteolana 1902 Internapoli" },
+      { "season": "1987/88", "clubName": "S.S.D. Jesina Calcio", "apps": 17, "goals": 0 },
+      { "season": "1988/89", "clubName": "S.S.D. Jesina Calcio", "apps": 15, "goals": 2 },
+      { "season": "1989/90", "clubName": "S.S.D. Puteolana 1902 Internapoli", "apps": 32, "goals": 1 },
+      { "season": "1990/91", "clubName": "S.S.D. Puteolana 1902 Internapoli", "apps": 32, "goals": 0 },
       { "season": "1991/92", "club": "ssd-citta-di-acireale-1946-1946", "apps": 28, "goals": 1 },
       { "season": "1992/93", "club": "ssd-citta-di-acireale-1946-1946", "apps": 31, "goals": 1 },
       { "season": "1993/94", "club": "ssd-citta-di-acireale-1946-1946", "apps": 32, "goals": 0 },
@@ -102,8 +102,8 @@
       { "season": "2000/01", "club": "us-alessandria-calcio-1912-1912" },
       { "season": "2001/02", "club": "rimini-fc-1912", "apps": 21, "goals": 1 },
       { "season": "2002/03", "clubName": "U.S. Tolentino" },
-      { "season": "2003/04", "clubName": "U.S. Tolentino" },
-      { "season": "2004/05", "clubName": "U.S. Tolentino" }
+      { "season": "2003/04", "clubName": "U.S. Tolentino", "apps": 34, "goals": 0 },
+      { "season": "2004/05", "clubName": "U.S. Tolentino", "apps": 27, "goals": 0 }
     ]
   },
   "sources": [

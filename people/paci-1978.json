@@ -13,21 +13,21 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2008,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
@@ -35,35 +35,35 @@
         "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
-        "reactions": 156,
-        "flexibility": 118,
+        "reactions": 175,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 61,
-        "determination": 175,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "offTheBall": 118,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,30 +78,30 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1997/98", "club": "ssc-ancona-1905", "apps": 8, "goals": 0 },
       { "season": "1998/99", "club": "juventus-1897" },
       { "season": "1999/00", "club": "ssc-ancona-1905", "apps": 9, "goals": 1 },
-      { "season": "2000/01", "clubName": "U.S. Viterbese 1908" },
-      { "season": "2001/02", "clubName": "U.S. Viterbese 1908" },
+      { "season": "2000/01", "clubName": "U.S. Viterbese 1908", "apps": 17, "goals": 0 },
+      { "season": "2001/02", "clubName": "U.S. Viterbese 1908", "apps": 27, "goals": 2 },
       { "season": "2002/03", "club": "ternana-calcio-1925", "apps": 32, "goals": 2 },
       { "season": "2003/04", "club": "ternana-calcio-1925", "apps": 33, "goals": 0 },
       { "season": "2004/05", "club": "lecce-1908", "apps": 12, "goals": 1 },
       { "season": "2005/06", "club": "genoa-cfc-1893" },
       { "season": "2005/06", "club": "ascoli-calcio-1898-fc-1898", "apps": 31, "goals": 3 },
-      { "season": "2006/07", "club": "genoa-cfc-1893" },
+      { "season": "2006/07", "club": "genoa-cfc-1893", "apps": 25, "goals": 0 },
       { "season": "2007/08", "club": "parma-1913", "apps": 22, "goals": 4 },
       { "season": "2008/09", "club": "parma-1913", "apps": 31, "goals": 1 },
       { "season": "2009/10", "club": "parma-1913", "apps": 27, "goals": 0 },
@@ -114,6 +114,7 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "4-4-2",
     "spells": [
       { "team": "pordenone-fc-1920", "from": 2021, "to": 2022 }
     ]

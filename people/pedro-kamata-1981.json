@@ -4,8 +4,11 @@
   "nationality": "FRA",
   "appearance": { "height": 166 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2008,

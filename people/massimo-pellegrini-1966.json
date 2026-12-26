@@ -4,8 +4,11 @@
   "nationality": "ITA",
   "appearance": { "height": 177 },
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 1990,

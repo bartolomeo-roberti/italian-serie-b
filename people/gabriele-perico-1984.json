@@ -8,56 +8,56 @@
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2011,
+    "primeYear": 2012,
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 137,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
+        "longPassing": 137,
         "crossing": 175,
-        "heading": 99,
-        "tackling": 194,
-        "sliding": 175
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 156,
-        "balance": 156,
-        "strength": 99,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 99,
+        "leadership": 137,
+        "flair": 118,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 156,
+        "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 118,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 99,
         "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
+        "vision": 99,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,17 +75,17 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2003/04", "club": "atalanta-1907" },
+      { "season": "2003/04", "club": "atalanta-1907", "apps": 12, "goals": 0 },
       { "season": "2004/05", "club": "u-c-albinoleffe-1998", "apps": 8, "goals": 0 },
       { "season": "2005/06", "club": "u-c-albinoleffe-1998" },
       { "season": "2006/07", "club": "ac-monza-1912" },
@@ -100,7 +100,9 @@
       { "season": "2014/15", "clubName": "AC Cesena", "apps": 21, "goals": 0 },
       { "season": "2015/16", "club": "ac-cesena", "apps": 35, "goals": 3 },
       { "season": "2016/17", "club": "u-s-salernitana-1919-1919", "apps": 32, "goals": 1 },
-      { "season": "2017/18", "club": "u-s-salernitana-1919-1919" }
+      { "season": "2017/18", "club": "u-s-salernitana-1919-1919" },
+      { "season": "2018/19", "clubName": "FC Chiasso" },
+      { "season": "2019/20", "club": "ssd-virtus-ciseranobergamo-1909-1909", "apps": 21, "goals": 1 }
     ]
   },
   "sources": [

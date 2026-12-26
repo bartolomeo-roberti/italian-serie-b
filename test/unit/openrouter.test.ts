@@ -2,7 +2,7 @@
 // ask returning the response usage, and an error path that never prints the key or the request headers.
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { ask, costOf, listPrice } from '../../scripts/lib/openrouter.ts'
+import { ask, askSonar, costOf, listPrice } from '../../scripts/lib/openrouter.ts'
 
 test('listPrice reads the public model list with no Authorization header and converts to dollars per million', async () => {
   const calls: { url: string; init: any }[] = []
@@ -123,5 +123,93 @@ test('ask asks for a budget that covers the model reasoning and reports an answe
     console.error = originalError
     if (previous === undefined) delete process.env.OPENROUTER_API_KEY
     else process.env.OPENROUTER_API_KEY = previous
+  }
+})
+
+test('askSonar returns text, deduplicated sources from annotations and citations, and usage', async () => {
+  const previousKey = process.env.OPENROUTER_API_KEY
+  const previousModel = process.env.SONAR_MODEL
+  try {
+    process.env.OPENROUTER_API_KEY = 'dummy-key-for-sonar-test'
+    delete process.env.SONAR_MODEL
+    let sent: any
+    const respond = async (_url: any, init: any) => {
+      sent = JSON.parse(init.body)
+      return new Response(
+        JSON.stringify({
+          choices: [
+            {
+              message: {
+                content: 'The team played 4-4-2.',
+                annotations: [
+                  { url_citation: { url: 'https://source.test/a' } },
+                  { url_citation: { url: 'https://source.test/b' } },
+                  { url_citation: { url: 'https://source.test/a' } },
+                ],
+              },
+            },
+          ],
+          citations: ['https://source.test/b', { url: 'https://source.test/c' }, 'https://source.test/a'],
+          usage: { prompt_tokens: 20, completion_tokens: 8 },
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } },
+      )
+    }
+    const result = await askSonar('hi', {}, respond as typeof fetch)
+    assert.deepEqual(result, {
+      text: 'The team played 4-4-2.',
+      sources: ['https://source.test/a', 'https://source.test/b', 'https://source.test/c'],
+      usage: { prompt_tokens: 20, completion_tokens: 8 },
+    })
+    assert.equal(sent.model, 'perplexity/sonar-pro')
+    assert.equal(sent.temperature, 0.1)
+    assert.equal(sent.max_tokens, 1500)
+
+    process.env.SONAR_MODEL = 'perplexity/sonar'
+    await askSonar('hi', {}, respond as typeof fetch)
+    assert.equal(sent.model, 'perplexity/sonar')
+
+    await askSonar('hi', { model: 'perplexity/sonar-reasoning', maxTokens: 900 }, respond as typeof fetch)
+    assert.equal(sent.model, 'perplexity/sonar-reasoning')
+    assert.equal(sent.max_tokens, 900)
+  } finally {
+    if (previousKey === undefined) delete process.env.OPENROUTER_API_KEY
+    else process.env.OPENROUTER_API_KEY = previousKey
+    if (previousModel === undefined) delete process.env.SONAR_MODEL
+    else process.env.SONAR_MODEL = previousModel
+  }
+})
+
+test('askSonar returns null on a non-ok status or empty text and never prints the key', async () => {
+  const previousKey = process.env.OPENROUTER_API_KEY
+  const originalError = console.error
+  const logs: string[] = []
+  try {
+    process.env.OPENROUTER_API_KEY = 'dummy-key-for-sonar-redaction'
+    console.error = (...args: unknown[]) => {
+      logs.push(args.map(String).join(' '))
+    }
+    const failing = async () => new Response('unauthorized', { status: 401 })
+    assert.equal(await askSonar('hi', {}, failing as typeof fetch), null)
+
+    const empty = async () =>
+      new Response(JSON.stringify({ choices: [{ message: { content: '   ' } }] }), {
+        status: 200,
+        headers: { 'Content-Type': 'application/json' },
+      })
+    assert.equal(await askSonar('hi', {}, empty as typeof fetch), null)
+
+    const throwing = async () => {
+      throw new Error(`Authorization: Bearer ${process.env.OPENROUTER_API_KEY}`)
+    }
+    assert.equal(await askSonar('hi', {}, throwing as typeof fetch), null)
+    const output = logs.join('\n')
+    assert.ok(!output.includes('dummy-key-for-sonar-redaction'), output)
+    assert.ok(!output.includes('Authorization'), output)
+    assert.ok(!output.includes('Bearer'), output)
+  } finally {
+    console.error = originalError
+    if (previousKey === undefined) delete process.env.OPENROUTER_API_KEY
+    else process.env.OPENROUTER_API_KEY = previousKey
   }
 })

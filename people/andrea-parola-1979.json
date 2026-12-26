@@ -17,46 +17,46 @@
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 175,
-        "longPassing": 156,
+        "longPassing": 175,
         "crossing": 118,
-        "heading": 137,
-        "tackling": 194,
-        "sliding": 175
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
-        "strength": 156,
-        "stamina": 213,
+        "strength": 175,
+        "stamina": 194,
         "elevation": 137,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 213,
         "leadership": 156,
-        "flair": 99,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -76,12 +76,12 @@
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -97,7 +97,7 @@
       { "season": "2002/03", "club": "us-grosseto-1912-1912", "apps": 32, "goals": 1 },
       { "season": "2003/04", "club": "us-triestina-calcio-1918-1918", "apps": 37, "goals": 0 },
       { "season": "2004/05", "club": "us-triestina-calcio-1918-1918", "apps": 28, "goals": 0 },
-      { "season": "2005/06", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "2005/06", "club": "us-triestina-calcio-1918-1918", "apps": 32, "goals": 0 },
       { "season": "2006/07", "club": "u-c-sampdoria-1946", "apps": 21, "goals": 0 },
       { "season": "2007/08", "club": "cagliari-1920", "apps": 33, "goals": 0 },
       { "season": "2008/09", "club": "cagliari-1920", "apps": 26, "goals": 1 },
@@ -105,7 +105,10 @@
       { "season": "2010/11", "club": "novara-calcio-1908", "apps": 12, "goals": 1 },
       { "season": "2011/12", "club": "asd-nocerina-1910" },
       { "season": "2012/13", "clubName": "Nocerina 1910" },
-      { "season": "2012/13", "club": "a-c-reggiana-1919-1919", "apps": 12, "goals": 0 }
+      { "season": "2012/13", "club": "a-c-reggiana-1919-1919", "apps": 12, "goals": 0 },
+      { "season": "2013/14", "club": "a-c-reggiana-1919-1919", "apps": 25, "goals": 0 },
+      { "season": "2014/15", "club": "a-c-reggiana-1919-1919", "apps": 22, "goals": 0 },
+      { "season": "2015/16", "club": "a-c-reggiana-1919-1919", "apps": 23, "goals": 0 }
     ]
   },
   "sources": [

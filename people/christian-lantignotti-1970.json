@@ -6,22 +6,25 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 175,
-    "primeYear": 1999,
+    "stature": 156,
+    "primeYear": 1997,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 213,
         "finishing": 175,
-        "longShots": 194,
+        "longShots": 213,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
-        "heading": 80,
+        "heading": 118,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
@@ -33,14 +36,14 @@
         "elevation": 118,
         "reactions": 175,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 137,
-        "leadership": 156,
-        "flair": 213,
-        "determination": 175,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 156,
@@ -52,12 +55,12 @@
         "marking": 80,
         "offTheBall": 175,
         "anticipation": 175,
-        "vision": 213,
+        "vision": 194,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 137,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +76,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,8 +102,11 @@
       { "season": "1999/00", "club": "ac-monza-1912", "apps": 21, "goals": 6 },
       { "season": "2000/01", "club": "ac-monza-1912", "apps": 22, "goals": 5 },
       { "season": "2001/02", "club": "siena-fc-1904", "apps": 3, "goals": 0 },
-      { "season": "2003/04", "clubName": "Forlì F.C." },
-      { "season": "2004/05", "clubName": "A.C. Bellaria Igea Marina" },
+      { "season": "2002/03", "clubName": "Forlì FC", "apps": 10, "goals": 4 },
+      { "season": "2003/04", "clubName": "Forlì F.C.", "apps": 19, "goals": 9 },
+      { "season": "2004/05", "clubName": "A.C. Bellaria Igea Marina", "apps": 27, "goals": 5 },
+      { "season": "2005/06", "clubName": "AC Bellaria Igea Marina" },
+      { "season": "2005/06", "clubName": "Forlì FC" },
       { "season": "2006/07", "clubName": "A.S. Real Cesenatico" },
       { "season": "2006/07", "clubName": "Forlì F.C." },
       { "season": "2007/08", "clubName": "S.S. Pennarossa" },

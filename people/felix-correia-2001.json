@@ -5,7 +5,14 @@
   "appearance": { "height": 178 },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 99,
     "primeYear": 2021,

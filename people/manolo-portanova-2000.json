@@ -6,6 +6,11 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 2024,

@@ -14,33 +14,33 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 80,
-        "longShots": 80,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 80,
+        "crossing": 118,
         "heading": 213,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
         "balance": 156,
-        "strength": 194,
-        "stamina": 175,
+        "strength": 213,
+        "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
         "leadership": 137,
-        "flair": 80,
-        "determination": 175,
+        "flair": 118,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
@@ -48,9 +48,9 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 213,
-        "offTheBall": 99,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
@@ -72,12 +72,12 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
@@ -85,6 +85,7 @@
       }
     },
     "career": [
+      { "season": "2015/16", "clubName": "Malmö FF" },
       { "season": "2016/17", "clubName": "Malmö FF", "apps": 4, "goals": 0 },
       { "season": "2017/18", "clubName": "Malmö FF" },
       { "season": "2018/19", "clubName": "FC Rostov", "apps": 8, "goals": 0 },

@@ -5,23 +5,23 @@
   "appearance": { "height": 170 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2005,
+    "primeYear": 2006,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 156,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
         "longShots": 213,
-        "shortPassing": 213,
+        "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 156,
-        "heading": 80,
+        "crossing": 137,
+        "heading": 99,
         "tackling": 118,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
         "pace": 99,
@@ -29,34 +29,34 @@
         "agility": 137,
         "balance": 156,
         "strength": 137,
-        "stamina": 194,
-        "elevation": 118,
+        "stamina": 175,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
+        "workRate": 156,
         "leadership": 156,
-        "flair": 156,
+        "flair": 175,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
-        "offTheBall": 156,
+        "marking": 99,
+        "offTheBall": 175,
         "anticipation": 156,
-        "vision": 194,
-        "decisions": 175,
+        "vision": 213,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 137,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -104,7 +104,8 @@
       { "season": "2012/13", "club": "frosinone-calcio-1928", "apps": 18, "goals": 4 },
       { "season": "2013/14", "club": "frosinone-calcio-1928", "apps": 14, "goals": 0 },
       { "season": "2014/15", "club": "casertana-fc-1908", "apps": 23, "goals": 0 },
-      { "season": "2015/16", "clubName": "A.S. Pro Piacenza 1919" }
+      { "season": "2015/16", "clubName": "A.S. Pro Piacenza 1919", "apps": 32, "goals": 1 },
+      { "season": "2018/19", "clubName": "Castiadas Calcio 1973", "apps": 31, "goals": 4 }
     ]
   },
   "sources": [

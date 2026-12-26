@@ -12,15 +12,20 @@
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 194,
+    "stature": 213,
     "primeYear": 2002,
     "mainClub": "juventus-1897",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 99,
-        "finishing": 80,
+        "finishing": 118,
         "longShots": 118,
         "shortPassing": 156,
         "longPassing": 137,
@@ -30,40 +35,40 @@
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
+        "pace": 175,
         "acceleration": 156,
         "agility": 156,
-        "balance": 156,
-        "strength": 156,
+        "balance": 175,
+        "strength": 175,
         "stamina": 194,
-        "elevation": 137,
-        "reactions": 175,
+        "elevation": 156,
+        "reactions": 194,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
-        "composure": 156,
+        "composure": 194,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 118,
+        "leadership": 175,
+        "flair": 80,
         "determination": 194,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 175,
+        "bravery": 194,
+        "stability": 194,
         "concentration": 213,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 175,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,16 +83,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 156,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 194,
         "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 175
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -108,7 +113,7 @@
       { "season": "2006/07", "club": "juventus-1897", "apps": 37, "goals": 1 },
       { "season": "2007/08", "club": "juventus-1897", "apps": 7, "goals": 0 },
       { "season": "2008/09", "club": "pisa-sc-1909", "apps": 37, "goals": 0 },
-      { "season": "2009/10", "clubName": "A.S. Pescina Valle del Giovenco" }
+      { "season": "2009/10", "clubName": "A.S. Pescina Valle del Giovenco", "apps": 27, "goals": 0 }
     ]
   },
   "sources": [

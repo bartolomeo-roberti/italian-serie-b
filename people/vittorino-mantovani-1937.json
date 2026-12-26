@@ -4,60 +4,60 @@
   "nationality": "ITA",
   "appearance": { "height": 172 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "RFW",
     "foot": "right",
-    "stature": 118,
+    "stature": 156,
     "primeYear": 1961,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 156,
         "finishing": 194,
         "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
-        "heading": 137,
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 118,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 137,
-        "strength": 118,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 137,
         "stamina": 156,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 194,
-        "determination": 213,
+        "leadership": 137,
+        "flair": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
-        "offTheBall": 213,
+        "marking": 61,
+        "offTheBall": 175,
         "anticipation": 156,
-        "vision": 175,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "vision": 213,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,11 +91,12 @@
       { "season": "1958/59", "club": "milan-1899" },
       { "season": "1959/60", "club": "us-triestina-calcio-1918-1918", "apps": 13, "goals": 2 },
       { "season": "1960/61", "club": "us-triestina-calcio-1918-1918", "apps": 9, "goals": 1 },
-      { "season": "1961/62", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "1961/62", "club": "us-triestina-calcio-1918-1918", "apps": 21, "goals": 8 },
       { "season": "1962/63", "club": "us-triestina-calcio-1918-1918", "apps": 26, "goals": 7 },
       { "season": "1963/64", "club": "us-triestina-calcio-1918-1918", "apps": 24, "goals": 2 },
       { "season": "1964/65", "club": "us-triestina-calcio-1918-1918", "apps": 18, "goals": 4 },
-      { "season": "1965/66", "club": "us-triestina-calcio-1918-1918" }
+      { "season": "1965/66", "club": "us-triestina-calcio-1918-1918", "apps": 21, "goals": 1 },
+      { "season": "1966/67", "clubName": "AC Mestre" }
     ]
   },
   "sources": [

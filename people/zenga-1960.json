@@ -20,73 +20,73 @@
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
-        "ballControl": 23,
-        "dribbling": 7,
+        "ballControl": 42,
+        "dribbling": 23,
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
         "longPassing": 61,
-        "crossing": 7,
-        "heading": 7,
+        "crossing": 23,
+        "heading": 23,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
         "pace": 80,
-        "acceleration": 80,
-        "agility": 213,
+        "acceleration": 99,
+        "agility": 194,
         "balance": 175,
         "strength": 194,
         "stamina": 175,
         "elevation": 213,
-        "reactions": 250,
-        "flexibility": 213,
-        "robustness": 194
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
       },
       "mental": {
         "composure": 213,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 232,
-        "flair": 61,
-        "determination": 213,
-        "aggression": 137,
+        "flair": 137,
+        "determination": 232,
+        "aggression": 156,
         "bravery": 213,
         "stability": 213,
-        "concentration": 232,
+        "concentration": 213,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 232,
-        "marking": 7,
-        "offTheBall": 7,
-        "anticipation": 232,
-        "vision": 99,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 213,
+        "vision": 156,
         "decisions": 194,
-        "communication": 213,
+        "communication": 232,
         "gameReading": 213,
         "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 250,
         "shotStopping": 250,
         "handling": 250,
-        "parrying": 250,
+        "parrying": 232,
         "aerialCommand": 232,
-        "oneOnOnes": 232,
+        "oneOnOnes": 250,
         "gkPositioning": 250,
-        "distribution": 118,
-        "sweeping": 118,
-        "penaltySaving": 175
+        "distribution": 194,
+        "sweeping": 194,
+        "penaltySaving": 213
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 99,
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 137,
         "adaptability": 175,
-        "injuryResistance": 194,
-        "sportsmanship": 156,
-        "roleLearning": 175,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 194,
         "consistency": 213,
         "ambition": 213,
         "bigGameTemperament": 232
@@ -114,13 +114,15 @@
       { "season": "1993/94", "clubName": "Inter Milan", "apps": 32, "goals": 0 },
       { "season": "1994/95", "club": "u-c-sampdoria-1946", "apps": 34, "goals": 0 },
       { "season": "1995/96", "club": "u-c-sampdoria-1946", "apps": 7, "goals": 0 },
-      { "season": "1996/97", "club": "calcio-padova-1910" },
-      { "season": "1997/98", "clubName": "New England Revolution" },
-      { "season": "1998/99", "clubName": "New England Revolution" }
+      { "season": "1996/97", "club": "calcio-padova-1910", "apps": 21, "goals": 0 },
+      { "season": "1997/98", "clubName": "New England Revolution", "apps": 22, "goals": 0 },
+      { "season": "1998/99", "clubName": "New England Revolution", "apps": 25, "goals": 0 }
     ]
   },
   "coach": {
     "stature": 156,
+    "formation": "4-4-2",
+    "otherFormations": ["4-2-3-1", "4-3-3", "4-3-1-2"],
     "spells": [
       { "team": "venezia-1907", "from": 2018, "to": 2019 }
     ]

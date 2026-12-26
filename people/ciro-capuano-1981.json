@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2010,
     "mainClub": "bologna-1909",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 99,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 213,
-        "heading": 99,
+        "heading": 80,
         "tackling": 156,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 118,
+        "strength": 99,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 156
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 137,
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 137,
-        "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,7 +94,7 @@
       { "season": "2003/04", "club": "pisa-sc-1909", "apps": 19, "goals": 1 },
       { "season": "2004/05", "club": "bologna-1909", "apps": 18, "goals": 0 },
       { "season": "2005/06", "club": "bologna-1909", "apps": 33, "goals": 0 },
-      { "season": "2006/07", "club": "bologna-1909" },
+      { "season": "2006/07", "club": "bologna-1909", "apps": 7, "goals": 1 },
       { "season": "2007/08", "club": "palermo-1900", "apps": 12, "goals": 0 },
       { "season": "2008/09", "club": "palermo-1900" },
       { "season": "2009/10", "club": "catania-1908", "apps": 30, "goals": 0 },
@@ -104,7 +104,9 @@
       { "season": "2012/13", "club": "catania-1908", "apps": 14, "goals": 0 },
       { "season": "2013/14", "club": "catania-1908", "apps": 5, "goals": 0 },
       { "season": "2014/15", "club": "catania-1908", "apps": 25, "goals": 0 },
-      { "season": "2015/16", "clubName": "ASD Akragas 2018" }
+      { "season": "2015/16", "clubName": "ASD Akragas 2018", "apps": 25, "goals": 0 },
+      { "season": "2016/17", "club": "lucchese-1905-1905", "apps": 32, "goals": 0 },
+      { "season": "2017/18", "club": "lucchese-1905-1905", "apps": 26, "goals": 1 }
     ]
   },
   "sources": [

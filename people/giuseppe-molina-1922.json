@@ -6,16 +6,16 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1950,
     "mainClub": "ac-legnano-1913",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 80,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 137,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
@@ -23,38 +23,38 @@
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 137,
-        "balance": 175,
+        "balance": 156,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 194,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 156,
         "leadership": 137,
-        "flair": 137,
-        "determination": 194,
+        "flair": 118,
+        "determination": 175,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 137,
+        "anticipation": 175,
+        "vision": 118,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -78,28 +78,29 @@
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1942/43", "club": "novara-calcio-1908" },
+      { "season": "1942/43", "club": "novara-calcio-1908", "apps": 25, "goals": 5 },
       { "season": "1943/44", "club": "novara-calcio-1908" },
       { "season": "1944/45", "club": "aurora-pro-patria-1919-1919" },
       { "season": "1945/46", "club": "aurora-pro-patria-1919-1919" },
-      { "season": "1946/47", "club": "aurora-pro-patria-1919-1919" },
-      { "season": "1947/48", "club": "aurora-pro-patria-1919-1919" },
-      { "season": "1948/49", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1946/47", "club": "aurora-pro-patria-1919-1919", "apps": 40, "goals": 9 },
+      { "season": "1947/48", "club": "aurora-pro-patria-1919-1919", "apps": 21, "goals": 3 },
+      { "season": "1948/49", "club": "aurora-pro-patria-1919-1919", "apps": 14, "goals": 1 },
       { "season": "1949/50", "club": "ac-legnano-1913", "apps": 39, "goals": 17 },
       { "season": "1950/51", "club": "ac-legnano-1913", "apps": 9, "goals": 2 },
-      { "season": "1951/52", "club": "parma-1913" },
+      { "season": "1951/52", "club": "parma-1913", "apps": 31, "goals": 12 },
       { "season": "1952/53", "club": "parma-1913" },
       { "season": "1953/54", "club": "mantova-1911-1911" }
     ]
   },
   "coach": {
     "stature": 80,
+    "formation": "3-4-3",
     "spells": [
       { "team": "novara-calcio-1908", "from": 1965, "to": 1968 }
     ]

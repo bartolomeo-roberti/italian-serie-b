@@ -7,16 +7,16 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 80,
-    "primeYear": 2018,
+    "stature": 156,
+    "primeYear": 2024,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 137,
-        "longShots": 118,
-        "shortPassing": 80,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 156,
+        "shortPassing": 99,
         "longPassing": 80,
         "crossing": 99,
         "heading": 213,
@@ -24,40 +24,40 @@
         "sliding": 61
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 156,
-        "elevation": 213,
-        "reactions": 137,
-        "flexibility": 118,
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 175,
         "workRate": 137,
-        "leadership": 80,
-        "flair": 99,
-        "determination": 156,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
         "aggression": 156,
         "bravery": 156,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 175,
         "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 118,
-        "vision": 80,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 99,
+        "consistency": 118,
         "ambition": 175,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,7 +91,14 @@
       { "season": "2017/18", "clubName": "Inter Milan" },
       { "season": "2018/19", "clubName": "Inter Milan" },
       { "season": "2018/19", "clubName": "Albacete Balompié", "apps": 27, "goals": 6 },
-      { "season": "2019/20", "clubName": "Albacete Balompié" }
+      { "season": "2019/20", "clubName": "Albacete Balompié" },
+      { "season": "2020/21", "clubName": "FC Barcelona Atlètic", "apps": 15, "goals": 8 },
+      { "season": "2021/22", "club": "spezia-calcio-1906" },
+      { "season": "2022/23", "clubName": "Watford FC" },
+      { "season": "2023/24", "clubName": "Sivasspor" },
+      { "season": "2024/25", "clubName": "Sivasspor", "apps": 27, "goals": 12 },
+      { "season": "2025/26", "clubName": "Sharjah FC" },
+      { "season": "2025/26", "clubName": "Sivasspor" }
     ]
   },
   "sources": [

@@ -5,59 +5,63 @@
   "appearance": { "height": 184 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2012,
+    "stature": 99,
+    "primeYear": 2010,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 156,
-        "longShots": 213,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 80,
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 156,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 118,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
-        "leadership": 137,
-        "flair": 194,
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 137,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 213,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,15 +77,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
+        "professionalism": 213,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -97,7 +101,14 @@
       { "season": "2014/15", "club": "pescara-1936" },
       { "season": "2015/16", "club": "a-c-perugia-calcio-1905" },
       { "season": "2015/16", "clubName": "Odense Boldklub" },
-      { "season": "2016/17", "clubName": "Sarpsborg 08 FF", "apps": 27, "goals": 5 }
+      { "season": "2016/17", "clubName": "Sarpsborg 08 FF", "apps": 27, "goals": 5 },
+      { "season": "2017/18", "clubName": "Sarpsborg 08 FF", "apps": 28, "goals": 1 },
+      { "season": "2018/19", "clubName": "Sarpsborg 08 FF", "apps": 26, "goals": 0 },
+      { "season": "2019/20", "club": "as-reggina-1914-1914" },
+      { "season": "2020/21", "club": "fc-pro-vercelli-1892-1892", "apps": 32, "goals": 0 },
+      { "season": "2021/22", "clubName": "Hvidovre IF", "apps": 15, "goals": 0 },
+      { "season": "2022/23", "clubName": "Hvidovre IF", "apps": 14, "goals": 0 },
+      { "season": "2023/24", "clubName": "Hvidovre IF", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

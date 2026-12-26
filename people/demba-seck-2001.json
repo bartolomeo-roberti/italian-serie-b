@@ -6,6 +6,10 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 99,
     "primeYear": 2021,

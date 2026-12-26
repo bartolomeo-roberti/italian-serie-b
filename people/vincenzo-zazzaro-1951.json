@@ -5,41 +5,41 @@
   "appearance": { "height": 172 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1977,
+    "primeYear": 1974,
     "mainClub": "calcio-lecco-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 137,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 118,
-        "heading": 137,
+        "heading": 156,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 99,
+        "leadership": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 175,
         "bravery": 175,
@@ -48,15 +48,15 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 118,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -99,7 +99,7 @@
       { "season": "1977/78", "club": "u-s-salernitana-1919-1919", "apps": 26, "goals": 0 },
       { "season": "1978/79", "club": "u-s-salernitana-1919-1919", "apps": 20, "goals": 0 },
       { "season": "1979/80", "club": "u-s-salernitana-1919-1919", "apps": 21, "goals": 2 },
-      { "season": "1980/81", "clubName": "SS Turris Calcio" }
+      { "season": "1980/81", "clubName": "SS Turris Calcio", "apps": 19, "goals": 0 }
     ]
   },
   "sources": [

@@ -11,52 +11,52 @@
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 23,
-        "longShots": 42,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "ballControl": 80,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
         "heading": 213,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 175,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 194
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
-        "leadership": 175,
-        "flair": 118,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
         "determination": 194,
-        "aggression": 194,
+        "aggression": 175,
         "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 194,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +71,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 99,
         "adaptability": 137,
         "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,12 +91,12 @@
       { "season": "1942/43", "club": "fc-pro-vercelli-1892-1892" },
       { "season": "1943/44", "clubName": "A.C. Cuneo 1905 Olmo" },
       { "season": "1945/46", "club": "aurora-pro-patria-1919-1919" },
-      { "season": "1946/47", "club": "fc-pro-vercelli-1892-1892" },
-      { "season": "1947/48", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "1946/47", "club": "fc-pro-vercelli-1892-1892", "apps": 24, "goals": 0 },
+      { "season": "1947/48", "club": "fc-pro-vercelli-1892-1892", "apps": 30, "goals": 0 },
       { "season": "1948/49", "club": "spezia-calcio-1906", "apps": 39, "goals": 0 },
       { "season": "1949/50", "club": "spezia-calcio-1906", "apps": 34, "goals": 0 },
       { "season": "1950/51", "club": "spezia-calcio-1906", "apps": 14, "goals": 0 },
-      { "season": "1951/52", "club": "spezia-calcio-1906" },
+      { "season": "1951/52", "club": "spezia-calcio-1906", "apps": 22, "goals": 0 },
       { "season": "1952/53", "club": "spezia-calcio-1906" },
       { "season": "1953/54", "club": "spezia-calcio-1906" }
     ]

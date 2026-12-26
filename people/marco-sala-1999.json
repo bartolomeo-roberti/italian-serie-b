@@ -8,20 +8,20 @@
     "mainPosition": "LDF",
     "foot": "left",
     "stature": 137,
-    "primeYear": 2023,
+    "primeYear": 2020,
     "mainClub": "virtus-entella-1914",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 156,
+        "longShots": 99,
+        "shortPassing": 137,
         "longPassing": 137,
         "crossing": 194,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
@@ -29,35 +29,35 @@
         "agility": 175,
         "balance": 156,
         "strength": 118,
-        "stamina": 194,
-        "elevation": 99,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "workRate": 194,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 156,
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 137,
         "anticipation": 137,
         "vision": 137,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
+        "professionalism": 156,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -92,6 +92,8 @@
       { "season": "2021/22", "club": "f-c-crotone-1923", "apps": 13, "goals": 0 },
       { "season": "2022/23", "club": "palermo-1900", "apps": 26, "goals": 1 },
       { "season": "2023/24", "club": "como-1907", "apps": 29, "goals": 0 },
+      { "season": "2024/25", "club": "como-1907" },
+      { "season": "2024/25", "club": "lecce-1908" },
       { "season": "2025/26", "club": "u-s-avellino-1912-1912" }
     ]
   },

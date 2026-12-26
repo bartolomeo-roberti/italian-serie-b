@@ -7,7 +7,7 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1973,
     "mainClub": "unione-sportiva-catanzaro-1927",
     "attributes": {
@@ -16,8 +16,8 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 23,
-        "longPassing": 23,
+        "shortPassing": 42,
+        "longPassing": 61,
         "crossing": 7,
         "heading": 23,
         "tackling": 7,
@@ -29,33 +29,33 @@
         "agility": 156,
         "balance": 137,
         "strength": 156,
-        "stamina": 118,
-        "elevation": 156,
-        "reactions": 194,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 213,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
-        "leadership": 137,
-        "flair": 23,
-        "determination": 156,
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 156,
+        "flair": 42,
+        "determination": 175,
         "aggression": 80,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 7,
+        "positioning": 194,
+        "marking": 23,
         "offTheBall": 7,
-        "anticipation": 175,
-        "vision": 80,
+        "anticipation": 194,
+        "vision": 61,
         "decisions": 156,
         "communication": 175,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 156,
         "gameManagement": 137
       },
@@ -63,25 +63,25 @@
         "reflexes": 213,
         "shotStopping": 213,
         "handling": 194,
-        "parrying": 175,
+        "parrying": 194,
         "aerialCommand": 175,
-        "oneOnOnes": 175,
-        "gkPositioning": 213,
-        "distribution": 80,
-        "sweeping": 61,
-        "penaltySaving": 156
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 118,
+        "penaltySaving": 175
       },
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 61,
-        "adaptability": 118,
-        "injuryResistance": 156,
+        "adaptability": 137,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -98,7 +98,9 @@
       { "season": "1975/76", "club": "us-sambenedettese-1923", "apps": 28, "conceded": 18 },
       { "season": "1976/77", "club": "us-sambenedettese-1923", "apps": 23, "conceded": 18 },
       { "season": "1977/78", "club": "hellas-verona-1903" },
-      { "season": "1978/79", "club": "hellas-verona-1903" }
+      { "season": "1978/79", "club": "hellas-verona-1903" },
+      { "season": "1979/80", "club": "ss-juve-stabia-1907", "apps": 22, "goals": 0 },
+      { "season": "1980/81", "club": "ss-juve-stabia-1907", "apps": 19, "goals": 0 }
     ]
   },
   "sources": [

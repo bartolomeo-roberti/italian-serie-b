@@ -7,15 +7,15 @@
     "mainPosition": "GK",
     "foot": "right",
     "stature": 61,
-    "primeYear": 1948,
+    "primeYear": 1947,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 23,
+        "ballControl": 7,
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
+        "shortPassing": 23,
         "longPassing": 42,
         "crossing": 7,
         "heading": 7,
@@ -25,38 +25,38 @@
       "physical": {
         "pace": 42,
         "acceleration": 42,
-        "agility": 118,
-        "balance": 99,
-        "strength": 137,
+        "agility": 99,
+        "balance": 118,
+        "strength": 118,
         "stamina": 99,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 194,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 99
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 99,
-        "leadership": 80,
+        "leadership": 61,
         "flair": 23,
-        "determination": 137,
+        "determination": 118,
         "aggression": 61,
-        "bravery": 156,
-        "stability": 118,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
       },
       "tactical": {
         "positioning": 137,
         "marking": 7,
         "offTheBall": 7,
-        "anticipation": 156,
+        "anticipation": 118,
         "vision": 61,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 118,
@@ -64,23 +64,23 @@
         "handling": 99,
         "parrying": 99,
         "aerialCommand": 61,
-        "oneOnOnes": 61,
+        "oneOnOnes": 80,
         "gkPositioning": 61,
         "distribution": 7,
         "sweeping": 7,
-        "penaltySaving": 42
+        "penaltySaving": 61
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 99,
         "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 137,
+        "versatility": 42,
+        "adaptability": 99,
+        "injuryResistance": 99,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
       }
     },
     "career": [
@@ -91,9 +91,9 @@
       { "season": "1943/44", "club": "us-grosseto-1912-1912" },
       { "season": "1944/45", "club": "us-grosseto-1912-1912" },
       { "season": "1945/46", "club": "us-grosseto-1912-1912" },
-      { "season": "1946/47", "club": "us-livorno-1915-1915" },
-      { "season": "1947/48", "club": "us-livorno-1915-1915" },
-      { "season": "1948/49", "club": "us-livorno-1915-1915" },
+      { "season": "1946/47", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
+      { "season": "1947/48", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
+      { "season": "1948/49", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
       { "season": "1949/50", "club": "us-livorno-1915-1915" },
       { "season": "1950/51", "club": "us-grosseto-1912-1912" },
       { "season": "1951/52", "club": "us-livorno-1915-1915", "apps": 3, "conceded": 5 }

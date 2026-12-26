@@ -8,51 +8,51 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 194,
-    "primeYear": 2007,
+    "primeYear": 2008,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 118,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 80,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 175,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 175,
         "leadership": 175,
         "flair": 118,
         "determination": 194,
-        "aggression": 175,
+        "aggression": 194,
         "bravery": 194,
         "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
-        "anticipation": 194,
-        "vision": 118,
+        "anticipation": 175,
+        "vision": 137,
         "decisions": 156,
         "communication": 175,
         "gameReading": 175,
@@ -76,12 +76,12 @@
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -101,11 +101,13 @@
       { "season": "2011/12", "clubName": "PFC Levski Sofia" },
       { "season": "2012/13", "clubName": "PFC Levski Sofia" },
       { "season": "2013/14", "clubName": "Lupa Roma F.C." },
+      { "season": "2014/15", "club": "fidelis-andria-2018-1920" },
       { "season": "2015/16", "club": "fidelis-andria-2018-1920" },
       { "season": "2015/16", "club": "pescara-1936" },
-      { "season": "2016/17", "clubName": "Gżira United F.C." },
+      { "season": "2016/17", "clubName": "Gżira United F.C.", "apps": 27, "goals": 1 },
       { "season": "2017/18", "clubName": "Gżira United F.C." },
-      { "season": "2018/19", "clubName": "A.S.D. Igea Virtus Barcellona" }
+      { "season": "2018/19", "clubName": "A.S.D. Igea Virtus Barcellona" },
+      { "season": "2019/20", "clubName": "Giulianova Calcio", "apps": 20, "goals": 2 }
     ]
   },
   "sources": [

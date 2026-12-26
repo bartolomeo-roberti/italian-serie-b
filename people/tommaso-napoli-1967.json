@@ -13,13 +13,13 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
+        "dribbling": 99,
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 175,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
@@ -27,13 +27,13 @@
         "pace": 80,
         "acceleration": 80,
         "agility": 118,
-        "balance": 137,
-        "strength": 175,
+        "balance": 156,
+        "strength": 194,
         "stamina": 156,
         "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
@@ -44,7 +44,7 @@
         "aggression": 175,
         "bravery": 175,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -57,7 +57,7 @@
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -103,7 +103,7 @@
       { "season": "1998/99", "clubName": "Alma Juventus Fano 1906" },
       { "season": "1999/00", "clubName": "Nocerina 1910" },
       { "season": "1999/00", "clubName": "Marsala Football Club" },
-      { "season": "2000/01", "clubName": "A.S.D. Nardò Calcio" },
+      { "season": "2000/01", "clubName": "A.S.D. Nardò Calcio", "apps": 20, "goals": 1 },
       { "season": "2001/02", "club": "cavese-1919-1919", "apps": 24, "goals": 0 },
       { "season": "2002/03", "clubName": "Isernia F.C." },
       { "season": "2003/04", "clubName": "S.S. Milazzo" }

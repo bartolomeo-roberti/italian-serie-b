@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 61,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 194,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
-        "balance": 156,
+        "balance": 137,
         "strength": 175,
-        "stamina": 175,
-        "elevation": 194,
-        "reactions": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
+        "composure": 137,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 61,
-        "determination": 175,
+        "flair": 118,
+        "determination": 156,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 194,
-        "thinkingSpeed": 137
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 156,
         "marking": 213,
-        "offTheBall": 61,
-        "anticipation": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +72,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 137
       }
@@ -97,8 +97,17 @@
       { "season": "2011/12", "club": "u-c-albinoleffe-1998", "apps": 32, "goals": 0 },
       { "season": "2012/13", "club": "calcio-padova-1910", "apps": 10, "goals": 0 },
       { "season": "2013/14", "club": "u-c-albinoleffe-1998", "apps": 16, "goals": 0 },
-      { "season": "2014/15", "clubName": "Real Vicenza" },
-      { "season": "2015/16", "club": "matera-1933-1933", "apps": 30, "goals": 1 }
+      { "season": "2014/15", "clubName": "Real Vicenza", "apps": 33, "goals": 3 },
+      { "season": "2015/16", "club": "matera-1933-1933", "apps": 30, "goals": 1 },
+      { "season": "2016/17", "club": "as-gubbio-1910-1913" },
+      { "season": "2016/17", "clubName": "Matera 1933" },
+      { "season": "2017/18", "club": "as-gubbio-1910-1913", "apps": 26, "goals": 0 },
+      { "season": "2018/19", "club": "as-gubbio-1910-1913", "apps": 26, "goals": 0 },
+      { "season": "2019/20", "clubName": "AS Bisceglie 1913" },
+      { "season": "2019/20", "clubName": "FC Chiasso" },
+      { "season": "2020/21", "clubName": "Franciacorta FC", "apps": 26, "goals": 2 },
+      { "season": "2021/22", "clubName": "Franciacorta FC", "apps": 33, "goals": 2 },
+      { "season": "2022/23", "clubName": "Franciacorta FC", "apps": 27, "goals": 3 }
     ]
   },
   "sources": [

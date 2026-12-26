@@ -7,8 +7,8 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2006,
+    "stature": 118,
+    "primeYear": 2005,
     "mainClub": "unione-sportiva-catanzaro-1927",
     "attributes": {
       "technical": {
@@ -19,7 +19,7 @@
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 118,
+        "heading": 80,
         "tackling": 156,
         "sliding": 156
       },
@@ -29,35 +29,35 @@
         "agility": 118,
         "balance": 137,
         "strength": 137,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 80,
+        "leadership": 118,
+        "flair": 118,
         "determination": 213,
-        "aggression": 213,
-        "bravery": 194,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 156,
+        "marking": 137,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1994/95", "clubName": "S.S.D. Ischia Isolaverde" },
+      { "season": "1994/95", "clubName": "S.S.D. Ischia Isolaverde", "apps": 3, "goals": 0 },
       { "season": "1995/96", "club": "acd-castel-di-sangro-cep-1953-1953", "apps": 19, "goals": 0 },
       { "season": "1996/97", "club": "benevento-calcio-1929", "apps": 18, "goals": 0 },
       { "season": "1997/98", "club": "benevento-calcio-1929", "apps": 6, "goals": 0 },
@@ -101,7 +101,7 @@
       { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927", "apps": 30, "goals": 1 },
       { "season": "2006/07", "club": "pisa-sc-1909", "apps": 29, "goals": 0 },
       { "season": "2007/08", "club": "lucchese-1905-1905", "apps": 30, "goals": 1 },
-      { "season": "2008/09", "clubName": "Bassano Virtus 55 S.T." },
+      { "season": "2008/09", "clubName": "Bassano Virtus 55 S.T.", "apps": 17, "goals": 0 },
       { "season": "2009/10", "club": "potenza-calcio" },
       { "season": "2010/11", "clubName": "Giulianova Calcio", "apps": 14, "goals": 0 },
       { "season": "2011/12", "clubName": "Giulianova Calcio" }

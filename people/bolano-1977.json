@@ -5,58 +5,62 @@
   "appearance": { "height": 168, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
-    "foot": "left",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "right",
     "stature": 156,
     "primeYear": 2001,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 61,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 80,
-        "heading": 118,
-        "tackling": 194,
-        "sliding": 175
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 137,
-        "balance": 156,
+        "agility": 118,
+        "balance": 137,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 80,
-        "determination": 213,
-        "aggression": 194,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
         "bravery": 175,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 175,
+        "marking": 175,
         "offTheBall": 99,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,15 +76,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
@@ -103,6 +107,7 @@
       { "season": "2006/07", "club": "parma-1913", "apps": 10, "goals": 0 },
       { "season": "2007/08", "club": "modena-f-c-1912", "apps": 21, "goals": 2 },
       { "season": "2008/09", "club": "modena-f-c-1912", "apps": 34, "goals": 0 },
+      { "season": "2009/10", "clubName": "Cúcuta Deportivo", "apps": 19, "goals": 0 },
       { "season": "2010/11", "clubName": "Cúcuta Deportivo", "apps": 24, "goals": 0 },
       { "season": "2011/12", "clubName": "Cúcuta Deportivo", "apps": 8, "goals": 0 }
     ]

@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 2011,
     "mainClub": "u-s-avellino-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 156,
-        "longShots": 213,
-        "shortPassing": 213,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 175,
+        "shortPassing": 194,
         "longPassing": 194,
-        "crossing": 175,
+        "crossing": 137,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 156,
-        "balance": 156,
-        "strength": 137,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 156,
-        "leadership": 137,
-        "flair": 175,
-        "determination": 156,
-        "aggression": 118,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 99,
         "bravery": 118,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
-        "offTheBall": 137,
+        "positioning": 118,
+        "marking": 99,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 194,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
+        "vision": 175,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +73,22 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2002/03", "clubName": "A.C. Belluno 1905" },
       { "season": "2003/04", "clubName": "A.S.D. Manfredonia Calcio 1932" },
-      { "season": "2004/05", "clubName": "A.S.D. Manfredonia Calcio 1932" },
-      { "season": "2005/06", "clubName": "A.S.D. Manfredonia Calcio 1932" },
+      { "season": "2004/05", "clubName": "A.S.D. Manfredonia Calcio 1932", "apps": 28, "goals": 2 },
+      { "season": "2005/06", "clubName": "A.S.D. Manfredonia Calcio 1932", "apps": 31, "goals": 2 },
       { "season": "2006/07", "club": "s-s-arezzo-1923" },
       { "season": "2007/08", "club": "s-s-arezzo-1923", "apps": 21, "goals": 1 },
       { "season": "2008/09", "club": "s-s-arezzo-1923", "apps": 14, "goals": 0 },
@@ -100,7 +100,8 @@
       { "season": "2014/15", "club": "spal-1907", "apps": 30, "goals": 3 },
       { "season": "2014/15", "club": "u-s-avellino-1912-1912" },
       { "season": "2015/16", "club": "u-s-avellino-1912-1912" },
-      { "season": "2016/17", "clubName": "S.S. Maceratese 1922" }
+      { "season": "2016/17", "clubName": "S.S. Maceratese 1922", "apps": 32, "goals": 2 },
+      { "season": "2017/18", "clubName": "Mezzolara Calcio" }
     ]
   },
   "sources": [

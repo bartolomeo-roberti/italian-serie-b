@@ -5,7 +5,11 @@
   "appearance": { "height": 183, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 1994,

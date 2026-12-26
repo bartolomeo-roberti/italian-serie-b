@@ -8,31 +8,31 @@
     "mainPosition": "CDF",
     "foot": "left",
     "stature": 156,
-    "primeYear": 2017,
+    "primeYear": 2022,
     "mainClub": "fc-pro-vercelli-1892-1892",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 137,
+        "longShots": 80,
+        "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 80,
-        "heading": 194,
+        "crossing": 118,
+        "heading": 175,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 156,
         "strength": 175,
         "stamina": 156,
         "elevation": 175,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
@@ -44,15 +44,15 @@
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 99,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
@@ -74,11 +74,11 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
@@ -89,7 +89,16 @@
       { "season": "2014/15", "club": "ssc-napoli-1926" },
       { "season": "2015/16", "club": "ssc-napoli-1926" },
       { "season": "2016/17", "club": "fc-pro-vercelli-1892-1892", "apps": 32, "goals": 0 },
-      { "season": "2017/18", "club": "empoli-fc-1920", "apps": 28, "goals": 2 }
+      { "season": "2017/18", "club": "empoli-fc-1920", "apps": 28, "goals": 2 },
+      { "season": "2018/19", "club": "ssc-napoli-1926", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "club": "ssc-napoli-1926", "apps": 9, "goals": 0 },
+      { "season": "2020/21", "club": "f-c-crotone-1923" },
+      { "season": "2021/22", "club": "empoli-fc-1920", "apps": 24, "goals": 0 },
+      { "season": "2022/23", "club": "empoli-fc-1920", "apps": 36, "goals": 2 },
+      { "season": "2023/24", "club": "empoli-fc-1920", "apps": 38, "goals": 1 },
+      { "season": "2024/25", "club": "cagliari-1920", "apps": 36, "goals": 1 },
+      { "season": "2025/26", "club": "cagliari-1920" },
+      { "season": "2025/26", "club": "us-cremonese-1903" }
     ]
   },
   "sources": [

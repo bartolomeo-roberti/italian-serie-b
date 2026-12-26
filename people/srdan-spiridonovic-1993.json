@@ -5,52 +5,56 @@
   "appearance": { "height": 172 },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 80,
-    "primeYear": 2018,
+    "stature": 99,
+    "primeYear": 2013,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 213,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 118,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 118
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 175,
+        "balance": 156,
         "strength": 118,
-        "stamina": 137,
+        "stamina": 156,
         "elevation": 118,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 137,
         "leadership": 118,
         "flair": 194,
-        "determination": 137,
+        "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
-        "offTheBall": 156,
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 175,
         "anticipation": 137,
         "vision": 137,
         "decisions": 118,
@@ -72,28 +76,38 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "FK Austria Wien" },
+      { "season": "2010/11", "clubName": "Young Violets Austria Wien", "apps": 10, "goals": 3 },
+      { "season": "2011/12", "clubName": "FK Austria Wien", "apps": 24, "goals": 11 },
       { "season": "2012/13", "clubName": "FK Austria Wien" },
       { "season": "2013/14", "clubName": "FK Austria Wien" },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 8, "goals": 0 },
       { "season": "2015/16", "clubName": "Admira Wacker" },
       { "season": "2015/16", "club": "a-c-r-messina-1900" },
+      { "season": "2016/17", "clubName": "Admira Wacker", "apps": 18, "goals": 1 },
       { "season": "2017/18", "clubName": "Panionios F.C." },
-      { "season": "2018/19", "clubName": "Panionios F.C." },
-      { "season": "2021/22", "clubName": "Atromitos F.C." }
+      { "season": "2018/19", "clubName": "Panionios F.C.", "apps": 19, "goals": 2 },
+      { "season": "2019/20", "clubName": "Pogon Szczecin" },
+      { "season": "2020/21", "clubName": "Genclerbirligi Ankara" },
+      { "season": "2020/21", "clubName": "Red Star Belgrade" },
+      { "season": "2021/22", "clubName": "Atromitos F.C." },
+      { "season": "2022/23", "clubName": "FK Kauno Žalgiris" },
+      { "season": "2023/24", "clubName": "Hajer Club" },
+      { "season": "2024/25", "clubName": "NS Mura" },
+      { "season": "2025/26", "clubName": "Chania City FC", "apps": 8, "goals": 1 },
+      { "season": "2025/26", "clubName": "FK Smederevo 1924" }
     ]
   },
   "sources": [

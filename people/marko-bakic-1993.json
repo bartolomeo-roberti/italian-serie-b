@@ -5,59 +5,63 @@
   "appearance": { "height": 185 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 118,
-    "primeYear": 2014,
+    "primeYear": 2019,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 194,
-        "finishing": 137,
+        "finishing": 118,
         "longShots": 156,
-        "shortPassing": 213,
-        "longPassing": 175,
+        "shortPassing": 194,
+        "longPassing": 213,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 80
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 137,
         "acceleration": 156,
         "agility": 175,
-        "balance": 156,
-        "strength": 99,
-        "stamina": 137,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 118
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
-        "leadership": 99,
-        "flair": 175,
-        "determination": 137,
-        "aggression": 80,
-        "bravery": 99,
-        "stability": 137,
+        "composure": 175,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 213,
+        "vision": 194,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +76,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,7 +95,17 @@
       { "season": "2013/14", "club": "acf-fiorentina-1926", "apps": 3, "goals": 0 },
       { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 21, "goals": 1 },
       { "season": "2015/16", "club": "acf-fiorentina-1926" },
-      { "season": "2016/17", "clubName": "C.F. Os Belenenses" }
+      { "season": "2016/17", "clubName": "C.F. Os Belenenses" },
+      { "season": "2017/18", "clubName": "CF Os Belenenses" },
+      { "season": "2018/19", "clubName": "Royal Excel Mouscron (-2022)" },
+      { "season": "2019/20", "clubName": "Royal Excel Mouscron (-2022)", "apps": 13, "goals": 0 },
+      { "season": "2020/21", "clubName": "Royal Excel Mouscron (-2022)", "apps": 23, "goals": 2 },
+      { "season": "2021/22", "clubName": "Royal Excel Mouscron (-2022)", "apps": 19, "goals": 1 },
+      { "season": "2022/23", "clubName": "Buducnost Podgorica", "apps": 12, "goals": 5 },
+      { "season": "2022/23", "clubName": "OFI Crete" },
+      { "season": "2023/24", "clubName": "OFI Crete", "apps": 20, "goals": 2 },
+      { "season": "2024/25", "clubName": "OFI Crete", "apps": 23, "goals": 0 },
+      { "season": "2025/26", "clubName": "Persepolis FC", "apps": 16, "goals": 1 }
     ]
   },
   "sources": [

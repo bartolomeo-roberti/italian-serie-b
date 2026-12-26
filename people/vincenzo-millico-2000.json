@@ -6,13 +6,17 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "left",
     "stature": 99,
     "primeYear": 2021,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 213,
         "finishing": 137,
         "longShots": 156,
@@ -24,23 +28,23 @@
         "sliding": 61
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 213,
         "balance": 156,
         "strength": 80,
         "stamina": 118,
-        "elevation": 80,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 99
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
-        "workRate": 118,
-        "leadership": 80,
-        "flair": 213,
-        "determination": 137,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 194,
+        "determination": 156,
         "aggression": 80,
         "bravery": 99,
         "stability": 118,
@@ -48,16 +52,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 42,
+        "positioning": 118,
+        "marking": 61,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
         "decisions": 118,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,21 +78,27 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 99,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 99,
         "ambition": 156,
         "bigGameTemperament": 99
       }
     },
     "career": [
+      { "season": "2018/19", "club": "torino" },
+      { "season": "2019/20", "club": "torino", "apps": 11, "goals": 0 },
       { "season": "2020/21", "club": "frosinone-calcio-1928", "apps": 4, "goals": 0 },
       { "season": "2021/22", "club": "cosenza-calcio-1914", "apps": 20, "goals": 3 },
       { "season": "2022/23", "club": "cagliari-1920", "apps": 15, "goals": 0 },
-      { "season": "2023/24", "club": "ascoli-calcio-1898-fc-1898" }
+      { "season": "2023/24", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2024/25", "club": "calcio-foggia-1920-1920" },
+      { "season": "2024/25", "club": "ternana-calcio-1925" },
+      { "season": "2025/26", "clubName": "Altamura S.S." },
+      { "season": "2025/26", "clubName": "Casarano Calcio" }
     ]
   },
   "sources": [

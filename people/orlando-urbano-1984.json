@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 80,
-    "primeYear": 2008,
+    "stature": 118,
+    "primeYear": 2014,
     "mainClub": "unione-sportiva-catanzaro-1927",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 118,
-        "finishing": 42,
-        "longShots": 61,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 118,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 118,
-        "strength": 99,
-        "stamina": 137,
-        "elevation": 80,
-        "reactions": 118,
-        "flexibility": 118,
-        "robustness": 118
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 99,
-        "workRate": 213,
-        "leadership": 80,
-        "flair": 80,
-        "determination": 213,
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 137,
         "aggression": 118,
         "bravery": 137,
         "stability": 118,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
         "marking": 137,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 118,
-        "vision": 80,
+        "vision": 118,
         "decisions": 118,
-        "communication": 99,
+        "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 61
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 213,
+        "naturalFitness": 175,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 80
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -95,7 +95,12 @@
       { "season": "2010/11", "club": "a-c-perugia-calcio-1905" },
       { "season": "2011/12", "club": "como-1907", "apps": 31, "goals": 2 },
       { "season": "2011/12", "clubName": "Paganese Calcio 1926" },
-      { "season": "2012/13", "clubName": "FC Lugano" }
+      { "season": "2012/13", "clubName": "FC Lugano" },
+      { "season": "2013/14", "clubName": "FC Lugano", "apps": 33, "goals": 6 },
+      { "season": "2014/15", "clubName": "FC Lugano", "apps": 33, "goals": 4 },
+      { "season": "2015/16", "clubName": "FC Lugano", "apps": 32, "goals": 1 },
+      { "season": "2016/17", "clubName": "FC Lugano", "apps": 4, "goals": 0 },
+      { "season": "2017/18", "clubName": "FC Chiasso", "apps": 20, "goals": 2 }
     ]
   },
   "sources": [

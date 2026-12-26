@@ -20,6 +20,10 @@
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "CAM", "level": 4 }
+    ],
     "foot": "left",
     "stature": 232,
     "primeYear": 2017,
@@ -29,44 +33,44 @@
         "ballControl": 232,
         "dribbling": 232,
         "finishing": 213,
-        "longShots": 213,
-        "shortPassing": 194,
+        "longShots": 232,
+        "shortPassing": 213,
         "longPassing": 194,
         "crossing": 175,
         "heading": 99,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 232,
         "balance": 213,
-        "strength": 99,
+        "strength": 118,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 137
+        "elevation": 99,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 118
       },
       "mental": {
-        "composure": 213,
+        "composure": 232,
         "workRate": 137,
         "leadership": 156,
         "flair": 232,
-        "determination": 175,
-        "aggression": 118,
+        "determination": 194,
+        "aggression": 80,
         "bravery": 137,
-        "stability": 175,
+        "stability": 194,
         "concentration": 175,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
-        "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 213,
+        "marking": 61,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 232,
         "decisions": 213,
         "communication": 175,
         "gameReading": 194,
@@ -86,20 +90,20 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 118,
-        "sportsmanship": 175,
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 99,
+        "sportsmanship": 194,
         "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 194,
-        "bigGameTemperament": 213
+        "consistency": 156,
+        "ambition": 213,
+        "bigGameTemperament": 194
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "Instituto Atlético Central Córdoba" },
+      { "season": "2011/12", "clubName": "Instituto Atlético Central Córdoba", "apps": 38, "goals": 17 },
       { "season": "2012/13", "club": "palermo-1900", "apps": 27, "goals": 3 },
       { "season": "2013/14", "club": "palermo-1900", "apps": 28, "goals": 5 },
       { "season": "2014/15", "club": "palermo-1900", "apps": 34, "goals": 13 },
@@ -110,7 +114,10 @@
       { "season": "2019/20", "club": "juventus-1897", "apps": 33, "goals": 11 },
       { "season": "2020/21", "club": "juventus-1897", "apps": 20, "goals": 4 },
       { "season": "2021/22", "club": "juventus-1897", "apps": 29, "goals": 10 },
-      { "season": "2022/23", "club": "roma-1927", "apps": 25, "goals": 12 }
+      { "season": "2022/23", "club": "roma-1927", "apps": 25, "goals": 12 },
+      { "season": "2023/24", "club": "roma-1927", "apps": 28, "goals": 13 },
+      { "season": "2024/25", "club": "roma-1927", "apps": 24, "goals": 6 },
+      { "season": "2025/26", "club": "roma-1927", "apps": 22, "goals": 2 }
     ]
   },
   "sources": [

@@ -7,19 +7,19 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 80,
+    "stature": 118,
     "primeYear": 2022,
     "mainClub": "como-1907",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 156,
-        "finishing": 156,
-        "longShots": 137,
+        "finishing": 137,
+        "longShots": 118,
         "shortPassing": 118,
         "longPassing": 80,
         "crossing": 118,
-        "heading": 137,
+        "heading": 80,
         "tackling": 80,
         "sliding": 118
       },
@@ -28,12 +28,12 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 156,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
@@ -44,14 +44,14 @@
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 118,
         "offTheBall": 213,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
@@ -72,23 +72,31 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2019/20", "clubName": "Stade Malherbe Caen" },
-      { "season": "2022/23", "clubName": "Orlando City SC" },
+      { "season": "2020/21", "clubName": "SM Caen", "apps": 30, "goals": 4 },
+      { "season": "2021/22", "clubName": "Montpellier HSC" },
+      { "season": "2021/22", "clubName": "Montpellier HSC B", "apps": 3, "goals": 3 },
+      { "season": "2021/22", "clubName": "Orlando City SC" },
+      { "season": "2021/22", "clubName": "Orlando City B" },
+      { "season": "2021/22", "clubName": "SM Caen" },
+      { "season": "2021/22", "clubName": "SM Caen B" },
+      { "season": "2022/23", "clubName": "Orlando City SC", "apps": 32, "goals": 10 },
       { "season": "2023/24", "club": "como-1907", "apps": 9, "goals": 0 },
-      { "season": "2024/25", "clubName": "FC Cincinnati" }
+      { "season": "2024/25", "clubName": "FC Cincinnati" },
+      { "season": "2025/26", "clubName": "Asteras Aktor", "apps": 18, "goals": 1 }
     ]
   },
   "sources": [

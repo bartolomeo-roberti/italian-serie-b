@@ -5,6 +5,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1953,

@@ -8,56 +8,56 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 42,
-    "primeYear": 2016,
+    "primeYear": 2017,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
         "ballControl": 61,
-        "dribbling": 61,
+        "dribbling": 80,
         "finishing": 61,
         "longShots": 42,
-        "shortPassing": 61,
-        "longPassing": 42,
+        "shortPassing": 42,
+        "longPassing": 23,
         "crossing": 42,
-        "heading": 61,
+        "heading": 42,
         "tackling": 23,
         "sliding": 23
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 80,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
         "balance": 61,
-        "strength": 80,
+        "strength": 61,
         "stamina": 99,
         "elevation": 61,
-        "reactions": 61,
-        "flexibility": 80,
+        "reactions": 80,
+        "flexibility": 99,
         "robustness": 61
       },
       "mental": {
-        "composure": 61,
-        "workRate": 213,
-        "leadership": 42,
+        "composure": 42,
+        "workRate": 137,
+        "leadership": 23,
         "flair": 61,
         "determination": 213,
         "aggression": 61,
-        "bravery": 99,
-        "stability": 61,
-        "concentration": 61,
+        "bravery": 61,
+        "stability": 42,
+        "concentration": 42,
         "thinkingSpeed": 61
       },
       "tactical": {
         "positioning": 61,
         "marking": 23,
         "offTheBall": 80,
-        "anticipation": 61,
+        "anticipation": 42,
         "vision": 42,
-        "decisions": 61,
-        "communication": 42,
-        "gameReading": 42,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "decisions": 42,
+        "communication": 23,
+        "gameReading": 23,
+        "tacticalDiscipline": 42,
+        "gameManagement": 23
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,20 +73,22 @@
       },
       "intangibles": {
         "naturalFitness": 99,
-        "professionalism": 175,
+        "professionalism": 61,
         "versatility": 61,
         "adaptability": 61,
         "injuryResistance": 61,
-        "sportsmanship": 99,
-        "roleLearning": 61,
-        "consistency": 42,
-        "ambition": 213,
-        "bigGameTemperament": 42
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 23,
+        "ambition": 61,
+        "bigGameTemperament": 23
       }
     },
     "career": [
       { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 1, "goals": 0 },
-      { "season": "2016/17", "club": "a-c-perugia-calcio-1905" }
+      { "season": "2016/17", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2017/18", "clubName": "ASD Villabiagio" },
+      { "season": "2022/23", "clubName": "Aglianese Calcio 1923" }
     ]
   },
   "sources": [

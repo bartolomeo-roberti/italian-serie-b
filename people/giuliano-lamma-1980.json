@@ -5,59 +5,59 @@
   "appearance": { "height": 185 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 2009,
+    "primeYear": 2010,
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 61,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 80,
-        "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 80,
-        "balance": 99,
-        "strength": 137,
-        "stamina": 156,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
         "elevation": 118,
         "reactions": 118,
-        "flexibility": 99,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 99,
+        "composure": 118,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 42,
+        "leadership": 194,
+        "flair": 99,
         "determination": 213,
-        "aggression": 194,
+        "aggression": 137,
         "bravery": 213,
         "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 99
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
-        "offTheBall": 61,
-        "anticipation": 137,
-        "vision": 80,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 99,
         "decisions": 118,
         "communication": 137,
         "gameReading": 118,
-        "tacticalDiscipline": 156,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 99,
+        "naturalFitness": 137,
+        "professionalism": 194,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -92,7 +92,7 @@
       { "season": "2002/03", "club": "ac-prato-1908", "apps": 21, "goals": 2 },
       { "season": "2003/04", "club": "ac-prato-1908", "apps": 25, "goals": 2 },
       { "season": "2004/05", "club": "ac-prato-1908" },
-      { "season": "2005/06", "club": "novara-calcio-1908" },
+      { "season": "2005/06", "club": "novara-calcio-1908", "apps": 18, "goals": 1 },
       { "season": "2006/07", "club": "u-c-albinoleffe-1998", "apps": 3, "goals": 0 },
       { "season": "2007/08", "club": "ac-prato-1908", "apps": 27, "goals": 1 },
       { "season": "2008/09", "club": "ac-prato-1908", "apps": 29, "goals": 2 },
@@ -100,7 +100,8 @@
       { "season": "2010/11", "club": "ac-prato-1908", "apps": 26, "goals": 1 },
       { "season": "2011/12", "club": "ac-prato-1908", "apps": 28, "goals": 2 },
       { "season": "2012/13", "club": "ac-prato-1908", "apps": 4, "goals": 0 },
-      { "season": "2013/14", "club": "ac-prato-1908", "apps": 14, "goals": 1 }
+      { "season": "2013/14", "club": "ac-prato-1908", "apps": 14, "goals": 1 },
+      { "season": "2014/15", "clubName": "Jolly & Montemurlo", "apps": 13, "goals": 1 }
     ]
   },
   "sources": [

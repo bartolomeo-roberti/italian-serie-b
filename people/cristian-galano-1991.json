@@ -6,6 +6,10 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 2017,
@@ -14,45 +18,45 @@
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 194,
+        "finishing": 213,
         "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 80,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 118
       },
       "physical": {
         "pace": 194,
-        "acceleration": 194,
+        "acceleration": 213,
         "agility": 194,
         "balance": 175,
         "strength": 118,
-        "stamina": 175,
-        "elevation": 99,
-        "reactions": 175,
-        "flexibility": 175,
-        "robustness": 156
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 156,
         "leadership": 118,
-        "flair": 213,
+        "flair": 194,
         "determination": 175,
         "aggression": 118,
-        "bravery": 137,
+        "bravery": 118,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 42,
-        "offTheBall": 213,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 156,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
@@ -72,13 +76,13 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
@@ -101,7 +105,12 @@
       { "season": "2018/19", "club": "calcio-foggia-1920-1920", "apps": 21, "goals": 3 },
       { "season": "2019/20", "club": "pescara-1936", "apps": 35, "goals": 13 },
       { "season": "2020/21", "club": "pescara-1936", "apps": 0, "goals": 0 },
-      { "season": "2022/23", "club": "ssc-bari-1908", "apps": 4, "goals": 0 }
+      { "season": "2021/22", "club": "ssc-bari-1908" },
+      { "season": "2021/22", "club": "pescara-1936" },
+      { "season": "2022/23", "club": "ssc-bari-1908", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "brindisi-fc-1912" },
+      { "season": "2025/26", "clubName": "Real Aversa 1925" },
+      { "season": "2025/26", "clubName": "FC Nola 1925" }
     ]
   },
   "sources": [

@@ -14,22 +14,27 @@
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 4 },
+      { "position": "LAM", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "left",
     "stature": 250,
     "primeYear": 2009,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 194,
         "dribbling": 213,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 213,
+        "longShots": 99,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 213,
         "heading": 99,
-        "tackling": 232,
-        "sliding": 232
+        "tackling": 213,
+        "sliding": 213
       },
       "physical": {
         "pace": 232,
@@ -38,7 +43,7 @@
         "balance": 213,
         "strength": 213,
         "stamina": 232,
-        "elevation": 99,
+        "elevation": 137,
         "reactions": 213,
         "flexibility": 194,
         "robustness": 213
@@ -46,22 +51,22 @@
       "mental": {
         "composure": 213,
         "workRate": 232,
-        "leadership": 213,
-        "flair": 194,
+        "leadership": 232,
+        "flair": 175,
         "determination": 232,
         "aggression": 194,
         "bravery": 213,
         "stability": 213,
         "concentration": 213,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
         "offTheBall": 194,
         "anticipation": 213,
-        "vision": 194,
-        "decisions": 213,
+        "vision": 175,
+        "decisions": 194,
         "communication": 213,
         "gameReading": 213,
         "tacticalDiscipline": 213,
@@ -80,40 +85,40 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
+        "naturalFitness": 232,
         "professionalism": 232,
-        "versatility": 213,
+        "versatility": 194,
         "adaptability": 213,
         "injuryResistance": 213,
-        "sportsmanship": 194,
-        "roleLearning": 213,
+        "sportsmanship": 175,
+        "roleLearning": 194,
         "consistency": 213,
-        "ambition": 213,
+        "ambition": 232,
         "bigGameTemperament": 232
       }
     },
     "career": [
-      { "season": "1998/99", "clubName": "Marsala Football Club" },
+      { "season": "1998/99", "clubName": "Marsala Football Club", "apps": 24, "goals": 3 },
       { "season": "1999/00", "club": "ac-monza-1912", "apps": 3, "goals": 0 },
       { "season": "2000/01", "clubName": "OGC Nice", "apps": 5, "goals": 0 },
       { "season": "2001/02", "clubName": "OGC Nice", "apps": 35, "goals": 0 },
       { "season": "2002/03", "clubName": "AS Monaco FC", "apps": 36, "goals": 2 },
       { "season": "2003/04", "clubName": "AS Monaco FC", "apps": 33, "goals": 0 },
       { "season": "2004/05", "clubName": "AS Monaco FC", "apps": 36, "goals": 0 },
-      { "season": "2005/06", "clubName": "AS Monaco FC" },
-      { "season": "2006/07", "clubName": "Manchester United F.C." },
-      { "season": "2007/08", "clubName": "Manchester United F.C." },
-      { "season": "2008/09", "clubName": "Manchester United F.C." },
-      { "season": "2009/10", "clubName": "Manchester United F.C." },
-      { "season": "2010/11", "clubName": "Manchester United F.C." },
-      { "season": "2011/12", "clubName": "Manchester United F.C." },
-      { "season": "2012/13", "clubName": "Manchester United F.C." },
-      { "season": "2013/14", "clubName": "Manchester United F.C." },
+      { "season": "2005/06", "clubName": "AS Monaco FC", "apps": 15, "goals": 0 },
+      { "season": "2006/07", "clubName": "Manchester United F.C.", "apps": 24, "goals": 1 },
+      { "season": "2007/08", "clubName": "Manchester United F.C.", "apps": 33, "goals": 0 },
+      { "season": "2008/09", "clubName": "Manchester United F.C.", "apps": 28, "goals": 0 },
+      { "season": "2009/10", "clubName": "Manchester United F.C.", "apps": 38, "goals": 0 },
+      { "season": "2010/11", "clubName": "Manchester United F.C.", "apps": 35, "goals": 1 },
+      { "season": "2011/12", "clubName": "Manchester United F.C.", "apps": 37, "goals": 0 },
+      { "season": "2012/13", "clubName": "Manchester United F.C.", "apps": 34, "goals": 4 },
+      { "season": "2013/14", "clubName": "Manchester United F.C.", "apps": 33, "goals": 1 },
       { "season": "2014/15", "club": "juventus-1897", "apps": 21, "goals": 1 },
       { "season": "2015/16", "club": "juventus-1897", "apps": 26, "goals": 2 },
-      { "season": "2016/17", "club": "juventus-1897" },
-      { "season": "2017/18", "clubName": "Olympique de Marseille" },
-      { "season": "2018/19", "clubName": "West Ham United F.C." }
+      { "season": "2016/17", "club": "juventus-1897", "apps": 6, "goals": 0 },
+      { "season": "2017/18", "clubName": "Olympique de Marseille", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "clubName": "West Ham United F.C.", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

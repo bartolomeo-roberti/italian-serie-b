@@ -6,19 +6,23 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 118,
-    "primeYear": 2019,
+    "primeYear": 2016,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 194,
-        "finishing": 80,
-        "longShots": 99,
+        "finishing": 137,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 137,
+        "longPassing": 99,
+        "crossing": 156,
         "heading": 80,
         "tackling": 80,
         "sliding": 80
@@ -32,24 +36,24 @@
         "stamina": 156,
         "elevation": 99,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 99,
         "flair": 194,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 118,
-        "stability": 137,
+        "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
+        "positioning": 137,
+        "marking": 61,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
@@ -74,22 +78,26 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
+        "roleLearning": 118,
+        "consistency": 99,
         "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2014/15", "club": "fc-trapani-1905-1905", "apps": 13, "goals": 0 },
+      { "season": "2015/16", "club": "ssc-ancona-1905", "apps": 25, "goals": 4 },
+      { "season": "2016/17", "club": "lazio-1900", "apps": 18, "goals": 1 },
+      { "season": "2017/18", "club": "benevento-calcio-1929" },
       { "season": "2018/19", "club": "venezia-1907", "apps": 10, "goals": 0 },
       { "season": "2019/20", "club": "u-s-salernitana-1919-1919", "apps": 21, "goals": 5 },
       { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 3, "goals": 0 },
-      { "season": "2021/22", "club": "as-reggina-1914-1914", "apps": 8, "goals": 0 }
+      { "season": "2021/22", "club": "as-reggina-1914-1914", "apps": 8, "goals": 0 },
+      { "season": "2022/23", "club": "us-triestina-calcio-1918-1918", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

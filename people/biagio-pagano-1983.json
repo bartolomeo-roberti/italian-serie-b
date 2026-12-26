@@ -4,8 +4,13 @@
   "nationality": "ITA",
   "appearance": { "height": 180 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 2009,
@@ -14,50 +19,50 @@
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 194,
-        "longShots": 213,
+        "finishing": 175,
+        "longShots": 194,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 175,
-        "heading": 118,
+        "heading": 99,
         "tackling": 80,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 156,
-        "strength": 118,
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 137,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 213,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 118,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
-        "offTheBall": 175,
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 194,
+        "vision": 175,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,18 +78,19 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2000/01", "club": "atalanta-1907", "apps": 1, "goals": 0 },
       { "season": "2001/02", "club": "atalanta-1907" },
       { "season": "2002/03", "club": "atalanta-1907" },
       { "season": "2002/03", "clubName": "A.C. Lumezzane" },
@@ -103,7 +109,10 @@
       { "season": "2013/14", "clubName": "F.C. Ponsacco 1920 S.S.D." },
       { "season": "2014/15", "club": "unione-sportiva-catanzaro-1927" },
       { "season": "2014/15", "club": "us-grosseto-1912-1912" },
-      { "season": "2015/16", "club": "lucchese-1905-1905" }
+      { "season": "2015/16", "club": "lucchese-1905-1905" },
+      { "season": "2016/17", "club": "us-massese-1919-1919" },
+      { "season": "2016/17", "clubName": "MPSC Viareggio Calcio" },
+      { "season": "2017/18", "clubName": "GSD Ghiviborgo VDS" }
     ]
   },
   "sources": [

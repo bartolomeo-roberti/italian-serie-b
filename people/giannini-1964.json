@@ -11,10 +11,13 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 232,
-    "primeYear": 1989,
+    "primeYear": 1986,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
@@ -23,43 +26,43 @@
         "finishing": 194,
         "longShots": 213,
         "shortPassing": 232,
-        "longPassing": 213,
+        "longPassing": 232,
         "crossing": 194,
         "heading": 99,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 137,
         "acceleration": 156,
-        "agility": 213,
+        "agility": 194,
         "balance": 194,
         "strength": 118,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 99,
         "reactions": 194,
-        "flexibility": 175,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 232,
-        "workRate": 137,
-        "leadership": 213,
+        "workRate": 118,
+        "leadership": 232,
         "flair": 232,
         "determination": 194,
         "aggression": 99,
         "bravery": 137,
-        "stability": 175,
-        "concentration": 175,
+        "stability": 194,
+        "concentration": 194,
         "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 61,
-        "offTheBall": 194,
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 175,
         "anticipation": 194,
         "vision": 232,
-        "decisions": 213,
+        "decisions": 232,
         "communication": 213,
         "gameReading": 213,
         "tacticalDiscipline": 175,
@@ -79,15 +82,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
+        "professionalism": 194,
         "versatility": 156,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
-        "roleLearning": 175,
+        "roleLearning": 194,
         "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 194
+        "ambition": 194,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -107,12 +110,13 @@
       { "season": "1994/95", "club": "roma-1927", "apps": 28, "goals": 1 },
       { "season": "1995/96", "club": "roma-1927", "apps": 20, "goals": 0 },
       { "season": "1996/97", "clubName": "SK Sturm Graz", "apps": 16, "goals": 2 },
-      { "season": "1997/98", "club": "ssc-napoli-1926" },
+      { "season": "1997/98", "club": "ssc-napoli-1926", "apps": 4, "goals": 0 },
       { "season": "1998/99", "club": "lecce-1908", "apps": 33, "goals": 4 }
     ]
   },
   "coach": {
     "stature": 80,
+    "formation": "4-4-2",
     "spells": [
       { "team": "gallipoli-calcio", "from": 2009, "to": 2010 },
       { "team": "us-grosseto-1912-1912", "from": 2011, "to": 2012 }

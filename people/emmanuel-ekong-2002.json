@@ -7,18 +7,18 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 42,
-    "primeYear": 2022,
+    "stature": 61,
+    "primeYear": 2024,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 156,
-        "finishing": 118,
+        "finishing": 99,
         "longShots": 99,
         "shortPassing": 118,
-        "longPassing": 80,
-        "crossing": 99,
+        "longPassing": 99,
+        "crossing": 118,
         "heading": 80,
         "tackling": 61,
         "sliding": 61
@@ -27,16 +27,16 @@
         "pace": 213,
         "acceleration": 213,
         "agility": 213,
-        "balance": 137,
+        "balance": 156,
         "strength": 80,
-        "stamina": 118,
+        "stamina": 156,
         "elevation": 99,
         "reactions": 137,
-        "flexibility": 137,
-        "robustness": 99
+        "flexibility": 156,
+        "robustness": 118
       },
       "mental": {
-        "composure": 118,
+        "composure": 99,
         "workRate": 137,
         "leadership": 61,
         "flair": 175,
@@ -48,14 +48,14 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
-        "offTheBall": 156,
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 137,
         "anticipation": 118,
-        "vision": 118,
+        "vision": 99,
         "decisions": 99,
         "communication": 80,
-        "gameReading": 99,
+        "gameReading": 80,
         "tacticalDiscipline": 99,
         "gameManagement": 61
       },
@@ -72,20 +72,25 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 118,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 80,
         "ambition": 175,
         "bigGameTemperament": 80
       }
     },
     "career": [
-      { "season": "2022/23", "club": "a-c-perugia-calcio-1905" }
+      { "season": "2022/23", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2023/24", "club": "empoli-fc-1920" },
+      { "season": "2023/24", "clubName": "NK Istra 1961" },
+      { "season": "2024/25", "club": "empoli-fc-1920" },
+      { "season": "2024/25", "clubName": "Malmö FF", "apps": 21, "goals": 4 },
+      { "season": "2025/26", "clubName": "Malmö FF", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

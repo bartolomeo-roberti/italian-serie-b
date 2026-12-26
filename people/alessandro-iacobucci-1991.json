@@ -7,7 +7,7 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2016,
     "mainClub": "virtus-entella-1914",
     "attributes": {
@@ -24,8 +24,8 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
+        "pace": 61,
+        "acceleration": 61,
         "agility": 175,
         "balance": 156,
         "strength": 156,
@@ -36,21 +36,21 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 156,
         "leadership": 137,
-        "flair": 80,
+        "flair": 61,
         "determination": 175,
         "aggression": 99,
         "bravery": 175,
-        "stability": 175,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
         "marking": 7,
-        "offTheBall": 23,
+        "offTheBall": 7,
         "anticipation": 175,
         "vision": 99,
         "decisions": 156,
@@ -64,12 +64,12 @@
         "shotStopping": 213,
         "handling": 194,
         "parrying": 194,
-        "aerialCommand": 156,
-        "oneOnOnes": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 213,
         "gkPositioning": 175,
-        "distribution": 137,
-        "sweeping": 137,
-        "penaltySaving": 156
+        "distribution": 99,
+        "sweeping": 99,
+        "penaltySaving": 194
       },
       "intangibles": {
         "naturalFitness": 156,
@@ -81,7 +81,7 @@
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -97,7 +97,9 @@
       { "season": "2017/18", "club": "virtus-entella-1914", "apps": 38, "goals": 0 },
       { "season": "2019/20", "club": "frosinone-calcio-1928", "apps": 4, "conceded": 4 },
       { "season": "2020/21", "club": "frosinone-calcio-1928", "apps": 4, "conceded": 3 },
-      { "season": "2022/23", "club": "fc-sudtirol-1974" }
+      { "season": "2021/22", "club": "pescara-1936" },
+      { "season": "2022/23", "club": "fc-sudtirol-1974" },
+      { "season": "2023/24", "clubName": "AC Bellinzona" }
     ]
   },
   "sources": [

@@ -4,8 +4,12 @@
   "nationality": "ITA",
   "appearance": { "height": 178 },
   "player": {
-    "role": "forward",
-    "mainPosition": "LAM",
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "left",
     "stature": 213,
     "primeYear": 1993,

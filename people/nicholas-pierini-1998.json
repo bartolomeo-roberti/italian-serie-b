@@ -6,15 +6,21 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2024,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 194,
+        "finishing": 175,
         "longShots": 175,
         "shortPassing": 156,
         "longPassing": 137,
@@ -24,7 +30,7 @@
         "sliding": 118
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 213,
         "agility": 194,
         "balance": 175,
@@ -32,29 +38,29 @@
         "stamina": 156,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 156
+        "flexibility": 175,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 156,
         "leadership": 118,
-        "flair": 194,
-        "determination": 175,
+        "flair": 213,
+        "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
+        "marking": 80,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 156,
+        "anticipation": 156,
+        "vision": 175,
         "decisions": 156,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
@@ -72,22 +78,24 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2017/18", "club": "sassuolo-1920", "apps": 3, "goals": 0 },
       { "season": "2018/19", "club": "spezia-calcio-1906", "apps": 25, "goals": 5 },
       { "season": "2019/20", "club": "cosenza-calcio-1914", "apps": 20, "goals": 3 },
       { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898", "apps": 12, "goals": 0 },
+      { "season": "2021/22", "club": "ac-cesena", "apps": 35, "goals": 12 },
       { "season": "2022/23", "club": "venezia-1907", "apps": 35, "goals": 4 },
       { "season": "2023/24", "club": "venezia-1907", "apps": 38, "goals": 5 },
       { "season": "2024/25", "club": "sassuolo-1920", "apps": 25, "goals": 9 },

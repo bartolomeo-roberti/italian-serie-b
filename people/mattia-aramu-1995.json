@@ -4,10 +4,13 @@
   "nationality": "ITA",
   "appearance": { "height": 180 },
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2020,
     "mainClub": "venezia-1907",
     "attributes": {
@@ -15,32 +18,32 @@
         "ballControl": 194,
         "dribbling": 213,
         "finishing": 175,
-        "longShots": 232,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 194,
         "heading": 80,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
         "balance": 175,
         "strength": 118,
         "stamina": 156,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
+        "composure": 194,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 194,
-        "determination": 156,
+        "flair": 213,
+        "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 156,
@@ -49,11 +52,11 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 42,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 213,
-        "decisions": 156,
+        "marking": 80,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 137,
@@ -72,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -96,7 +99,8 @@
       { "season": "2021/22", "club": "venezia-1907", "apps": 32, "goals": 7 },
       { "season": "2022/23", "club": "genoa-cfc-1893", "apps": 26, "goals": 2 },
       { "season": "2023/24", "club": "ssc-bari-1908", "apps": 19, "goals": 0 },
-      { "season": "2024/25", "club": "mantova-1911-1911", "apps": 25, "goals": 2 }
+      { "season": "2024/25", "club": "mantova-1911-1911", "apps": 25, "goals": 2 },
+      { "season": "2025/26", "club": "ternana-calcio-1925" }
     ]
   },
   "sources": [

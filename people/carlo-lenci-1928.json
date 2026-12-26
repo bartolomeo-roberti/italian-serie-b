@@ -5,58 +5,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1950,
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 213,
         "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 156,
-        "heading": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 118,
         "tackling": 80,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 137,
-        "stamina": 194,
-        "elevation": 99,
+        "stamina": 156,
+        "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
-        "leadership": 137,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 175,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 80,
         "offTheBall": 213,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 156,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +75,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -88,7 +91,7 @@
       { "season": "1946/47", "clubName": "Unione Sportiva Forte dei Marmi" },
       { "season": "1947/48", "club": "juventus-1897" },
       { "season": "1948/49", "club": "ac-legnano-1913", "apps": 28, "goals": 8 },
-      { "season": "1949/50", "club": "lucchese-1905-1905" },
+      { "season": "1949/50", "club": "lucchese-1905-1905", "apps": 19, "goals": 5 },
       { "season": "1950/51", "club": "us-cremonese-1903", "apps": 34, "goals": 9 },
       { "season": "1951/52", "club": "venezia-1907" },
       { "season": "1952/53", "club": "ac-monza-1912", "apps": 20, "goals": 4 },

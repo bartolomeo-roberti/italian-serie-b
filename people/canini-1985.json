@@ -14,25 +14,25 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 175,
-    "primeYear": 2008,
+    "primeYear": 2009,
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 99,
+        "dribbling": 80,
         "finishing": 61,
-        "longShots": 80,
+        "longShots": 61,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 175,
-        "tackling": 213,
-        "sliding": 194
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
         "stamina": 156,
@@ -43,21 +43,21 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 156,
-        "flair": 118,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
         "determination": 175,
-        "aggression": 175,
+        "aggression": 156,
         "bravery": 175,
         "stability": 156,
         "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 194,
+        "offTheBall": 99,
+        "anticipation": 175,
         "vision": 118,
         "decisions": 156,
         "communication": 156,
@@ -80,14 +80,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -106,7 +106,11 @@
       { "season": "2014/15", "club": "ac-chievoverona-1929" },
       { "season": "2014/15", "clubName": "FC Tokyo", "apps": 7, "goals": 0 },
       { "season": "2015/16", "club": "ascoli-calcio-1898-fc-1898", "apps": 25, "goals": 0 },
-      { "season": "2017/18", "club": "us-cremonese-1903", "apps": 36, "goals": 1 }
+      { "season": "2016/17", "club": "us-cremonese-1903" },
+      { "season": "2016/17", "club": "parma-1913" },
+      { "season": "2017/18", "club": "us-cremonese-1903", "apps": 36, "goals": 1 },
+      { "season": "2018/19", "club": "feralpisalo-2009", "apps": 19, "goals": 0 },
+      { "season": "2019/20", "clubName": "US Pergolettese 1932" }
     ]
   },
   "sources": [

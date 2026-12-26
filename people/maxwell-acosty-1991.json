@@ -4,24 +4,28 @@
   "nationality": "GHA",
   "appearance": { "height": 178 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 2015,
-    "mainClub": "ss-juve-stabia-1907",
+    "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 213,
         "finishing": 99,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 137,
-        "heading": 118,
-        "tackling": 61,
-        "sliding": 118
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 232,
@@ -29,35 +33,35 @@
         "agility": 194,
         "balance": 156,
         "strength": 118,
-        "stamina": 175,
-        "elevation": 118,
+        "stamina": 156,
+        "elevation": 99,
         "reactions": 156,
-        "flexibility": 175,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 118,
-        "workRate": 156,
-        "leadership": 118,
+        "workRate": 137,
+        "leadership": 99,
         "flair": 194,
         "determination": 137,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 118,
         "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 156
+        "concentration": 99,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 42,
-        "offTheBall": 175,
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 156,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -80,7 +84,7 @@
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -92,7 +96,17 @@
       { "season": "2012/13", "club": "ss-juve-stabia-1907", "apps": 37, "goals": 2 },
       { "season": "2013/14", "club": "ac-carpi-1909", "apps": 12, "goals": 0 },
       { "season": "2014/15", "club": "modena-f-c-1912", "apps": 17, "goals": 1 },
-      { "season": "2015/16", "club": "latina-calcio-1932-1945", "apps": 33, "goals": 6 }
+      { "season": "2015/16", "club": "latina-calcio-1932-1945", "apps": 33, "goals": 6 },
+      { "season": "2016/17", "club": "f-c-crotone-1923" },
+      { "season": "2016/17", "club": "latina-calcio-1932-1945" },
+      { "season": "2017/18", "clubName": "HNK Rijeka" },
+      { "season": "2018/19", "clubName": "HNK Rijeka", "apps": 29, "goals": 7 },
+      { "season": "2019/20", "clubName": "FC Anyang", "apps": 19, "goals": 7 },
+      { "season": "2019/20", "clubName": "HNK Rijeka" },
+      { "season": "2020/21", "clubName": "FC Anyang", "apps": 15, "goals": 5 },
+      { "season": "2021/22", "clubName": "FC Anyang", "apps": 32, "goals": 7 },
+      { "season": "2022/23", "clubName": "Suwon Samsung Bluewings", "apps": 20, "goals": 2 },
+      { "season": "2024/25", "clubName": "AC Tuttocuoio" }
     ]
   },
   "sources": [

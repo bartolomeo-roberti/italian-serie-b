@@ -4,60 +4,65 @@
   "nationality": "ITA",
   "appearance": { "height": 172 },
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2011,
+    "stature": 137,
+    "primeYear": 2010,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 194,
         "dribbling": 213,
-        "finishing": 175,
-        "longShots": 194,
-        "shortPassing": 194,
-        "longPassing": 156,
-        "crossing": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 156,
         "strength": 99,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 80,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 137,
         "leadership": 118,
         "flair": 213,
         "determination": 156,
         "aggression": 99,
         "bravery": 118,
-        "stability": 156,
-        "concentration": 137,
-        "thinkingSpeed": 175
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 61,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 194,
-        "decisions": 156,
-        "communication": 137,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +77,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 137,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -98,7 +103,16 @@
       { "season": "2015/16", "club": "us-livorno-1915-1915", "apps": 19, "goals": 4 },
       { "season": "2015/16", "club": "pescara-1936", "apps": 10, "goals": 0 },
       { "season": "2016/17", "club": "pescara-1936" },
-      { "season": "2017/18", "clubName": "Legia Warsaw" }
+      { "season": "2017/18", "clubName": "Legia Warsaw" },
+      { "season": "2018/19", "clubName": "Legia Warsaw II" },
+      { "season": "2018/19", "clubName": "Legia Warszawa", "apps": 7, "goals": 0 },
+      { "season": "2019/20", "clubName": "AC Campodarsego" },
+      { "season": "2020/21", "club": "as-gubbio-1910-1913", "apps": 32, "goals": 3 },
+      { "season": "2021/22", "clubName": "AC Trento" },
+      { "season": "2022/23", "clubName": "AC Trento", "apps": 28, "goals": 6 },
+      { "season": "2023/24", "clubName": "AC Trento", "apps": 29, "goals": 2 },
+      { "season": "2024/25", "clubName": "AC Campodarsego", "apps": 38, "goals": 13 },
+      { "season": "2025/26", "clubName": "AC Campodarsego", "apps": 30, "goals": 7 }
     ]
   },
   "sources": [

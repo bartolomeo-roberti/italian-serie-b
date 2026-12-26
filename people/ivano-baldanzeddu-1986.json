@@ -14,50 +14,50 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 118,
-        "finishing": 61,
+        "finishing": 42,
         "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 156
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 137,
-        "balance": 118,
-        "strength": 118,
-        "stamina": 194,
-        "elevation": 118,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 137
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 194,
-        "leadership": 99,
-        "flair": 99,
-        "determination": 156,
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
         "aggression": 156,
         "bravery": 156,
-        "stability": 99,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 99,
+        "positioning": 156,
+        "marking": 175,
         "offTheBall": 99,
-        "anticipation": 118,
-        "vision": 80,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -91,12 +91,16 @@
       { "season": "2007/08", "club": "u-s-avellino-1912-1912" },
       { "season": "2008/09", "clubName": "Foligno Calcio" },
       { "season": "2008/09", "club": "ssc-ancona-1905" },
+      { "season": "2009/10", "club": "lucchese-1905-1905", "apps": 26, "goals": 0 },
       { "season": "2010/11", "club": "lucchese-1905-1905", "apps": 26, "goals": 0 },
       { "season": "2011/12", "club": "ss-juve-stabia-1907", "apps": 36, "goals": 0 },
       { "season": "2012/13", "club": "ss-juve-stabia-1907", "apps": 34, "goals": 0 },
       { "season": "2013/14", "club": "spezia-calcio-1906", "apps": 27, "goals": 0 },
       { "season": "2014/15", "club": "virtus-entella-1914", "apps": 3, "goals": 0 },
-      { "season": "2015/16", "club": "latina-calcio-1932-1945" }
+      { "season": "2015/16", "club": "latina-calcio-1932-1945" },
+      { "season": "2016/17", "club": "catania-1908" },
+      { "season": "2016/17", "club": "venezia-1907" },
+      { "season": "2017/18", "clubName": "Arzachena Academy" }
     ]
   },
   "sources": [

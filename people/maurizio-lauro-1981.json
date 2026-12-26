@@ -12,35 +12,35 @@
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 99,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 61,
         "longShots": 80,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 175,
-        "heading": 99,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 137,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 156,
         "strength": 156,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 80,
-        "determination": 175,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 194,
-        "offTheBall": 137,
+        "offTheBall": 99,
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,7 +76,7 @@
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
@@ -85,11 +85,12 @@
       }
     },
     "career": [
+      { "season": "1998/99", "club": "ascoli-calcio-1898-fc-1898", "apps": 1, "goals": 0 },
       { "season": "1999/00", "club": "ascoli-calcio-1898-fc-1898", "apps": 1, "goals": 0 },
       { "season": "2000/01", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "2000/01", "clubName": "S.S. Chieti Calcio" },
       { "season": "2001/02", "club": "ascoli-calcio-1898-fc-1898", "apps": 5, "goals": 0 },
-      { "season": "2002/03", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2002/03", "club": "ascoli-calcio-1898-fc-1898", "apps": 31, "goals": 0 },
       { "season": "2003/04", "clubName": "San Marino Calcio", "apps": 32, "goals": 1 },
       { "season": "2003/04", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "2004/05", "club": "ascoli-calcio-1898-fc-1898", "apps": 28, "goals": 0 },

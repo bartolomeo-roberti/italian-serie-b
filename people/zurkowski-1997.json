@@ -12,9 +12,12 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2020,
+    "stature": 194,
+    "primeYear": 2021,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
@@ -22,10 +25,10 @@
         "dribbling": 156,
         "finishing": 137,
         "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 118,
-        "heading": 80,
+        "heading": 99,
         "tackling": 99,
         "sliding": 118
       },
@@ -34,36 +37,36 @@
         "acceleration": 156,
         "agility": 156,
         "balance": 156,
-        "strength": 137,
+        "strength": 156,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 137,
-        "determination": 175,
+        "determination": 194,
         "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
         "marking": 99,
-        "offTheBall": 175,
+        "offTheBall": 194,
         "anticipation": 156,
         "vision": 156,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,15 +81,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
+        "consistency": 156,
+        "ambition": 175,
         "bigGameTemperament": 137
       }
     },
@@ -98,7 +101,11 @@
       { "season": "2018/19", "clubName": "Górnik Zabrze", "apps": 31, "goals": 3 },
       { "season": "2019/20", "club": "empoli-fc-1920" },
       { "season": "2020/21", "club": "empoli-fc-1920", "apps": 25, "goals": 2 },
+      { "season": "2021/22", "club": "empoli-fc-1920", "apps": 35, "goals": 6 },
+      { "season": "2022/23", "club": "acf-fiorentina-1926" },
+      { "season": "2022/23", "club": "spezia-calcio-1906" },
       { "season": "2023/24", "club": "spezia-calcio-1906" },
+      { "season": "2024/25", "club": "empoli-fc-1920", "apps": 5, "goals": 0 },
       { "season": "2025/26", "club": "spezia-calcio-1906", "apps": 1, "goals": 0 }
     ]
   },

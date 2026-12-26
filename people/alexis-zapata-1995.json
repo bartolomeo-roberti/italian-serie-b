@@ -4,60 +4,65 @@
   "nationality": "COL",
   "appearance": { "height": 179 },
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "left",
     "stature": 99,
-    "primeYear": 2015,
+    "primeYear": 2018,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 175,
         "dribbling": 213,
-        "finishing": 156,
-        "longShots": 156,
+        "finishing": 137,
+        "longShots": 137,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
-        "heading": 61,
-        "tackling": 61,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
-        "agility": 194,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 213,
         "balance": 156,
-        "strength": 80,
+        "strength": 99,
         "stamina": 118,
         "elevation": 80,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 99
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
         "workRate": 99,
-        "leadership": 80,
+        "leadership": 99,
         "flair": 213,
         "determination": 137,
-        "aggression": 80,
+        "aggression": 99,
         "bravery": 99,
         "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 61,
         "offTheBall": 156,
         "anticipation": 137,
-        "vision": 175,
-        "decisions": 137,
+        "vision": 156,
+        "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,8 +80,8 @@
         "naturalFitness": 118,
         "professionalism": 118,
         "versatility": 137,
-        "adaptability": 118,
-        "injuryResistance": 99,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 99,
@@ -85,11 +90,21 @@
       }
     },
     "career": [
+      { "season": "2012/13", "clubName": "Envigado FC" },
       { "season": "2013/14", "clubName": "Envigado Fútbol Club" },
       { "season": "2014/15", "club": "udinese-1896", "apps": 1, "goals": 0 },
       { "season": "2014/15", "club": "sassuolo-1920" },
       { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 22, "goals": 3 },
-      { "season": "2016/17", "club": "a-c-perugia-calcio-1905" }
+      { "season": "2016/17", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2017/18", "clubName": "Envigado FC", "apps": 6, "goals": 1 },
+      { "season": "2018/19", "clubName": "Envigado FC", "apps": 37, "goals": 11 },
+      { "season": "2019/20", "clubName": "CS Emelec", "apps": 15, "goals": 1 },
+      { "season": "2020/21", "clubName": "CS Emelec" },
+      { "season": "2021/22", "clubName": "CS Emelec", "apps": 23, "goals": 5 },
+      { "season": "2022/23", "clubName": "CS Emelec", "apps": 9, "goals": 2 },
+      { "season": "2023/24", "clubName": "CD América de Cali", "apps": 22, "goals": 1 },
+      { "season": "2024/25", "clubName": "Independiente Santa Fe", "apps": 31, "goals": 4 },
+      { "season": "2025/26", "clubName": "Independiente Santa Fe", "apps": 28, "goals": 2 }
     ]
   },
   "sources": [

@@ -6,6 +6,9 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 1981,

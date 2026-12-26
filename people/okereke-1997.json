@@ -13,57 +13,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2019,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 194,
-        "finishing": 156,
+        "finishing": 118,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 99,
         "crossing": 118,
         "heading": 99,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 194,
         "balance": 156,
-        "strength": 137,
+        "strength": 118,
         "stamina": 156,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 137,
-        "leadership": 118,
-        "flair": 175,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 118,
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 99,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
         "marking": 61,
-        "offTheBall": 194,
+        "offTheBall": 175,
         "anticipation": 137,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -80,12 +80,12 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
+        "roleLearning": 118,
+        "consistency": 99,
         "ambition": 156,
         "bigGameTemperament": 118
       }
@@ -95,9 +95,14 @@
       { "season": "2016/17", "club": "spezia-calcio-1906", "apps": 14, "goals": 0 },
       { "season": "2017/18", "club": "spezia-calcio-1906", "apps": 6, "goals": 0 },
       { "season": "2018/19", "club": "spezia-calcio-1906", "apps": 30, "goals": 10 },
-      { "season": "2019/20", "clubName": "Club Brugge K.V." },
+      { "season": "2019/20", "clubName": "Club Brugge K.V.", "apps": 22, "goals": 9 },
+      { "season": "2020/21", "clubName": "Club Brugge KV", "apps": 25, "goals": 4 },
+      { "season": "2021/22", "clubName": "Club Brugge KV" },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 32, "goals": 7 },
+      { "season": "2022/23", "club": "us-cremonese-1903", "apps": 33, "goals": 7 },
       { "season": "2023/24", "club": "us-cremonese-1903", "apps": 17, "goals": 2 },
-      { "season": "2024/25", "club": "us-cremonese-1903", "apps": 0, "goals": 0 }
+      { "season": "2024/25", "club": "us-cremonese-1903", "apps": 0, "goals": 0 },
+      { "season": "2025/26", "club": "us-cremonese-1903", "apps": 10, "goals": 2 }
     ]
   },
   "sources": [

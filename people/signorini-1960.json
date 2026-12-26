@@ -7,18 +7,18 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 213,
+    "stature": 194,
     "primeYear": 1991,
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
+        "ballControl": 118,
+        "dribbling": 80,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 80,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
@@ -26,38 +26,38 @@
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
-        "balance": 175,
+        "agility": 99,
+        "balance": 156,
         "strength": 194,
-        "stamina": 194,
-        "elevation": 194,
-        "reactions": 194,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 194
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 194,
         "leadership": 232,
-        "flair": 80,
+        "flair": 61,
         "determination": 213,
         "aggression": 194,
         "bravery": 213,
         "stability": 194,
-        "concentration": 213,
-        "thinkingSpeed": 175
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
         "offTheBall": 99,
-        "anticipation": 213,
+        "anticipation": 194,
         "vision": 137,
-        "decisions": 194,
-        "communication": 213,
-        "gameReading": 213,
-        "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "decisions": 175,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,21 +72,26 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 213,
-        "versatility": 156,
-        "adaptability": 175,
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 213,
-        "ambition": 194,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
         "bigGameTemperament": 194
       }
     },
     "career": [
       { "season": "1978/79", "club": "pisa-sc-1909", "apps": 2, "goals": 0 },
-      { "season": "1979/80", "clubName": "Unione Sportiva Dilettantistica Pietrasanta Marina 1911" },
+      {
+        "season": "1979/80",
+        "clubName": "Unione Sportiva Dilettantistica Pietrasanta Marina 1911",
+        "apps": 29,
+        "goals": 1
+      },
       { "season": "1980/81", "club": "ac-prato-1908", "apps": 25, "goals": 0 },
       { "season": "1981/82", "club": "us-livorno-1915-1915", "apps": 32, "goals": 3 },
       { "season": "1982/83", "club": "us-livorno-1915-1915", "apps": 33, "goals": 0 },

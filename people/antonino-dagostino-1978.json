@@ -7,21 +7,21 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 2004,
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 137,
-        "longShots": 175,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 137,
         "shortPassing": 213,
         "longPassing": 194,
-        "crossing": 156,
+        "crossing": 137,
         "heading": 99,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
@@ -29,8 +29,8 @@
         "agility": 137,
         "balance": 156,
         "strength": 137,
-        "stamina": 213,
-        "elevation": 99,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -39,8 +39,8 @@
         "composure": 156,
         "workRate": 194,
         "leadership": 137,
-        "flair": 156,
-        "determination": 156,
+        "flair": 137,
+        "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 156,
@@ -49,14 +49,14 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
+        "marking": 137,
         "offTheBall": 137,
         "anticipation": 156,
         "vision": 213,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 213,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -72,14 +72,14 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -89,6 +89,8 @@
       { "season": "1999/00", "club": "fc-pro-vercelli-1892-1892", "apps": 31, "goals": 4 },
       { "season": "2000/01", "club": "fc-pro-vercelli-1892-1892", "apps": 33, "goals": 3 },
       { "season": "2001/02", "club": "fc-pro-vercelli-1892-1892", "apps": 30, "goals": 5 },
+      { "season": "2002/03", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "2002/03", "club": "treviso-f-b-c-1993-1909" },
       { "season": "2003/04", "club": "treviso-f-b-c-1993-1909", "apps": 36, "goals": 3 },
       { "season": "2004/05", "club": "treviso-f-b-c-1993-1909", "apps": 37, "goals": 3 },
       { "season": "2005/06", "club": "atalanta-1907", "apps": 21, "goals": 2 },
@@ -99,7 +101,9 @@
       { "season": "2009/10", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "2010/11", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "2011/12", "clubName": "Gloria Bistrița" },
-      { "season": "2011/12", "clubName": "A.S.D. Selargius Calcio" }
+      { "season": "2011/12", "clubName": "A.S.D. Selargius Calcio" },
+      { "season": "2012/13", "clubName": "Selargius Calcio" },
+      { "season": "2017/18", "clubName": "US Tortolì Calcio 1953", "apps": 17, "goals": 0 }
     ]
   },
   "sources": [

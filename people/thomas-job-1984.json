@@ -5,10 +5,10 @@
   "appearance": { "height": 175 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2005,
+    "primeYear": 2009,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
@@ -18,44 +18,44 @@
         "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "crossing": 80,
+        "heading": 156,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 118,
         "agility": 118,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 213,
-        "elevation": 137,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 156
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 99,
+        "leadership": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 175,
         "bravery": 175,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 175,
         "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 137,
+        "anticipation": 156,
+        "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -100,6 +100,7 @@
       { "season": "2011/12", "club": "as-cittadella-1973", "apps": 23, "goals": 2 },
       { "season": "2012/13", "club": "bologna-1909" },
       { "season": "2013/14", "clubName": "Kispest-Honvéd FC" },
+      { "season": "2014/15", "clubName": "Kispest–Honvéd FC" },
       { "season": "2015/16", "clubName": "Foligno Calcio" },
       { "season": "2015/16", "clubName": "F.C. Vado" }
     ]

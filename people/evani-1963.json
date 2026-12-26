@@ -12,57 +12,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
     "foot": "left",
     "stature": 232,
-    "primeYear": 1990,
+    "primeYear": 1989,
     "mainClub": "milan-1899",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 156,
-        "longShots": 213,
-        "shortPassing": 213,
-        "longPassing": 232,
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 232,
+        "longPassing": 213,
         "crossing": 232,
-        "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 194,
         "strength": 156,
-        "stamina": 213,
-        "elevation": 80,
+        "stamina": 194,
+        "elevation": 118,
         "reactions": 194,
-        "flexibility": 156,
-        "robustness": 194
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 194,
-        "workRate": 213,
+        "composure": 213,
+        "workRate": 194,
         "leadership": 175,
-        "flair": 175,
+        "flair": 194,
         "determination": 194,
         "aggression": 99,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 194,
         "concentration": 194,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 175,
-        "marking": 80,
+        "marking": 118,
         "offTheBall": 156,
-        "anticipation": 175,
-        "vision": 213,
-        "decisions": 194,
-        "communication": 175,
+        "anticipation": 194,
+        "vision": 232,
+        "decisions": 213,
+        "communication": 194,
         "gameReading": 194,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 194,
         "gameManagement": 175
       },
       "goalkeeping": {
@@ -82,7 +86,7 @@
         "professionalism": 213,
         "versatility": 194,
         "adaptability": 194,
-        "injuryResistance": 194,
+        "injuryResistance": 175,
         "sportsmanship": 194,
         "roleLearning": 194,
         "consistency": 194,
@@ -109,11 +113,12 @@
       { "season": "1995/96", "club": "u-c-sampdoria-1946", "apps": 29, "goals": 0 },
       { "season": "1996/97", "club": "u-c-sampdoria-1946", "apps": 10, "goals": 0 },
       { "season": "1997/98", "club": "a-c-reggiana-1919-1919", "apps": 7, "goals": 0 },
-      { "season": "1998/99", "club": "carrarese-calcio-1908-1908" }
+      { "season": "1998/99", "club": "carrarese-calcio-1908-1908", "apps": 12, "goals": 1 }
     ]
   },
   "coach": {
     "stature": 80,
+    "formation": "3-5-2",
     "spells": [
       { "team": "u-c-sampdoria-1946", "from": 2024, "to": 2025 }
     ]

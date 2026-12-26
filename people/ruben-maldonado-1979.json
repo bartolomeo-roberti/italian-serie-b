@@ -13,38 +13,38 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 175
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 175,
-        "flair": 80,
-        "determination": 194,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -54,10 +54,10 @@
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,21 +72,22 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
+        "consistency": 156,
+        "ambition": 137,
         "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1997/98", "clubName": "Club Olimpia" },
       { "season": "1998/99", "clubName": "Club Olimpia" },
+      { "season": "1999/00", "club": "venezia-1907", "apps": 10, "goals": 0 },
       { "season": "2000/01", "club": "venezia-1907", "apps": 4, "goals": 0 },
       { "season": "2001/02", "club": "cosenza-calcio-1914" },
       { "season": "2002/03", "club": "venezia-1907", "apps": 29, "goals": 3 },

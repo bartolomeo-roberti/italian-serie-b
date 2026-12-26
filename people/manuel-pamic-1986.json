@@ -12,50 +12,50 @@
     "mainClub": "siena-fc-1904",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 118,
+        "dribbling": 80,
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 156,
-        "heading": 156,
+        "crossing": 137,
+        "heading": 194,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
-        "stamina": 213,
-        "elevation": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 194,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 80,
+        "flair": 118,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 213,
         "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
         "gameManagement": 137
       },
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -91,13 +91,15 @@
       { "season": "2007/08", "clubName": "HNK Rijeka" },
       { "season": "2008/09", "clubName": "FC Red Bull Salzburg" },
       { "season": "2009/10", "clubName": "AC Sparta Prague" },
-      { "season": "2010/11", "clubName": "AC Sparta Prague" },
-      { "season": "2011/12", "clubName": "AC Sparta Prague" },
-      { "season": "2012/13", "clubName": "AC Sparta Prague" },
+      { "season": "2010/11", "clubName": "AC Sparta Prague", "apps": 27, "goals": 3 },
+      { "season": "2011/12", "clubName": "AC Sparta Prague", "apps": 28, "goals": 0 },
+      { "season": "2012/13", "clubName": "AC Sparta Prague", "apps": 19, "goals": 0 },
       { "season": "2013/14", "club": "siena-fc-1904" },
       { "season": "2014/15", "club": "frosinone-calcio-1928" },
       { "season": "2015/16", "club": "frosinone-calcio-1928" },
-      { "season": "2015/16", "clubName": "NK Istra 1961" }
+      { "season": "2015/16", "clubName": "NK Istra 1961" },
+      { "season": "2016/17", "clubName": "NK Novigrad" },
+      { "season": "2017/18", "clubName": "NK Novigrad", "apps": 29, "goals": 0 }
     ]
   },
   "sources": [

@@ -6,57 +6,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 2006,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 137,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 156,
         "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 213,
-        "heading": 99,
-        "tackling": 99,
+        "heading": 80,
+        "tackling": 80,
         "sliding": 99
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 156,
-        "balance": 137,
-        "strength": 118,
-        "stamina": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 156,
         "elevation": 99,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
+        "composure": 156,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 156,
+        "flair": 213,
         "determination": 175,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 99,
+        "marking": 80,
         "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,14 +78,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -97,7 +101,17 @@
       { "season": "2008/09", "club": "spal-1907", "apps": 30, "goals": 3 },
       { "season": "2009/10", "club": "spal-1907" },
       { "season": "2010/11", "club": "feralpisalo-2009", "apps": 29, "goals": 7 },
-      { "season": "2010/11", "clubName": "A.S.D. Cassino Calcio 1924" }
+      { "season": "2010/11", "clubName": "A.S.D. Cassino Calcio 1924" },
+      { "season": "2011/12", "club": "feralpisalo-2009", "apps": 22, "goals": 3 },
+      { "season": "2012/13", "club": "feralpisalo-2009", "apps": 31, "goals": 7 },
+      { "season": "2013/14", "club": "feralpisalo-2009", "apps": 27, "goals": 2 },
+      { "season": "2014/15", "club": "feralpisalo-2009", "apps": 37, "goals": 6 },
+      { "season": "2015/16", "club": "feralpisalo-2009", "apps": 33, "goals": 9 },
+      { "season": "2016/17", "club": "feralpisalo-2009", "apps": 33, "goals": 5 },
+      { "season": "2017/18", "club": "us-triestina-calcio-1918-1918", "apps": 33, "goals": 7 },
+      { "season": "2018/19", "club": "us-triestina-calcio-1918-1918" },
+      { "season": "2019/20", "clubName": "Calcio Desenzano", "apps": 22, "goals": 0 },
+      { "season": "2022/23", "clubName": "Orvietana Calcio" }
     ]
   },
   "sources": [

@@ -5,59 +5,65 @@
   "appearance": { "height": 182 },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2022,
+    "stature": 118,
+    "primeYear": 2024,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 118,
         "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 118,
-        "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 156,
         "strength": 118,
         "stamina": 137,
-        "elevation": 99,
-        "reactions": 137,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 99,
         "workRate": 118,
-        "leadership": 80,
+        "leadership": 118,
         "flair": 194,
         "determination": 137,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 99,
-        "concentration": 99,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 118,
-        "marking": 61,
+        "marking": 118,
         "offTheBall": 137,
-        "anticipation": 118,
+        "anticipation": 137,
         "vision": 118,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +78,30 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 80,
-        "ambition": 137,
-        "bigGameTemperament": 80
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2022/23", "club": "ascoli-calcio-1898-fc-1898", "apps": 27, "goals": 1 }
+      { "season": "2016/17", "clubName": "Servette FC" },
+      { "season": "2017/18", "clubName": "Servette FC" },
+      { "season": "2019/20", "clubName": "FC Lugano" },
+      { "season": "2020/21", "clubName": "FC Lugano", "apps": 26, "goals": 1 },
+      { "season": "2021/22", "clubName": "FC Lugano" },
+      { "season": "2021/22", "clubName": "FC Lugano II" },
+      { "season": "2021/22", "clubName": "FC St. Gallen 1879" },
+      { "season": "2022/23", "club": "ascoli-calcio-1898-fc-1898", "apps": 27, "goals": 1 },
+      { "season": "2023/24", "clubName": "Yverdon Sport FC" },
+      { "season": "2024/25", "clubName": "Gaziantep FK" },
+      { "season": "2025/26", "clubName": "Gaziantep FK", "apps": 29, "goals": 3 }
     ]
   },
   "sources": [

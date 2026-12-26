@@ -4,8 +4,12 @@
   "nationality": "ECU",
   "appearance": { "height": 182, "hairStyle": "crest", "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 61,
     "primeYear": 2017,

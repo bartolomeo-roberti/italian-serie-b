@@ -12,52 +12,52 @@
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 137,
-        "longPassing": 156,
-        "crossing": 213,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 156,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
-        "strength": 118,
+        "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 213,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
         "offTheBall": 137,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,29 +73,34 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 194,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "F.C. Legnago Salus S.S.D." },
+      { "season": "2011/12", "clubName": "F.C. Legnago Salus S.S.D.", "apps": 31, "goals": 2 },
       { "season": "2012/13", "club": "virtus-entella-1914", "apps": 29, "goals": 2 },
-      { "season": "2013/14", "club": "asd-lanciano-calcio-1920" },
+      { "season": "2013/14", "club": "asd-lanciano-calcio-1920", "apps": 36, "goals": 0 },
       { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 19, "goals": 0 },
       { "season": "2015/16", "club": "ac-cesena" },
       { "season": "2015/16", "club": "spezia-calcio-1906" },
       { "season": "2016/17", "club": "spezia-calcio-1906", "apps": 29, "goals": 0 },
       { "season": "2017/18", "club": "spezia-calcio-1906", "apps": 41, "goals": 0 },
       { "season": "2018/19", "club": "spezia-calcio-1906", "apps": 19, "goals": 0 },
+      { "season": "2019/20", "club": "virtus-entella-1914" },
       { "season": "2020/21", "club": "virtus-entella-1914", "apps": 15, "goals": 0 },
-      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 36, "goals": 1 }
+      { "season": "2021/22", "club": "fc-sudtirol-1974", "apps": 29, "goals": 2 },
+      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 36, "goals": 1 },
+      { "season": "2023/24", "club": "lr-vicenza-1902", "apps": 32, "goals": 2 },
+      { "season": "2024/25", "club": "lr-vicenza-1902", "apps": 25, "goals": 0 },
+      { "season": "2025/26", "club": "s-s-arezzo-1923", "apps": 22, "goals": 1 }
     ]
   },
   "sources": [

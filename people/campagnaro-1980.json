@@ -14,20 +14,24 @@
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "RDF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 213,
+    "stature": 232,
     "primeYear": 2011,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 118,
         "dribbling": 118,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
-        "heading": 175,
+        "crossing": 80,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
@@ -37,20 +41,20 @@
         "agility": 137,
         "balance": 175,
         "strength": 194,
-        "stamina": 175,
-        "elevation": 175,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 194
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 175,
+        "leadership": 156,
         "flair": 118,
         "determination": 194,
         "aggression": 194,
-        "bravery": 194,
+        "bravery": 213,
         "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 156
@@ -59,8 +63,8 @@
         "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
-        "anticipation": 213,
-        "vision": 137,
+        "anticipation": 194,
+        "vision": 118,
         "decisions": 175,
         "communication": 175,
         "gameReading": 194,
@@ -81,22 +85,22 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 194
+        "bigGameTemperament": 175
       }
     },
     "career": [
-      { "season": "1998/99", "clubName": "Club Deportivo Morón" },
-      { "season": "1999/00", "clubName": "Club Deportivo Morón" },
-      { "season": "2000/01", "clubName": "Club Deportivo Morón" },
-      { "season": "2001/02", "clubName": "Club Deportivo Morón" },
+      { "season": "1998/99", "clubName": "Club Deportivo Morón", "apps": 2, "goals": 0 },
+      { "season": "1999/00", "clubName": "Club Deportivo Morón", "apps": 28, "goals": 0 },
+      { "season": "2000/01", "clubName": "Club Deportivo Morón", "apps": 31, "goals": 1 },
+      { "season": "2001/02", "clubName": "Club Deportivo Morón", "apps": 42, "goals": 5 },
       { "season": "2002/03", "club": "piacenza-1919", "apps": 12, "goals": 2 },
       { "season": "2003/04", "club": "piacenza-1919", "apps": 22, "goals": 2 },
       { "season": "2004/05", "club": "piacenza-1919", "apps": 34, "goals": 3 },
@@ -114,7 +118,7 @@
       { "season": "2016/17", "club": "pescara-1936", "apps": 19, "goals": 2 },
       { "season": "2017/18", "club": "pescara-1936", "apps": 7, "goals": 0 },
       { "season": "2018/19", "club": "pescara-1936", "apps": 15, "goals": 1 },
-      { "season": "2019/20", "club": "pescara-1936" }
+      { "season": "2019/20", "club": "pescara-1936", "apps": 8, "goals": 1 }
     ]
   },
   "sources": [

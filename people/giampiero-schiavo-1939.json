@@ -6,6 +6,11 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1965,
@@ -13,15 +18,15 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
+        "dribbling": 175,
         "finishing": 61,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
@@ -29,35 +34,35 @@
         "agility": 194,
         "balance": 175,
         "strength": 118,
-        "stamina": 194,
-        "elevation": 99,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 80,
-        "workRate": 213,
-        "leadership": 118,
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 175,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 61,
-        "offTheBall": 80,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,32 +77,34 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1957/58", "club": "calcio-lecco-1912-1912" },
       { "season": "1957/58", "club": "fc-valdagno" },
       { "season": "1958/59", "club": "calcio-lecco-1912-1912" },
-      { "season": "1959/60", "club": "fc-valdagno" },
-      { "season": "1960/61", "club": "fc-valdagno" },
-      { "season": "1961/62", "club": "torino" },
+      { "season": "1959/60", "club": "fc-valdagno", "apps": 33, "goals": 0 },
+      { "season": "1960/61", "club": "fc-valdagno", "apps": 27, "goals": 3 },
+      { "season": "1961/62", "club": "torino", "apps": 6, "goals": 0 },
       { "season": "1962/63", "club": "calcio-lecco-1912-1912", "apps": 22, "goals": 0 },
       { "season": "1963/64", "club": "calcio-lecco-1912-1912", "apps": 37, "goals": 4 },
       { "season": "1964/65", "club": "calcio-lecco-1912-1912", "apps": 35, "goals": 0 },
       { "season": "1965/66", "club": "calcio-lecco-1912-1912", "apps": 34, "goals": 0 },
-      { "season": "1966/67", "club": "calcio-lecco-1912-1912" },
+      { "season": "1966/67", "club": "calcio-lecco-1912-1912", "apps": 30, "goals": 1 },
       { "season": "1967/68", "club": "calcio-lecco-1912-1912", "apps": 24, "goals": 0 },
-      { "season": "1968/69", "club": "calcio-lecco-1912-1912", "apps": 16, "goals": 0 }
+      { "season": "1968/69", "club": "calcio-lecco-1912-1912", "apps": 16, "goals": 0 },
+      { "season": "1969/70", "clubName": "AC Chioggia Sottomarina", "apps": 34, "goals": 1 },
+      { "season": "1970/71", "clubName": "AC Chioggia Sottomarina", "apps": 37, "goals": 1 }
     ]
   },
   "sources": [

@@ -5,6 +5,9 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1950,
@@ -12,34 +15,34 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
-        "finishing": 61,
-        "longShots": 80,
+        "dribbling": 213,
+        "finishing": 99,
+        "longShots": 99,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 175,
-        "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "crossing": 213,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
+        "acceleration": 194,
+        "agility": 194,
         "balance": 175,
-        "strength": 118,
-        "stamina": 194,
+        "strength": 137,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
-        "leadership": 99,
-        "flair": 175,
-        "determination": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
@@ -48,7 +51,7 @@
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
@@ -56,7 +59,7 @@
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,10 +76,10 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
@@ -89,8 +92,8 @@
       { "season": "1943/44", "club": "ac-legnano-1913" },
       { "season": "1944/45", "club": "ac-legnano-1913" },
       { "season": "1945/46", "club": "ac-legnano-1913" },
-      { "season": "1946/47", "club": "ac-legnano-1913" },
-      { "season": "1947/48", "club": "aurora-pro-patria-1919-1919" },
+      { "season": "1946/47", "club": "ac-legnano-1913", "apps": 37, "goals": 4 },
+      { "season": "1947/48", "club": "aurora-pro-patria-1919-1919", "apps": 16, "goals": 3 },
       { "season": "1948/49", "club": "ac-legnano-1913", "apps": 37, "goals": 5 },
       { "season": "1949/50", "club": "ac-legnano-1913", "apps": 37, "goals": 2 },
       { "season": "1950/51", "club": "ac-legnano-1913", "apps": 35, "goals": 2 },

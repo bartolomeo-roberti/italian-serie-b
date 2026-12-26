@@ -5,28 +5,28 @@
   "appearance": { "height": 180 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2002,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 80,
-        "heading": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
         "stamina": 213,
@@ -36,28 +36,28 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 61,
+        "flair": 118,
         "determination": 194,
         "aggression": 194,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 175,
-        "offTheBall": 99,
-        "anticipation": 175,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,22 +72,22 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1993/94", "club": "ssd-savoia-1908-fc-1908", "apps": 24, "goals": 0 },
-      { "season": "1994/95", "clubName": "A.S.D. G.C. Sora" },
-      { "season": "1995/96", "clubName": "A.S.D. G.C. Sora" },
+      { "season": "1994/95", "clubName": "A.S.D. G.C. Sora", "apps": 26, "goals": 0 },
+      { "season": "1995/96", "clubName": "A.S.D. G.C. Sora", "apps": 25, "goals": 2 },
       { "season": "1996/97", "clubName": "A.S.D. Nardò Calcio" },
       { "season": "1997/98", "club": "as-gubbio-1910-1913" },
       { "season": "1998/99", "club": "as-gubbio-1910-1913", "apps": 29, "goals": 0 },

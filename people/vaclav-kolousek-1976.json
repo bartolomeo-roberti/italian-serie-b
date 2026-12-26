@@ -6,8 +6,13 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 156,
+    "stature": 118,
     "primeYear": 2001,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
@@ -15,32 +20,32 @@
         "ballControl": 213,
         "dribbling": 194,
         "finishing": 156,
-        "longShots": 194,
-        "shortPassing": 213,
-        "longPassing": 194,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 175,
         "heading": 80,
-        "tackling": 80,
+        "tackling": 61,
         "sliding": 80
       },
       "physical": {
         "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
         "strength": 99,
         "stamina": 156,
         "elevation": 99,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 137,
+        "workRate": 118,
         "leadership": 118,
         "flair": 194,
-        "determination": 156,
+        "determination": 137,
         "aggression": 99,
         "bravery": 118,
         "stability": 137,
@@ -49,15 +54,15 @@
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 156,
-        "anticipation": 156,
+        "anticipation": 137,
         "vision": 213,
-        "decisions": 175,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -79,9 +84,9 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -102,9 +107,9 @@
       { "season": "2005/06", "clubName": "FK Příbram" },
       { "season": "2006/07", "clubName": "FC Wacker Innsbruck", "apps": 27, "goals": 4 },
       { "season": "2007/08", "clubName": "FC Wacker Innsbruck", "apps": 32, "goals": 2 },
-      { "season": "2008/09", "clubName": "SC Wiener Neustadt" },
-      { "season": "2009/10", "clubName": "SC Wiener Neustadt" },
-      { "season": "2010/11", "clubName": "SC Wiener Neustadt" },
+      { "season": "2008/09", "clubName": "SC Wiener Neustadt", "apps": 27, "goals": 4 },
+      { "season": "2009/10", "clubName": "SC Wiener Neustadt", "apps": 10, "goals": 0 },
+      { "season": "2010/11", "clubName": "SC Wiener Neustadt", "apps": 16, "goals": 0 },
       { "season": "2011/12", "clubName": "FC Zbrojovka Brno" },
       { "season": "2012/13", "clubName": "FC Vysočina Jihlava", "apps": 22, "goals": 4 },
       { "season": "2013/14", "clubName": "FC Vysočina Jihlava", "apps": 22, "goals": 2 },

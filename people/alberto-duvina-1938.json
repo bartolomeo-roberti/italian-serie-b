@@ -15,19 +15,19 @@
         "dribbling": 156,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 118,
         "heading": 194,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 156,
         "elevation": 175,
         "reactions": 194,
@@ -37,26 +37,26 @@
       "mental": {
         "composure": 175,
         "workRate": 137,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 156,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 137,
+        "determination": 194,
+        "aggression": 118,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 61,
+        "positioning": 194,
+        "marking": 42,
         "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 99,
+        "anticipation": 175,
+        "vision": 118,
         "decisions": 156,
-        "communication": 118,
-        "gameReading": 137,
+        "communication": 99,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,24 +74,24 @@
         "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1961/62", "clubName": "A.S.D. Calcio Ivrea" },
-      { "season": "1962/63", "clubName": "A.S.D. Calcio Ivrea" },
-      { "season": "1963/64", "club": "savona-fbc-1907" },
+      { "season": "1961/62", "clubName": "A.S.D. Calcio Ivrea", "apps": 27, "goals": 5 },
+      { "season": "1962/63", "clubName": "A.S.D. Calcio Ivrea", "apps": 31, "goals": 19 },
+      { "season": "1963/64", "club": "savona-fbc-1907", "apps": 19, "goals": 3 },
       { "season": "1964/65", "club": "aurora-pro-patria-1919-1919", "apps": 32, "goals": 9 },
       { "season": "1965/66", "club": "aurora-pro-patria-1919-1919", "apps": 31, "goals": 6 },
-      { "season": "1966/67", "club": "spezia-calcio-1906" },
-      { "season": "1967/68", "club": "spezia-calcio-1906" },
-      { "season": "1968/69", "club": "spezia-calcio-1906" }
+      { "season": "1966/67", "club": "spezia-calcio-1906", "apps": 24, "goals": 7 },
+      { "season": "1967/68", "club": "spezia-calcio-1906", "apps": 36, "goals": 13 },
+      { "season": "1968/69", "club": "spezia-calcio-1906", "apps": 16, "goals": 3 }
     ]
   },
   "sources": [

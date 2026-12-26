@@ -5,59 +5,59 @@
   "appearance": { "height": 183 },
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
-    "foot": "left",
-    "stature": 137,
-    "primeYear": 2017,
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 156,
+    "primeYear": 2018,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 156,
-        "heading": 156,
+        "crossing": 99,
+        "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
+        "pace": 137,
         "acceleration": 137,
-        "agility": 137,
+        "agility": 118,
         "balance": 156,
-        "strength": 156,
-        "stamina": 156,
-        "elevation": 137,
-        "reactions": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 99,
+        "leadership": 156,
+        "flair": 80,
         "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 213,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 156,
+        "offTheBall": 99,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -103,13 +103,13 @@
       { "season": "2015/16", "clubName": "Aston Villa F.C." },
       { "season": "2016/17", "clubName": "Rayo Vallecano" },
       { "season": "2016/17", "clubName": "PAOK FC" },
-      { "season": "2017/18", "clubName": "PAOK FC" },
-      { "season": "2018/19", "clubName": "PAOK FC" },
-      { "season": "2019/20", "clubName": "PAOK FC" },
-      { "season": "2020/21", "clubName": "PAOK FC" },
-      { "season": "2021/22", "clubName": "PAOK FC" },
-      { "season": "2022/23", "clubName": "APOEL F.C." },
-      { "season": "2023/24", "clubName": "APOEL F.C." }
+      { "season": "2017/18", "clubName": "PAOK FC", "apps": 23, "goals": 2 },
+      { "season": "2018/19", "clubName": "PAOK FC", "apps": 30, "goals": 1 },
+      { "season": "2019/20", "clubName": "PAOK FC", "apps": 16, "goals": 2 },
+      { "season": "2020/21", "clubName": "PAOK FC", "apps": 14, "goals": 1 },
+      { "season": "2021/22", "clubName": "PAOK FC", "apps": 8, "goals": 1 },
+      { "season": "2022/23", "clubName": "APOEL F.C.", "apps": 23, "goals": 1 },
+      { "season": "2023/24", "clubName": "APOEL F.C.", "apps": 12, "goals": 1 }
     ]
   },
   "sources": [

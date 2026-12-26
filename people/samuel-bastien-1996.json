@@ -8,56 +8,56 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2015,
+    "primeYear": 2019,
     "mainClub": "u-s-avellino-1912-1912",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 99,
-        "longShots": 137,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 156,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
         "heading": 99,
-        "tackling": 156,
+        "tackling": 137,
         "sliding": 137
       },
       "physical": {
-        "pace": 175,
+        "pace": 194,
         "acceleration": 194,
-        "agility": 194,
+        "agility": 175,
         "balance": 175,
-        "strength": 156,
+        "strength": 175,
         "stamina": 213,
         "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 156,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 175,
+        "vision": 156,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,21 +72,31 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2014/15", "clubName": "R.S.C. Anderlecht" },
-      { "season": "2015/16", "club": "u-s-avellino-1912-1912", "apps": 31, "goals": 2 }
+      { "season": "2014/15", "clubName": "R.S.C. Anderlecht", "apps": 1, "goals": 0 },
+      { "season": "2015/16", "club": "u-s-avellino-1912-1912", "apps": 31, "goals": 2 },
+      { "season": "2016/17", "club": "ac-chievoverona-1929", "apps": 12, "goals": 1 },
+      { "season": "2017/18", "club": "ac-chievoverona-1929", "apps": 21, "goals": 1 },
+      { "season": "2018/19", "clubName": "Standard Liège", "apps": 18, "goals": 1 },
+      { "season": "2019/20", "clubName": "Standard Liège", "apps": 26, "goals": 4 },
+      { "season": "2020/21", "clubName": "Standard Liège", "apps": 25, "goals": 4 },
+      { "season": "2021/22", "clubName": "Standard Liège", "apps": 28, "goals": 1 },
+      { "season": "2022/23", "clubName": "Burnley FC", "apps": 18, "goals": 1 },
+      { "season": "2023/24", "clubName": "Kasimpasa" },
+      { "season": "2024/25", "clubName": "Fortuna Sittard", "apps": 23, "goals": 0 },
+      { "season": "2025/26", "clubName": "Fortuna Sittard", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

@@ -20,9 +20,14 @@
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 1 },
+      { "position": "RFW", "level": 1 },
+      { "position": "LAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 250,
-    "primeYear": 1990,
+    "primeYear": 1989,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
@@ -31,17 +36,17 @@
         "finishing": 232,
         "longShots": 194,
         "shortPassing": 137,
-        "longPassing": 80,
+        "longPassing": 99,
         "crossing": 118,
         "heading": 194,
         "tackling": 42,
-        "sliding": 118
+        "sliding": 42
       },
       "physical": {
-        "pace": 194,
+        "pace": 175,
         "acceleration": 194,
         "agility": 194,
-        "balance": 175,
+        "balance": 194,
         "strength": 175,
         "stamina": 156,
         "elevation": 194,
@@ -51,27 +56,27 @@
       },
       "mental": {
         "composure": 194,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 175,
+        "workRate": 118,
+        "leadership": 156,
+        "flair": 194,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 194,
+        "aggression": 137,
+        "bravery": 175,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 23,
+        "marking": 118,
         "offTheBall": 232,
         "anticipation": 194,
         "vision": 137,
         "decisions": 175,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -86,10 +91,10 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 156,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -113,7 +118,7 @@
       { "season": "1993/94", "clubName": "Inter Milan", "apps": 9, "goals": 5 },
       { "season": "1994/95", "clubName": "Júbilo Iwata", "apps": 34, "goals": 31 },
       { "season": "1995/96", "clubName": "Júbilo Iwata", "apps": 23, "goals": 15 },
-      { "season": "1996/97", "clubName": "Júbilo Iwata" }
+      { "season": "1996/97", "clubName": "Júbilo Iwata", "apps": 3, "goals": 1 }
     ]
   },
   "sources": [

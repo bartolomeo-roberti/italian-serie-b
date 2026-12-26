@@ -12,13 +12,13 @@
     "mainClub": "unione-sportiva-catanzaro-1927",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 118,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
+        "longPassing": 118,
+        "crossing": 80,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
@@ -26,37 +26,37 @@
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
+        "agility": 99,
         "balance": 137,
-        "strength": 175,
+        "strength": 194,
         "stamina": 156,
-        "elevation": 175,
-        "reactions": 137,
+        "elevation": 194,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
         "workRate": 175,
         "leadership": 137,
-        "flair": 80,
-        "determination": 194,
+        "flair": 61,
+        "determination": 175,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 194,
-        "thinkingSpeed": 137
+        "concentration": 175,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 213,
+        "positioning": 194,
+        "marking": 194,
         "offTheBall": 80,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 99,
         "decisions": 137,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,7 +90,7 @@
       { "season": "1970/71", "clubName": "A.S.D. Mestrina 1929" },
       { "season": "1971/72", "clubName": "A.S.D. Mestrina 1929" },
       { "season": "1972/73", "clubName": "A.S.D. Mestrina 1929" },
-      { "season": "1973/74", "clubName": "Clodiense S.S.D." },
+      { "season": "1973/74", "clubName": "Clodiense S.S.D.", "apps": 36, "goals": 0 },
       { "season": "1974/75", "club": "udinese-1896", "apps": 3, "goals": 1 },
       { "season": "1975/76", "club": "udinese-1896", "apps": 27, "goals": 1 },
       { "season": "1976/77", "club": "udinese-1896", "apps": 36, "goals": 4 },
@@ -98,10 +98,10 @@
       { "season": "1978/79", "club": "unione-sportiva-catanzaro-1927", "apps": 24, "goals": 1 },
       { "season": "1979/80", "club": "unione-sportiva-catanzaro-1927", "apps": 27, "goals": 0 },
       { "season": "1980/81", "club": "brescia-1911", "apps": 19, "goals": 0 },
-      { "season": "1981/82", "clubName": "A.S.D. Mestrina 1929" },
-      { "season": "1982/83", "clubName": "A.S.D. Mestrina 1929" },
-      { "season": "1983/84", "clubName": "A.S.D. Mestrina 1929" },
-      { "season": "1984/85", "clubName": "A.S.D. Mestrina 1929" },
+      { "season": "1981/82", "clubName": "A.S.D. Mestrina 1929", "apps": 31, "goals": 2 },
+      { "season": "1982/83", "clubName": "A.S.D. Mestrina 1929", "apps": 30, "goals": 0 },
+      { "season": "1983/84", "clubName": "A.S.D. Mestrina 1929", "apps": 5, "goals": 1 },
+      { "season": "1984/85", "clubName": "A.S.D. Mestrina 1929", "apps": 7, "goals": 0 },
       { "season": "1985/86", "clubName": "A.S.D. Mestrina 1929" }
     ]
   },

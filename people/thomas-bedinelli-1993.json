@@ -5,10 +5,14 @@
   "appearance": { "height": 179 },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 80,
-    "primeYear": 2014,
+    "stature": 99,
+    "primeYear": 2019,
     "mainClub": "siena-fc-1904",
     "attributes": {
       "technical": {
@@ -18,16 +22,16 @@
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 80,
-        "tackling": 118,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
         "pace": 194,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 156,
+        "agility": 213,
+        "balance": 175,
         "strength": 118,
         "stamina": 137,
         "elevation": 118,
@@ -37,19 +41,19 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 118,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 213,
+        "flair": 194,
         "determination": 137,
         "aggression": 118,
         "bravery": 118,
-        "stability": 118,
+        "stability": 137,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
@@ -73,7 +77,7 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 118,
@@ -85,17 +89,22 @@
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "Clube de Regatas do Flamengo" },
+      { "season": "2010/11", "clubName": "CR Flamengo" },
+      { "season": "2011/12", "clubName": "Clube de Regatas do Flamengo", "apps": 10, "goals": 0 },
       { "season": "2012/13", "clubName": "Clube de Regatas do Flamengo" },
       { "season": "2013/14", "club": "siena-fc-1904", "apps": 12, "goals": 0 },
       { "season": "2014/15", "clubName": "Clube de Regatas do Flamengo" },
       { "season": "2014/15", "clubName": "Associação Atlética Ponte Preta" },
-      { "season": "2015/16", "clubName": "Seattle Sounders FC" },
+      { "season": "2015/16", "clubName": "Seattle Sounders FC", "apps": 9, "goals": 0 },
       { "season": "2016/17", "clubName": "Joinville Esporte Clube" },
-      { "season": "2018/19", "clubName": "Apollon Smyrnis F.C." },
-      { "season": "2019/20", "clubName": "Apollon Smyrnis F.C." },
-      { "season": "2020/21", "clubName": "Apollon Smyrnis F.C." },
-      { "season": "2021/22", "clubName": "Atromitos F.C." }
+      { "season": "2017/18", "clubName": "Londrina Esporte Clube (PR)" },
+      { "season": "2018/19", "clubName": "Apollon Smyrnis F.C.", "apps": 24, "goals": 2 },
+      { "season": "2019/20", "clubName": "Apollon Smyrnis F.C.", "apps": 20, "goals": 10 },
+      { "season": "2020/21", "clubName": "Apollon Smyrnis F.C.", "apps": 23, "goals": 2 },
+      { "season": "2021/22", "clubName": "Atromitos F.C." },
+      { "season": "2022/23", "clubName": "Gwangju FC", "apps": 24, "goals": 2 },
+      { "season": "2023/24", "clubName": "Associação Chapecoense de Futebol", "apps": 27, "goals": 0 },
+      { "season": "2024/25", "clubName": "Associação Chapecoense de Futebol", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

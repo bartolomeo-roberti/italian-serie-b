@@ -5,58 +5,62 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1976,
+    "stature": 118,
+    "primeYear": 1982,
     "mainClub": "calcio-foggia-1920-1920",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
+        "ballControl": 156,
+        "dribbling": 175,
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 175,
+        "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 61
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 99,
-        "stamina": 194,
-        "elevation": 99,
+        "strength": 137,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 118,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 156,
-        "determination": 175,
+        "flair": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 137,
+        "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 61,
-        "offTheBall": 175,
+        "marking": 118,
+        "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,14 +76,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -92,7 +96,7 @@
       { "season": "1977/78", "club": "udinese-1896", "apps": 37, "goals": 2 },
       { "season": "1978/79", "club": "calcio-foggia-1920-1920", "apps": 37, "goals": 1 },
       { "season": "1979/80", "club": "calcio-foggia-1920-1920", "apps": 23, "goals": 0 },
-      { "season": "1980/81", "clubName": "Forlì F.C." },
+      { "season": "1980/81", "clubName": "Forlì F.C.", "apps": 26, "goals": 2 },
       { "season": "1981/82", "club": "calcio-foggia-1920-1920", "apps": 35, "goals": 4 },
       { "season": "1982/83", "club": "calcio-foggia-1920-1920", "apps": 5, "goals": 0 },
       { "season": "1983/84", "club": "spal-1907", "apps": 27, "goals": 1 },
@@ -102,6 +106,8 @@
   },
   "coach": {
     "stature": 118,
+    "formation": "4-4-1-1",
+    "otherFormations": ["3-5-2", "4-4-2"],
     "spells": [
       { "team": "as-reggina-1914-1914", "from": 1998, "to": 1999 },
       { "team": "empoli-fc-1920", "from": 1999, "to": 2000 },

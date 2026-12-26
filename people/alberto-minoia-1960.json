@@ -7,18 +7,18 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1985,
     "mainClub": "s-s-arezzo-1923",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 118,
+        "longPassing": 118,
+        "crossing": 99,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
@@ -28,36 +28,36 @@
         "acceleration": 99,
         "agility": 118,
         "balance": 156,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 175,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 80,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -96,8 +96,8 @@
       { "season": "1986/87", "club": "s-s-arezzo-1923", "apps": 33, "goals": 1 },
       { "season": "1987/88", "club": "s-s-arezzo-1923", "apps": 34, "goals": 0 },
       { "season": "1988/89", "club": "taranto-sport-1927", "apps": 27, "goals": 2 },
-      { "season": "1989/90", "clubName": "Montevarchi Calcio Aquila 1902" },
-      { "season": "1990/91", "clubName": "Montevarchi Calcio Aquila 1902" }
+      { "season": "1989/90", "clubName": "Montevarchi Calcio Aquila 1902", "apps": 29, "goals": 0 },
+      { "season": "1990/91", "clubName": "Montevarchi Calcio Aquila 1902", "apps": 23, "goals": 0 }
     ]
   },
   "sources": [

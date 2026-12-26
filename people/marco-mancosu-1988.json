@@ -6,58 +6,63 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 2018,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
+        "ballControl": 175,
+        "dribbling": 175,
         "finishing": 213,
         "longShots": 213,
         "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
-        "heading": 118,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 80,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 194,
-        "balance": 175,
-        "strength": 118,
-        "stamina": 175,
-        "elevation": 99,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 99,
+        "acceleration": 118,
+        "agility": 156,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
         "composure": 194,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 194,
-        "flair": 194,
-        "determination": 194,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 194
+        "flair": 175,
+        "determination": 175,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 61,
         "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 213,
-        "decisions": 194,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 156,
-        "gameManagement": 175
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +77,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 194,
-        "bigGameTemperament": 194
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -95,11 +100,16 @@
       { "season": "2012/13", "club": "benevento-calcio-1929", "apps": 29, "goals": 8 },
       { "season": "2013/14", "club": "benevento-calcio-1929", "apps": 30, "goals": 7 },
       { "season": "2014/15", "club": "casertana-fc-1908", "apps": 31, "goals": 6 },
+      { "season": "2015/16", "club": "casertana-fc-1908", "apps": 27, "goals": 5 },
+      { "season": "2016/17", "club": "lecce-1908", "apps": 30, "goals": 6 },
+      { "season": "2017/18", "club": "lecce-1908", "apps": 33, "goals": 7 },
       { "season": "2018/19", "club": "lecce-1908", "apps": 35, "goals": 13 },
+      { "season": "2019/20", "club": "lecce-1908", "apps": 33, "goals": 14 },
       { "season": "2020/21", "club": "lecce-1908", "apps": 21, "goals": 8 },
       { "season": "2021/22", "club": "spal-1907", "apps": 34, "goals": 6 },
       { "season": "2022/23", "club": "cagliari-1920", "apps": 23, "goals": 5 },
-      { "season": "2022/23", "club": "spal-1907", "apps": 1, "goals": 0 }
+      { "season": "2022/23", "club": "spal-1907", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "club": "cagliari-1920", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

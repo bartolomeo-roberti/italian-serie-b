@@ -5,59 +5,59 @@
   "appearance": { "height": 170 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1963,
+    "stature": 156,
+    "primeYear": 1962,
     "mainClub": "como-1907",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 80,
+        "finishing": 61,
         "longShots": 80,
         "shortPassing": 156,
-        "longPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 156,
         "tackling": 213,
         "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 156,
-        "strength": 156,
-        "stamina": 194,
-        "elevation": 137,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
+        "workRate": 213,
         "leadership": 156,
         "flair": 80,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 213,
-        "thinkingSpeed": 156
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 156,
         "marking": 175,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 137,
-        "decisions": 175,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,27 +73,29 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1958/59", "club": "como-1907", "apps": 6, "goals": 0 },
       { "season": "1959/60", "club": "como-1907", "apps": 31, "goals": 0 },
       { "season": "1960/61", "club": "como-1907", "apps": 23, "goals": 0 },
-      { "season": "1961/62", "club": "udinese-1896" },
+      { "season": "1961/62", "club": "udinese-1896", "apps": 24, "goals": 2 },
       { "season": "1962/63", "club": "udinese-1896", "apps": 37, "goals": 1 },
       { "season": "1963/64", "club": "calcio-padova-1910", "apps": 30, "goals": 1 },
       { "season": "1964/65", "club": "calcio-padova-1910", "apps": 35, "goals": 0 },
-      { "season": "1965/66", "club": "brescia-1911" },
-      { "season": "1967/68", "club": "venezia-1907", "apps": 28, "goals": 0 }
+      { "season": "1965/66", "club": "brescia-1911", "apps": 33, "goals": 0 },
+      { "season": "1966/67", "club": "venezia-1907", "apps": 26, "goals": 1 },
+      { "season": "1967/68", "club": "venezia-1907", "apps": 28, "goals": 0 },
+      { "season": "1968/69", "club": "venezia-1907", "apps": 19, "goals": 0 }
     ]
   },
   "sources": [

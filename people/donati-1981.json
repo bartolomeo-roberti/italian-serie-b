@@ -12,58 +12,63 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDM", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 2007,
+    "primeYear": 2009,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 118,
-        "finishing": 118,
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 99,
         "longShots": 156,
         "shortPassing": 213,
         "longPassing": 213,
-        "crossing": 118,
-        "heading": 175,
-        "tackling": 175,
-        "sliding": 156
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
         "balance": 156,
-        "strength": 175,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 156,
-        "flair": 80,
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 118,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
         "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 213,
-        "gameManagement": 156
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,14 +83,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -106,19 +111,24 @@
       { "season": "2005/06", "club": "milan-1899" },
       { "season": "2006/07", "club": "milan-1899" },
       { "season": "2006/07", "club": "atalanta-1907", "apps": 32, "goals": 1 },
-      { "season": "2007/08", "clubName": "Celtic F.C." },
-      { "season": "2008/09", "clubName": "Celtic F.C." },
+      { "season": "2007/08", "clubName": "Celtic F.C.", "apps": 25, "goals": 3 },
+      { "season": "2008/09", "clubName": "Celtic F.C.", "apps": 4, "goals": 0 },
       { "season": "2009/10", "club": "ssc-bari-1908", "apps": 32, "goals": 1 },
       { "season": "2010/11", "club": "ssc-bari-1908", "apps": 31, "goals": 1 },
       { "season": "2011/12", "club": "ssc-bari-1908", "apps": 19, "goals": 2 },
       { "season": "2012/13", "club": "palermo-1900", "apps": 28, "goals": 0 },
       { "season": "2013/14", "club": "hellas-verona-1903", "apps": 20, "goals": 1 },
       { "season": "2014/15", "club": "ssc-bari-1908", "apps": 35, "goals": 2 },
-      { "season": "2015/16", "club": "ssc-bari-1908", "apps": 16, "goals": 0 }
+      { "season": "2015/16", "club": "ssc-bari-1908", "apps": 16, "goals": 0 },
+      { "season": "2016/17", "clubName": "Hamilton Academical FC", "apps": 31, "goals": 2 },
+      { "season": "2017/18", "clubName": "Hamilton Academical FC" },
+      { "season": "2017/18", "clubName": "St. Mirren FC", "apps": 1, "goals": 0 }
     ]
   },
   "coach": {
     "stature": 80,
+    "formation": "4-4-2",
+    "otherFormations": ["4-2-3-1", "3-4-1-2", "3-4-2-1"],
     "spells": [
       { "team": "u-c-sampdoria-1946", "from": 2025, "to": 2026 }
     ]

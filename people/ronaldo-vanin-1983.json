@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2010,
+    "stature": 80,
+    "primeYear": 2009,
     "mainClub": "torino",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 118,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 156,
-        "strength": 194,
-        "stamina": 175,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 118,
         "workRate": 175,
-        "leadership": 156,
-        "flair": 118,
+        "leadership": 99,
+        "flair": 61,
         "determination": 175,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 194,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,22 +72,22 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2002/03", "club": "torino", "apps": 3, "goals": 0 },
       { "season": "2003/04", "club": "torino" },
-      { "season": "2004/05", "club": "torino" },
+      { "season": "2004/05", "club": "torino", "apps": 23, "goals": 0 },
       { "season": "2005/06", "club": "unione-sportiva-catanzaro-1927" },
       { "season": "2005/06", "club": "torino" },
       { "season": "2006/07", "club": "unione-sportiva-catanzaro-1927" },
@@ -104,7 +104,8 @@
       { "season": "2014/15", "club": "parma-1913" },
       { "season": "2014/15", "clubName": "ND Gorica", "apps": 13, "goals": 0 },
       { "season": "2015/16", "club": "s-s-arezzo-1923" },
-      { "season": "2015/16", "club": "sorrento-calcio-1945-1945" }
+      { "season": "2015/16", "club": "sorrento-calcio-1945-1945" },
+      { "season": "2016/17", "clubName": "Città di Casale", "apps": 24, "goals": 0 }
     ]
   },
   "sources": [

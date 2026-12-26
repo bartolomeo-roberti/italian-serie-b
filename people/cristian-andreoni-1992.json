@@ -8,56 +8,56 @@
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 80,
-    "primeYear": 2021,
+    "primeYear": 2017,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 80,
         "dribbling": 80,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 99,
         "crossing": 118,
-        "heading": 118,
+        "heading": 137,
         "tackling": 137,
         "sliding": 137
       },
       "physical": {
         "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
+        "acceleration": 194,
+        "agility": 156,
+        "balance": 137,
+        "strength": 156,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 118,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 175,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 137,
-        "aggression": 137,
-        "bravery": 137,
+        "composure": 99,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 99
       },
       "tactical": {
         "positioning": 118,
-        "marking": 137,
-        "offTheBall": 118,
+        "marking": 118,
+        "offTheBall": 99,
         "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,23 +72,32 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 118,
+        "consistency": 99,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 80
       }
     },
     "career": [
+      { "season": "2011/12", "clubName": "AC Ponte San Pietro", "apps": 37, "goals": 0 },
+      { "season": "2012/13", "club": "aurora-pro-patria-1919-1919", "apps": 18, "goals": 0 },
+      { "season": "2013/14", "club": "aurora-pro-patria-1919-1919", "apps": 19, "goals": 0 },
+      { "season": "2014/15", "club": "a-c-reggiana-1919-1919", "apps": 37, "goals": 0 },
+      { "season": "2017/18", "clubName": "FC Bassano", "apps": 28, "goals": 1 },
       { "season": "2018/19", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "2019/20", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2020/21", "club": "ssc-bari-1908", "apps": 4, "goals": 0 },
       { "season": "2021/22", "club": "pordenone-fc-1920", "apps": 11, "goals": 0 },
-      { "season": "2024/25", "club": "ss-juve-stabia-1907", "apps": 6, "goals": 0 }
+      { "season": "2022/23", "club": "pordenone-fc-1920", "apps": 8, "goals": 0 },
+      { "season": "2023/24", "club": "ss-juve-stabia-1907" },
+      { "season": "2024/25", "club": "ss-juve-stabia-1907", "apps": 6, "goals": 0 },
+      { "season": "2025/26", "club": "f-c-crotone-1923", "apps": 12, "goals": 0 }
     ]
   },
   "sources": [

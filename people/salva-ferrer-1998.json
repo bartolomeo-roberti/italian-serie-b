@@ -8,55 +8,55 @@
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2019,
+    "primeYear": 2021,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 61,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
         "balance": 156,
-        "strength": 118,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,20 +72,25 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 194,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 118,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2018/19", "clubName": "Gimnàstic de Tarragona" },
       { "season": "2019/20", "club": "spezia-calcio-1906", "apps": 29, "goals": 0 },
+      { "season": "2020/21", "club": "spezia-calcio-1906", "apps": 18, "goals": 0 },
+      { "season": "2021/22", "club": "spezia-calcio-1906", "apps": 27, "goals": 0 },
+      { "season": "2022/23", "club": "spezia-calcio-1906", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "clubName": "Anorthosis Famagusta" },
       { "season": "2024/25", "club": "spezia-calcio-1906", "apps": 1, "goals": 0 }
     ]
   },

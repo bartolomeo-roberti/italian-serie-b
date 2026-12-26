@@ -7,29 +7,29 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 61,
-    "primeYear": 2019,
+    "stature": 80,
+    "primeYear": 2023,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 42,
-        "longShots": 42,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 137,
-        "heading": 61,
-        "tackling": 137,
-        "sliding": 137
+        "crossing": 194,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 156,
+        "agility": 213,
         "balance": 137,
-        "strength": 118,
-        "stamina": 175,
+        "strength": 99,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
@@ -37,26 +37,26 @@
       },
       "mental": {
         "composure": 118,
-        "workRate": 213,
+        "workRate": 156,
         "leadership": 118,
         "flair": 137,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 137,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 118,
-        "marking": 137,
-        "offTheBall": 118,
+        "marking": 118,
+        "offTheBall": 137,
         "anticipation": 118,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,19 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 175,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2013/14", "clubName": "GNK Dinamo Zagreb" },
       { "season": "2014/15", "clubName": "GNK Dinamo Zagreb" },
       { "season": "2015/16", "clubName": "GNK Dinamo Zagreb" },
       { "season": "2015/16", "clubName": "NK Lokomotiva" },
@@ -97,8 +98,10 @@
       { "season": "2020/21", "clubName": "Raków Częstochowa" },
       { "season": "2021/22", "clubName": "Podbeskidzie Bielsko-Biała" },
       { "season": "2021/22", "clubName": "NK Hrvatski Dragovoljac" },
-      { "season": "2022/23", "clubName": "FK Žalgiris" },
-      { "season": "2024/25", "clubName": "CFR Cluj" }
+      { "season": "2022/23", "clubName": "FK Žalgiris", "apps": 24, "goals": 1 },
+      { "season": "2023/24", "clubName": "CFR Cluj" },
+      { "season": "2024/25", "clubName": "CFR Cluj" },
+      { "season": "2025/26", "clubName": "HSK Zrinjski Mostar", "apps": 27, "goals": 2 }
     ]
   },
   "sources": [

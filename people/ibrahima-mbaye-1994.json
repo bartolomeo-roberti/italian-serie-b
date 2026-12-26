@@ -6,22 +6,26 @@
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
-    "primeYear": 2018,
+    "primeYear": 2017,
     "mainClub": "bologna-1909",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 137,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 213,
-        "sliding": 194
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
@@ -29,35 +33,35 @@
         "agility": 175,
         "balance": 175,
         "strength": 194,
-        "stamina": 213,
-        "elevation": 156,
+        "stamina": 194,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 156,
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 118,
         "determination": 194,
-        "aggression": 194,
+        "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
+        "positioning": 137,
+        "marking": 156,
         "offTheBall": 137,
-        "anticipation": 175,
+        "anticipation": 137,
         "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,14 +78,14 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -97,7 +101,8 @@
       { "season": "2019/20", "club": "bologna-1909", "apps": 20, "goals": 0 },
       { "season": "2020/21", "club": "bologna-1909", "apps": 8, "goals": 1 },
       { "season": "2021/22", "club": "bologna-1909", "apps": 6, "goals": 0 },
-      { "season": "2022/23", "clubName": "CFR Cluj" }
+      { "season": "2022/23", "clubName": "CFR Cluj" },
+      { "season": "2025/26", "clubName": "Altamura S.S.", "apps": 20, "goals": 0 }
     ]
   },
   "sources": [

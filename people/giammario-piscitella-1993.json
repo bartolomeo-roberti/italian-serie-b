@@ -5,59 +5,63 @@
   "appearance": { "height": 180 },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2014,
+    "stature": 80,
+    "primeYear": 2015,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "dribbling": 175,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 137,
-        "heading": 61,
-        "tackling": 42,
-        "sliding": 42
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 137,
-        "strength": 80,
+        "agility": 213,
+        "balance": 156,
+        "strength": 118,
         "stamina": 137,
-        "elevation": 80,
-        "reactions": 137,
-        "flexibility": 156,
-        "robustness": 99
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 118
       },
       "mental": {
-        "composure": 99,
-        "workRate": 118,
-        "leadership": 61,
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 118,
         "flair": 194,
         "determination": 137,
-        "aggression": 80,
-        "bravery": 99,
-        "stability": 99,
-        "concentration": 80,
-        "thinkingSpeed": 118
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 42,
-        "offTheBall": 137,
-        "anticipation": 99,
-        "vision": 99,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 61
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,19 +76,20 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 99,
-        "sportsmanship": 118,
-        "roleLearning": 99,
-        "consistency": 80,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 80
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2011/12", "club": "roma-1927" },
       { "season": "2012/13", "club": "modena-f-c-1912" },
       { "season": "2013/14", "club": "as-cittadella-1973" },
       { "season": "2013/14", "club": "pescara-1936" },
@@ -94,7 +99,15 @@
       { "season": "2015/16", "club": "pistoiese-fc-1921" },
       { "season": "2015/16", "club": "roma-1927" },
       { "season": "2016/17", "clubName": "Bassano Virtus 55 S.T." },
-      { "season": "2018/19", "club": "ac-carpi-1909", "apps": 17, "goals": 0 }
+      { "season": "2017/18", "club": "ac-prato-1908", "apps": 34, "goals": 2 },
+      { "season": "2018/19", "club": "ac-carpi-1909", "apps": 17, "goals": 0 },
+      { "season": "2019/20", "club": "novara-calcio-1908", "apps": 25, "goals": 1 },
+      { "season": "2020/21", "club": "novara-calcio-1908", "apps": 8, "goals": 0 },
+      { "season": "2021/22", "club": "rimini-fc-1912", "apps": 35, "goals": 5 },
+      { "season": "2022/23", "club": "rimini-fc-1912", "apps": 21, "goals": 1 },
+      { "season": "2023/24", "clubName": "L'Aquila 1927" },
+      { "season": "2024/25", "clubName": "Sparta Novaromentino", "apps": 7, "goals": 1 },
+      { "season": "2025/26", "clubName": "AC Virtus Acquaviva" }
     ]
   },
   "sources": [

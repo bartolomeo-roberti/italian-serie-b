@@ -4,60 +4,66 @@
   "nationality": "POR",
   "appearance": { "height": 180 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 2 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2015,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 213,
         "finishing": 99,
-        "longShots": 118,
+        "longShots": 99,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 156,
-        "strength": 118,
-        "stamina": 156,
+        "strength": 137,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 156,
         "leadership": 99,
         "flair": 194,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "stability": 118,
+        "concentration": 99,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
-        "offTheBall": 156,
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 175,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 137,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +78,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -96,8 +102,14 @@
       { "season": "2018/19", "club": "palermo-1900", "apps": 4, "goals": 0 },
       { "season": "2019/20", "club": "cosenza-calcio-1914" },
       { "season": "2019/20", "clubName": "K.A.S. Eupen" },
-      { "season": "2021/22", "clubName": "AD Alcorcón" },
-      { "season": "2022/23", "club": "as-cittadella-1973", "apps": 18, "goals": 0 }
+      { "season": "2020/21", "clubName": "AD Alcorcón" },
+      { "season": "2020/21", "clubName": "KAS Eupen" },
+      { "season": "2021/22", "clubName": "AD Alcorcón", "apps": 7, "goals": 1 },
+      { "season": "2022/23", "club": "as-cittadella-1973", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "club": "calcio-foggia-1920-1920", "apps": 16, "goals": 3 },
+      { "season": "2024/25", "clubName": "Ciliverghe Calcio" },
+      { "season": "2024/25", "clubName": "Scafatese Calcio 1922" },
+      { "season": "2025/26", "clubName": "Vigor Lamezia Calcio", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

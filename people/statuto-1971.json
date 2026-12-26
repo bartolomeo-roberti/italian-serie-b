@@ -6,9 +6,12 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 1995,
+    "primeYear": 1996,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
@@ -18,20 +21,20 @@
         "longShots": 99,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 137,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 156,
+        "elevation": 137,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
@@ -40,24 +43,24 @@
         "workRate": 213,
         "leadership": 156,
         "flair": 80,
-        "determination": 213,
-        "aggression": 156,
+        "determination": 194,
+        "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +75,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,14 +97,15 @@
       { "season": "1995/96", "club": "roma-1927", "apps": 31, "goals": 2 },
       { "season": "1996/97", "club": "roma-1927", "apps": 23, "goals": 1 },
       { "season": "1997/98", "club": "udinese-1896", "apps": 19, "goals": 1 },
-      { "season": "1998/99", "club": "roma-1927" },
+      { "season": "1998/99", "club": "roma-1927", "apps": 12, "goals": 1 },
       { "season": "1999/00", "club": "piacenza-1919", "apps": 12, "goals": 0 },
       { "season": "1999/00", "club": "roma-1927" },
       { "season": "2000/01", "club": "piacenza-1919", "apps": 31, "goals": 1 },
       { "season": "2001/02", "club": "piacenza-1919", "apps": 18, "goals": 1 },
       { "season": "2002/03", "club": "torino" },
       { "season": "2003/04", "club": "calcio-padova-1910", "apps": 8, "goals": 0 },
-      { "season": "2005/06", "clubName": "U.S. Viterbese 1908" }
+      { "season": "2004/05", "club": "calcio-padova-1910", "apps": 18, "goals": 1 },
+      { "season": "2005/06", "clubName": "U.S. Viterbese 1908", "apps": 30, "goals": 1 }
     ]
   },
   "coach": {

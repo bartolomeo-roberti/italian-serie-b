@@ -17,9 +17,12 @@
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
-    "foot": "right",
-    "stature": 118,
-    "primeYear": 2015,
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2017,
     "mainClub": "benevento-calcio-1929",
     "attributes": {
       "technical": {
@@ -27,48 +30,48 @@
         "dribbling": 137,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 42,
-        "sliding": 42
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
-        "strength": 175,
-        "stamina": 137,
+        "strength": 194,
+        "stamina": 156,
         "elevation": 194,
         "reactions": 175,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
-        "leadership": 99,
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 137,
         "determination": 156,
-        "aggression": 99,
-        "bravery": 137,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 42,
+        "positioning": 175,
+        "marking": 61,
         "offTheBall": 213,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 137,
+        "vision": 137,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,16 +86,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -106,9 +109,17 @@
       { "season": "2014/15", "clubName": "R.S.C. Anderlecht" },
       { "season": "2014/15", "clubName": "Willem II" },
       { "season": "2015/16", "clubName": "Qarabağ FK", "apps": 23, "goals": 7 },
+      { "season": "2016/17", "clubName": "Heracles Almelo" },
+      { "season": "2017/18", "club": "benevento-calcio-1929" },
+      { "season": "2017/18", "clubName": "Portland Timbers", "apps": 28, "goals": 8 },
       { "season": "2018/19", "club": "benevento-calcio-1929" },
       { "season": "2019/20", "club": "benevento-calcio-1929" },
-      { "season": "2019/20", "club": "f-c-crotone-1923", "apps": 11, "goals": 3 }
+      { "season": "2019/20", "club": "f-c-crotone-1923", "apps": 11, "goals": 3 },
+      { "season": "2020/21", "clubName": "Al-Fujairah SC", "apps": 22, "goals": 8 },
+      { "season": "2021/22", "clubName": "Heracles Almelo" },
+      { "season": "2022/23", "clubName": "Heracles Almelo", "apps": 34, "goals": 17 },
+      { "season": "2023/24", "clubName": "Al-Kholood Club", "apps": 15, "goals": 1 },
+      { "season": "2023/24", "clubName": "Shenzhen Peng City", "apps": 12, "goals": 2 }
     ]
   },
   "sources": [

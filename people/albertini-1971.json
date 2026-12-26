@@ -13,7 +13,13 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "LDM", "level": 2 },
+      { "position": "RDM", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 250,
     "primeYear": 1994,
@@ -21,12 +27,12 @@
     "attributes": {
       "technical": {
         "ballControl": 232,
-        "dribbling": 118,
-        "finishing": 156,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 213,
         "shortPassing": 250,
         "longPassing": 250,
-        "crossing": 213,
+        "crossing": 194,
         "heading": 99,
         "tackling": 156,
         "sliding": 137
@@ -34,30 +40,30 @@
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 156,
-        "balance": 175,
+        "agility": 175,
+        "balance": 194,
         "strength": 137,
-        "stamina": 194,
-        "elevation": 99,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 194,
-        "flexibility": 118,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 232,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 213,
-        "flair": 175,
+        "flair": 156,
         "determination": 194,
-        "aggression": 118,
-        "bravery": 156,
+        "aggression": 99,
+        "bravery": 137,
         "stability": 194,
         "concentration": 213,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 137,
+        "positioning": 213,
+        "marking": 99,
         "offTheBall": 156,
         "anticipation": 213,
         "vision": 232,
@@ -80,13 +86,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 213,
+        "naturalFitness": 156,
+        "professionalism": 194,
         "versatility": 175,
         "adaptability": 194,
         "injuryResistance": 137,
-        "sportsmanship": 194,
-        "roleLearning": 213,
+        "sportsmanship": 175,
+        "roleLearning": 194,
         "consistency": 213,
         "ambition": 194,
         "bigGameTemperament": 232
@@ -95,7 +101,7 @@
     "career": [
       { "season": "1988/89", "club": "milan-1899", "apps": 1, "goals": 0 },
       { "season": "1989/90", "club": "milan-1899", "apps": 1, "goals": 0 },
-      { "season": "1990/91", "club": "calcio-padova-1910" },
+      { "season": "1990/91", "club": "calcio-padova-1910", "apps": 28, "goals": 5 },
       { "season": "1991/92", "club": "milan-1899", "apps": 28, "goals": 3 },
       { "season": "1992/93", "club": "milan-1899", "apps": 29, "goals": 2 },
       { "season": "1993/94", "club": "milan-1899", "apps": 26, "goals": 3 },
@@ -109,8 +115,8 @@
       { "season": "2001/02", "club": "milan-1899", "apps": 24, "goals": 0 },
       { "season": "2002/03", "clubName": "Atlético Madrid", "apps": 28, "goals": 2 },
       { "season": "2003/04", "club": "lazio-1900", "apps": 23, "goals": 2 },
-      { "season": "2004/05", "club": "atalanta-1907" },
-      { "season": "2005/06", "clubName": "FC Barcelona" }
+      { "season": "2004/05", "club": "atalanta-1907", "apps": 14, "goals": 1 },
+      { "season": "2005/06", "clubName": "FC Barcelona", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

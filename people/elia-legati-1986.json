@@ -12,52 +12,52 @@
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 118,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 156,
-        "strength": 213,
-        "stamina": 194,
+        "strength": 194,
+        "stamina": 156,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 194
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 156,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 194,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 194,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 156,
+        "marking": 213,
+        "offTheBall": 61,
+        "anticipation": 175,
+        "vision": 80,
+        "decisions": 137,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -103,7 +103,12 @@
       { "season": "2014/15", "club": "ac-carpi-1909" },
       { "season": "2015/16", "club": "fc-pro-vercelli-1892-1892", "apps": 33, "goals": 0 },
       { "season": "2016/17", "club": "fc-pro-vercelli-1892-1892", "apps": 34, "goals": 1 },
-      { "season": "2017/18", "club": "fc-pro-vercelli-1892-1892" }
+      { "season": "2017/18", "club": "fc-pro-vercelli-1892-1892" },
+      { "season": "2018/19", "club": "feralpisalo-2009", "apps": 34, "goals": 2 },
+      { "season": "2019/20", "club": "feralpisalo-2009", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "club": "feralpisalo-2009", "apps": 25, "goals": 1 },
+      { "season": "2021/22", "club": "feralpisalo-2009", "apps": 20, "goals": 1 },
+      { "season": "2022/23", "club": "feralpisalo-2009", "apps": 22, "goals": 0 }
     ]
   },
   "sources": [

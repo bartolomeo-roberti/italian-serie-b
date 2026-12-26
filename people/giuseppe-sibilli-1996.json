@@ -4,8 +4,15 @@
   "nationality": "ITA",
   "appearance": { "height": 180 },
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "RAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CMF", "level": 2 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 2023,

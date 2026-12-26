@@ -5,54 +5,54 @@
   "appearance": { "height": 182 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 1977,
+    "primeYear": 1978,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
+        "dribbling": 99,
         "finishing": 61,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 99,
-        "heading": 194,
+        "heading": 175,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
         "pace": 156,
-        "acceleration": 137,
-        "agility": 118,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 175,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 175,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
         "flair": 80,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 213,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
         "offTheBall": 99,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 99,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -91,8 +91,8 @@
       { "season": "1974/75", "club": "a-c-reggiana-1919-1919", "apps": 31, "goals": 0 },
       { "season": "1975/76", "club": "a-c-reggiana-1919-1919", "apps": 19, "goals": 1 },
       { "season": "1976/77", "club": "lr-vicenza-1902", "apps": 31, "goals": 0 },
-      { "season": "1977/78", "clubName": "Vicenza Calcio" },
-      { "season": "1978/79", "clubName": "Vicenza Calcio" },
+      { "season": "1977/78", "clubName": "Vicenza Calcio", "apps": 30, "goals": 0 },
+      { "season": "1978/79", "clubName": "Vicenza Calcio", "apps": 9, "goals": 0 },
       { "season": "1979/80", "club": "torino", "apps": 1, "goals": 0 },
       { "season": "1980/81", "club": "lr-vicenza-1902", "apps": 17, "goals": 0 },
       { "season": "1981/82", "club": "bologna-1909", "apps": 18, "goals": 0 },
@@ -100,7 +100,7 @@
       { "season": "1983/84", "club": "ac-carpi-1909" },
       { "season": "1984/85", "club": "ac-carpi-1909" },
       { "season": "1985/86", "clubName": "U.S. Olbia 1905" },
-      { "season": "1986/87", "clubName": "U.S. Olbia 1905" },
+      { "season": "1986/87", "clubName": "U.S. Olbia 1905", "apps": 30, "goals": 3 },
       { "season": "1987/88", "club": "palermo-1900", "apps": 17, "goals": 3 }
     ]
   },

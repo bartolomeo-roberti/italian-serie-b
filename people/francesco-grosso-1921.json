@@ -5,58 +5,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 1949,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 156,
         "longShots": 213,
-        "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 99,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 118,
+        "pace": 99,
         "acceleration": 118,
         "agility": 137,
         "balance": 137,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 99,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 137,
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 80,
         "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 213,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +74,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,9 +93,9 @@
       { "season": "1943/44", "clubName": "Casale FBC" },
       { "season": "1945/46", "club": "como-1907" },
       { "season": "1945/46", "club": "ac-pavia-1911-ssd-1911" },
-      { "season": "1946/47", "club": "juventus-1897" },
-      { "season": "1947/48", "club": "juventus-1897" },
-      { "season": "1948/49", "club": "juventus-1897" },
+      { "season": "1946/47", "club": "juventus-1897", "apps": 2, "goals": 0 },
+      { "season": "1947/48", "club": "juventus-1897", "apps": 20, "goals": 0 },
+      { "season": "1948/49", "club": "juventus-1897", "apps": 1, "goals": 0 },
       { "season": "1949/50", "club": "empoli-fc-1920", "apps": 38, "goals": 10 },
       { "season": "1950/51", "club": "ss-juve-stabia-1907" },
       { "season": "1951/52", "club": "associazione-calcio-stabia-1933", "apps": 13, "goals": 2 }

@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 80,
-        "finishing": 156,
-        "longShots": 118,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 156,
         "shortPassing": 118,
         "longPassing": 80,
-        "crossing": 80,
-        "heading": 213,
+        "crossing": 118,
+        "heading": 175,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 156,
-        "strength": 213,
-        "stamina": 175,
-        "elevation": 194,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 194,
+        "composure": 156,
+        "workRate": 213,
         "leadership": 118,
-        "flair": 99,
+        "flair": 137,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 194,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
-        "offTheBall": 175,
+        "marking": 42,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 118,
+        "vision": 118,
+        "decisions": 137,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 99,
-        "adaptability": 118,
+        "versatility": 118,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -89,22 +89,23 @@
       { "season": "1959/60", "clubName": "Inter Milan" },
       { "season": "1960/61", "clubName": "Inter Milan" },
       { "season": "1961/62", "club": "unione-sportiva-catanzaro-1927", "apps": 30, "goals": 3 },
-      { "season": "1962/63", "clubName": "AC Cesena" },
-      { "season": "1963/64", "club": "us-livorno-1915-1915" },
+      { "season": "1962/63", "clubName": "AC Cesena", "apps": 32, "goals": 11 },
+      { "season": "1963/64", "club": "us-livorno-1915-1915", "apps": 34, "goals": 14 },
       { "season": "1964/65", "club": "us-livorno-1915-1915", "apps": 36, "goals": 10 },
       { "season": "1965/66", "club": "us-livorno-1915-1915", "apps": 27, "goals": 5 },
       { "season": "1966/67", "club": "us-livorno-1915-1915", "apps": 33, "goals": 5 },
       { "season": "1967/68", "club": "pisa-sc-1909", "apps": 30, "goals": 2 },
-      { "season": "1968/69", "club": "pisa-sc-1909" },
-      { "season": "1969/70", "club": "hellas-verona-1903" },
-      { "season": "1970/71", "club": "hellas-verona-1903" },
-      { "season": "1971/72", "club": "hellas-verona-1903" },
-      { "season": "1972/73", "club": "hellas-verona-1903" },
-      { "season": "1973/74", "club": "hellas-verona-1903" }
+      { "season": "1968/69", "club": "pisa-sc-1909", "apps": 29, "goals": 6 },
+      { "season": "1969/70", "club": "hellas-verona-1903", "apps": 25, "goals": 1 },
+      { "season": "1970/71", "club": "hellas-verona-1903", "apps": 27, "goals": 0 },
+      { "season": "1971/72", "club": "hellas-verona-1903", "apps": 25, "goals": 0 },
+      { "season": "1972/73", "club": "hellas-verona-1903", "apps": 30, "goals": 0 },
+      { "season": "1973/74", "club": "hellas-verona-1903", "apps": 23, "goals": 0 }
     ]
   },
   "coach": {
     "stature": 99,
+    "formation": "3-5-2",
     "spells": [
       { "team": "hellas-verona-1903", "from": 1974, "to": 1975 },
       { "team": "modena-f-c-1912", "from": 1986, "to": 1988 }

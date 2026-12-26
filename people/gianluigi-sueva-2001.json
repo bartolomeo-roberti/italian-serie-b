@@ -8,55 +8,55 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 80,
-    "primeYear": 2020,
+    "primeYear": 2024,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 137,
-        "finishing": 80,
-        "longShots": 99,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 99,
         "longPassing": 80,
         "crossing": 99,
         "heading": 80,
-        "tackling": 80,
+        "tackling": 61,
         "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 213,
-        "balance": 118,
+        "balance": 137,
         "strength": 80,
-        "stamina": 118,
+        "stamina": 156,
         "elevation": 99,
-        "reactions": 118,
-        "flexibility": 118,
-        "robustness": 99
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
-        "composure": 99,
+        "composure": 61,
         "workRate": 118,
         "leadership": 61,
-        "flair": 137,
+        "flair": 194,
         "determination": 118,
-        "aggression": 80,
+        "aggression": 99,
         "bravery": 99,
-        "stability": 80,
+        "stability": 99,
         "concentration": 80,
-        "thinkingSpeed": 99
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 61,
-        "offTheBall": 118,
+        "positioning": 80,
+        "marking": 42,
+        "offTheBall": 137,
         "anticipation": 99,
-        "vision": 80,
+        "vision": 99,
         "decisions": 80,
-        "communication": 61,
+        "communication": 80,
         "gameReading": 80,
-        "tacticalDiscipline": 80,
+        "tacticalDiscipline": 61,
         "gameManagement": 61
       },
       "goalkeeping": {
@@ -72,23 +72,28 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 99,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 99,
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 118,
         "roleLearning": 99,
-        "consistency": 80,
-        "ambition": 118,
-        "bigGameTemperament": 80
+        "consistency": 61,
+        "ambition": 175,
+        "bigGameTemperament": 61
       }
     },
     "career": [
       { "season": "2018/19", "club": "cosenza-calcio-1914" },
       { "season": "2019/20", "club": "cosenza-calcio-1914", "apps": 0, "goals": 0 },
       { "season": "2020/21", "club": "cosenza-calcio-1914", "apps": 17, "goals": 0 },
-      { "season": "2021/22", "club": "cosenza-calcio-1914", "apps": 3, "goals": 0 }
+      { "season": "2021/22", "club": "cosenza-calcio-1914", "apps": 3, "goals": 0 },
+      { "season": "2022/23", "clubName": "Olbia Calcio 1905", "apps": 19, "goals": 0 },
+      { "season": "2023/24", "clubName": "Chieti FC 1922" },
+      { "season": "2023/24", "club": "lucchese-1905-1905" },
+      { "season": "2024/25", "club": "ssd-citta-di-acireale-1946-1946", "apps": 31, "goals": 7 },
+      { "season": "2025/26", "clubName": "ASD Sambiase 2023", "apps": 25, "goals": 6 }
     ]
   },
   "sources": [

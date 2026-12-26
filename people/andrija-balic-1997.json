@@ -5,59 +5,63 @@
   "appearance": { "height": 180 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 80,
-    "primeYear": 2015,
+    "stature": 99,
+    "primeYear": 2016,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 156,
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 137,
         "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 80,
+        "heading": 118,
         "tackling": 61,
-        "sliding": 42
+        "sliding": 118
       },
       "physical": {
         "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 156,
-        "strength": 99,
-        "stamina": 118,
-        "elevation": 80,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 80
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
-        "workRate": 99,
-        "leadership": 80,
-        "flair": 194,
-        "determination": 118,
-        "aggression": 80,
-        "bravery": 80,
-        "stability": 99,
-        "concentration": 99,
-        "thinkingSpeed": 137
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 118,
-        "marking": 42,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 156,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
         "decisions": 118,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 80,
-        "gameManagement": 61
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,23 +76,35 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 80,
-        "versatility": 118,
-        "adaptability": 99,
-        "injuryResistance": 80,
-        "sportsmanship": 118,
-        "roleLearning": 99,
-        "consistency": 61,
-        "ambition": 118,
-        "bigGameTemperament": 80
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2013/14", "clubName": "HNK Hajduk Split" },
       { "season": "2014/15", "clubName": "HNK Hajduk Split", "apps": 14, "goals": 4 },
       { "season": "2015/16", "clubName": "HNK Hajduk Split" },
       { "season": "2016/17", "club": "udinese-1896", "apps": 4, "goals": 1 },
-      { "season": "2019/20", "club": "a-c-perugia-calcio-1905" }
+      { "season": "2017/18", "club": "udinese-1896", "apps": 21, "goals": 0 },
+      { "season": "2018/19", "clubName": "Fortuna Sittard" },
+      { "season": "2018/19", "club": "udinese-1896" },
+      { "season": "2019/20", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2020/21", "clubName": "DAC Dunajska Streda", "apps": 20, "goals": 5 },
+      { "season": "2021/22", "clubName": "DAC Dunajska Streda", "apps": 14, "goals": 2 },
+      { "season": "2022/23", "clubName": "MFK Dukla Banska Bystrica" },
+      { "season": "2023/24", "clubName": "HSK Zrinjski Mostar" },
+      { "season": "2023/24", "clubName": "FC ViOn Zlate Moravce-Vrable" },
+      { "season": "2024/25", "clubName": "Chieti FC 1922" },
+      { "season": "2024/25", "clubName": "NK Dugopolje" },
+      { "season": "2025/26", "clubName": "NK Dugopolje", "apps": 23, "goals": 3 }
     ]
   },
   "sources": [

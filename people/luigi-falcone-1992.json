@@ -4,8 +4,11 @@
   "nationality": "ITA",
   "appearance": { "height": 179 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2014,
@@ -15,49 +18,49 @@
         "ballControl": 175,
         "dribbling": 213,
         "finishing": 156,
-        "longShots": 137,
+        "longShots": 156,
         "shortPassing": 156,
-        "longPassing": 118,
+        "longPassing": 99,
         "crossing": 137,
-        "heading": 99,
+        "heading": 80,
         "tackling": 61,
-        "sliding": 118
+        "sliding": 61
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
-        "agility": 213,
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 156,
-        "strength": 118,
+        "strength": 99,
         "stamina": 137,
-        "elevation": 118,
+        "elevation": 80,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 118
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 118,
-        "leadership": 118,
+        "leadership": 80,
         "flair": 213,
         "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
+        "aggression": 80,
+        "bravery": 99,
         "stability": 118,
-        "concentration": 118,
+        "concentration": 99,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 61,
-        "offTheBall": 156,
+        "marking": 42,
+        "offTheBall": 175,
         "anticipation": 137,
         "vision": 156,
-        "decisions": 137,
-        "communication": 118,
+        "decisions": 118,
+        "communication": 99,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +76,32 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
+        "professionalism": 118,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
+        "roleLearning": 118,
+        "consistency": 99,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "2012/13", "club": "asd-lanciano-calcio-1920", "apps": 18, "goals": 3 },
       { "season": "2013/14", "club": "varese-calcio-1910", "apps": 9, "goals": 2 },
       { "season": "2014/15", "club": "varese-calcio-1910", "apps": 28, "goals": 4 },
-      { "season": "2015/16", "club": "catania-1908", "apps": 27, "goals": 3 }
+      { "season": "2015/16", "club": "catania-1908", "apps": 27, "goals": 3 },
+      { "season": "2016/17", "club": "a-c-reggiana-1919-1919" },
+      { "season": "2016/17", "clubName": "Vigor Campagnano GialloBlu" },
+      { "season": "2017/18", "club": "unione-sportiva-catanzaro-1927", "apps": 31, "goals": 5 },
+      { "season": "2018/19", "clubName": "US Bitonto Calcio" },
+      { "season": "2019/20", "club": "pistoiese-fc-1921", "apps": 16, "goals": 3 },
+      { "season": "2020/21", "club": "taranto-sport-1927", "apps": 23, "goals": 3 },
+      { "season": "2021/22", "club": "taranto-sport-1927", "apps": 12, "goals": 1 },
+      { "season": "2022/23", "clubName": "US Città di Fasano" },
+      { "season": "2022/23", "club": "fc-trapani-1905-1905" },
+      { "season": "2023/24", "clubName": "Casarano Calcio", "apps": 23, "goals": 2 }
     ]
   },
   "sources": [

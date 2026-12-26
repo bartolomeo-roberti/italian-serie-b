@@ -7,7 +7,7 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 2008,
     "mainClub": "us-grosseto-1912-1912",
     "attributes": {
@@ -15,31 +15,31 @@
         "ballControl": 156,
         "dribbling": 156,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 156,
+        "longPassing": 137,
         "crossing": 213,
         "heading": 99,
-        "tackling": 175,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
         "balance": 156,
         "strength": 118,
         "stamina": 213,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
+        "composure": 137,
+        "workRate": 213,
         "leadership": 137,
-        "flair": 118,
+        "flair": 137,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
@@ -51,13 +51,13 @@
         "positioning": 156,
         "marking": 156,
         "offTheBall": 137,
-        "anticipation": 156,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,11 +72,11 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 156,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 175,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
@@ -87,7 +87,7 @@
     "career": [
       { "season": "2002/03", "club": "u-s-salernitana-1919-1919", "apps": 5, "goals": 0 },
       { "season": "2003/04", "club": "u-s-salernitana-1919-1919", "apps": 0, "goals": 0 },
-      { "season": "2004/05", "clubName": "Nocerina 1910" },
+      { "season": "2004/05", "clubName": "Nocerina 1910", "apps": 32, "goals": 2 },
       { "season": "2005/06", "club": "us-grosseto-1912-1912", "apps": 25, "goals": 3 },
       { "season": "2006/07", "club": "us-grosseto-1912-1912", "apps": 24, "goals": 0 },
       { "season": "2007/08", "club": "us-grosseto-1912-1912", "apps": 39, "goals": 2 },
@@ -99,8 +99,15 @@
       { "season": "2013/14", "club": "modena-f-c-1912", "apps": 34, "goals": 1 },
       { "season": "2014/15", "club": "novara-calcio-1908", "apps": 24, "goals": 1 },
       { "season": "2015/16", "club": "novara-calcio-1908", "apps": 20, "goals": 0 },
+      { "season": "2016/17", "club": "venezia-1907", "apps": 32, "goals": 2 },
       { "season": "2017/18", "club": "venezia-1907", "apps": 29, "goals": 1 },
-      { "season": "2018/19", "club": "venezia-1907", "apps": 18, "goals": 0 }
+      { "season": "2018/19", "club": "venezia-1907", "apps": 18, "goals": 0 },
+      { "season": "2019/20", "clubName": "ASDC Gozzano" },
+      { "season": "2019/20", "clubName": "FC Turris 1944" },
+      { "season": "2020/21", "club": "asd-nocerina-1910", "apps": 24, "goals": 0 },
+      { "season": "2021/22", "club": "asd-nocerina-1910", "apps": 31, "goals": 1 },
+      { "season": "2022/23", "club": "asd-nocerina-1910", "apps": 27, "goals": 3 },
+      { "season": "2023/24", "club": "asd-nocerina-1910", "apps": 12, "goals": 1 }
     ]
   },
   "sources": [

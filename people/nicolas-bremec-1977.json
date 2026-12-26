@@ -8,7 +8,7 @@
     "mainPosition": "GK",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2010,
+    "primeYear": 2006,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
@@ -16,8 +16,8 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 61,
+        "shortPassing": 23,
+        "longPassing": 42,
         "crossing": 7,
         "heading": 7,
         "tackling": 7,
@@ -27,21 +27,21 @@
         "pace": 61,
         "acceleration": 61,
         "agility": 137,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 118,
         "elevation": 156,
-        "reactions": 194,
-        "flexibility": 137,
-        "robustness": 156
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
+        "composure": 137,
+        "workRate": 118,
         "leadership": 118,
-        "flair": 61,
-        "determination": 156,
-        "aggression": 99,
+        "flair": 42,
+        "determination": 137,
+        "aggression": 80,
         "bravery": 156,
         "stability": 137,
         "concentration": 156,
@@ -49,10 +49,10 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 23,
-        "offTheBall": 23,
+        "marking": 7,
+        "offTheBall": 7,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 61,
         "decisions": 137,
         "communication": 156,
         "gameReading": 137,
@@ -60,28 +60,28 @@
         "gameManagement": 118
       },
       "goalkeeping": {
-        "reflexes": 213,
-        "shotStopping": 213,
-        "handling": 194,
-        "parrying": 194,
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
         "aerialCommand": 156,
-        "oneOnOnes": 194,
+        "oneOnOnes": 175,
         "gkPositioning": 156,
         "distribution": 80,
-        "sweeping": 80,
-        "penaltySaving": 213
+        "sweeping": 99,
+        "penaltySaving": 156
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 80,
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 61,
         "adaptability": 118,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 118,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -104,7 +104,8 @@
       { "season": "2013/14", "clubName": "Vicenza Calcio" },
       { "season": "2013/14", "club": "us-cremonese-1903", "apps": 16, "goals": 0 },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 19, "conceded": 23 },
-      { "season": "2015/16", "club": "pro-sesto-1913-1913" }
+      { "season": "2015/16", "club": "pro-sesto-1913-1913" },
+      { "season": "2016/17", "clubName": "Lupa Roma FC" }
     ]
   },
   "sources": [

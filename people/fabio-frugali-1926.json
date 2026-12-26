@@ -4,32 +4,32 @@
   "nationality": "ITA",
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "CFW",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1951,
+    "primeYear": 1950,
     "mainClub": "cagliari-1920",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 175,
-        "finishing": 80,
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 137,
         "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 137,
+        "tackling": 61,
         "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 156,
-        "strength": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 99,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
@@ -37,26 +37,26 @@
       "mental": {
         "composure": 118,
         "workRate": 137,
-        "leadership": 99,
-        "flair": 175,
-        "determination": 156,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 194,
         "aggression": 118,
-        "bravery": 137,
+        "bravery": 175,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
         "marking": 42,
-        "offTheBall": 175,
-        "anticipation": 137,
-        "vision": 118,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 80,
         "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,27 +72,27 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "roleLearning": 99,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "1945/46", "club": "us-alessandria-calcio-1912-1912" },
-      { "season": "1946/47", "club": "u-c-sampdoria-1946" },
-      { "season": "1947/48", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "1946/47", "club": "u-c-sampdoria-1946", "apps": 17, "goals": 2 },
+      { "season": "1947/48", "club": "us-alessandria-calcio-1912-1912", "apps": 10, "goals": 4 },
       { "season": "1948/49", "club": "us-alessandria-calcio-1912-1912", "apps": 13, "goals": 1 },
       { "season": "1949/50", "club": "milan-1899" },
       { "season": "1950/51", "club": "spezia-calcio-1906", "apps": 38, "goals": 8 },
-      { "season": "1951/52", "club": "spezia-calcio-1906" },
+      { "season": "1951/52", "club": "spezia-calcio-1906", "apps": 23, "goals": 6 },
       { "season": "1952/53", "club": "cagliari-1920", "apps": 15, "goals": 1 },
-      { "season": "1953/54", "club": "cagliari-1920" }
+      { "season": "1953/54", "club": "cagliari-1920", "apps": 10, "goals": 1 }
     ]
   },
   "sources": [

@@ -4,60 +4,64 @@
   "nationality": "BRA",
   "appearance": { "height": 175 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 2019,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 213,
         "dribbling": 213,
-        "finishing": 137,
-        "longShots": 156,
+        "finishing": 118,
+        "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 61
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 156,
         "acceleration": 175,
         "agility": 194,
         "balance": 156,
-        "strength": 80,
-        "stamina": 118,
-        "elevation": 80,
-        "reactions": 156,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 99,
+        "reactions": 175,
         "flexibility": 156,
-        "robustness": 99
+        "robustness": 118
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 118,
         "leadership": 99,
         "flair": 213,
-        "determination": 118,
+        "determination": 137,
         "aggression": 99,
-        "bravery": 99,
+        "bravery": 118,
         "stability": 137,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 194,
         "decisions": 137,
-        "communication": 118,
-        "gameReading": 118,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -75,17 +79,23 @@
         "naturalFitness": 118,
         "professionalism": 118,
         "versatility": 137,
-        "adaptability": 118,
-        "injuryResistance": 99,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 137,
-        "bigGameTemperament": 99
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2016/17", "club": "ac-chievoverona-1929" },
+      { "season": "2018/19", "club": "ac-chievoverona-1929", "apps": 10, "goals": 1 },
       { "season": "2019/20", "club": "ac-chievoverona-1929", "apps": 32, "goals": 5 },
+      { "season": "2020/21", "club": "bologna-1909", "apps": 31, "goals": 1 },
+      { "season": "2021/22", "club": "bologna-1909", "apps": 24, "goals": 0 },
+      { "season": "2022/23", "club": "bologna-1909" },
+      { "season": "2022/23", "club": "empoli-fc-1920" },
       { "season": "2023/24", "club": "pisa-sc-1909" },
       { "season": "2024/25", "club": "pisa-sc-1909", "apps": 11, "goals": 0 },
       { "season": "2025/26", "clubName": "Athlitiki Enosi Larissa F.C." }

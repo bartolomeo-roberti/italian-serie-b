@@ -7,15 +7,15 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1980,
+    "stature": 156,
+    "primeYear": 1979,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 118,
-        "longShots": 137,
+        "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
@@ -25,30 +25,30 @@
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 137,
+        "reactions": 156,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 156,
         "flair": 118,
-        "determination": 194,
-        "aggression": 194,
+        "determination": 175,
+        "aggression": 175,
         "bravery": 194,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -57,7 +57,7 @@
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,13 +73,13 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 156
       }
@@ -87,8 +87,8 @@
     "career": [
       { "season": "1972/73", "club": "u-s-salernitana-1919-1919" },
       { "season": "1973/74", "clubName": "Orvietana Calcio" },
-      { "season": "1974/75", "clubName": "Montevarchi Calcio Aquila 1902" },
-      { "season": "1975/76", "clubName": "S.S. Teramo Calcio" },
+      { "season": "1974/75", "clubName": "Montevarchi Calcio Aquila 1902", "apps": 14, "goals": 0 },
+      { "season": "1975/76", "clubName": "S.S. Teramo Calcio", "apps": 35, "goals": 2 },
       { "season": "1976/77", "clubName": "Paganese Calcio 1926", "apps": 34, "goals": 4 },
       { "season": "1977/78", "club": "ssc-napoli-1926", "apps": 28, "goals": 0 },
       { "season": "1978/79", "club": "ac-monza-1912", "apps": 28, "goals": 2 },
@@ -96,7 +96,8 @@
       { "season": "1980/81", "club": "ac-monza-1912", "apps": 19, "goals": 0 },
       { "season": "1981/82", "club": "calcio-foggia-1920-1920", "apps": 25, "goals": 4 },
       { "season": "1982/83", "clubName": "S.S. Teramo Calcio" },
-      { "season": "1983/84", "clubName": "Montevarchi Calcio Aquila 1902" }
+      { "season": "1983/84", "clubName": "Montevarchi Calcio Aquila 1902", "apps": 17, "goals": 1 },
+      { "season": "1984/85", "clubName": "Aquila Montevarchi 1902", "apps": 26, "goals": 3 }
     ]
   },
   "sources": [

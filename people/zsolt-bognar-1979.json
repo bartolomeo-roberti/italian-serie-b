@@ -7,8 +7,8 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 80,
-    "primeYear": 2004,
+    "stature": 118,
+    "primeYear": 2005,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
@@ -20,24 +20,24 @@
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 137,
         "strength": 213,
-        "stamina": 118,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 137,
+        "workRate": 175,
         "leadership": 137,
         "flair": 118,
         "determination": 175,
@@ -57,7 +57,7 @@
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,30 +72,36 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
+        "consistency": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1998/99", "clubName": "Szombathelyi Haladás" },
-      { "season": "1999/00", "clubName": "Győri ETO FC" },
+      { "season": "1999/00", "clubName": "Győri ETO FC", "apps": 17, "goals": 0 },
       { "season": "2000/01", "clubName": "Győri ETO FC" },
-      { "season": "2001/02", "clubName": "Győri ETO FC" },
+      { "season": "2001/02", "clubName": "Győri ETO FC", "apps": 34, "goals": 1 },
       { "season": "2002/03", "clubName": "Ferencvárosi TC", "apps": 9, "goals": 1 },
       { "season": "2003/04", "clubName": "Ferencvárosi TC", "apps": 19, "goals": 0 },
       { "season": "2004/05", "clubName": "Ferencvárosi TC", "apps": 8, "goals": 0 },
       { "season": "2005/06", "clubName": "Ferencvárosi TC", "apps": 22, "goals": 0 },
       { "season": "2006/07", "clubName": "Ferencvárosi TC" },
       { "season": "2007/08", "club": "frosinone-calcio-1928", "apps": 13, "goals": 0 },
-      { "season": "2008/09", "club": "frosinone-calcio-1928" }
+      { "season": "2008/09", "club": "frosinone-calcio-1928", "apps": 20, "goals": 0 },
+      { "season": "2009/10", "clubName": "Diósgyőri VTK" },
+      { "season": "2010/11", "clubName": "Gyirmót FC Győr", "apps": 14, "goals": 0 },
+      { "season": "2011/12", "clubName": "Gyirmót FC Győr", "apps": 27, "goals": 0 },
+      { "season": "2012/13", "clubName": "Soproni VSE", "apps": 23, "goals": 0 },
+      { "season": "2013/14", "clubName": "Kisvárda FC" },
+      { "season": "2013/14", "clubName": "Soproni VSE", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

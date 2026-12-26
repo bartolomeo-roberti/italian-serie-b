@@ -13,31 +13,35 @@
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "left",
     "stature": 175,
     "primeYear": 2016,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 175,
+        "dribbling": 194,
         "finishing": 118,
         "longShots": 137,
         "shortPassing": 156,
         "longPassing": 156,
-        "crossing": 213,
+        "crossing": 194,
         "heading": 80,
-        "tackling": 137,
-        "sliding": 156
+        "tackling": 118,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 156,
+        "balance": 175,
         "strength": 99,
-        "stamina": 175,
-        "elevation": 118,
+        "stamina": 194,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 137
@@ -46,9 +50,9 @@
         "composure": 156,
         "workRate": 175,
         "leadership": 118,
-        "flair": 175,
+        "flair": 156,
         "determination": 156,
-        "aggression": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
@@ -59,11 +63,11 @@
         "marking": 99,
         "offTheBall": 156,
         "anticipation": 137,
-        "vision": 156,
+        "vision": 137,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -80,25 +84,33 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 118,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2013/14", "clubName": "Brøndby IF" },
-      { "season": "2014/15", "clubName": "Brøndby IF" },
-      { "season": "2015/16", "clubName": "Brøndby IF" },
+      { "season": "2012/13", "clubName": "Bröndby IF" },
+      { "season": "2013/14", "clubName": "Brøndby IF", "apps": 32, "goals": 3 },
+      { "season": "2014/15", "clubName": "Brøndby IF", "apps": 28, "goals": 3 },
+      { "season": "2015/16", "clubName": "Brøndby IF", "apps": 29, "goals": 1 },
       { "season": "2016/17", "clubName": "Real Betis Balompié", "apps": 27, "goals": 1 },
       { "season": "2017/18", "clubName": "Real Betis Balompié", "apps": 24, "goals": 2 },
       { "season": "2018/19", "club": "lazio-1900", "apps": 10, "goals": 0 },
-      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 5, "goals": 0 }
+      { "season": "2019/20", "clubName": "OGC Nice" },
+      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 5, "goals": 0 },
+      { "season": "2021/22", "clubName": "Sparta Rotterdam" },
+      { "season": "2022/23", "clubName": "CD Leganés" },
+      { "season": "2022/23", "clubName": "CD Tenerife" },
+      { "season": "2023/24", "clubName": "LKS Lodz" },
+      { "season": "2024/25", "clubName": "Amazonas FC" },
+      { "season": "2024/25", "clubName": "Nea Salamina Famagusta" }
     ]
   },
   "sources": [

@@ -5,55 +5,58 @@
   "appearance": { "height": 185, "hairColour": "black", "beardStyle": "none", "skinTone": "very-dark" },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 99,
-    "primeYear": 2022,
+    "primeYear": 2016,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 194,
+        "ballControl": 137,
+        "dribbling": 175,
         "finishing": 80,
         "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 61,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
-        "balance": 137,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 118
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 80,
         "workRate": 137,
         "leadership": 118,
-        "flair": 213,
-        "determination": 137,
+        "flair": 175,
+        "determination": 156,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 137,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 118,
         "marking": 118,
         "offTheBall": 156,
-        "anticipation": 137,
+        "anticipation": 118,
         "vision": 118,
-        "decisions": 118,
+        "decisions": 80,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
@@ -72,15 +75,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 118,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 118
       }
     },
@@ -94,9 +97,11 @@
       { "season": "2019/20", "clubName": "Antalyaspor" },
       { "season": "2019/20", "clubName": "UD Las Palmas" },
       { "season": "2020/21", "clubName": "Antalyaspor", "apps": 2, "goals": 0 },
+      { "season": "2021/22", "clubName": "Doxa Katokopia" },
       { "season": "2022/23", "clubName": "Doxa Katokopias F.C." },
       { "season": "2022/23", "clubName": "Alma Juventus Fano 1906", "apps": 24, "goals": 6 },
-      { "season": "2023/24", "clubName": "FC Botoșani", "apps": 12, "goals": 1 }
+      { "season": "2023/24", "clubName": "FC Botoșani", "apps": 12, "goals": 1 },
+      { "season": "2024/25", "clubName": "US Angri 1927" }
     ]
   },
   "sources": [

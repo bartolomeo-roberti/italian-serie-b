@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 61,
-    "primeYear": 2008,
+    "stature": 80,
+    "primeYear": 2018,
     "mainClub": "ssc-ancona-1905",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 61,
-        "finishing": 99,
-        "longShots": 80,
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 137,
+        "longShots": 99,
         "shortPassing": 80,
         "longPassing": 61,
-        "crossing": 61,
+        "crossing": 80,
         "heading": 213,
         "tackling": 61,
-        "sliding": 42
+        "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 80,
-        "balance": 99,
-        "strength": 194,
-        "stamina": 99,
-        "elevation": 213,
-        "reactions": 99,
-        "flexibility": 80,
-        "robustness": 99
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 175,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
-        "composure": 80,
+        "composure": 99,
         "workRate": 137,
-        "leadership": 61,
-        "flair": 42,
+        "leadership": 80,
+        "flair": 99,
         "determination": 137,
-        "aggression": 156,
-        "bravery": 213,
-        "stability": 80,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 99,
         "concentration": 80,
-        "thinkingSpeed": 80
+        "thinkingSpeed": 99
       },
       "tactical": {
         "positioning": 99,
         "marking": 42,
-        "offTheBall": 99,
-        "anticipation": 80,
-        "vision": 42,
-        "decisions": 61,
-        "communication": 61,
-        "gameReading": 61,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
         "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 99,
-        "versatility": 61,
-        "adaptability": 61,
-        "injuryResistance": 80,
-        "sportsmanship": 99,
-        "roleLearning": 61,
-        "consistency": 42,
-        "ambition": 99,
-        "bigGameTemperament": 42
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
       }
     },
     "career": [
-      { "season": "2004/05", "clubName": "PFC Spartak Varna" },
+      { "season": "2004/05", "clubName": "PFC Spartak Varna", "apps": 7, "goals": 0 },
       { "season": "2005/06", "clubName": "PFC Spartak Varna" },
       { "season": "2006/07", "clubName": "PSFC Chernomorets Burgas" },
       { "season": "2006/07", "clubName": "PFC Spartak Varna" },
@@ -93,6 +93,7 @@
       { "season": "2008/09", "clubName": "FC BATE Borisov" },
       { "season": "2008/09", "clubName": "PFC Spartak Varna" },
       { "season": "2009/10", "club": "ssc-ancona-1905", "apps": 10, "goals": 0 },
+      { "season": "2010/11", "clubName": "KV Oostende (-2024)" },
       { "season": "2011/12", "clubName": "KV Oostende" },
       { "season": "2011/12", "clubName": "PFC Spartak Varna" },
       { "season": "2012/13", "clubName": "FC Bdin" },
@@ -102,7 +103,12 @@
       { "season": "2014/15", "clubName": "ENAD Polis Chrysochous FC" },
       { "season": "2015/16", "clubName": "F.C. Septemvri Tervel" },
       { "season": "2015/16", "clubName": "Club Valencia" },
-      { "season": "2016/17", "clubName": "PFC Spartak Varna" }
+      { "season": "2016/17", "clubName": "PFC Spartak Varna" },
+      { "season": "2017/18", "clubName": "Chernomorets Balchik", "apps": 26, "goals": 15 },
+      { "season": "2018/19", "clubName": "Chernomorets Balchik", "apps": 17, "goals": 3 },
+      { "season": "2019/20", "clubName": "Chernomorets Balchik", "apps": 12, "goals": 2 },
+      { "season": "2020/21", "clubName": "Lokomotiv Gorna Oryahovitsa", "apps": 28, "goals": 9 },
+      { "season": "2021/22", "clubName": "Spartak Varna", "apps": 7, "goals": 1 }
     ]
   },
   "sources": [

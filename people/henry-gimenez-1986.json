@@ -7,21 +7,21 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2010,
+    "stature": 137,
+    "primeYear": 2008,
     "mainClub": "us-grosseto-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 99,
-        "longShots": 99,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 213,
+        "longShots": 156,
         "shortPassing": 137,
-        "longPassing": 118,
+        "longPassing": 99,
         "crossing": 137,
         "heading": 137,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
@@ -30,34 +30,34 @@
         "balance": 156,
         "strength": 137,
         "stamina": 156,
-        "elevation": 156,
-        "reactions": 156,
-        "flexibility": 137,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 156,
         "leadership": 118,
-        "flair": 156,
+        "flair": 175,
         "determination": 156,
-        "aggression": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 42,
         "offTheBall": 213,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,10 +74,10 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
@@ -88,8 +88,8 @@
       { "season": "2005/06", "clubName": "Centro Atlético Fénix" },
       { "season": "2005/06", "clubName": "Tacuarembó F.C." },
       { "season": "2006/07", "clubName": "Tacuarembó F.C." },
-      { "season": "2007/08", "clubName": "Club Atlético River Plate" },
-      { "season": "2008/09", "clubName": "Club Atlético River Plate" },
+      { "season": "2007/08", "clubName": "Club Atlético River Plate", "apps": 27, "goals": 13 },
+      { "season": "2008/09", "clubName": "Club Atlético River Plate", "apps": 25, "goals": 10 },
       { "season": "2009/10", "club": "bologna-1909" },
       { "season": "2010/11", "club": "bologna-1909", "apps": 26, "goals": 3 },
       { "season": "2011/12", "club": "bologna-1909", "apps": 14, "goals": 0 },
@@ -100,7 +100,9 @@
       { "season": "2014/15", "club": "bologna-1909" },
       { "season": "2014/15", "clubName": "Club Nacional de Football", "apps": 11, "goals": 1 },
       { "season": "2015/16", "clubName": "Club Universitario de Deportes" },
-      { "season": "2016/17", "clubName": "Mushuc Runa Sporting Club" }
+      { "season": "2016/17", "clubName": "Mushuc Runa Sporting Club" },
+      { "season": "2017/18", "clubName": "Club Oriental", "apps": 20, "goals": 3 },
+      { "season": "2018/19", "clubName": "CA Villa Teresa", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

@@ -4,8 +4,11 @@
   "nationality": "BFA",
   "appearance": { "height": 178 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "left",
     "stature": 80,
     "primeYear": 2023,

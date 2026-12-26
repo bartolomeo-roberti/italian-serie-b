@@ -8,19 +8,19 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 99,
-    "primeYear": 2016,
+    "primeYear": 2023,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 118,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
         "heading": 80,
-        "tackling": 137,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
@@ -29,22 +29,22 @@
         "agility": 118,
         "balance": 118,
         "strength": 118,
-        "stamina": 137,
-        "elevation": 118,
+        "stamina": 213,
+        "elevation": 80,
         "reactions": 118,
         "flexibility": 118,
         "robustness": 118
       },
       "mental": {
         "composure": 118,
-        "workRate": 175,
+        "workRate": 213,
         "leadership": 118,
         "flair": 118,
         "determination": 213,
         "aggression": 118,
         "bravery": 137,
         "stability": 118,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
@@ -73,12 +73,12 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 213,
+        "professionalism": 194,
         "versatility": 118,
         "adaptability": 118,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 213,
+        "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
         "bigGameTemperament": 118
@@ -88,9 +88,15 @@
       { "season": "2014/15", "club": "juventus-1897" },
       { "season": "2015/16", "club": "asd-lanciano-calcio-1920" },
       { "season": "2016/17", "club": "ac-cesena", "apps": 21, "goals": 0 },
+      { "season": "2017/18", "club": "spal-1907" },
       { "season": "2018/19", "club": "ac-carpi-1909" },
       { "season": "2019/20", "club": "frosinone-calcio-1928", "apps": 5, "goals": 0 },
-      { "season": "2020/21", "club": "frosinone-calcio-1928", "apps": 10, "goals": 0 }
+      { "season": "2020/21", "club": "frosinone-calcio-1928", "apps": 10, "goals": 0 },
+      { "season": "2021/22", "club": "fc-pro-vercelli-1892-1892", "apps": 34, "goals": 2 },
+      { "season": "2022/23", "club": "f-c-crotone-1923", "apps": 33, "goals": 3 },
+      { "season": "2023/24", "club": "f-c-crotone-1923", "apps": 27, "goals": 2 },
+      { "season": "2024/25", "club": "f-c-crotone-1923", "apps": 31, "goals": 2 },
+      { "season": "2025/26", "club": "lr-vicenza-1902", "apps": 27, "goals": 1 }
     ]
   },
   "sources": [

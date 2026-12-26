@@ -6,6 +6,11 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1978,

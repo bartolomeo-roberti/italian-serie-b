@@ -4,8 +4,11 @@
   "nationality": "ESP",
   "appearance": { "height": 175 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2021,

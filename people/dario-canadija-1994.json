@@ -13,24 +13,24 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 118,
+        "dribbling": 99,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 137,
         "balance": 156,
-        "strength": 156,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -39,9 +39,9 @@
         "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 80,
-        "determination": 194,
-        "aggression": 156,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
@@ -49,14 +49,14 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 118,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 137,
+        "vision": 194,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 213,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,22 +72,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "NK Slaven Belupo" },
-      { "season": "2012/13", "clubName": "NK Slaven Belupo" },
-      { "season": "2013/14", "clubName": "NK Slaven Belupo" },
+      { "season": "2011/12", "clubName": "NK Slaven Belupo", "apps": 12, "goals": 0 },
+      { "season": "2012/13", "clubName": "NK Slaven Belupo", "apps": 23, "goals": 4 },
+      { "season": "2013/14", "clubName": "NK Slaven Belupo", "apps": 27, "goals": 1 },
       { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 14, "goals": 1 },
       { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 19, "goals": 1 },
       { "season": "2016/17", "clubName": "HNK Rijeka", "apps": 24, "goals": 0 },
@@ -99,6 +99,8 @@
       { "season": "2020/21", "clubName": "FC Astra Giurgiu" },
       { "season": "2021/22", "clubName": "Sarpsborg 08 FF" },
       { "season": "2022/23", "clubName": "HNK Šibenik" },
+      { "season": "2023/24", "clubName": "HSK Zrinjski Mostar" },
+      { "season": "2023/24", "clubName": "Kifisia FC" },
       { "season": "2024/25", "clubName": "A.E. Kifisia F.C." },
       { "season": "2025/26", "clubName": "FC Ordabasy" }
     ]

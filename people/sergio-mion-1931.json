@@ -5,58 +5,61 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1958,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 80,
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 99,
         "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 213,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
         "balance": 175,
-        "strength": 99,
-        "stamina": 175,
-        "elevation": 99,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 213,
         "leadership": 118,
-        "flair": 175,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
         "marking": 61,
-        "offTheBall": 175,
+        "offTheBall": 156,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 118,
         "decisions": 137,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,12 +81,13 @@
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "1951/52", "clubName": "Calcio Sandonà" },
       { "season": "1952/53", "club": "ac-legnano-1913", "apps": 31, "goals": 3 },
       { "season": "1953/54", "club": "ac-legnano-1913" },
       { "season": "1956/57", "club": "venezia-1907", "apps": 32, "goals": 4 },

@@ -5,59 +5,62 @@
   "appearance": { "height": 173 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "RMF",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
-    "primeYear": 2010,
+    "primeYear": 2009,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 194,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 175,
-        "balance": 175,
-        "strength": 156,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 137,
-        "reactions": 175,
+        "elevation": 118,
+        "reactions": 156,
         "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 156,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 137,
-        "offTheBall": 175,
-        "anticipation": 175,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +75,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 194,
-        "adaptability": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -96,7 +99,15 @@
       { "season": "2012/13", "club": "ternana-calcio-1925", "apps": 21, "goals": 0 },
       { "season": "2013/14", "club": "ternana-calcio-1925" },
       { "season": "2014/15", "club": "virtus-entella-1914", "apps": 32, "goals": 1 },
-      { "season": "2015/16", "club": "lucchese-1905-1905" }
+      { "season": "2015/16", "club": "lucchese-1905-1905" },
+      { "season": "2016/17", "club": "as-reggina-1914-1914", "apps": 35, "goals": 1 },
+      { "season": "2017/18", "clubName": "FC Bassano", "apps": 25, "goals": 0 },
+      { "season": "2018/19", "clubName": "Vis Pesaro 1898", "apps": 28, "goals": 0 },
+      { "season": "2019/20", "clubName": "Vis Pesaro 1898", "apps": 5, "goals": 0 },
+      { "season": "2021/22", "clubName": "SC Ligorna 1922", "apps": 27, "goals": 0 },
+      { "season": "2022/23", "clubName": "SC Ligorna 1922", "apps": 25, "goals": 1 },
+      { "season": "2023/24", "clubName": "SC Ligorna 1922", "apps": 19, "goals": 0 },
+      { "season": "2024/25", "clubName": "SC Ligorna 1922", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

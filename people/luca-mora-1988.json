@@ -5,23 +5,23 @@
   "appearance": { "height": 183 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
-    "foot": "right",
-    "stature": 175,
+    "mainPosition": "LMF",
+    "foot": "left",
+    "stature": 156,
     "primeYear": 2016,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 156,
+        "dribbling": 156,
+        "finishing": 137,
         "longShots": 213,
         "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 80,
-        "sliding": 99
+        "longPassing": 175,
+        "crossing": 213,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 156,
@@ -37,10 +37,10 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 137,
         "flair": 156,
-        "determination": 194,
+        "determination": 175,
         "aggression": 137,
         "bravery": 137,
         "stability": 156,
@@ -49,13 +49,13 @@
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 175,
+        "marking": 99,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
         "gameManagement": 137
       },
@@ -74,8 +74,8 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -85,11 +85,24 @@
       }
     },
     "career": [
+      { "season": "2009/10", "clubName": "Crociati Noceto", "apps": 31, "goals": 2 },
+      { "season": "2010/11", "clubName": "Crociati Noceto", "apps": 23, "goals": 2 },
+      { "season": "2011/12", "club": "aurora-pro-patria-1919-1919", "apps": 32, "goals": 1 },
+      { "season": "2012/13", "club": "us-alessandria-calcio-1912-1912", "apps": 28, "goals": 3 },
+      { "season": "2013/14", "club": "us-alessandria-calcio-1912-1912", "apps": 29, "goals": 2 },
+      { "season": "2014/15", "club": "us-alessandria-calcio-1912-1912", "apps": 29, "goals": 1 },
+      { "season": "2015/16", "club": "spal-1907", "apps": 30, "goals": 5 },
       { "season": "2016/17", "club": "spal-1907", "apps": 35, "goals": 7 },
+      { "season": "2017/18", "club": "spal-1907" },
+      { "season": "2017/18", "club": "spezia-calcio-1906" },
       { "season": "2018/19", "club": "spezia-calcio-1906", "apps": 29, "goals": 4 },
       { "season": "2019/20", "club": "spezia-calcio-1906", "apps": 25, "goals": 2 },
       { "season": "2020/21", "club": "spal-1907", "apps": 17, "goals": 1 },
-      { "season": "2021/22", "club": "spal-1907", "apps": 25, "goals": 0 }
+      { "season": "2021/22", "club": "spal-1907", "apps": 25, "goals": 0 },
+      { "season": "2022/23", "club": "pescara-1936", "apps": 33, "goals": 5 },
+      { "season": "2023/24", "club": "pescara-1936" },
+      { "season": "2023/24", "clubName": "US Fiorenzuola 1922" },
+      { "season": "2024/25", "clubName": "SS Cittadella Modena", "apps": 27, "goals": 1 }
     ]
   },
   "sources": [

@@ -13,32 +13,32 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 99,
         "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 213,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 156,
         "elevation": 99,
         "reactions": 118,
         "flexibility": 99,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 61,
+        "composure": 99,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 80,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
@@ -47,15 +47,15 @@
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 99,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 80,
         "anticipation": 118,
-        "vision": 118,
+        "vision": 99,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 99
       },
       "goalkeeping": {
@@ -71,7 +71,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
@@ -86,7 +86,9 @@
     "career": [
       { "season": "1982/83", "club": "pordenone-fc-1920", "apps": 28, "goals": 2 },
       { "season": "1983/84", "club": "treviso-f-b-c-1993-1909" },
-      { "season": "1986/87", "clubName": "Nocerina 1910" },
+      { "season": "1984/85", "club": "pordenone-fc-1920", "apps": 29, "goals": 0 },
+      { "season": "1985/86", "club": "pordenone-fc-1920", "apps": 32, "goals": 1 },
+      { "season": "1986/87", "clubName": "Nocerina 1910", "apps": 27, "goals": 3 },
       { "season": "1987/88", "club": "mantova-1911-1911", "apps": 34, "goals": 3 },
       { "season": "1988/89", "club": "mantova-1911-1911", "apps": 18, "goals": 2 },
       { "season": "1989/90", "club": "mantova-1911-1911", "apps": 26, "goals": 0 },

@@ -5,58 +5,58 @@
   "appearance": { "height": 183 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
-    "foot": "right",
-    "stature": 137,
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 118,
     "primeYear": 2007,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 118,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 175,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
         "balance": 137,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 156,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
+        "composure": 118,
+        "workRate": 213,
         "leadership": 118,
-        "flair": 118,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
+        "flair": 61,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 137,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 80,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 99,
         "decisions": 137,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 118,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -95,6 +95,7 @@
       { "season": "2007/08", "club": "mantova-1911-1911", "apps": 26, "goals": 0 },
       { "season": "2008/09", "club": "mantova-1911-1911", "apps": 22, "goals": 1 },
       { "season": "2009/10", "club": "gallipoli-calcio", "apps": 14 },
+      { "season": "2010/11", "club": "fc-sudtirol-1974" },
       { "season": "2011/12", "club": "fc-sudtirol-1974", "apps": 1, "goals": 0 },
       { "season": "2012/13", "club": "ac-monza-1912", "apps": 11, "goals": 0 }
     ]

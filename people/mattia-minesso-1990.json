@@ -4,60 +4,65 @@
   "nationality": "ITA",
   "appearance": { "height": 173 },
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "left",
-    "stature": 118,
-    "primeYear": 2013,
+    "stature": 99,
+    "primeYear": 2021,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 213,
-        "finishing": 80,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 137,
-        "crossing": 175,
-        "heading": 80,
-        "tackling": 80,
-        "sliding": 118
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 61,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 194,
-        "balance": 175,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 118,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 61,
         "reactions": 156,
-        "flexibility": 175,
-        "robustness": 118
+        "flexibility": 118,
+        "robustness": 99
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
-        "leadership": 118,
+        "workRate": 99,
+        "leadership": 80,
         "flair": 213,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 175,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +77,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 118,
         "professionalism": 137,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -95,9 +100,18 @@
       { "season": "2012/13", "club": "lr-vicenza-1902", "apps": 3, "goals": 0 },
       { "season": "2013/14", "club": "as-cittadella-1973" },
       { "season": "2014/15", "club": "as-cittadella-1973", "apps": 38, "goals": 2 },
+      { "season": "2015/16", "club": "as-cittadella-1973", "apps": 17, "goals": 1 },
+      { "season": "2016/17", "clubName": "FC Bassano", "apps": 37, "goals": 10 },
+      { "season": "2017/18", "clubName": "FC Bassano", "apps": 34, "goals": 8 },
       { "season": "2018/19", "club": "calcio-padova-1910", "apps": 7, "goals": 0 },
       { "season": "2019/20", "club": "pisa-sc-1909", "apps": 15, "goals": 1 },
-      { "season": "2022/23", "club": "modena-f-c-1912", "apps": 1, "goals": 0 }
+      { "season": "2020/21", "club": "a-c-perugia-calcio-1905", "apps": 24, "goals": 9 },
+      { "season": "2021/22", "club": "modena-f-c-1912", "apps": 33, "goals": 11 },
+      { "season": "2022/23", "club": "modena-f-c-1912", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "club": "us-triestina-calcio-1918-1918", "apps": 14, "goals": 1 },
+      { "season": "2024/25", "clubName": "Altamura S.S." },
+      { "season": "2024/25", "clubName": "Arzignano Valchiampo" },
+      { "season": "2025/26", "clubName": "Arzignano Valchiampo", "apps": 30, "goals": 9 }
     ]
   },
   "sources": [

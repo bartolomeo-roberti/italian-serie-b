@@ -6,33 +6,37 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
-    "foot": "left",
-    "stature": 137,
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 118,
     "primeYear": 2019,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 213,
-        "finishing": 118,
-        "longShots": 156,
+        "finishing": 137,
+        "longShots": 194,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 80,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 156,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
         "strength": 99,
-        "stamina": 137,
+        "stamina": 156,
         "elevation": 80,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
@@ -40,24 +44,24 @@
         "workRate": 137,
         "leadership": 99,
         "flair": 213,
-        "determination": 137,
+        "determination": 156,
         "aggression": 99,
         "bravery": 118,
-        "stability": 118,
+        "stability": 137,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
-        "offTheBall": 137,
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
         "anticipation": 137,
         "vision": 175,
-        "decisions": 118,
-        "communication": 118,
+        "decisions": 137,
+        "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,27 +76,30 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 99,
-        "ambition": 137,
+        "consistency": 118,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2016/17", "club": "brescia-1911", "apps": 19, "goals": 1 },
+      { "season": "2017/18", "club": "f-c-crotone-1923", "apps": 11, "goals": 1 },
       { "season": "2018/19", "club": "ac-carpi-1909" },
       { "season": "2018/19", "club": "f-c-crotone-1923", "apps": 1, "goals": 0 },
       { "season": "2019/20", "club": "f-c-crotone-1923", "apps": 30, "goals": 5 },
       { "season": "2020/21", "club": "empoli-fc-1920", "apps": 12, "goals": 0 },
       { "season": "2021/22", "club": "spal-1907", "apps": 24, "goals": 0 },
       { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 5, "goals": 0 },
-      { "season": "2023/24", "club": "calcio-lecco-1912-1912", "apps": 36, "goals": 2 }
+      { "season": "2023/24", "club": "calcio-lecco-1912-1912", "apps": 36, "goals": 2 },
+      { "season": "2024/25", "clubName": "Erzurumspor FK", "apps": 24, "goals": 2 },
+      { "season": "2025/26", "clubName": "Erzurumspor FK", "apps": 37, "goals": 4 }
     ]
   },
   "sources": [

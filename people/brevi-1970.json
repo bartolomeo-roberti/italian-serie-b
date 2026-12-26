@@ -6,6 +6,9 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 2000,

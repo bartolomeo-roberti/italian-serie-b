@@ -8,14 +8,14 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 23,
-    "primeYear": 2017,
+    "primeYear": 2019,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 23,
+        "ballControl": 42,
         "dribbling": 23,
-        "finishing": 42,
-        "longShots": 23,
+        "finishing": 61,
+        "longShots": 42,
         "shortPassing": 42,
         "longPassing": 23,
         "crossing": 23,
@@ -24,26 +24,26 @@
         "sliding": 23
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 80,
-        "balance": 137,
+        "pace": 80,
+        "acceleration": 61,
+        "agility": 42,
+        "balance": 61,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 99,
         "elevation": 213,
-        "reactions": 61,
-        "flexibility": 99,
-        "robustness": 137
+        "reactions": 80,
+        "flexibility": 42,
+        "robustness": 61
       },
       "mental": {
-        "composure": 61,
-        "workRate": 175,
-        "leadership": 61,
+        "composure": 42,
+        "workRate": 99,
+        "leadership": 42,
         "flair": 23,
-        "determination": 194,
-        "aggression": 175,
+        "determination": 99,
+        "aggression": 118,
         "bravery": 213,
-        "stability": 61,
+        "stability": 42,
         "concentration": 61,
         "thinkingSpeed": 42
       },
@@ -54,7 +54,7 @@
         "anticipation": 42,
         "vision": 23,
         "decisions": 42,
-        "communication": 61,
+        "communication": 42,
         "gameReading": 23,
         "tacticalDiscipline": 61,
         "gameManagement": 23
@@ -72,21 +72,25 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 61,
-        "adaptability": 61,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 61,
-        "consistency": 42,
-        "ambition": 175,
-        "bigGameTemperament": 61
+        "naturalFitness": 99,
+        "professionalism": 61,
+        "versatility": 42,
+        "adaptability": 42,
+        "injuryResistance": 61,
+        "sportsmanship": 61,
+        "roleLearning": 42,
+        "consistency": 23,
+        "ambition": 61,
+        "bigGameTemperament": 23
       }
     },
     "career": [
+      { "season": "2016/17", "clubName": "SCR Altach Juniors", "apps": 23, "goals": 5 },
       { "season": "2017/18", "club": "a-c-perugia-calcio-1905" },
-      { "season": "2018/19", "club": "us-livorno-1915-1915", "apps": 0, "goals": 0 }
+      { "season": "2018/19", "club": "us-livorno-1915-1915", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "clubName": "FC Rapperswil-Jona", "apps": 9, "goals": 5 },
+      { "season": "2020/21", "clubName": "FC Energie Cottbus" },
+      { "season": "2021/22", "clubName": "Pont Donnaz Hône Arnad Evançon" }
     ]
   },
   "sources": [

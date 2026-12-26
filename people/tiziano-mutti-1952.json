@@ -14,44 +14,44 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 118,
-        "longPassing": 118,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 175,
+        "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
+        "pace": 80,
         "acceleration": 118,
         "agility": 118,
-        "balance": 156,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 213,
-        "bravery": 213,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
+        "positioning": 175,
+        "marking": 213,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 156,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,7 +94,7 @@
       { "season": "1977/78", "club": "piacenza-1919", "apps": 35, "goals": 0 },
       { "season": "1978/79", "club": "savona-fbc-1907", "apps": 23, "goals": 0 },
       { "season": "1980/81", "clubName": "Centro Giovanile Virescit Boccaleone" },
-      { "season": "1981/82", "clubName": "Centro Giovanile Virescit Boccaleone" },
+      { "season": "1981/82", "clubName": "Centro Giovanile Virescit Boccaleone", "apps": 33, "goals": 0 },
       { "season": "1982/83", "clubName": "Centro Giovanile Virescit Boccaleone" },
       { "season": "1983/84", "clubName": "Centro Giovanile Virescit Boccaleone" }
     ]

@@ -8,42 +8,42 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2011,
+    "primeYear": 2016,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 213,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
         "workRate": 156,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 118,
-        "determination": 156,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 137,
+        "determination": 175,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 118
       },
@@ -74,19 +74,19 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2006/07", "clubName": "Bolton Wanderers F.C." },
-      { "season": "2007/08", "clubName": "Legia Warsaw" },
+      { "season": "2007/08", "clubName": "Legia Warsaw", "apps": 4, "goals": 0 },
       { "season": "2008/09", "club": "rimini-fc-1912", "apps": 4, "goals": 0 },
       { "season": "2009/10", "club": "catania-1908", "apps": 10, "goals": 0 },
       { "season": "2010/11", "club": "catania-1908", "apps": 6, "goals": 0 },
@@ -94,8 +94,15 @@
       { "season": "2012/13", "club": "catania-1908", "apps": 1, "goals": 0 },
       { "season": "2013/14", "clubName": "Górnik Zabrze" },
       { "season": "2014/15", "clubName": "Górnik Zabrze", "apps": 17, "goals": 2 },
-      { "season": "2015/16", "clubName": "Heart of Midlothian F.C." },
-      { "season": "2016/17", "club": "ascoli-calcio-1898-fc-1898", "apps": 30, "goals": 0 }
+      { "season": "2015/16", "clubName": "Heart of Midlothian F.C.", "apps": 22, "goals": 0 },
+      { "season": "2016/17", "club": "ascoli-calcio-1898-fc-1898", "apps": 30, "goals": 0 },
+      { "season": "2017/18", "clubName": "Lechia Gdansk" },
+      { "season": "2018/19", "clubName": "Lechia Gdansk", "apps": 30, "goals": 2 },
+      { "season": "2019/20", "clubName": "Lechia Gdansk" },
+      { "season": "2020/21", "clubName": "Jagiellonia Bialystok", "apps": 24, "goals": 0 },
+      { "season": "2021/22", "clubName": "Jagiellonia Bialystok", "apps": 13, "goals": 1 },
+      { "season": "2021/22", "clubName": "Jagiellonia Bialystok II" },
+      { "season": "2022/23", "clubName": "Wieczysta Krakow", "apps": 8, "goals": 0 }
     ]
   },
   "sources": [

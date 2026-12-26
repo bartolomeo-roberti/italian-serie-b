@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 23,
-    "primeYear": 2015,
+    "stature": 118,
+    "primeYear": 2018,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 61,
-        "finishing": 23,
-        "longShots": 23,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 42,
-        "heading": 156,
-        "tackling": 118,
-        "sliding": 99
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 156,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
-        "balance": 137,
+        "balance": 156,
         "strength": 213,
-        "stamina": 137,
-        "elevation": 213,
-        "reactions": 99,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 175
       },
       "mental": {
-        "composure": 80,
-        "workRate": 137,
-        "leadership": 61,
-        "flair": 42,
-        "determination": 175,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
         "aggression": 175,
-        "bravery": 213,
-        "stability": 99,
-        "concentration": 80,
-        "thinkingSpeed": 80
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 118,
-        "offTheBall": 42,
-        "anticipation": 80,
-        "vision": 42,
-        "decisions": 80,
-        "communication": 61,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 42
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 99,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 99,
-        "injuryResistance": 118,
-        "sportsmanship": 99,
-        "roleLearning": 99,
-        "consistency": 80,
-        "ambition": 137,
-        "bigGameTemperament": 61
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -96,7 +96,10 @@
       { "season": "2014/15", "clubName": "Rio Ave F.C." },
       { "season": "2014/15", "club": "atalanta-1907" },
       { "season": "2015/16", "clubName": "Bolton Wanderers F.C." },
-      { "season": "2016/17", "clubName": "Gaziantepspor" }
+      { "season": "2016/17", "clubName": "Gaziantepspor" },
+      { "season": "2017/18", "clubName": "Amiens SC", "apps": 32, "goals": 0 },
+      { "season": "2018/19", "clubName": "Amiens SC", "apps": 30, "goals": 1 },
+      { "season": "2019/20", "clubName": "Amiens SC", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

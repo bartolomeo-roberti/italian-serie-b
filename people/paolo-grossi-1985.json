@@ -6,58 +6,63 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 2010,
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 156,
         "dribbling": 156,
-        "finishing": 194,
+        "finishing": 156,
         "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 137,
-        "heading": 118,
+        "heading": 80,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 80,
-        "agility": 137,
-        "balance": 137,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 99,
-        "reactions": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
+        "composure": 156,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 175,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 99,
-        "offTheBall": 175,
+        "marking": 80,
+        "offTheBall": 213,
         "anticipation": 156,
-        "vision": 213,
+        "vision": 156,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,12 +77,12 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
@@ -96,8 +101,10 @@
       { "season": "2011/12", "club": "siena-fc-1904", "apps": 17, "goals": 1 },
       { "season": "2012/13", "club": "fc-pro-vercelli-1892-1892" },
       { "season": "2013/14", "club": "brescia-1911", "apps": 32, "goals": 4 },
-      { "season": "2014/15", "club": "asd-lanciano-calcio-1920" },
-      { "season": "2015/16", "club": "ternana-calcio-1925", "apps": 22, "goals": 0 }
+      { "season": "2014/15", "club": "asd-lanciano-calcio-1920", "apps": 30, "goals": 3 },
+      { "season": "2015/16", "club": "ternana-calcio-1925", "apps": 22, "goals": 0 },
+      { "season": "2016/17", "club": "s-s-arezzo-1923", "apps": 20, "goals": 4 },
+      { "season": "2017/18", "club": "s-s-arezzo-1923" }
     ]
   },
   "sources": [

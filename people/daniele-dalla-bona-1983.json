@@ -8,31 +8,31 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2010,
+    "primeYear": 2013,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 118,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "acceleration": 118,
+        "agility": 137,
         "balance": 137,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
@@ -43,17 +43,17 @@
         "determination": 213,
         "aggression": 156,
         "bravery": 156,
-        "stability": 156,
+        "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 137,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 118,
-        "decisions": 137,
+        "vision": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
@@ -78,15 +78,15 @@
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2001/02", "club": "varese-calcio-1910", "apps": 8, "goals": 0 },
-      { "season": "2002/03", "clubName": "A.S.D. Biellese 1902" },
+      { "season": "2002/03", "clubName": "A.S.D. Biellese 1902", "apps": 29, "goals": 3 },
       { "season": "2003/04", "club": "varese-calcio-1910", "apps": 11, "goals": 0 },
       { "season": "2004/05", "club": "fc-pro-vercelli-1892-1892", "apps": 28, "goals": 0 },
       { "season": "2005/06", "club": "fc-pro-vercelli-1892-1892" },
@@ -99,9 +99,14 @@
       { "season": "2011/12", "club": "modena-f-c-1912", "apps": 33, "goals": 2 },
       { "season": "2012/13", "club": "modena-f-c-1912", "apps": 15, "goals": 1 },
       { "season": "2013/14", "club": "modena-f-c-1912", "apps": 15, "goals": 0 },
-      { "season": "2014/15", "clubName": "Real Vicenza" },
+      { "season": "2014/15", "clubName": "Real Vicenza", "apps": 35, "goals": 3 },
       { "season": "2015/16", "club": "mantova-1911-1911" },
-      { "season": "2016/17", "club": "u-c-albinoleffe-1998" }
+      { "season": "2016/17", "club": "u-c-albinoleffe-1998", "apps": 22, "goals": 2 },
+      { "season": "2017/18", "clubName": "FC Young Santarcangelo", "apps": 31, "goals": 2 },
+      { "season": "2018/19", "clubName": "AS Giana Erminio", "apps": 31, "goals": 2 },
+      { "season": "2019/20", "club": "fidelis-andria-2018-1920" },
+      { "season": "2019/20", "clubName": "AS Giana Erminio" },
+      { "season": "2020/21", "clubName": "AS Giana Erminio", "apps": 23, "goals": 2 }
     ]
   },
   "sources": [

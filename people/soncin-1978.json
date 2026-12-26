@@ -8,7 +8,7 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 175,
-    "primeYear": 2008,
+    "primeYear": 2007,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
@@ -16,20 +16,20 @@
         "dribbling": 118,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 118,
-        "crossing": 137,
+        "shortPassing": 137,
+        "longPassing": 99,
+        "crossing": 99,
         "heading": 175,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
         "balance": 156,
         "strength": 156,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 156,
         "reactions": 175,
         "flexibility": 137,
@@ -39,24 +39,24 @@
         "composure": 175,
         "workRate": 194,
         "leadership": 137,
-        "flair": 118,
+        "flair": 99,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 194,
+        "anticipation": 175,
         "vision": 137,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,22 +72,22 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1995/96", "clubName": "A.S.D. Solbiatese Calcio 1911" },
+      { "season": "1995/96", "clubName": "A.S.D. Solbiatese Calcio 1911", "apps": 9, "goals": 1 },
       { "season": "1996/97", "club": "venezia-1907" },
-      { "season": "1997/98", "clubName": "A.S.D. Solbiatese Calcio 1911" },
+      { "season": "1997/98", "clubName": "A.S.D. Solbiatese Calcio 1911", "apps": 19, "goals": 0 },
       { "season": "1998/99", "club": "venezia-1907" },
       { "season": "1999/00", "club": "venezia-1907" },
       { "season": "2000/01", "club": "vigevano-calcio-1921" },
@@ -111,11 +111,14 @@
       { "season": "2013/14", "club": "u-s-avellino-1912-1912", "apps": 24, "goals": 1 },
       { "season": "2014/15", "club": "ac-pavia-1911-ssd-1911", "apps": 35, "goals": 10 },
       { "season": "2015/16", "club": "ac-pavia-1911-ssd-1911" },
-      { "season": "2015/16", "club": "u-c-albinoleffe-1998", "apps": 31, "goals": 4 }
+      { "season": "2015/16", "club": "u-c-albinoleffe-1998", "apps": 31, "goals": 4 },
+      { "season": "2016/17", "clubName": "Prodeco Calcio Montebelluna" }
     ]
   },
   "coach": {
     "stature": 137,
+    "formation": "3-5-2",
+    "otherFormations": ["3-4-3", "4-3-3"],
     "spells": [
       { "team": "venezia-1907", "from": 2022, "to": 2023 }
     ]

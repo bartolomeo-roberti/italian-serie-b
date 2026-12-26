@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 1987,
+    "stature": 61,
+    "primeYear": 1990,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
+        "ballControl": 99,
+        "dribbling": 80,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 80,
-        "tackling": 156,
-        "sliding": 137
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 61,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 137,
-        "strength": 137,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
+        "strength": 99,
         "stamina": 213,
-        "elevation": 99,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 137
+        "elevation": 80,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 118
       },
       "mental": {
-        "composure": 118,
+        "composure": 99,
         "workRate": 213,
         "leadership": 99,
         "flair": 80,
         "determination": 213,
-        "aggression": 175,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 99,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 99
+        "positioning": 99,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 80
       }
     },
     "career": [
@@ -94,7 +94,7 @@
       { "season": "1988/89", "club": "pescara-1936" },
       { "season": "1989/90", "clubName": "Lanciano Calcio 1920" },
       { "season": "1989/90", "club": "pescara-1936" },
-      { "season": "1990/91", "clubName": "A.S. Martina Franca 1947" },
+      { "season": "1990/91", "clubName": "A.S. Martina Franca 1947", "apps": 24, "goals": 2 },
       { "season": "1992/93", "clubName": "Civitanovese Calcio", "apps": 23, "goals": 2 }
     ]
   },

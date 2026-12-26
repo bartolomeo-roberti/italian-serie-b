@@ -6,58 +6,65 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "LMF", "level": 2 },
+      { "position": "RMF", "level": 2 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 2005,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
-        "finishing": 80,
+        "dribbling": 213,
+        "finishing": 61,
         "longShots": 99,
         "shortPassing": 118,
         "longPassing": 99,
-        "crossing": 137,
+        "crossing": 118,
         "heading": 61,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 99,
-        "reactions": 156,
+        "agility": 213,
+        "balance": 175,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 118,
         "flexibility": 156,
         "robustness": 118
       },
       "mental": {
-        "composure": 118,
-        "workRate": 118,
+        "composure": 99,
+        "workRate": 99,
         "leadership": 80,
-        "flair": 213,
-        "determination": 137,
+        "flair": 194,
+        "determination": 118,
         "aggression": 99,
-        "bravery": 118,
+        "bravery": 99,
         "stability": 99,
         "concentration": 80,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 42,
-        "offTheBall": 156,
-        "anticipation": 118,
-        "vision": 118,
+        "positioning": 99,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 99,
+        "vision": 99,
         "decisions": 99,
         "communication": 99,
         "gameReading": 99,
-        "tacticalDiscipline": 80,
-        "gameManagement": 61
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,14 +80,14 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 99,
+        "professionalism": 118,
         "versatility": 137,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 118,
-        "roleLearning": 99,
+        "roleLearning": 118,
         "consistency": 80,
-        "ambition": 137,
+        "ambition": 118,
         "bigGameTemperament": 99
       }
     },
@@ -94,13 +101,13 @@
       { "season": "2006/07", "club": "hellas-verona-1903", "apps": 12, "goals": 2 },
       { "season": "2007/08", "club": "us-triestina-calcio-1918-1918" },
       { "season": "2008/09", "club": "u-s-avellino-1912-1912", "apps": 7, "goals": 1 },
-      { "season": "2009/10", "clubName": "Atletico Roma F.C." },
-      { "season": "2010/11", "clubName": "Atletico Roma F.C." },
+      { "season": "2009/10", "clubName": "Atletico Roma F.C.", "apps": 21, "goals": 1 },
+      { "season": "2010/11", "clubName": "Atletico Roma F.C.", "apps": 25, "goals": 1 },
       { "season": "2011/12", "club": "latina-calcio-1932-1945" },
       { "season": "2012/13", "clubName": "U.S. Pergolettese 1932" },
       { "season": "2013/14", "club": "roma-1927" },
       { "season": "2013/14", "clubName": "Paganese Calcio 1926" },
-      { "season": "2014/15", "clubName": "Associazione Sportiva Dilettantistica Ilvamaddalena" }
+      { "season": "2014/15", "clubName": "Associazione Sportiva Dilettantistica Ilvamaddalena", "apps": 17, "goals": 2 }
     ]
   },
   "sources": [

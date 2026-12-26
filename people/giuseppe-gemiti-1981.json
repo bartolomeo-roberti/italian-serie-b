@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 175,
-    "primeYear": 2011,
+    "stature": 156,
+    "primeYear": 2010,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
+        "dribbling": 175,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 156,
         "longPassing": 156,
-        "crossing": 213,
+        "crossing": 194,
         "heading": 99,
-        "tackling": 194,
-        "sliding": 194
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 213,
+        "acceleration": 213,
         "agility": 175,
-        "balance": 175,
-        "strength": 156,
+        "balance": 156,
+        "strength": 118,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
-        "leadership": 156,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 137,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 175,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 137,
-        "anticipation": 175,
-        "vision": 156,
+        "anticipation": 156,
+        "vision": 137,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,19 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "1999/00", "clubName": "Eintracht Frankfurt II" },
       { "season": "2000/01", "clubName": "Eintracht Frankfurt", "apps": 3, "goals": 0 },
       { "season": "2001/02", "clubName": "Eintracht Frankfurt", "apps": 12, "goals": 0 },
       { "season": "2002/03", "club": "udinese-1896", "apps": 26, "goals": 0 },
@@ -94,12 +95,14 @@
       { "season": "2006/07", "club": "piacenza-1919", "apps": 35, "goals": 1 },
       { "season": "2007/08", "club": "piacenza-1919", "apps": 31, "goals": 1 },
       { "season": "2008/09", "club": "modena-f-c-1912", "apps": 30, "goals": 1 },
+      { "season": "2009/10", "club": "novara-calcio-1908" },
       { "season": "2010/11", "club": "novara-calcio-1908", "apps": 36, "goals": 0 },
       { "season": "2011/12", "club": "novara-calcio-1908", "apps": 34, "goals": 1 },
       { "season": "2012/13", "club": "us-livorno-1915-1915", "apps": 35, "goals": 0 },
       { "season": "2013/14", "club": "us-livorno-1915-1915", "apps": 10, "goals": 0 },
       { "season": "2014/15", "club": "us-livorno-1915-1915", "apps": 29, "goals": 0 },
-      { "season": "2015/16", "club": "ssc-bari-1908", "apps": 20, "goals": 0 }
+      { "season": "2015/16", "club": "ssc-bari-1908", "apps": 20, "goals": 0 },
+      { "season": "2016/17", "club": "us-cremonese-1903", "apps": 16, "goals": 0 }
     ]
   },
   "sources": [

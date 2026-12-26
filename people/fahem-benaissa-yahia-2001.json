@@ -5,22 +5,22 @@
   "appearance": { "height": 188 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
-    "foot": "right",
+    "mainPosition": "LDF",
+    "foot": "left",
     "stature": 80,
-    "primeYear": 2025,
+    "primeYear": 2024,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 99,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
@@ -28,36 +28,36 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 156,
-        "stamina": 156,
+        "strength": 137,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 118,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
-        "composure": 118,
+        "composure": 80,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 156,
+        "leadership": 61,
+        "flair": 99,
+        "determination": 137,
         "aggression": 137,
         "bravery": 137,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 80,
+        "positioning": 99,
+        "marking": 99,
         "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "anticipation": 99,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 118,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,19 +72,26 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 175,
-        "bigGameTemperament": 118
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 61
       }
     },
     "career": [
+      { "season": "2019/20", "clubName": "Reims Révélations" },
+      { "season": "2020/21", "clubName": "Reims Révélations" },
+      { "season": "2021/22", "clubName": "Reims Révélations", "apps": 20, "goals": 1 },
+      { "season": "2022/23", "clubName": "Lyon - La Duchère", "apps": 30, "goals": 2 },
+      { "season": "2023/24", "clubName": "Casa Pia AC" },
+      { "season": "2023/24", "clubName": "FC Villefranche-Beaujolais" },
+      { "season": "2024/25", "clubName": "Casa Pia AC", "apps": 8, "goals": 1 },
       { "season": "2025/26", "club": "mantova-1911-1911" }
     ]
   },

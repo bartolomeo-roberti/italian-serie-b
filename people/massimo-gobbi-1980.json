@@ -6,58 +6,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "left",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2008,
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 156,
-        "finishing": 99,
+        "finishing": 80,
         "longShots": 99,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 194,
         "heading": 99,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
-        "balance": 175,
-        "strength": 137,
+        "balance": 156,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 137,
+        "leadership": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 175,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 156,
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 137,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 213,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +76,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 194,
         "adaptability": 175,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 175,
         "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -104,7 +108,10 @@
       { "season": "2012/13", "club": "parma-1913", "apps": 34, "goals": 1 },
       { "season": "2013/14", "club": "parma-1913", "apps": 28, "goals": 1 },
       { "season": "2014/15", "club": "parma-1913", "apps": 33, "goals": 0 },
-      { "season": "2015/16", "club": "ac-chievoverona-1929", "apps": 34, "goals": 0 }
+      { "season": "2015/16", "club": "ac-chievoverona-1929", "apps": 34, "goals": 0 },
+      { "season": "2016/17", "club": "ac-chievoverona-1929", "apps": 30, "goals": 1 },
+      { "season": "2017/18", "club": "ac-chievoverona-1929", "apps": 24, "goals": 0 },
+      { "season": "2018/19", "club": "parma-1913", "apps": 16, "goals": 0 }
     ]
   },
   "sources": [

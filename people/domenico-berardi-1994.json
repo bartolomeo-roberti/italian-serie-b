@@ -14,58 +14,64 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "left",
     "stature": 232,
-    "primeYear": 2014,
+    "primeYear": 2020,
     "mainClub": "sassuolo-1920",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 213,
-        "finishing": 213,
-        "longShots": 213,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
-        "heading": 99,
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 232,
+        "longShots": 232,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 80,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 118,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 118
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 213,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 80,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 137,
-        "leadership": 137,
-        "flair": 213,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 194
+        "composure": 232,
+        "workRate": 175,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 194,
         "marking": 61,
-        "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 137,
-        "gameManagement": 156
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 213,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -80,16 +86,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -99,7 +105,16 @@
       { "season": "2014/15", "club": "juventus-1897" },
       { "season": "2014/15", "club": "sassuolo-1920", "apps": 32, "goals": 15 },
       { "season": "2015/16", "club": "sassuolo-1920", "apps": 29, "goals": 7 },
-      { "season": "2024/25", "club": "sassuolo-1920", "apps": 29, "goals": 6 }
+      { "season": "2016/17", "club": "sassuolo-1920", "apps": 21, "goals": 5 },
+      { "season": "2017/18", "club": "sassuolo-1920", "apps": 31, "goals": 4 },
+      { "season": "2018/19", "club": "sassuolo-1920", "apps": 35, "goals": 8 },
+      { "season": "2019/20", "club": "sassuolo-1920", "apps": 31, "goals": 14 },
+      { "season": "2020/21", "club": "sassuolo-1920", "apps": 30, "goals": 17 },
+      { "season": "2021/22", "club": "sassuolo-1920", "apps": 33, "goals": 15 },
+      { "season": "2022/23", "club": "sassuolo-1920", "apps": 26, "goals": 12 },
+      { "season": "2023/24", "club": "sassuolo-1920", "apps": 17, "goals": 9 },
+      { "season": "2024/25", "club": "sassuolo-1920", "apps": 29, "goals": 6 },
+      { "season": "2025/26", "club": "sassuolo-1920", "apps": 26, "goals": 8 }
     ]
   },
   "sources": [

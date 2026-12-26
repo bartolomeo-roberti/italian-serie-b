@@ -5,42 +5,42 @@
   "appearance": { "height": 174 },
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
-    "foot": "left",
-    "stature": 194,
-    "primeYear": 1969,
+    "mainPosition": "CDF",
+    "foot": "right",
+    "stature": 175,
+    "primeYear": 1970,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 42,
-        "longShots": 61,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 175,
-        "heading": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
+        "workRate": 156,
         "leadership": 156,
-        "flair": 80,
-        "determination": 194,
+        "flair": 118,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 175,
@@ -50,7 +50,7 @@
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 194,
         "vision": 137,
         "decisions": 175,
@@ -72,22 +72,23 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 175,
+        "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 194
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
       }
     },
     "career": [
       { "season": "1963/64", "club": "venezia-1907", "apps": 14, "goals": 0 },
       { "season": "1964/65", "club": "venezia-1907", "apps": 28, "goals": 0 },
       { "season": "1965/66", "club": "hellas-verona-1903", "apps": 25, "goals": 1 },
+      { "season": "1966/67", "club": "venezia-1907", "apps": 32, "goals": 0 },
       { "season": "1967/68", "club": "acf-fiorentina-1926", "apps": 22, "goals": 1 },
       { "season": "1968/69", "club": "acf-fiorentina-1926", "apps": 29, "goals": 0 },
       { "season": "1969/70", "club": "cagliari-1920", "apps": 8, "goals": 0 },
@@ -100,7 +101,7 @@
       { "season": "1976/77", "club": "pescara-1936", "apps": 19, "goals": 0 },
       { "season": "1977/78", "club": "pescara-1936", "apps": 17, "goals": 0 },
       { "season": "1978/79", "club": "pescara-1936", "apps": 28, "goals": 0 },
-      { "season": "1979/80", "clubName": "A.S.D. Mestrina 1929" }
+      { "season": "1979/80", "clubName": "A.S.D. Mestrina 1929", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

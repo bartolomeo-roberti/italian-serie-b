@@ -7,21 +7,21 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2019,
+    "stature": 175,
+    "primeYear": 2015,
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 99,
+        "ballControl": 137,
+        "dribbling": 80,
+        "finishing": 137,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
@@ -30,34 +30,34 @@
         "balance": 156,
         "strength": 194,
         "stamina": 175,
-        "elevation": 194,
+        "elevation": 213,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 194
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 175,
-        "leadership": 156,
-        "flair": 80,
-        "determination": 194,
+        "leadership": 194,
+        "flair": 118,
+        "determination": 213,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
-        "concentration": 194,
-        "thinkingSpeed": 137
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 99,
+        "marking": 194,
+        "offTheBall": 137,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 194,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -98,6 +98,9 @@
       { "season": "2019/20", "club": "ascoli-calcio-1898-fc-1898", "apps": 29, "goals": 1 },
       { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898", "apps": 33, "goals": 1 },
       { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 26, "goals": 1 },
+      { "season": "2022/23", "club": "pescara-1936", "apps": 34, "goals": 3 },
+      { "season": "2023/24", "club": "pescara-1936", "apps": 33, "goals": 0 },
+      { "season": "2024/25", "club": "pescara-1936", "apps": 34, "goals": 4 },
       { "season": "2025/26", "club": "pescara-1936", "apps": 21, "goals": 0 }
     ]
   },

@@ -12,52 +12,52 @@
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 118,
-        "finishing": 232,
+        "finishing": 213,
         "longShots": 156,
-        "shortPassing": 137,
+        "shortPassing": 118,
         "longPassing": 80,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 61,
-        "sliding": 118
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
-        "balance": 175,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
         "reactions": 194,
-        "flexibility": 156,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
+        "composure": 156,
         "workRate": 175,
         "leadership": 137,
-        "flair": 137,
-        "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
-        "marking": 42,
-        "offTheBall": 213,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 194,
-        "vision": 137,
-        "decisions": 175,
+        "vision": 80,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,22 +72,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2002/03", "club": "aurora-pro-patria-1919-1919" },
-      { "season": "2002/03", "clubName": "A.C. Castellettese" },
-      { "season": "2004/05", "clubName": "F.C. Vittoria" },
+      { "season": "2002/03", "clubName": "A.C. Castellettese", "apps": 17, "goals": 6 },
+      { "season": "2004/05", "clubName": "F.C. Vittoria", "apps": 25, "goals": 10 },
       { "season": "2004/05", "clubName": "Inter Milan" },
       { "season": "2005/06", "clubName": "San Marino Calcio", "apps": 29, "goals": 11 },
       { "season": "2005/06", "clubName": "Inter Milan" },
@@ -96,7 +96,7 @@
       { "season": "2008/09", "club": "treviso-f-b-c-1993-1909", "apps": 18, "goals": 1 },
       { "season": "2009/10", "club": "s-c-ravenna-sport-1913", "apps": 32, "goals": 14 },
       { "season": "2010/11", "club": "as-cittadella-1973", "apps": 39, "goals": 23 },
-      { "season": "2011/12", "club": "brescia-1911" },
+      { "season": "2011/12", "club": "brescia-1911", "apps": 17, "goals": 4 },
       { "season": "2011/12", "club": "u-c-sampdoria-1946", "apps": 17, "goals": 2 },
       { "season": "2012/13", "club": "us-grosseto-1912-1912", "apps": 17, "goals": 7 },
       { "season": "2012/13", "club": "novara-calcio-1908", "apps": 10, "goals": 0 },
@@ -105,7 +105,19 @@
       { "season": "2013/14", "clubName": "FCSB", "apps": 25, "goals": 10 },
       { "season": "2014/15", "club": "u-c-sampdoria-1946" },
       { "season": "2014/15", "clubName": "SD Eibar", "apps": 28, "goals": 5 },
-      { "season": "2015/16", "clubName": "Western Sydney Wanderers FC", "apps": 12, "goals": 2 }
+      { "season": "2015/16", "clubName": "Western Sydney Wanderers FC", "apps": 12, "goals": 2 },
+      { "season": "2016/17", "clubName": "Córdoba CF", "apps": 28, "goals": 4 },
+      { "season": "2016/17", "clubName": "Shaoxing Keqiao Yuejia" },
+      { "season": "2017/18", "club": "ternana-calcio-1925", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "clubName": "Córdoba CF", "apps": 35, "goals": 12 },
+      { "season": "2019/20", "clubName": "Córdoba CF" },
+      { "season": "2019/20", "clubName": "Rayo Vallecano", "apps": 15, "goals": 1 },
+      { "season": "2020/21", "clubName": "Córdoba CF", "apps": 17, "goals": 4 },
+      { "season": "2021/22", "club": "a-c-r-messina-1900", "apps": 11, "goals": 2 },
+      { "season": "2021/22", "clubName": "Paganese Calcio 1926", "apps": 16, "goals": 4 },
+      { "season": "2022/23", "clubName": "Giugliano Calcio 1928", "apps": 31, "goals": 5 },
+      { "season": "2023/24", "club": "cavese-1919-1919", "apps": 7, "goals": 1 },
+      { "season": "2024/25", "clubName": "AC Virtus Acquaviva", "apps": 6, "goals": 1 }
     ]
   },
   "sources": [

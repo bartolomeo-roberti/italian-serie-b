@@ -12,24 +12,24 @@
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 137,
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 213,
         "longPassing": 175,
         "crossing": 137,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 194,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
@@ -38,25 +38,25 @@
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 137,
+        "leadership": 156,
+        "flair": 118,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 137,
-        "offTheBall": 137,
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 213,
-        "decisions": 175,
+        "vision": 175,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,13 +72,13 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
@@ -87,13 +87,13 @@
     "career": [
       { "season": "1960/61", "club": "vigevano-calcio-1921" },
       { "season": "1961/62", "club": "vigevano-calcio-1921" },
-      { "season": "1962/63", "club": "palermo-1900" },
+      { "season": "1962/63", "club": "palermo-1900", "apps": 16, "goals": 1 },
       { "season": "1963/64", "club": "palermo-1900", "apps": 32, "goals": 1 },
       { "season": "1964/65", "club": "ac-monza-1912", "apps": 24, "goals": 1 },
       { "season": "1965/66", "club": "ac-monza-1912", "apps": 34, "goals": 5 },
-      { "season": "1966/67", "club": "ac-monza-1912" },
+      { "season": "1966/67", "club": "ac-monza-1912", "apps": 22, "goals": 4 },
       { "season": "1967/68", "club": "ac-monza-1912", "apps": 7, "goals": 0 },
-      { "season": "1968/69", "club": "us-cremonese-1903" }
+      { "season": "1968/69", "club": "us-cremonese-1903", "apps": 26, "goals": 2 }
     ]
   },
   "sources": [

@@ -8,54 +8,54 @@
     "mainPosition": "CDM",
     "foot": "right",
     "stature": 99,
-    "primeYear": 2014,
+    "primeYear": 2017,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 80,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 137,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
         "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 156,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
-        "determination": 156,
+        "determination": 175,
         "aggression": 175,
         "bravery": 175,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 175,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -76,22 +76,29 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2008/09", "clubName": "Envigado FC", "apps": 4, "goals": 0 },
       { "season": "2009/10", "clubName": "Envigado Fútbol Club", "apps": 11, "goals": 0 },
       { "season": "2010/11", "clubName": "Envigado Fútbol Club", "apps": 18, "goals": 0 },
       { "season": "2011/12", "clubName": "Envigado Fútbol Club", "apps": 32, "goals": 1 },
       { "season": "2012/13", "clubName": "Envigado Fútbol Club" },
       { "season": "2013/14", "club": "us-livorno-1915-1915", "apps": 7, "goals": 0 },
       { "season": "2014/15", "club": "us-livorno-1915-1915", "apps": 14, "goals": 0 },
-      { "season": "2015/16", "clubName": "Envigado Fútbol Club", "apps": 15, "goals": 0 }
+      { "season": "2015/16", "clubName": "Envigado Fútbol Club", "apps": 15, "goals": 0 },
+      { "season": "2016/17", "clubName": "CD América de Cali", "apps": 22, "goals": 0 },
+      { "season": "2017/18", "clubName": "CD América de Cali", "apps": 18, "goals": 0 },
+      { "season": "2018/19", "clubName": "CD América de Cali" },
+      { "season": "2018/19", "clubName": "Avaí FC", "apps": 11, "goals": 0 },
+      { "season": "2019/20", "clubName": "Rionegro Águilas" },
+      { "season": "2021/22", "clubName": "Internacional de Palmira", "apps": 10, "goals": 0 }
     ]
   },
   "sources": [

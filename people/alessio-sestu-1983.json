@@ -6,21 +6,26 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "RAM",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2011,
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 213,
-        "finishing": 137,
-        "longShots": 156,
+        "dribbling": 194,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 194,
-        "heading": 99,
-        "tackling": 99,
+        "heading": 80,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
@@ -29,19 +34,19 @@
         "agility": 194,
         "balance": 156,
         "strength": 118,
-        "stamina": 156,
+        "stamina": 194,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 118,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 194,
         "determination": 175,
-        "aggression": 118,
+        "aggression": 137,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
@@ -72,13 +77,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
@@ -94,14 +99,18 @@
       { "season": "2006/07", "club": "treviso-f-b-c-1993-1909" },
       { "season": "2006/07", "club": "u-s-salernitana-1919-1919", "apps": 30, "goals": 8 },
       { "season": "2007/08", "club": "u-s-avellino-1912-1912", "apps": 39, "goals": 1 },
-      { "season": "2008/09", "club": "u-s-avellino-1912-1912" },
+      { "season": "2008/09", "club": "u-s-avellino-1912-1912", "apps": 17, "goals": 1 },
       { "season": "2009/10", "club": "lr-vicenza-1902" },
       { "season": "2010/11", "club": "siena-fc-1904", "apps": 36, "goals": 4 },
       { "season": "2011/12", "club": "siena-fc-1904", "apps": 5, "goals": 0 },
       { "season": "2012/13", "club": "siena-fc-1904", "apps": 28, "goals": 1 },
       { "season": "2013/14", "club": "ac-chievoverona-1929" },
       { "season": "2014/15", "club": "brescia-1911", "apps": 33, "goals": 5 },
-      { "season": "2015/16", "club": "virtus-entella-1914", "apps": 32, "goals": 1 }
+      { "season": "2015/16", "club": "virtus-entella-1914", "apps": 32, "goals": 1 },
+      { "season": "2016/17", "club": "us-alessandria-calcio-1912-1912", "apps": 17, "goals": 0 },
+      { "season": "2017/18", "club": "us-alessandria-calcio-1912-1912", "apps": 31, "goals": 2 },
+      { "season": "2018/19", "club": "piacenza-1919", "apps": 32, "goals": 2 },
+      { "season": "2019/20", "club": "piacenza-1919", "apps": 24, "goals": 0 }
     ]
   },
   "sources": [

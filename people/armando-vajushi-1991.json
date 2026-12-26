@@ -4,11 +4,18 @@
   "nationality": "ALB",
   "appearance": { "height": 180 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LMF", "level": 2 },
+      { "position": "RMF", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 99,
-    "primeYear": 2013,
+    "primeYear": 2014,
     "mainClub": "fc-pro-vercelli-1892-1892",
     "attributes": {
       "technical": {
@@ -16,48 +23,48 @@
         "dribbling": 213,
         "finishing": 156,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 156,
-        "heading": 61,
-        "tackling": 42,
-        "sliding": 42
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 118
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 213,
         "agility": 194,
         "balance": 156,
         "strength": 80,
-        "stamina": 118,
-        "elevation": 80,
+        "stamina": 137,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 99
+        "flexibility": 175,
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
         "workRate": 118,
-        "leadership": 80,
-        "flair": 213,
+        "leadership": 118,
+        "flair": 194,
         "determination": 137,
-        "aggression": 61,
-        "bravery": 80,
+        "aggression": 118,
+        "bravery": 118,
         "stability": 118,
-        "concentration": 99,
+        "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 118,
-        "marking": 42,
+        "marking": 61,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 156,
-        "decisions": 118,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,24 +79,25 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 118,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 118,
         "roleLearning": 118,
-        "consistency": 99,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2009/10", "clubName": "KS Vllaznia Shkodër" },
-      { "season": "2010/11", "clubName": "KS Vllaznia Shkodër" },
+      { "season": "2009/10", "clubName": "KS Vllaznia Shkodër", "apps": 9, "goals": 0 },
+      { "season": "2010/11", "clubName": "KS Vllaznia Shkodër", "apps": 32, "goals": 3 },
       { "season": "2011/12", "clubName": "KS Vllaznia Shkodër" },
       { "season": "2012/13", "clubName": "FC Lovech", "apps": 30, "goals": 9 },
       { "season": "2013/14", "clubName": "FC Lovech", "apps": 30, "goals": 10 },
+      { "season": "2014/15", "clubName": "Lovech" },
       { "season": "2015/16", "club": "us-livorno-1915-1915", "apps": 22, "goals": 0 },
       { "season": "2016/17", "club": "fc-pro-vercelli-1892-1892", "apps": 9, "goals": 1 },
       { "season": "2017/18", "club": "u-s-avellino-1912-1912", "apps": 9, "goals": 1 },

@@ -5,57 +5,60 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 118,
-    "primeYear": 1950,
+    "stature": 156,
+    "primeYear": 1948,
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 213,
-        "longShots": 175,
+        "longShots": 213,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 137,
+        "crossing": 118,
         "heading": 118,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
-        "strength": 118,
-        "stamina": 137,
+        "strength": 137,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 99,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 213,
+        "flair": 175,
         "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 156,
         "concentration": 137,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 61,
         "offTheBall": 213,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 156,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,13 +75,13 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -87,7 +90,7 @@
       { "season": "1936/37", "clubName": "A.S.D. Biellese 1902" },
       { "season": "1937/38", "club": "juventus-1897" },
       { "season": "1947/48", "clubName": "Associazione Sportiva Dilettantistica Fossano Calcio" },
-      { "season": "1948/49", "club": "parma-1913" },
+      { "season": "1948/49", "club": "parma-1913", "apps": 33, "goals": 14 },
       { "season": "1949/50", "club": "catania-1908", "apps": 22, "goals": 5 },
       { "season": "1950/51", "club": "catania-1908", "apps": 24, "goals": 6 },
       { "season": "1951/52", "club": "ssd-citta-di-acireale-1946-1946" },

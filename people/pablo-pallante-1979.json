@@ -7,28 +7,28 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2007,
+    "stature": 99,
+    "primeYear": 2009,
     "mainClub": "gallipoli-calcio",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
+        "dribbling": 61,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 99,
+        "agility": 118,
         "balance": 156,
-        "strength": 194,
+        "strength": 213,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
@@ -39,7 +39,7 @@
         "composure": 137,
         "workRate": 156,
         "leadership": 137,
-        "flair": 61,
+        "flair": 118,
         "determination": 175,
         "aggression": 175,
         "bravery": 194,
@@ -48,14 +48,14 @@
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 61,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 80,
-        "decisions": 118,
+        "vision": 118,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -74,11 +74,11 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 137,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 137
@@ -99,9 +99,9 @@
       { "season": "2009/10", "club": "gallipoli-calcio", "apps": 17, "goals": 1 },
       { "season": "2010/11", "clubName": "C.A. Cerro" },
       { "season": "2011/12", "clubName": "Cobresal", "apps": 14, "goals": 3 },
-      { "season": "2012/13", "clubName": "C.A. Cerro" },
+      { "season": "2012/13", "clubName": "C.A. Cerro", "apps": 14, "goals": 1 },
       { "season": "2013/14", "clubName": "Miramar Misiones", "apps": 24, "goals": 2 },
-      { "season": "2014/15", "clubName": "C.S.D. Villa Española" }
+      { "season": "2014/15", "clubName": "C.S.D. Villa Española", "apps": 13, "goals": 0 }
     ]
   },
   "sources": [

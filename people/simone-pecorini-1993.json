@@ -12,52 +12,52 @@
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 118,
         "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 118,
-        "tackling": 156,
+        "longPassing": 99,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 175,
         "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
-        "balance": 156,
+        "balance": 137,
         "strength": 137,
-        "stamina": 194,
-        "elevation": 137,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
+        "composure": 99,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 118,
+        "flair": 99,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 118,
+        "positioning": 99,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 99,
         "decisions": 118,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,13 +74,13 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -94,7 +94,13 @@
       { "season": "2015/16", "club": "ascoli-calcio-1898-fc-1898", "apps": 24, "goals": 1 },
       { "season": "2016/17", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "2016/17", "club": "virtus-entella-1914" },
-      { "season": "2017/18", "club": "u-s-avellino-1912-1912", "apps": 9, "goals": 0 }
+      { "season": "2017/18", "club": "u-s-avellino-1912-1912", "apps": 9, "goals": 0 },
+      { "season": "2018/19", "clubName": "AC Cuneo 1905 Olmo" },
+      { "season": "2019/20", "clubName": "SS Monopoli 1966", "apps": 14, "goals": 0 },
+      { "season": "2020/21", "club": "pro-sesto-1913-1913", "apps": 32, "goals": 3 },
+      { "season": "2021/22", "club": "pro-sesto-1913-1913", "apps": 31, "goals": 3 },
+      { "season": "2022/23", "club": "calcio-lecco-1912-1912", "apps": 8, "goals": 0 },
+      { "season": "2023/24", "clubName": "Sant'Angelo", "apps": 9, "goals": 1 }
     ]
   },
   "sources": [

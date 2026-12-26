@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 80,
-    "primeYear": 2023,
+    "stature": 61,
+    "primeYear": 2021,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 118,
-        "finishing": 23,
-        "longShots": 23,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 99,
-        "heading": 61,
-        "tackling": 99,
-        "sliding": 99
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 175,
         "balance": 137,
         "strength": 137,
-        "stamina": 175,
+        "stamina": 213,
         "elevation": 137,
         "reactions": 118,
-        "flexibility": 175,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 80,
+        "composure": 99,
         "workRate": 175,
-        "leadership": 61,
+        "leadership": 80,
         "flair": 99,
-        "determination": 156,
-        "aggression": 137,
+        "determination": 137,
+        "aggression": 118,
         "bravery": 137,
-        "stability": 99,
-        "concentration": 80,
-        "thinkingSpeed": 99
+        "stability": 118,
+        "concentration": 99,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 80,
+        "positioning": 118,
+        "marking": 99,
         "offTheBall": 99,
-        "anticipation": 80,
-        "vision": 80,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 61
+        "anticipation": 99,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +72,27 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 80,
+        "roleLearning": 137,
+        "consistency": 99,
         "ambition": 137,
         "bigGameTemperament": 80
       }
     },
     "career": [
-      { "season": "2023/24", "club": "ascoli-calcio-1898-fc-1898" }
+      { "season": "2019/20", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2020/21", "club": "ac-carpi-1909" },
+      { "season": "2020/21", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2021/22", "club": "unione-sportiva-catanzaro-1927", "apps": 23, "goals": 0 },
+      { "season": "2022/23", "club": "torino", "apps": 2, "goals": 0 },
+      { "season": "2023/24", "club": "ascoli-calcio-1898-fc-1898" },
+      { "season": "2024/25", "clubName": "FK Radnicki Nis" },
+      { "season": "2025/26", "clubName": "FC Villefranche-Beaujolais" }
     ]
   },
   "sources": [

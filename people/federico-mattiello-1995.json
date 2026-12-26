@@ -5,59 +5,59 @@
   "appearance": { "height": 182 },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
-    "foot": "right",
-    "stature": 61,
-    "primeYear": 2014,
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 2017,
     "mainClub": "us-alessandria-calcio-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 137,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 194,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 156,
-        "strength": 137,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 99,
-        "reactions": 137,
-        "flexibility": 156,
-        "robustness": 80
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 61
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 156,
-        "leadership": 80,
-        "flair": 118,
-        "determination": 137,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 99,
+        "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 99,
-        "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 99,
-        "decisions": 118,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "positioning": 137,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,21 +73,26 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 118,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
         "injuryResistance": 61,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 80,
-        "ambition": 137,
-        "bigGameTemperament": 99
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2014/15", "club": "juventus-1897" },
       { "season": "2015/16", "club": "ac-chievoverona-1929", "apps": 1, "goals": 0 },
-      { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912" }
+      { "season": "2017/18", "club": "spal-1907", "apps": 29, "goals": 0 },
+      { "season": "2018/19", "club": "bologna-1909", "apps": 17, "goals": 1 },
+      { "season": "2019/20", "club": "cagliari-1920", "apps": 18, "goals": 0 },
+      { "season": "2020/21", "club": "spezia-calcio-1906", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "2022/23", "clubName": "Go Ahead Eagles" }
     ]
   },
   "sources": [

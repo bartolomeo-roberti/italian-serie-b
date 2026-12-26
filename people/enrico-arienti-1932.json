@@ -11,52 +11,52 @@
     "mainClub": "calcio-lecco-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 99,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 213,
-        "longPassing": 213,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 156
+        "longShots": 61,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
-        "strength": 156,
-        "stamina": 194,
+        "strength": 175,
+        "stamina": 213,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 118,
+        "flair": 80,
         "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
+        "marking": 156,
+        "offTheBall": 99,
         "anticipation": 156,
-        "vision": 175,
+        "vision": 118,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,30 +72,30 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
+        "professionalism": 156,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1952/53", "clubName": "FC Chiasso" },
-      { "season": "1953/54", "clubName": "FC Chiasso" },
-      { "season": "1954/55", "clubName": "FC Chiasso" },
-      { "season": "1955/56", "clubName": "FC Chiasso" },
-      { "season": "1956/57", "clubName": "FC Chiasso" },
+      { "season": "1952/53", "clubName": "FC Chiasso", "apps": 6, "goals": 0 },
+      { "season": "1953/54", "clubName": "FC Chiasso", "apps": 13, "goals": 2 },
+      { "season": "1954/55", "clubName": "FC Chiasso", "apps": 8, "goals": 1 },
+      { "season": "1955/56", "clubName": "FC Chiasso", "apps": 16, "goals": 3 },
+      { "season": "1956/57", "clubName": "FC Chiasso", "apps": 25, "goals": 9 },
       { "season": "1957/58", "club": "calcio-lecco-1912-1912", "apps": 10, "goals": 0 },
       { "season": "1958/59", "club": "calcio-lecco-1912-1912", "apps": 36, "goals": 0 },
       { "season": "1959/60", "club": "calcio-lecco-1912-1912", "apps": 37, "goals": 0 },
-      { "season": "1960/61", "club": "calcio-lecco-1912-1912" },
+      { "season": "1960/61", "club": "calcio-lecco-1912-1912", "apps": 24, "goals": 1 },
       { "season": "1961/62", "club": "calcio-padova-1910" },
       { "season": "1962/63", "club": "calcio-padova-1910", "apps": 24, "goals": 1 },
-      { "season": "1963/64", "club": "as-reggina-1914-1914" }
+      { "season": "1963/64", "club": "as-reggina-1914-1914", "apps": 13, "goals": 1 }
     ]
   },
   "sources": [

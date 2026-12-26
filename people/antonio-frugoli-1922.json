@@ -4,59 +4,59 @@
   "nationality": "ITA",
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 80,
-    "primeYear": 1948,
+    "stature": 118,
+    "primeYear": 1949,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 118,
-        "strength": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 156,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 118,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 118,
         "workRate": 213,
         "leadership": 118,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 175,
-        "stability": 118,
-        "concentration": 118,
+        "flair": 61,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 118,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
         "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -71,16 +71,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
         "adaptability": 118,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -90,9 +90,9 @@
       { "season": "1942/43", "club": "ssd-savoia-1908-fc-1908" },
       { "season": "1943/44", "club": "lucchese-1905-1905" },
       { "season": "1945/46", "club": "pistoiese-fc-1921" },
-      { "season": "1946/47", "club": "pistoiese-fc-1921" },
-      { "season": "1947/48", "club": "pistoiese-fc-1921" },
-      { "season": "1948/49", "club": "pescara-1936" },
+      { "season": "1946/47", "club": "pistoiese-fc-1921", "apps": 21, "goals": 0 },
+      { "season": "1947/48", "club": "pistoiese-fc-1921", "apps": 9, "goals": 0 },
+      { "season": "1948/49", "club": "pescara-1936", "apps": 35, "goals": 0 },
       { "season": "1949/50", "club": "pescara-1936" },
       { "season": "1950/51", "club": "siena-fc-1904" }
     ]

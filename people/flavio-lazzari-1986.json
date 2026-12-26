@@ -6,58 +6,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 2013,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 194,
+        "longShots": 213,
+        "shortPassing": 213,
         "longPassing": 175,
         "crossing": 156,
-        "heading": 80,
-        "tackling": 118,
+        "heading": 99,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
         "pace": 137,
-        "acceleration": 156,
-        "agility": 175,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
-        "strength": 99,
+        "strength": 118,
         "stamina": 156,
         "elevation": 118,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 156,
-        "leadership": 137,
-        "flair": 213,
-        "determination": 175,
+        "leadership": 118,
+        "flair": 156,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 194
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 80,
-        "offTheBall": 175,
-        "anticipation": 175,
-        "vision": 213,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,15 +76,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -100,7 +103,11 @@
       { "season": "2013/14", "club": "novara-calcio-1908", "apps": 32, "goals": 3 },
       { "season": "2014/15", "club": "pescara-1936", "apps": 10, "goals": 1 },
       { "season": "2015/16", "club": "novara-calcio-1908" },
-      { "season": "2016/17", "club": "ascoli-calcio-1898-fc-1898", "apps": 11, "goals": 0 }
+      { "season": "2016/17", "club": "ascoli-calcio-1898-fc-1898", "apps": 11, "goals": 0 },
+      { "season": "2017/18", "clubName": "ASD Fondi Calcio", "apps": 22, "goals": 4 },
+      { "season": "2018/19", "clubName": "Vis Pesaro 1898", "apps": 28, "goals": 6 },
+      { "season": "2019/20", "clubName": "Vis Pesaro 1898", "apps": 14, "goals": 2 },
+      { "season": "2020/21", "clubName": "Vis Pesaro 1898", "apps": 11, "goals": 3 }
     ]
   },
   "sources": [

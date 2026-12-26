@@ -8,56 +8,56 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2013,
+    "primeYear": 2019,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 156,
+        "shortPassing": 118,
+        "longPassing": 118,
         "crossing": 80,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 137,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 137
+        "flexibility": 99,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 156,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 61,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 194,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 213,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
         "offTheBall": 80,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,34 +72,39 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2007/08", "clubName": "Egaleo F.C." },
-      { "season": "2009/10", "clubName": "Egaleo F.C." },
+      { "season": "2007/08", "clubName": "Egaleo F.C.", "apps": 19, "goals": 1 },
+      { "season": "2008/09", "clubName": "Ilysiakos FC", "apps": 22, "goals": 0 },
+      { "season": "2009/10", "clubName": "Egaleo F.C.", "apps": 12, "goals": 0 },
       { "season": "2010/11", "clubName": "A.O. Kavalas (association football)" },
       { "season": "2011/12", "clubName": "Panionios F.C." },
-      { "season": "2012/13", "clubName": "Panionios F.C." },
-      { "season": "2013/14", "clubName": "Panionios F.C." },
-      { "season": "2014/15", "clubName": "Olympiacos F.C." },
+      { "season": "2012/13", "clubName": "Panionios F.C.", "apps": 25, "goals": 0 },
+      { "season": "2013/14", "clubName": "Panionios F.C.", "apps": 30, "goals": 0 },
+      { "season": "2014/15", "clubName": "Olympiacos F.C.", "apps": 18, "goals": 2 },
       { "season": "2015/16", "clubName": "Olympiacos F.C." },
       { "season": "2016/17", "clubName": "SK Sturm Graz" },
       { "season": "2017/18", "clubName": "Heart of Midlothian F.C." },
       { "season": "2017/18", "clubName": "Panathinaikos F.C." },
+      { "season": "2018/19", "clubName": "SK Sturm Graz", "apps": 19, "goals": 0 },
+      { "season": "2019/20", "clubName": "SK Sturm Graz", "apps": 28, "goals": 1 },
       { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898", "apps": 15, "goals": 0 },
       { "season": "2021/22", "club": "ascoli-calcio-1898-fc-1898", "apps": 15, "goals": 0 },
       { "season": "2022/23", "clubName": "Apollon Limassol FC" },
-      { "season": "2023/24", "clubName": "Panserraikos F.C." }
+      { "season": "2023/24", "clubName": "Panserraikos F.C.", "apps": 10, "goals": 0 },
+      { "season": "2024/25", "clubName": "Panionios FC", "apps": 13, "goals": 1 },
+      { "season": "2025/26", "clubName": "Panionios FC", "apps": 16, "goals": 1 }
     ]
   },
   "sources": [

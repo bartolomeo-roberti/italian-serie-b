@@ -5,59 +5,62 @@
   "appearance": { "height": 174 },
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 80,
+    "stature": 99,
     "primeYear": 2008,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
+        "ballControl": 175,
+        "dribbling": 232,
         "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 137,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 118,
         "heading": 61,
         "tackling": 61,
-        "sliding": 118
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 156,
-        "strength": 118,
+        "agility": 213,
+        "balance": 137,
+        "strength": 80,
         "stamina": 118,
-        "elevation": 118,
-        "reactions": 156,
+        "elevation": 99,
+        "reactions": 137,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 80
       },
       "mental": {
-        "composure": 118,
-        "workRate": 118,
-        "leadership": 118,
-        "flair": 213,
-        "determination": 118,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 156
+        "composure": 80,
+        "workRate": 80,
+        "leadership": 61,
+        "flair": 232,
+        "determination": 99,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 61,
+        "concentration": 80,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 80,
+        "communication": 99,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +75,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
+        "naturalFitness": 118,
+        "professionalism": 80,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 80,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 80
       }
     },
     "career": [
@@ -100,8 +103,10 @@
       { "season": "2013/14", "clubName": "FC Viktoria Köln" },
       { "season": "2013/14", "clubName": "FC Atyrau" },
       { "season": "2013/14", "clubName": "Hapoel Acre F.C." },
-      { "season": "2015/16", "clubName": "PFC Beroe Stara Zagora" },
-      { "season": "2016/17", "clubName": "FK Jonava" }
+      { "season": "2014/15", "clubName": "Beroe " },
+      { "season": "2015/16", "clubName": "PFC Beroe Stara Zagora", "apps": 13, "goals": 0 },
+      { "season": "2016/17", "clubName": "FK Jonava" },
+      { "season": "2017/18", "clubName": "Vereya Stara Zagora" }
     ]
   },
   "sources": [

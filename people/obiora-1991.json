@@ -12,57 +12,60 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 118,
-    "primeYear": 2014,
+    "primeYear": 2021,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
         "crossing": 80,
-        "heading": 175,
+        "heading": 137,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 156,
         "strength": 213,
-        "stamina": 194,
-        "elevation": 194,
+        "stamina": 213,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
-        "leadership": 118,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 118,
-        "determination": 194,
+        "determination": 175,
         "aggression": 194,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 175,
+        "marking": 156,
         "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -81,11 +84,11 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 118
       }
@@ -102,8 +105,15 @@
       { "season": "2013/14", "clubName": "CFR Cluj" },
       { "season": "2014/15", "clubName": "Córdoba CF" },
       { "season": "2014/15", "clubName": "Associação Académica de Coimbra – O.A.F." },
+      { "season": "2015/16", "clubName": "Académica Coimbra", "apps": 11, "goals": 1 },
       { "season": "2016/17", "clubName": "Levadiakos F.C." },
-      { "season": "2017/18", "clubName": "Levadiakos F.C." }
+      { "season": "2017/18", "clubName": "Levadiakos F.C.", "apps": 13, "goals": 0 },
+      { "season": "2018/19", "clubName": "Boavista FC", "apps": 15, "goals": 3 },
+      { "season": "2019/20", "clubName": "Boavista FC" },
+      { "season": "2021/22", "clubName": "GD Chaves", "apps": 25, "goals": 0 },
+      { "season": "2022/23", "clubName": "GD Chaves", "apps": 12, "goals": 1 },
+      { "season": "2024/25", "clubName": "Académica Coimbra", "apps": 12, "goals": 0 },
+      { "season": "2025/26", "clubName": "Anadia FC", "apps": 18, "goals": 2 }
     ]
   },
   "sources": [

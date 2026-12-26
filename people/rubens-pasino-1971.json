@@ -6,58 +6,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 2001,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
+        "ballControl": 194,
+        "dribbling": 175,
         "finishing": 213,
         "longShots": 213,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 156,
-        "strength": 156,
-        "stamina": 194,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
+        "workRate": 156,
         "leadership": 156,
-        "flair": 156,
-        "determination": 194,
-        "aggression": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 137,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 118,
-        "offTheBall": 175,
+        "positioning": 156,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 156,
+        "vision": 194,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +75,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -89,7 +92,7 @@
       { "season": "1990/91", "club": "juventus-1897" },
       { "season": "1991/92", "club": "juventus-1897" },
       { "season": "1992/93", "club": "calcio-lecco-1912-1912", "apps": 31, "goals": 7 },
-      { "season": "1993/94", "clubName": "U.S. Pergolettese 1932" },
+      { "season": "1993/94", "clubName": "U.S. Pergolettese 1932", "apps": 24, "goals": 9 },
       { "season": "1994/95", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "1995/96", "club": "as-reggina-1914-1914", "apps": 37, "goals": 6 },
       { "season": "1996/97", "club": "as-reggina-1914-1914", "apps": 34, "goals": 2 },
@@ -102,7 +105,7 @@
       { "season": "2003/04", "club": "ssc-napoli-1926", "apps": 22, "goals": 1 },
       { "season": "2004/05", "club": "modena-f-c-1912", "apps": 11, "goals": 0 },
       { "season": "2005/06", "club": "pisa-sc-1909" },
-      { "season": "2006/07", "club": "ac-monza-1912" },
+      { "season": "2006/07", "club": "ac-monza-1912", "apps": 10, "goals": 2 },
       { "season": "2007/08", "clubName": "A.S.D. Boca Pietri" },
       { "season": "2007/08", "clubName": "Pol. Virtus Castelfranco Calcio" },
       { "season": "2008/09", "clubName": "Pol. Virtus Castelfranco Calcio" }

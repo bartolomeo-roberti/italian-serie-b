@@ -12,9 +12,13 @@
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2011,
+    "stature": 137,
+    "primeYear": 2018,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
@@ -24,19 +28,19 @@
         "longShots": 61,
         "shortPassing": 118,
         "longPassing": 99,
-        "crossing": 80,
-        "heading": 99,
+        "crossing": 118,
+        "heading": 156,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
-        "balance": 137,
-        "strength": 156,
+        "balance": 156,
+        "strength": 175,
         "stamina": 194,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -44,25 +48,25 @@
       "mental": {
         "composure": 118,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 213,
-        "aggression": 213,
+        "leadership": 175,
+        "flair": 80,
+        "determination": 232,
+        "aggression": 232,
         "bravery": 194,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
-        "offTheBall": 99,
-        "anticipation": 156,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 137,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 156,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -79,10 +83,10 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
+        "professionalism": 156,
+        "versatility": 175,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 118,
         "roleLearning": 156,
         "consistency": 137,
@@ -99,7 +103,15 @@
       { "season": "2011/12", "club": "u-c-sampdoria-1946", "apps": 9, "goals": 0 },
       { "season": "2012/13", "club": "u-c-sampdoria-1946", "apps": 21, "goals": 0 },
       { "season": "2013/14", "club": "u-c-sampdoria-1946", "apps": 5, "goals": 0 },
-      { "season": "2014/15", "clubName": "Leeds United F.C." }
+      { "season": "2014/15", "clubName": "Leeds United F.C.", "apps": 22, "goals": 0 },
+      { "season": "2015/16", "clubName": "Leeds United", "apps": 28, "goals": 0 },
+      { "season": "2016/17", "clubName": "Leeds United", "apps": 26, "goals": 0 },
+      { "season": "2017/18", "clubName": "Leeds United", "apps": 31, "goals": 0 },
+      { "season": "2018/19", "clubName": "Leeds United", "apps": 13, "goals": 0 },
+      { "season": "2019/20", "clubName": "Leeds United", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "clubName": "Leeds United", "apps": 2, "goals": 0 },
+      { "season": "2021/22", "clubName": "FC Sion" },
+      { "season": "2022/23", "clubName": "AC Bellinzona", "apps": 30, "goals": 0 }
     ]
   },
   "sources": [

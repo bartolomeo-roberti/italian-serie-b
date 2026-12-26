@@ -13,13 +13,13 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 137,
+        "longShots": 80,
+        "shortPassing": 99,
         "longPassing": 118,
-        "crossing": 80,
-        "heading": 137,
+        "crossing": 118,
+        "heading": 156,
         "tackling": 175,
         "sliding": 156
       },
@@ -27,7 +27,7 @@
         "pace": 137,
         "acceleration": 118,
         "agility": 118,
-        "balance": 137,
+        "balance": 156,
         "strength": 213,
         "stamina": 213,
         "elevation": 156,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 118,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 80,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 156,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 99,
+        "vision": 118,
         "decisions": 118,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -91,7 +91,9 @@
       { "season": "2012/13", "club": "ac-cesena", "apps": 20, "goals": 0 },
       { "season": "2013/14", "club": "ac-cesena" },
       { "season": "2014/15", "clubName": "FC Chiasso" },
-      { "season": "2014/15", "club": "pisa-sc-1909" }
+      { "season": "2014/15", "club": "pisa-sc-1909" },
+      { "season": "2018/19", "clubName": "Persikabo 1973", "apps": 31, "goals": 3 },
+      { "season": "2018/19", "clubName": "Sileks Kratovo", "apps": 16, "goals": 3 }
     ]
   },
   "sources": [

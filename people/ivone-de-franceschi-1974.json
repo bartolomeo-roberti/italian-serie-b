@@ -4,8 +4,12 @@
   "nationality": "ITA",
   "appearance": { "height": 180 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "left",
     "stature": 156,
     "primeYear": 1997,

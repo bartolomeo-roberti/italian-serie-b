@@ -6,58 +6,65 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "LMF", "level": 2 },
+      { "position": "RMF", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 61,
-    "primeYear": 2020,
+    "stature": 80,
+    "primeYear": 2021,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 175,
+        "dribbling": 213,
         "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 80,
-        "heading": 61,
-        "tackling": 42,
-        "sliding": 42
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 137,
-        "strength": 99,
-        "stamina": 118,
-        "elevation": 80,
-        "reactions": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 99
+        "robustness": 118
       },
       "mental": {
-        "composure": 80,
-        "workRate": 99,
-        "leadership": 61,
-        "flair": 194,
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 118,
+        "flair": 175,
         "determination": 118,
-        "aggression": 80,
-        "bravery": 99,
-        "stability": 80,
-        "concentration": 80,
-        "thinkingSpeed": 99
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 42,
-        "offTheBall": 118,
-        "anticipation": 99,
-        "vision": 80,
-        "decisions": 80,
-        "communication": 61,
-        "gameReading": 61,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 80,
-        "gameManagement": 61
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +79,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 99,
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 118,
-        "roleLearning": 99,
-        "consistency": 61,
-        "ambition": 118,
-        "bigGameTemperament": 61
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,7 +97,12 @@
       { "season": "2018/19", "club": "udinese-1896" },
       { "season": "2019/20", "club": "udinese-1896" },
       { "season": "2020/21", "club": "ascoli-calcio-1898-fc-1898" },
-      { "season": "2024/25", "clubName": "SC Oțelul Galați" }
+      { "season": "2021/22", "clubName": "Erzurumspor FK" },
+      { "season": "2022/23", "clubName": "Ankara Keciörengücü" },
+      { "season": "2022/23", "clubName": "Yeni Malatyaspor" },
+      { "season": "2023/24", "clubName": "SC Otelul Galati" },
+      { "season": "2024/25", "clubName": "SC Oțelul Galați" },
+      { "season": "2025/26", "clubName": "Sivasspor" }
     ]
   },
   "sources": [

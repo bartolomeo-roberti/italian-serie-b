@@ -12,50 +12,50 @@
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 99,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 118,
-        "heading": 156,
+        "longShots": 80,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 61,
+        "heading": 213,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 175,
-        "strength": 137,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
         "stamina": 156,
-        "elevation": 156,
+        "elevation": 213,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 156,
         "leadership": 118,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 118,
+        "offTheBall": 99,
         "anticipation": 156,
-        "vision": 175,
-        "decisions": 156,
+        "vision": 137,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -73,19 +73,23 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 137,
         "ambition": 175,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2023/24", "club": "u-c-sampdoria-1946", "apps": 28, "goals": 2 }
+      { "season": "2020/21", "clubName": "Valencia Mestalla" },
+      { "season": "2022/23", "clubName": "Valencia Mestalla", "apps": 17, "goals": 1 },
+      { "season": "2023/24", "club": "u-c-sampdoria-1946", "apps": 28, "goals": 2 },
+      { "season": "2024/25", "clubName": "Feyenoord Rotterdam" },
+      { "season": "2025/26", "clubName": "Racing Santander" }
     ]
   },
   "sources": [

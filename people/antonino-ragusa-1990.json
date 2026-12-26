@@ -6,21 +6,25 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2013,
+    "stature": 175,
+    "primeYear": 2015,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 137,
-        "longShots": 118,
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 175,
-        "heading": 99,
-        "tackling": 61,
+        "heading": 80,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
@@ -28,36 +32,36 @@
         "acceleration": 213,
         "agility": 194,
         "balance": 175,
-        "strength": 137,
+        "strength": 118,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 118,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 194,
-        "determination": 156,
-        "aggression": 118,
+        "determination": 175,
+        "aggression": 137,
         "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
         "marking": 61,
         "offTheBall": 194,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 156,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +77,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
+        "professionalism": 156,
         "versatility": 175,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,10 +98,16 @@
       { "season": "2013/14", "club": "pescara-1936", "apps": 40, "goals": 9 },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 16, "goals": 3 },
       { "season": "2015/16", "club": "ac-cesena", "apps": 37, "goals": 9 },
+      { "season": "2016/17", "club": "sassuolo-1920", "apps": 25, "goals": 4 },
+      { "season": "2017/18", "club": "sassuolo-1920", "apps": 30, "goals": 0 },
       { "season": "2018/19", "club": "hellas-verona-1903", "apps": 11, "goals": 0 },
       { "season": "2019/20", "club": "spezia-calcio-1906" },
       { "season": "2020/21", "club": "brescia-1911", "apps": 30, "goals": 2 },
-      { "season": "2021/22", "club": "lecce-1908", "apps": 15, "goals": 1 }
+      { "season": "2021/22", "club": "lecce-1908", "apps": 15, "goals": 1 },
+      { "season": "2022/23", "club": "a-c-r-messina-1900" },
+      { "season": "2023/24", "club": "a-c-r-messina-1900", "apps": 35, "goals": 2 },
+      { "season": "2024/25", "club": "as-reggina-1914-1914", "apps": 31, "goals": 11 },
+      { "season": "2025/26", "club": "as-reggina-1914-1914", "apps": 27, "goals": 4 }
     ]
   },
   "sources": [

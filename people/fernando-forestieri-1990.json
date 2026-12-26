@@ -4,60 +4,67 @@
   "nationality": "ITA",
   "appearance": { "height": 173 },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CFW", "level": 3 },
+      { "position": "RMF", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2015,
+    "stature": 175,
+    "primeYear": 2016,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 232,
         "finishing": 175,
-        "longShots": 175,
+        "longShots": 156,
         "shortPassing": 175,
         "longPassing": 137,
         "crossing": 156,
         "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
-        "agility": 232,
+        "agility": 194,
         "balance": 194,
-        "strength": 80,
-        "stamina": 156,
+        "strength": 118,
+        "stamina": 175,
         "elevation": 99,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
-        "leadership": 99,
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 232,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 99,
-        "concentration": 118,
-        "thinkingSpeed": 175
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 42,
+        "positioning": 175,
+        "marking": 61,
         "offTheBall": 194,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 175,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 99,
-        "gameManagement": 99
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +80,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 118,
-        "versatility": 156,
+        "professionalism": 137,
+        "versatility": 175,
         "adaptability": 156,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 118,
         "roleLearning": 137,
-        "consistency": 99,
+        "consistency": 137,
         "ambition": 175,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -96,9 +103,19 @@
       { "season": "2011/12", "club": "ssc-bari-1908", "apps": 28, "goals": 2 },
       { "season": "2012/13", "clubName": "Watford F.C." },
       { "season": "2012/13", "club": "udinese-1896" },
-      { "season": "2013/14", "clubName": "Watford F.C." },
-      { "season": "2014/15", "clubName": "Watford F.C." },
-      { "season": "2015/16", "clubName": "Sheffield Wednesday F.C." }
+      { "season": "2013/14", "clubName": "Watford F.C.", "apps": 29, "goals": 7 },
+      { "season": "2014/15", "clubName": "Watford F.C.", "apps": 24, "goals": 5 },
+      { "season": "2015/16", "clubName": "Sheffield Wednesday F.C." },
+      { "season": "2016/17", "clubName": "Sheffield Wednesday", "apps": 35, "goals": 12 },
+      { "season": "2017/18", "clubName": "Sheffield Wednesday", "apps": 10, "goals": 5 },
+      { "season": "2018/19", "clubName": "Sheffield Wednesday", "apps": 25, "goals": 6 },
+      { "season": "2019/20", "clubName": "Sheffield Wednesday" },
+      { "season": "2020/21", "club": "udinese-1896", "apps": 19, "goals": 1 },
+      { "season": "2021/22", "clubName": "Johor Darul Ta'zim", "apps": 18, "goals": 13 },
+      { "season": "2021/22", "club": "udinese-1896" },
+      { "season": "2022/23", "clubName": "Johor Darul Ta'zim", "apps": 20, "goals": 19 },
+      { "season": "2024/25", "clubName": "Johor Darul Ta'zim", "apps": 2, "goals": 2 },
+      { "season": "2025/26", "clubName": "AEL Limassol" }
     ]
   },
   "sources": [

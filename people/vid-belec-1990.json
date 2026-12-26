@@ -12,12 +12,12 @@
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
-        "ballControl": 23,
-        "dribbling": 7,
+        "ballControl": 42,
+        "dribbling": 23,
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
-        "longPassing": 42,
+        "longPassing": 61,
         "crossing": 7,
         "heading": 7,
         "tackling": 7,
@@ -26,35 +26,35 @@
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 175,
+        "agility": 194,
         "balance": 156,
-        "strength": 156,
+        "strength": 194,
         "stamina": 137,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 213,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 137,
-        "leadership": 137,
-        "flair": 23,
-        "determination": 156,
+        "leadership": 156,
+        "flair": 61,
+        "determination": 175,
         "aggression": 99,
         "bravery": 175,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 7,
-        "offTheBall": 7,
+        "marking": 23,
+        "offTheBall": 23,
         "anticipation": 175,
-        "vision": 61,
+        "vision": 99,
         "decisions": 156,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
@@ -62,24 +62,24 @@
       "goalkeeping": {
         "reflexes": 232,
         "shotStopping": 232,
-        "handling": 213,
-        "parrying": 213,
-        "aerialCommand": 194,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 213,
         "oneOnOnes": 213,
         "gkPositioning": 194,
-        "distribution": 175,
-        "sweeping": 156,
-        "penaltySaving": 175
+        "distribution": 156,
+        "sweeping": 137,
+        "penaltySaving": 194
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 99,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 61,
+        "adaptability": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -94,7 +94,15 @@
       { "season": "2014/15", "clubName": "Konyaspor" },
       { "season": "2015/16", "club": "ac-carpi-1909" },
       { "season": "2016/17", "club": "ac-carpi-1909", "apps": 26, "goals": 0 },
-      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 34, "conceded": 34 }
+      { "season": "2017/18", "club": "benevento-calcio-1929" },
+      { "season": "2017/18", "club": "u-c-sampdoria-1946" },
+      { "season": "2019/20", "clubName": "APOEL Nicosia", "apps": 20, "goals": 0 },
+      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 34, "conceded": 34 },
+      { "season": "2021/22", "club": "u-s-salernitana-1919-1919", "apps": 23, "goals": 0 },
+      { "season": "2022/23", "clubName": "APOEL Nicosia", "apps": 23, "goals": 0 },
+      { "season": "2023/24", "clubName": "APOEL Nicosia", "apps": 26, "goals": 0 },
+      { "season": "2024/25", "clubName": "APOEL Nicosia", "apps": 26, "goals": 0 },
+      { "season": "2025/26", "clubName": "APOEL Nicosia", "apps": 21, "goals": 0 }
     ]
   },
   "sources": [

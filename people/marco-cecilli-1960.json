@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 1984,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 194,
+        "tackling": 213,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 156,
-        "strength": 194,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 118,
+        "strength": 175,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 137,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 118,
         "workRate": 156,
-        "leadership": 137,
-        "flair": 80,
+        "leadership": 118,
+        "flair": 61,
         "determination": 175,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 156,
-        "concentration": 213,
-        "thinkingSpeed": 137
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,22 +72,27 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "1977/78", "club": "varese-calcio-1910" },
       { "season": "1978/79", "club": "cosenza-calcio-1914", "apps": 28, "goals": 0 },
-      { "season": "1979/80", "clubName": "Unione Sportiva Dilettantistica Pietrasanta Marina 1911" },
+      {
+        "season": "1979/80",
+        "clubName": "Unione Sportiva Dilettantistica Pietrasanta Marina 1911",
+        "apps": 29,
+        "goals": 1
+      },
       { "season": "1980/81", "club": "varese-calcio-1910", "apps": 31, "goals": 2 },
       { "season": "1981/82", "club": "bologna-1909", "apps": 11, "goals": 0 },
       { "season": "1982/83", "club": "varese-calcio-1910", "apps": 15, "goals": 0 },
@@ -95,7 +100,7 @@
       { "season": "1984/85", "club": "palermo-1900", "apps": 24, "goals": 0 },
       { "season": "1985/86", "club": "palermo-1900", "apps": 20, "goals": 0 },
       { "season": "1989/90", "club": "frosinone-calcio-1928", "apps": 18, "goals": 0 },
-      { "season": "1990/91", "clubName": "ASD Derthona FBC 1908" }
+      { "season": "1990/91", "clubName": "ASD Derthona FBC 1908", "apps": 19, "goals": 3 }
     ]
   },
   "sources": [

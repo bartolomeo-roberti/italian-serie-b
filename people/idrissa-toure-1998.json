@@ -5,59 +5,59 @@
   "appearance": { "height": 187 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2023,
+    "stature": 175,
+    "primeYear": 2024,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 137,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 137,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 194,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
+        "pace": 175,
+        "acceleration": 156,
         "agility": 137,
-        "balance": 156,
-        "strength": 194,
-        "stamina": 194,
+        "balance": 175,
+        "strength": 213,
+        "stamina": 213,
         "elevation": 194,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 194
       },
       "mental": {
-        "composure": 118,
-        "workRate": 194,
-        "leadership": 118,
+        "composure": 137,
+        "workRate": 213,
+        "leadership": 156,
         "flair": 118,
-        "determination": 175,
+        "determination": 194,
         "aggression": 194,
         "bravery": 194,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,24 +72,30 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 118,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2015/16", "clubName": "RB Leipzig" },
+      { "season": "2016/17", "clubName": "FC Schalke 04 II" },
+      { "season": "2017/18", "clubName": "SV Werder Bremen II", "apps": 35, "goals": 2 },
+      { "season": "2018/19", "clubName": "Juventus Next Gen", "apps": 34, "goals": 2 },
+      { "season": "2019/20", "clubName": "Juventus Next Gen", "apps": 25, "goals": 1 },
+      { "season": "2020/21", "clubName": "Vitesse Arnhem", "apps": 20, "goals": 1 },
       { "season": "2021/22", "club": "pisa-sc-1909", "apps": 32, "goals": 3 },
       { "season": "2022/23", "club": "pisa-sc-1909", "apps": 24, "goals": 2 },
       { "season": "2023/24", "club": "pisa-sc-1909", "apps": 19, "goals": 0 },
-      { "season": "2024/25", "club": "pisa-sc-1909", "apps": 33, "goals": 6 }
+      { "season": "2024/25", "club": "pisa-sc-1909", "apps": 33, "goals": 6 },
+      { "season": "2025/26", "club": "pisa-sc-1909", "apps": 32, "goals": 1 }
     ]
   },
   "sources": [

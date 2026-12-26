@@ -4,8 +4,11 @@
   "nationality": "GRE",
   "appearance": { "height": 183 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 99,
     "primeYear": 2023,

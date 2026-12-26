@@ -12,51 +12,51 @@
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 118,
         "dribbling": 80,
         "finishing": 61,
         "longShots": 61,
         "shortPassing": 118,
         "longPassing": 99,
-        "crossing": 80,
-        "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "crossing": 61,
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 118,
-        "agility": 118,
-        "balance": 156,
-        "strength": 213,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
         "stamina": 156,
-        "elevation": 194,
-        "reactions": 156,
+        "elevation": 175,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 156,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 61,
-        "determination": 175,
+        "determination": 156,
         "aggression": 175,
-        "bravery": 194,
-        "stability": 156,
-        "concentration": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 80,
-        "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -97,11 +97,12 @@
       { "season": "2006/07", "club": "ac-cesena" },
       { "season": "2007/08", "club": "ac-cesena", "apps": 19, "goals": 0 },
       { "season": "2008/09", "club": "u-s-avellino-1912-1912", "apps": 26, "goals": 1 },
-      { "season": "2009/10", "clubName": "Atletico Roma F.C." },
-      { "season": "2010/11", "clubName": "Atletico Roma F.C." },
-      { "season": "2011/12", "clubName": "U.S. Pergolettese 1932" },
+      { "season": "2009/10", "clubName": "Atletico Roma F.C.", "apps": 25, "goals": 0 },
+      { "season": "2010/11", "clubName": "Atletico Roma F.C.", "apps": 29, "goals": 1 },
+      { "season": "2011/12", "clubName": "U.S. Pergolettese 1932", "apps": 15, "goals": 1 },
       { "season": "2012/13", "club": "matera-1933-1933" },
-      { "season": "2012/13", "clubName": "Pol. Monterotondo Lupa" }
+      { "season": "2012/13", "clubName": "Pol. Monterotondo Lupa" },
+      { "season": "2013/14", "clubName": "Maccarese Calcio" }
     ]
   },
   "sources": [

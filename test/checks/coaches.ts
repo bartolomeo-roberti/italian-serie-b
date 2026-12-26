@@ -1,6 +1,8 @@
-// Coach profile conformance checks (COA-001, COA-002): every coach profile on a person file has a stature on the
-// rating grid and at least one valid spell, and every coach of research/coaches.json has a file with a coach profile.
+// Coach profile conformance checks (COA-001, COA-002, COA-003): every coach profile on a person file has a stature on
+// the rating grid and at least one valid spell, every coach of research/coaches.json has a file with a coach profile,
+// and a coach profile's formations are format formations, without repeats.
 import { MIDPOINTS, type Doc } from '../../scripts/lib/almanac.ts'
+import { isFormation } from '../../scripts/lib/coachforms.ts'
 
 /** COA-001: a person file with a coach profile has a grid stature and valid spells; one without a coach profile passes. */
 export function checkCoachProfile(doc: Doc, clubIds: ReadonlySet<string>): string[] {
@@ -36,6 +38,41 @@ export function checkCoachProfile(doc: Doc, clubIds: ReadonlySet<string>): strin
     }
     if ('caretaker' in spell) problems.push(`coach spells/${index} has caretaker`)
   })
+  return problems
+}
+
+/** COA-003: a person file with a coach profile has valid, unique formations; no profile passes. */
+export function checkCoachFormations(doc: Doc): string[] {
+  if (!doc || typeof doc !== 'object' || Array.isArray(doc)) return ['person is not an object']
+  if (doc.coach === undefined) return []
+  const coach = doc.coach
+  if (!coach || typeof coach !== 'object' || Array.isArray(coach)) return ['coach is not an object']
+  const problems: string[] = []
+  const hasFormation = coach.formation !== undefined
+  const hasOthers = coach.otherFormations !== undefined
+  if (!hasFormation && hasOthers) problems.push('coach has otherFormations without a formation')
+  const seen = new Set<string>()
+  const checkFormation = (value: unknown, label: string): void => {
+    if (!isFormation(value)) {
+      problems.push(`${label} ${JSON.stringify(value)} is not a formation of the format`)
+      return
+    }
+    if (seen.has(value)) {
+      problems.push(`${label} repeats ${value}`)
+      return
+    }
+    seen.add(value)
+  }
+  if (hasFormation) checkFormation(coach.formation, 'coach formation')
+  if (hasOthers) {
+    if (!Array.isArray(coach.otherFormations)) {
+      problems.push('coach otherFormations is not a list')
+    } else {
+      coach.otherFormations.forEach((value: unknown, index: number) =>
+        checkFormation(value, `coach otherFormations/${index}`),
+      )
+    }
+  }
   return problems
 }
 

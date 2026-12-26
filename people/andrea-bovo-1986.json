@@ -15,49 +15,49 @@
         "ballControl": 156,
         "dribbling": 137,
         "finishing": 99,
-        "longShots": 156,
-        "shortPassing": 194,
+        "longShots": 99,
+        "shortPassing": 213,
         "longPassing": 175,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 175,
-        "sliding": 156
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 213,
-        "flair": 137,
-        "determination": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 175,
         "aggression": 156,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 175,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 156,
         "offTheBall": 137,
         "anticipation": 156,
         "vision": 156,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -101,7 +101,15 @@
       { "season": "2013/14", "club": "spezia-calcio-1906", "apps": 18, "goals": 2 },
       { "season": "2014/15", "club": "pescara-1936" },
       { "season": "2014/15", "club": "u-s-salernitana-1919-1919" },
-      { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 23, "goals": 1 }
+      { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 23, "goals": 1 },
+      { "season": "2016/17", "club": "a-c-reggiana-1919-1919", "apps": 35, "goals": 2 },
+      { "season": "2017/18", "club": "a-c-reggiana-1919-1919", "apps": 32, "goals": 2 },
+      { "season": "2018/19", "club": "lr-vicenza-1902" },
+      { "season": "2018/19", "clubName": "Vigor Campagnano GialloBlu" },
+      { "season": "2019/20", "club": "siena-fc-1904" },
+      { "season": "2019/20", "clubName": "Virtus Francavilla Calcio" },
+      { "season": "2020/21", "club": "ss-juve-stabia-1907" },
+      { "season": "2021/22", "club": "asd-nocerina-1910", "apps": 26, "goals": 1 }
     ]
   },
   "sources": [

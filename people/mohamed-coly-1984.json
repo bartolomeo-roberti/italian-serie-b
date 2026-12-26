@@ -12,24 +12,24 @@
     "mainClub": "fc-pro-vercelli-1892-1892",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 137,
+        "balance": 156,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 80,
+        "determination": 194,
+        "aggression": 194,
         "bravery": 194,
-        "stability": 137,
-        "concentration": 137,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 118,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 99,
         "decisions": 137,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,13 +73,13 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -92,8 +92,8 @@
       { "season": "2005/06", "club": "us-cremonese-1903" },
       { "season": "2006/07", "clubName": "P.D. Castellarano" },
       { "season": "2007/08", "clubName": "Crociati Noceto" },
-      { "season": "2008/09", "clubName": "A.C. Rodengo Saiano" },
-      { "season": "2009/10", "clubName": "A.C. Rodengo Saiano" },
+      { "season": "2008/09", "clubName": "A.C. Rodengo Saiano", "apps": 29, "goals": 1 },
+      { "season": "2009/10", "clubName": "A.C. Rodengo Saiano", "apps": 31, "goals": 2 },
       { "season": "2010/11", "club": "varese-calcio-1910" },
       { "season": "2011/12", "club": "taranto-sport-1927", "apps": 19, "goals": 2 },
       { "season": "2011/12", "club": "taranto-sport-1927", "apps": 19, "goals": 2 },
@@ -101,7 +101,11 @@
       { "season": "2013/14", "club": "as-cittadella-1973", "apps": 28, "goals": 1 },
       { "season": "2014/15", "club": "fc-pro-vercelli-1892-1892", "apps": 33, "goals": 2 },
       { "season": "2015/16", "club": "fc-pro-vercelli-1892-1892", "apps": 33, "goals": 1 },
-      { "season": "2017/18", "club": "parma-1913", "apps": 0, "goals": 0 }
+      { "season": "2016/17", "club": "parma-1913", "apps": 9, "goals": 0 },
+      { "season": "2017/18", "club": "parma-1913", "apps": 0, "goals": 0 },
+      { "season": "2018/19", "clubName": "AC Rezzato", "apps": 21, "goals": 1 },
+      { "season": "2019/20", "clubName": "US Pergolettese 1932", "apps": 11, "goals": 0 },
+      { "season": "2020/21", "clubName": "Franciacorta FC" }
     ]
   },
   "sources": [

@@ -14,49 +14,49 @@
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 80,
+        "finishing": 118,
         "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 118,
-        "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 137,
-        "balance": 156,
-        "strength": 156,
+        "balance": 137,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 137,
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
         "anticipation": 137,
         "vision": 137,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 213,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,23 +72,28 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2014/15", "club": "udinese-1896" },
       { "season": "2015/16", "club": "udinese-1896" },
       { "season": "2016/17", "club": "spal-1907", "apps": 5, "goals": 1 },
+      { "season": "2017/18", "club": "udinese-1896", "apps": 1, "goals": 0 },
+      { "season": "2018/19", "club": "lr-vicenza-1902" },
+      { "season": "2019/20", "club": "lr-vicenza-1902", "apps": 21, "goals": 3 },
       { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 10, "goals": 0 },
       { "season": "2021/22", "club": "lr-vicenza-1902" },
+      { "season": "2022/23", "club": "unione-sportiva-catanzaro-1927", "apps": 32, "goals": 2 },
       { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927", "apps": 24, "goals": 2 },
       { "season": "2024/25", "club": "unione-sportiva-catanzaro-1927", "apps": 22, "goals": 3 },
       { "season": "2025/26", "club": "unione-sportiva-catanzaro-1927", "apps": 10, "goals": 0 }

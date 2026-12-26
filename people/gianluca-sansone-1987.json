@@ -6,58 +6,62 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "left",
-    "stature": 194,
-    "primeYear": 2011,
+    "stature": 213,
+    "primeYear": 2012,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 232,
+        "finishing": 213,
         "longShots": 194,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 175,
-        "heading": 118,
-        "tackling": 42,
-        "sliding": 42
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
+        "acceleration": 213,
+        "agility": 213,
         "balance": 175,
-        "strength": 156,
-        "stamina": 175,
+        "strength": 118,
+        "stamina": 156,
         "elevation": 118,
-        "reactions": 175,
-        "flexibility": 175,
-        "robustness": 156
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
+        "composure": 194,
+        "workRate": 137,
         "leadership": 137,
-        "flair": 194,
+        "flair": 213,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 42,
+        "positioning": 175,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 175,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,12 +76,12 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 175,
@@ -86,7 +90,7 @@
     },
     "career": [
       { "season": "2006/07", "clubName": "A.S. Pescina Valle del Giovenco" },
-      { "season": "2007/08", "clubName": "A.S. Pescina Valle del Giovenco" },
+      { "season": "2007/08", "clubName": "A.S. Pescina Valle del Giovenco", "apps": 30, "goals": 6 },
       { "season": "2008/09", "club": "siena-fc-1904" },
       { "season": "2009/10", "clubName": "Lanciano Calcio 1920" },
       { "season": "2009/10", "club": "siena-fc-1904" },
@@ -98,7 +102,14 @@
       { "season": "2014/15", "club": "bologna-1909", "apps": 19, "goals": 5 },
       { "season": "2015/16", "club": "ssc-bari-1908", "apps": 33, "goals": 6 },
       { "season": "2016/17", "club": "novara-calcio-1908", "apps": 36, "goals": 5 },
-      { "season": "2017/18", "club": "novara-calcio-1908", "apps": 23, "goals": 1 }
+      { "season": "2017/18", "club": "novara-calcio-1908", "apps": 23, "goals": 1 },
+      { "season": "2018/19", "clubName": "Neftchi PFK", "apps": 11, "goals": 2 },
+      { "season": "2018/19", "club": "novara-calcio-1908" },
+      { "season": "2019/20", "clubName": "Audace Cerignola" },
+      { "season": "2020/21", "clubName": "Casarano Calcio", "apps": 22, "goals": 6 },
+      { "season": "2021/22", "club": "casertana-fc-1908" },
+      { "season": "2021/22", "clubName": "Sparta Novaromentino" },
+      { "season": "2023/24", "clubName": "Sparta Novaromentino", "apps": 37, "goals": 4 }
     ]
   },
   "sources": [

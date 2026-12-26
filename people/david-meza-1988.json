@@ -5,59 +5,59 @@
   "appearance": { "height": 179 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 118,
     "primeYear": 2012,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
-        "heading": 118,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 99,
         "tackling": 156,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
         "balance": 137,
-        "strength": 156,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 99,
+        "leadership": 137,
         "flair": 80,
-        "determination": 194,
-        "aggression": 213,
-        "bravery": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 137,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
         "gameReading": 137,
-        "tacticalDiscipline": 175,
-        "gameManagement": 99
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,13 +72,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 118,
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
         "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 118
@@ -99,11 +99,12 @@
       { "season": "2014/15", "clubName": "Shamakhi FK", "apps": 29, "goals": 2 },
       { "season": "2015/16", "clubName": "Gabala FC" },
       { "season": "2016/17", "clubName": "Cerro Porteño" },
-      { "season": "2017/18", "clubName": "Neftchi Baku PFC" },
+      { "season": "2017/18", "clubName": "Neftchi Baku PFC", "apps": 26, "goals": 1 },
       { "season": "2019/20", "clubName": "FC Petrolul Ploiești", "apps": 20, "goals": 1 },
-      { "season": "2020/21", "clubName": "FC Argeș" },
-      { "season": "2021/22", "clubName": "FC Argeș" },
-      { "season": "2022/23", "clubName": "FC Argeș" }
+      { "season": "2020/21", "clubName": "FC Argeș", "apps": 29, "goals": 1 },
+      { "season": "2021/22", "clubName": "FC Argeș", "apps": 29, "goals": 0 },
+      { "season": "2022/23", "clubName": "FC Argeș", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "clubName": "Ohod Club" }
     ]
   },
   "sources": [

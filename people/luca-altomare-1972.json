@@ -5,18 +5,18 @@
   "appearance": { "height": 177 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1998,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 175,
+        "longShots": 118,
+        "shortPassing": 156,
         "longPassing": 156,
         "crossing": 118,
         "heading": 137,
@@ -24,39 +24,39 @@
         "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 80,
+        "acceleration": 80,
         "agility": 118,
         "balance": 156,
         "strength": 156,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 80,
-        "determination": 213,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 194,
         "aggression": 156,
         "bravery": 175,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
+        "positioning": 213,
+        "marking": 175,
         "offTheBall": 118,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 213,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
@@ -101,8 +101,8 @@
       { "season": "2002/03", "club": "spal-1907", "apps": 26, "goals": 0 },
       { "season": "2003/04", "club": "cosenza-calcio-1914" },
       { "season": "2004/05", "clubName": "Vigor Lamezia", "apps": 27, "goals": 0 },
-      { "season": "2005/06", "clubName": "City Rende Football Club" },
-      { "season": "2006/07", "clubName": "City Rende Football Club" },
+      { "season": "2005/06", "clubName": "City Rende Football Club", "apps": 23, "goals": 0 },
+      { "season": "2006/07", "clubName": "City Rende Football Club", "apps": 2, "goals": 0 },
       { "season": "2007/08", "club": "cosenza-calcio-1914" }
     ]
   },

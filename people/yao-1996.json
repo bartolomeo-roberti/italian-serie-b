@@ -5,7 +5,10 @@
   "appearance": { "height": 182, "hairColour": "black", "beardStyle": "none", "skinTone": "dark" },
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
+    "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
     "foot": "left",
     "stature": 118,
     "primeYear": 2015,

@@ -12,13 +12,13 @@
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 99,
+        "ballControl": 99,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 80,
+        "longPassing": 80,
+        "crossing": 99,
         "heading": 99,
         "tackling": 61,
         "sliding": 61
@@ -28,19 +28,19 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 137,
-        "strength": 137,
+        "strength": 99,
         "stamina": 156,
         "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 99,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 80,
         "flair": 118,
-        "determination": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 99,
@@ -48,12 +48,12 @@
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 99,
+        "positioning": 118,
         "marking": 42,
-        "offTheBall": 137,
+        "offTheBall": 213,
         "anticipation": 118,
         "vision": 80,
-        "decisions": 80,
+        "decisions": 99,
         "communication": 80,
         "gameReading": 80,
         "tacticalDiscipline": 99,
@@ -73,10 +73,10 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 137,
+        "professionalism": 99,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 99,
         "consistency": 80,
@@ -93,8 +93,12 @@
       { "season": "2010/11", "clubName": "Doxa Kranoula F.C." },
       { "season": "2010/11", "clubName": "KS Polkowice" },
       { "season": "2011/12", "clubName": "Doxa Kranoula F.C." },
+      { "season": "2012/13", "clubName": "Vyzas Megara" },
       { "season": "2013/14", "clubName": "Panelefsiniakos F.C." },
-      { "season": "2014/15", "clubName": "A.P.S. Zakynthos" }
+      { "season": "2014/15", "clubName": "A.P.S. Zakynthos", "apps": 16, "goals": 3 },
+      { "season": "2015/16", "clubName": "Zakynthos FC", "apps": 28, "goals": 3 },
+      { "season": "2018/19", "clubName": "Stal Krasnik", "apps": 12, "goals": 5 },
+      { "season": "2019/20", "clubName": "Stal Krasnik", "apps": 17, "goals": 6 }
     ]
   },
   "sources": [

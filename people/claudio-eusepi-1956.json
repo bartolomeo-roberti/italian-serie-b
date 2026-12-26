@@ -5,59 +5,59 @@
   "appearance": { "height": 178 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 99,
     "primeYear": 1980,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 118,
-        "tackling": 137,
-        "sliding": 118
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 175,
-        "elevation": 118,
-        "reactions": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
+        "elevation": 137,
+        "reactions": 137,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 80,
         "determination": 213,
-        "aggression": 213,
+        "aggression": 175,
         "bravery": 175,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 99,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -93,7 +93,7 @@
       { "season": "1979/80", "club": "pescara-1936", "apps": 3, "goals": 0 },
       { "season": "1980/81", "club": "pescara-1936", "apps": 12, "goals": 0 },
       { "season": "1981/82", "club": "pescara-1936", "apps": 18, "goals": 0 },
-      { "season": "1982/83", "clubName": "S.S. Teramo Calcio" },
+      { "season": "1982/83", "clubName": "S.S. Teramo Calcio", "apps": 19, "goals": 0 },
       { "season": "1983/84", "club": "fermana-fc-1920" },
       { "season": "1984/85", "club": "fermana-fc-1920", "apps": 29, "goals": 0 }
     ]

@@ -7,7 +7,7 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2007,
+    "primeYear": 2006,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
@@ -19,16 +19,16 @@
         "longPassing": 137,
         "crossing": 118,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
@@ -36,25 +36,25 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 156,
-        "flair": 61,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 118,
         "determination": 194,
         "aggression": 194,
-        "bravery": 194,
+        "bravery": 213,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 194,
         "offTheBall": 118,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
         "gameManagement": 137
       },
@@ -71,25 +71,55 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "1996/97", "clubName": "G.S. Iraklis Thessalonikis (men's association football)" },
-      { "season": "1997/98", "clubName": "G.S. Iraklis Thessalonikis (men's association football)" },
-      { "season": "1998/99", "clubName": "G.S. Iraklis Thessalonikis (men's association football)" },
-      { "season": "1999/00", "clubName": "G.S. Iraklis Thessalonikis (men's association football)" },
-      { "season": "2000/01", "clubName": "G.S. Iraklis Thessalonikis (men's association football)" },
-      { "season": "2001/02", "clubName": "G.S. Iraklis Thessalonikis (men's association football)" },
+      {
+        "season": "1996/97",
+        "clubName": "G.S. Iraklis Thessalonikis (men's association football)",
+        "apps": 25,
+        "goals": 2
+      },
+      {
+        "season": "1997/98",
+        "clubName": "G.S. Iraklis Thessalonikis (men's association football)",
+        "apps": 23,
+        "goals": 1
+      },
+      {
+        "season": "1998/99",
+        "clubName": "G.S. Iraklis Thessalonikis (men's association football)",
+        "apps": 22,
+        "goals": 4
+      },
+      {
+        "season": "1999/00",
+        "clubName": "G.S. Iraklis Thessalonikis (men's association football)",
+        "apps": 20,
+        "goals": 1
+      },
+      {
+        "season": "2000/01",
+        "clubName": "G.S. Iraklis Thessalonikis (men's association football)",
+        "apps": 24,
+        "goals": 0
+      },
+      {
+        "season": "2001/02",
+        "clubName": "G.S. Iraklis Thessalonikis (men's association football)",
+        "apps": 18,
+        "goals": 1
+      },
       { "season": "2002/03", "club": "catania-1908" },
       { "season": "2003/04", "club": "s-s-arezzo-1923" },
       { "season": "2003/04", "club": "catania-1908" },
@@ -99,7 +129,15 @@
       { "season": "2007/08", "club": "us-triestina-calcio-1918-1918", "apps": 38, "goals": 3 },
       { "season": "2008/09", "club": "u-s-salernitana-1919-1919", "apps": 39, "goals": 1 },
       { "season": "2009/10", "club": "u-s-salernitana-1919-1919", "apps": 24, "goals": 2 },
-      { "season": "2010/11", "clubName": "G.S. Iraklis Thessalonikis (men's association football)" }
+      {
+        "season": "2010/11",
+        "clubName": "G.S. Iraklis Thessalonikis (men's association football)",
+        "apps": 14,
+        "goals": 0
+      },
+      { "season": "2011/12", "clubName": "Rochester New York FC", "apps": 16, "goals": 0 },
+      { "season": "2012/13", "clubName": "Rochester New York FC", "apps": 19, "goals": 0 },
+      { "season": "2015/16", "clubName": "Rochester New York FC" }
     ]
   },
   "sources": [

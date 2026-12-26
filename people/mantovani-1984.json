@@ -6,50 +6,53 @@
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 175,
-    "primeYear": 2008,
+    "stature": 156,
+    "primeYear": 2009,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 99,
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 156,
         "longPassing": 156,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 175,
+        "balance": 156,
         "strength": 194,
-        "stamina": 175,
-        "elevation": 194,
+        "stamina": 194,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 194
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
-        "leadership": 175,
+        "workRate": 194,
+        "leadership": 156,
         "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
-        "marking": 213,
+        "marking": 194,
         "offTheBall": 118,
         "anticipation": 194,
         "vision": 137,
@@ -57,7 +60,7 @@
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,17 +77,18 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 156,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2002/03", "club": "torino", "apps": 8, "goals": 0 },
       { "season": "2003/04", "club": "us-triestina-calcio-1918-1918", "apps": 39, "goals": 2 },
       { "season": "2004/05", "club": "torino", "apps": 28, "goals": 1 },
       { "season": "2005/06", "club": "ac-chievoverona-1929", "apps": 4, "goals": 0 },
@@ -100,7 +104,8 @@
       { "season": "2015/16", "club": "novara-calcio-1908", "apps": 12, "goals": 0 },
       { "season": "2015/16", "club": "lr-vicenza-1902", "apps": 15, "goals": 0 },
       { "season": "2016/17", "club": "novara-calcio-1908", "apps": 24, "goals": 0 },
-      { "season": "2017/18", "club": "novara-calcio-1908", "apps": 22, "goals": 0 }
+      { "season": "2017/18", "club": "novara-calcio-1908", "apps": 22, "goals": 0 },
+      { "season": "2018/19", "club": "lr-vicenza-1902", "apps": 21, "goals": 1 }
     ]
   },
   "sources": [

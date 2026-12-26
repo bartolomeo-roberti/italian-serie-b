@@ -14,14 +14,14 @@
       "technical": {
         "ballControl": 99,
         "dribbling": 80,
-        "finishing": 42,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "shortPassing": 99,
+        "longPassing": 80,
         "crossing": 80,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 118,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
@@ -29,26 +29,26 @@
         "agility": 99,
         "balance": 118,
         "strength": 137,
-        "stamina": 156,
-        "elevation": 99,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 118,
-        "flexibility": 99,
-        "robustness": 118
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
         "composure": 99,
-        "workRate": 156,
-        "leadership": 99,
+        "workRate": 213,
+        "leadership": 80,
         "flair": 61,
-        "determination": 137,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 175,
+        "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 137,
         "offTheBall": 80,
         "anticipation": 118,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
-        "injuryResistance": 118,
+        "injuryResistance": 156,
         "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 99,
-        "ambition": 99,
-        "bigGameTemperament": 80
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -104,7 +104,11 @@
       { "season": "2009/10", "club": "spal-1907", "apps": 28, "goals": 1 },
       { "season": "2010/11", "club": "spal-1907", "apps": 27, "goals": 0 },
       { "season": "2011/12", "club": "spal-1907", "apps": 22, "goals": 0 },
-      { "season": "2012/13", "clubName": "A.S.D. Giorgione Calcio 2000" }
+      { "season": "2012/13", "clubName": "A.S.D. Giorgione Calcio 2000" },
+      { "season": "2013/14", "clubName": "Thermal Abano Teolo", "apps": 31, "goals": 2 },
+      { "season": "2015/16", "clubName": "AC Campodarsego", "apps": 36, "goals": 2 },
+      { "season": "2016/17", "clubName": "AC Campodarsego", "apps": 21, "goals": 1 },
+      { "season": "2018/19", "clubName": "AC Campodarsego" }
     ]
   },
   "sources": [

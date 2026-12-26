@@ -6,29 +6,33 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 156,
-    "primeYear": 1998,
+    "primeYear": 2001,
     "mainClub": "torino",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 175,
-        "finishing": 156,
-        "longShots": 156,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 213,
-        "heading": 118,
+        "heading": 99,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 118
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 137,
+        "strength": 118,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
@@ -36,28 +40,28 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
         "flair": 156,
         "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 156,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 99,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 156,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +79,17 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "1994/95", "clubName": "FBC Saronno 1910", "apps": 27, "goals": 9 },
       { "season": "1995/96", "club": "ac-monza-1912", "apps": 33, "goals": 6 },
       { "season": "1996/97", "club": "ac-monza-1912", "apps": 27, "goals": 1 },
       { "season": "1997/98", "club": "torino", "apps": 28, "goals": 0 },

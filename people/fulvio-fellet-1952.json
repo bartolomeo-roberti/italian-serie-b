@@ -7,33 +7,33 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1982,
+    "stature": 156,
+    "primeYear": 1979,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 194,
+        "heading": 175,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 137,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 137,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 194,
-        "reactions": 156,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 175,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
@@ -43,12 +43,12 @@
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
-        "concentration": 213,
+        "stability": 175,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -72,11 +72,11 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
@@ -86,10 +86,10 @@
     },
     "career": [
       { "season": "1971/72", "club": "pordenone-fc-1920" },
-      { "season": "1972/73", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1973/74", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1974/75", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1975/76", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1972/73", "clubName": "S.S. Chieti Calcio", "apps": 33, "goals": 0 },
+      { "season": "1973/74", "clubName": "S.S. Chieti Calcio", "apps": 38, "goals": 0 },
+      { "season": "1974/75", "clubName": "S.S. Chieti Calcio", "apps": 35, "goals": 0 },
+      { "season": "1975/76", "clubName": "S.S. Chieti Calcio", "apps": 37, "goals": 1 },
       { "season": "1976/77", "club": "treviso-f-b-c-1993-1909", "apps": 38, "goals": 3 },
       { "season": "1977/78", "club": "treviso-f-b-c-1993-1909", "apps": 35, "goals": 1 },
       { "season": "1978/79", "club": "udinese-1896", "apps": 38, "goals": 0 },
@@ -99,7 +99,8 @@
       { "season": "1982/83", "club": "calcio-padova-1910", "apps": 30, "goals": 1 },
       { "season": "1983/84", "club": "calcio-padova-1910", "apps": 31, "goals": 0 },
       { "season": "1984/85", "club": "calcio-padova-1910", "apps": 33, "goals": 0 },
-      { "season": "1985/86", "club": "calcio-padova-1910", "apps": 28, "goals": 0 }
+      { "season": "1985/86", "club": "calcio-padova-1910", "apps": 28, "goals": 0 },
+      { "season": "1986/87", "club": "venezia-1907", "apps": 25, "goals": 0 }
     ]
   },
   "sources": [

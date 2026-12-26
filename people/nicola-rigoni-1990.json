@@ -5,59 +5,59 @@
   "appearance": { "height": 185 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2014,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 118,
         "heading": 137,
-        "tackling": 213,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
-        "balance": 137,
+        "balance": 156,
         "strength": 156,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 137,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 137
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 80,
         "determination": 213,
-        "aggression": 175,
+        "aggression": 156,
         "bravery": 175,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
-        "offTheBall": 99,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 137,
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -95,8 +95,15 @@
       { "season": "2013/14", "club": "as-cittadella-1973" },
       { "season": "2013/14", "club": "as-reggina-1914-1914", "apps": 16, "goals": 0 },
       { "season": "2014/15", "club": "as-cittadella-1973", "apps": 33, "goals": 3 },
+      { "season": "2015/16", "club": "ac-chievoverona-1929", "apps": 28, "goals": 3 },
+      { "season": "2016/17", "club": "ac-chievoverona-1929", "apps": 12, "goals": 1 },
+      { "season": "2017/18", "club": "ac-chievoverona-1929", "apps": 15, "goals": 0 },
+      { "season": "2018/19", "club": "ac-chievoverona-1929" },
+      { "season": "2019/20", "club": "ac-monza-1912", "apps": 14, "goals": 2 },
       { "season": "2020/21", "club": "ac-monza-1912", "apps": 0, "goals": 0 },
-      { "season": "2020/21", "club": "pescara-1936", "apps": 0, "goals": 0 }
+      { "season": "2020/21", "club": "pescara-1936", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "ac-cesena", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "clubName": "UC Montecchio Maggiore", "apps": 21, "goals": 0 }
     ]
   },
   "sources": [

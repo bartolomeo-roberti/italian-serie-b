@@ -12,52 +12,52 @@
     "mainClub": "rimini-fc-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 156,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 156,
+        "crossing": 118,
         "heading": 80,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 118,
         "agility": 137,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 175,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 156,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
+        "positioning": 137,
+        "marking": 137,
         "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 213,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -99,7 +99,11 @@
       { "season": "2014/15", "club": "calcio-padova-1910" },
       { "season": "2014/15", "club": "ss-juve-stabia-1907", "apps": 34, "goals": 0 },
       { "season": "2015/16", "club": "como-1907", "apps": 9, "goals": 0 },
-      { "season": "2016/17", "club": "como-1907" }
+      { "season": "2016/17", "club": "como-1907", "apps": 31, "goals": 2 },
+      { "season": "2017/18", "clubName": "FK Partizani" },
+      { "season": "2017/18", "club": "as-reggina-1914-1914" },
+      { "season": "2018/19", "club": "us-1913-seregno-calcio-1913", "apps": 29, "goals": 1 },
+      { "season": "2019/20", "club": "us-1913-seregno-calcio-1913", "apps": 22, "goals": 1 }
     ]
   },
   "sources": [

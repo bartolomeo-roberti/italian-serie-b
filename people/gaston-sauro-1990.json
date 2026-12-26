@@ -16,30 +16,30 @@
         "dribbling": 80,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 80,
         "heading": 213,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 175,
-        "elevation": 213,
+        "stamina": 156,
+        "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 156,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 175,
         "aggression": 175,
         "bravery": 194,
@@ -49,14 +49,14 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 194,
-        "offTheBall": 80,
+        "marking": 213,
+        "offTheBall": 99,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,23 +72,36 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 99,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2008/09", "clubName": "CA Boca Juniors", "apps": 5, "goals": 0 },
+      { "season": "2009/10", "clubName": "CA Boca Juniors", "apps": 5, "goals": 0 },
+      { "season": "2010/11", "clubName": "CA Boca Juniors", "apps": 3, "goals": 0 },
+      { "season": "2011/12", "clubName": "CA Boca Juniors", "apps": 2, "goals": 1 },
       { "season": "2012/13", "clubName": "FC Basel" },
       { "season": "2013/14", "clubName": "FC Basel" },
       { "season": "2014/15", "club": "catania-1908", "apps": 27, "goals": 1 },
-      { "season": "2015/16", "clubName": "Columbus Crew", "apps": 13, "goals": 0 }
+      { "season": "2015/16", "clubName": "Columbus Crew", "apps": 13, "goals": 0 },
+      { "season": "2017/18", "clubName": "Columbus Crew", "apps": 7, "goals": 0 },
+      { "season": "2018/19", "clubName": "Columbus Crew" },
+      { "season": "2019/20", "clubName": "Deportivo Toluca" },
+      { "season": "2020/21", "clubName": "Deportivo Toluca" },
+      { "season": "2021/22", "clubName": "CA Sarmiento (Junin)", "apps": 35, "goals": 0 },
+      { "season": "2022/23", "clubName": "CD América de Cali", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "clubName": "CA Huracán" },
+      { "season": "2023/24", "clubName": "CD América de Cali", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "clubName": "CA Sarmiento (Junin)" }
     ]
   },
   "sources": [

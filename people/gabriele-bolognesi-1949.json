@@ -14,25 +14,25 @@
         "ballControl": 137,
         "dribbling": 118,
         "finishing": 156,
-        "longShots": 156,
+        "longShots": 213,
         "shortPassing": 137,
-        "longPassing": 118,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 99,
-        "tackling": 80,
+        "heading": 118,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 118,
-        "strength": 118,
-        "stamina": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
@@ -40,21 +40,21 @@
         "leadership": 118,
         "flair": 137,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 156,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
+        "marking": 118,
         "offTheBall": 137,
         "anticipation": 137,
         "vision": 137,
         "decisions": 137,
         "communication": 118,
-        "gameReading": 137,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -72,15 +72,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -95,8 +95,10 @@
       { "season": "1975/76", "club": "campobasso-fc-1919", "apps": 27, "goals": 2 },
       { "season": "1976/77", "club": "campobasso-fc-1919", "apps": 32, "goals": 3 },
       { "season": "1977/78", "club": "campobasso-fc-1919", "apps": 35, "goals": 6 },
-      { "season": "1978/79", "clubName": "F.C.D. Pro Vasto" },
-      { "season": "1979/80", "clubName": "USD Osimana" }
+      { "season": "1978/79", "clubName": "F.C.D. Pro Vasto", "apps": 23, "goals": 2 },
+      { "season": "1979/80", "clubName": "USD Osimana", "apps": 22, "goals": 5 },
+      { "season": "1980/81", "clubName": "Osimana" },
+      { "season": "1982/83", "club": "s-c-ravenna-sport-1913", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

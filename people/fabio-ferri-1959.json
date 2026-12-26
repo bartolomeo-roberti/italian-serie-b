@@ -7,55 +7,55 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1984,
+    "stature": 156,
+    "primeYear": 1985,
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 99,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 194,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 99,
         "balance": 156,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 175,
-        "reactions": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 175,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
-        "leadership": 137,
+        "workRate": 175,
+        "leadership": 156,
         "flair": 61,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 80,
-        "anticipation": 156,
+        "offTheBall": 61,
+        "anticipation": 175,
         "vision": 118,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
+        "communication": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
         "gameManagement": 137
       },
@@ -72,21 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1978/79", "club": "ac-cesena", "apps": 7, "goals": 0 },
-      { "season": "1979/80", "clubName": "Forlì F.C." },
+      { "season": "1979/80", "clubName": "Forlì F.C.", "apps": 32, "goals": 2 },
       { "season": "1980/81", "club": "hellas-verona-1903", "apps": 32, "goals": 1 },
       { "season": "1981/82", "club": "us-cremonese-1903", "apps": 26, "goals": 1 },
       { "season": "1982/83", "club": "us-cremonese-1903", "apps": 34, "goals": 2 },
@@ -97,7 +97,8 @@
       { "season": "1987/88", "club": "ssc-bari-1908", "apps": 19, "goals": 1 },
       { "season": "1988/89", "club": "a-c-perugia-calcio-1905", "apps": 18, "goals": 2 },
       { "season": "1989/90", "club": "rimini-fc-1912", "apps": 20, "goals": 0 },
-      { "season": "1990/91", "clubName": "S.S.D. Jesina Calcio" }
+      { "season": "1990/91", "clubName": "S.S.D. Jesina Calcio", "apps": 32, "goals": 1 },
+      { "season": "1991/92", "clubName": "SS Virtus Lanciano" }
     ]
   },
   "sources": [

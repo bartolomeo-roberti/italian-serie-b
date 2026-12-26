@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 2025,
     "mainClub": "u-s-avellino-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 156,
-        "heading": 80,
-        "tackling": 137,
-        "sliding": 137
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 99,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 194,
         "balance": 156,
         "strength": 99,
-        "stamina": 213,
-        "elevation": 99,
+        "stamina": 194,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 194,
-        "leadership": 99,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "leadership": 118,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 118,
-        "offTheBall": 137,
+        "offTheBall": 175,
         "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
+        "vision": 137,
+        "decisions": 137,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,18 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 99
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2022/23", "club": "roma-1927" },
+      { "season": "2023/24", "club": "sassuolo-1920", "apps": 8, "goals": 0 },
       { "season": "2024/25", "club": "sassuolo-1920", "apps": 2, "goals": 0 },
       { "season": "2025/26", "club": "u-s-avellino-1912-1912", "apps": 31, "goals": 2 }
     ]

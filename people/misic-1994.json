@@ -12,58 +12,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 175,
-    "primeYear": 2020,
+    "stature": 194,
+    "primeYear": 2021,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 137,
-        "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 213,
-        "longPassing": 213,
-        "crossing": 99,
-        "heading": 137,
-        "tackling": 156,
-        "sliding": 156
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 137,
+        "heading": 213,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 137,
-        "balance": 156,
-        "strength": 156,
+        "agility": 118,
+        "balance": 175,
+        "strength": 213,
         "stamina": 194,
-        "elevation": 137,
-        "reactions": 156,
+        "elevation": 194,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 213,
-        "leadership": 137,
+        "workRate": 194,
+        "leadership": 175,
         "flair": 118,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "determination": 194,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 194,
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 175,
         "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +81,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -95,10 +98,18 @@
       { "season": "2013/14", "clubName": "NK Osijek", "apps": 28, "goals": 1 },
       { "season": "2014/15", "clubName": "NK Osijek" },
       { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 8, "goals": 0 },
+      { "season": "2016/17", "clubName": "HNK Rijeka", "apps": 34, "goals": 2 },
+      { "season": "2017/18", "clubName": "Sporting CP" },
+      { "season": "2017/18", "clubName": "HNK Rijeka" },
       { "season": "2018/19", "clubName": "Sporting CP" },
       { "season": "2019/20", "clubName": "PAOK FC" },
       { "season": "2020/21", "clubName": "Sporting CP" },
-      { "season": "2020/21", "clubName": "GNK Dinamo Zagreb" }
+      { "season": "2020/21", "clubName": "GNK Dinamo Zagreb" },
+      { "season": "2021/22", "clubName": "GNK Dinamo Zagreb", "apps": 33, "goals": 1 },
+      { "season": "2022/23", "clubName": "GNK Dinamo Zagreb", "apps": 34, "goals": 2 },
+      { "season": "2023/24", "clubName": "GNK Dinamo Zagreb", "apps": 32, "goals": 0 },
+      { "season": "2024/25", "clubName": "GNK Dinamo Zagreb", "apps": 25, "goals": 0 },
+      { "season": "2025/26", "clubName": "GNK Dinamo Zagreb", "apps": 31, "goals": 2 }
     ]
   },
   "sources": [

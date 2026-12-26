@@ -6,57 +6,60 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 1988,
+    "stature": 137,
+    "primeYear": 1991,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 175,
+        "dribbling": 213,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 175,
-        "heading": 118,
-        "tackling": 137,
-        "sliding": 137
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 118
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 213,
+        "acceleration": 194,
+        "agility": 194,
         "balance": 156,
-        "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 175,
-        "anticipation": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 194,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,14 +75,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 118,
         "ambition": 137,
         "bigGameTemperament": 118
       }
@@ -98,6 +101,7 @@
       { "season": "1991/92", "club": "udinese-1896", "apps": 34, "goals": 2 },
       { "season": "1992/93", "club": "udinese-1896", "apps": 32, "goals": 1 },
       { "season": "1993/94", "club": "pisa-sc-1909", "apps": 13, "goals": 0 },
+      { "season": "1994/95", "club": "ss-juve-stabia-1907", "apps": 10, "goals": 0 },
       { "season": "1998/99", "clubName": "Valdinievole Montecatini" },
       { "season": "1999/00", "clubName": "Valdinievole Montecatini" },
       { "season": "2001/02", "clubName": "A.S.D. Cecina" }

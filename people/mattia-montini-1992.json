@@ -8,56 +8,56 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 61,
-    "primeYear": 2018,
+    "primeYear": 2016,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
         "ballControl": 99,
-        "dribbling": 99,
-        "finishing": 118,
-        "longShots": 80,
+        "dribbling": 80,
+        "finishing": 213,
+        "longShots": 137,
         "shortPassing": 80,
         "longPassing": 61,
         "crossing": 61,
-        "heading": 99,
+        "heading": 213,
         "tackling": 42,
         "sliding": 42
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 99,
+        "acceleration": 80,
+        "agility": 80,
         "balance": 99,
-        "strength": 99,
+        "strength": 137,
         "stamina": 99,
-        "elevation": 99,
-        "reactions": 99,
-        "flexibility": 99,
-        "robustness": 80
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 80,
+        "robustness": 99
       },
       "mental": {
-        "composure": 80,
-        "workRate": 99,
+        "composure": 118,
+        "workRate": 80,
         "leadership": 61,
         "flair": 80,
-        "determination": 99,
-        "aggression": 80,
-        "bravery": 80,
-        "stability": 61,
-        "concentration": 61,
-        "thinkingSpeed": 80
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 80,
+        "concentration": 99,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 99,
+        "positioning": 137,
         "marking": 42,
-        "offTheBall": 118,
-        "anticipation": 80,
-        "vision": 61,
-        "decisions": 61,
+        "offTheBall": 213,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 80,
         "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 99,
-        "professionalism": 80,
+        "professionalism": 99,
         "versatility": 80,
         "adaptability": 99,
-        "injuryResistance": 80,
-        "sportsmanship": 80,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
         "roleLearning": 80,
         "consistency": 61,
-        "ambition": 99,
-        "bigGameTemperament": 61
+        "ambition": 118,
+        "bigGameTemperament": 80
       }
     },
     "career": [
@@ -94,12 +94,18 @@
       { "season": "2014/15", "club": "benevento-calcio-1929" },
       { "season": "2014/15", "club": "s-s-arezzo-1923" },
       { "season": "2015/16", "club": "aurora-pro-patria-1919-1919", "apps": 20, "goals": 4 },
-      { "season": "2016/17", "clubName": "S.S. Monopoli 1966" },
+      { "season": "2016/17", "clubName": "S.S. Monopoli 1966", "apps": 35, "goals": 13 },
       { "season": "2017/18", "club": "ssc-bari-1908" },
       { "season": "2018/19", "clubName": "FC Dinamo Bucharest" },
-      { "season": "2019/20", "clubName": "FC Dinamo Bucharest" },
+      { "season": "2019/20", "clubName": "FC Dinamo Bucharest", "apps": 16, "goals": 4 },
       { "season": "2020/21", "clubName": "FC Astra Giurgiu" },
-      { "season": "2021/22", "clubName": "RTS Widzew Łódź" }
+      { "season": "2021/22", "clubName": "RTS Widzew Łódź" },
+      { "season": "2022/23", "clubName": "Audace Cerignola" },
+      { "season": "2022/23", "clubName": "SS Monopoli 1966" },
+      { "season": "2023/24", "clubName": "Fermana FC" },
+      { "season": "2023/24", "club": "fc-trapani-1905-1905" },
+      { "season": "2024/25", "clubName": "Sarnese 1926", "apps": 23, "goals": 5 },
+      { "season": "2025/26", "clubName": "Valenzana Mado SSD", "apps": 27, "goals": 11 }
     ]
   },
   "sources": [

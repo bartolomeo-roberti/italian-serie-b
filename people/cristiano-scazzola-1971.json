@@ -6,6 +6,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 80,
     "primeYear": 2001,
@@ -116,6 +120,8 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "4-4-2",
+    "otherFormations": ["4-3-3"],
     "spells": [
       { "team": "fc-pro-vercelli-1892-1892", "from": 2014, "to": 2016 }
     ]

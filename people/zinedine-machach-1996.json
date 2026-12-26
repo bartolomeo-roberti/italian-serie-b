@@ -6,19 +6,23 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2019,
+    "stature": 118,
+    "primeYear": 2024,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 213,
-        "finishing": 137,
+        "finishing": 156,
         "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 80,
         "tackling": 80,
         "sliding": 80
@@ -28,36 +32,36 @@
         "acceleration": 194,
         "agility": 194,
         "balance": 175,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 99,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 80,
         "reactions": 156,
-        "flexibility": 175,
-        "robustness": 137
+        "flexibility": 156,
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 118,
-        "leadership": 80,
+        "workRate": 137,
+        "leadership": 99,
         "flair": 213,
-        "determination": 137,
-        "aggression": 118,
+        "determination": 156,
+        "aggression": 99,
         "bravery": 118,
-        "stability": 99,
-        "concentration": 99,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
+        "positioning": 118,
         "marking": 61,
         "offTheBall": 156,
-        "anticipation": 118,
-        "vision": 156,
-        "decisions": 118,
+        "anticipation": 137,
+        "vision": 175,
+        "decisions": 137,
         "communication": 118,
-        "gameReading": 99,
+        "gameReading": 137,
         "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -74,21 +78,31 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 118,
         "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 80,
+        "roleLearning": 137,
+        "consistency": 99,
         "ambition": 156,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2014/15", "clubName": "FC Toulouse" },
+      { "season": "2015/16", "clubName": "FC Toulouse" },
+      { "season": "2016/17", "clubName": "Olympique Marseille", "apps": 10, "goals": 0 },
+      { "season": "2016/17", "clubName": "Olympique de Marseille B", "apps": 8, "goals": 0 },
+      { "season": "2017/18", "clubName": "FC Toulouse" },
       { "season": "2018/19", "club": "ac-carpi-1909" },
       { "season": "2018/19", "club": "f-c-crotone-1923" },
       { "season": "2019/20", "club": "cosenza-calcio-1914", "apps": 18, "goals": 1 },
-      { "season": "2022/23", "clubName": "Ionikos Nikaia F.C." }
+      { "season": "2020/21", "clubName": "VVV-Venlo" },
+      { "season": "2021/22", "clubName": "Kispest–Honvéd FC" },
+      { "season": "2022/23", "clubName": "Ionikos Nikaia F.C.", "apps": 16, "goals": 0 },
+      { "season": "2023/24", "clubName": "Melbourne Victory", "apps": 27, "goals": 7 },
+      { "season": "2024/25", "clubName": "Melbourne Victory", "apps": 25, "goals": 5 },
+      { "season": "2025/26", "clubName": "Renaissance de Berkane", "apps": 17, "goals": 1 }
     ]
   },
   "sources": [

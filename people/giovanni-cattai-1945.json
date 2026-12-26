@@ -8,56 +8,56 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 1968,
+    "primeYear": 1967,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 61,
+        "ballControl": 213,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 80,
         "tackling": 61,
-        "sliding": 118
+        "sliding": 61
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 118,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 118,
-        "reactions": 118,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 118
+        "robustness": 99
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 118,
-        "bravery": 137,
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
+        "flair": 175,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 99,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
+        "positioning": 99,
+        "marking": 61,
         "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "anticipation": 137,
+        "vision": 213,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,26 +72,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 213,
+        "naturalFitness": 118,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 80
       }
     },
     "career": [
       { "season": "1964/65", "club": "milan-1899" },
-      { "season": "1965/66", "club": "us-sambenedettese-1923" },
-      { "season": "1966/67", "club": "taranto-sport-1927" },
-      { "season": "1967/68", "club": "piacenza-1919" },
-      { "season": "1968/69", "club": "varese-calcio-1910" },
+      { "season": "1965/66", "club": "us-sambenedettese-1923", "apps": 23, "goals": 2 },
+      { "season": "1966/67", "club": "taranto-sport-1927", "apps": 3, "goals": 0 },
+      { "season": "1967/68", "club": "piacenza-1919", "apps": 28, "goals": 4 },
+      { "season": "1968/69", "club": "varese-calcio-1910", "apps": 7, "goals": 0 },
       { "season": "1969/70", "club": "varese-calcio-1910", "apps": 1, "goals": 0 },
-      { "season": "1973/74", "club": "us-triestina-calcio-1918-1918" }
+      { "season": "1970/71", "clubName": "AC Chioggia Sottomarina" },
+      { "season": "1971/72", "club": "venezia-1907", "apps": 8, "goals": 0 },
+      { "season": "1973/74", "club": "us-triestina-calcio-1918-1918", "apps": 8, "goals": 0 }
     ]
   },
   "sources": [

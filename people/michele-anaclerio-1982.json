@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2008,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
+        "dribbling": 80,
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
-        "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 80,
-        "determination": 213,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
         "aggression": 175,
-        "bravery": 213,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 194,
         "offTheBall": 118,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -103,7 +103,11 @@
       { "season": "2012/13", "club": "benevento-calcio-1929", "apps": 14, "goals": 0 },
       { "season": "2013/14", "club": "benevento-calcio-1929" },
       { "season": "2014/15", "clubName": "Vicenza Calcio" },
-      { "season": "2014/15", "clubName": "A.S. Bisceglie Calcio 1913" }
+      { "season": "2014/15", "clubName": "A.S. Bisceglie Calcio 1913" },
+      { "season": "2015/16", "clubName": "AS Bisceglie 1913" },
+      { "season": "2016/17", "clubName": "FBC Gravina", "apps": 32, "goals": 1 },
+      { "season": "2017/18", "clubName": "FBC Gravina" },
+      { "season": "2018/19", "clubName": "US Bitonto Calcio" }
     ]
   },
   "sources": [

@@ -5,58 +5,58 @@
   "appearance": { "height": 187 },
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
+    "mainPosition": "CDF",
     "foot": "left",
     "stature": 156,
     "primeYear": 2016,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 118,
         "dribbling": 99,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 156,
-        "heading": 175,
+        "crossing": 118,
+        "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 175,
-        "elevation": 175,
+        "stamina": 156,
+        "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 156,
-        "flair": 118,
+        "flair": 80,
         "determination": 175,
         "aggression": 175,
         "bravery": 194,
-        "stability": 175,
+        "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 213,
-        "offTheBall": 118,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 80,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 99,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -95,7 +95,14 @@
       { "season": "2014/15", "clubName": "Dijon FCO", "apps": 28, "goals": 1 },
       { "season": "2015/16", "club": "hellas-verona-1903", "apps": 20, "goals": 0 },
       { "season": "2016/17", "club": "hellas-verona-1903", "apps": 41, "goals": 0 },
-      { "season": "2018/19", "club": "hellas-verona-1903" }
+      { "season": "2017/18", "club": "hellas-verona-1903", "apps": 22, "goals": 0 },
+      { "season": "2018/19", "club": "hellas-verona-1903" },
+      { "season": "2019/20", "clubName": "AJ Auxerre", "apps": 20, "goals": 0 },
+      { "season": "2021/22", "clubName": "Botev Plovdiv", "apps": 28, "goals": 1 },
+      { "season": "2022/23", "clubName": "Botev Plovdiv", "apps": 28, "goals": 0 },
+      { "season": "2023/24", "clubName": "Melbourne City FC", "apps": 20, "goals": 1 },
+      { "season": "2024/25", "clubName": "Melbourne City FC", "apps": 21, "goals": 1 },
+      { "season": "2025/26", "clubName": "Melbourne City FC", "apps": 16, "goals": 0 }
     ]
   },
   "sources": [

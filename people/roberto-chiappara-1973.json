@@ -5,19 +5,19 @@
   "appearance": { "height": 173 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2003,
+    "stature": 137,
+    "primeYear": 2002,
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 156,
         "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 118,
         "heading": 137,
         "tackling": 175,
@@ -26,38 +26,38 @@
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
+        "agility": 137,
+        "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 118,
+        "leadership": 175,
         "flair": 80,
-        "determination": 194,
-        "aggression": 213,
+        "determination": 213,
+        "aggression": 156,
         "bravery": 175,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,24 +72,24 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 118,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1991/92", "clubName": "US Corsico" },
       { "season": "1992/93", "clubName": "Vicenza Calcio" },
-      { "season": "1993/94", "clubName": "Trento Calcio 1921" },
+      { "season": "1993/94", "clubName": "Trento Calcio 1921", "apps": 29, "goals": 3 },
       { "season": "1994/95", "clubName": "Valle d'Aosta Calcio", "apps": 33, "goals": 0 },
-      { "season": "1995/96", "clubName": "S.S. Chieti Calcio" },
+      { "season": "1995/96", "clubName": "S.S. Chieti Calcio", "apps": 33, "goals": 5 },
       { "season": "1996/97", "clubName": "S.S.D. Casarano Calcio" },
       { "season": "1997/98", "club": "taranto-sport-1927" },
       { "season": "1997/98", "club": "spezia-calcio-1906", "apps": 32, "goals": 4 },
@@ -104,7 +104,8 @@
       { "season": "2006/07", "club": "s-s-arezzo-1923", "apps": 11, "goals": 0 },
       { "season": "2007/08", "club": "novara-calcio-1908" },
       { "season": "2008/09", "club": "novara-calcio-1908", "apps": 21, "goals": 0 },
-      { "season": "2009/10", "clubName": "Atletico Roma F.C." }
+      { "season": "2009/10", "clubName": "Atletico Roma F.C." },
+      { "season": "2010/11", "clubName": "Atletico Roma", "apps": 15, "goals": 1 }
     ]
   },
   "sources": [

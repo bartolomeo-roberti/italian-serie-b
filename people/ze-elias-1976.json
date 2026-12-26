@@ -12,50 +12,53 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 213,
+    "stature": 232,
     "primeYear": 1998,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 99,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 156,
         "shortPassing": 175,
-        "longPassing": 156,
+        "longPassing": 175,
         "crossing": 99,
-        "heading": 137,
-        "tackling": 213,
+        "heading": 175,
+        "tackling": 232,
         "sliding": 194
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
         "agility": 137,
-        "balance": 156,
-        "strength": 194,
+        "balance": 175,
+        "strength": 213,
         "stamina": 194,
-        "elevation": 156,
+        "elevation": 175,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 175,
-        "flair": 118,
-        "determination": 213,
+        "flair": 99,
+        "determination": 194,
         "aggression": 194,
         "bravery": 194,
         "stability": 175,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
+        "marking": 213,
         "offTheBall": 118,
         "anticipation": 194,
         "vision": 156,
@@ -63,7 +66,7 @@
         "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -79,10 +82,10 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
@@ -91,22 +94,24 @@
       }
     },
     "career": [
-      { "season": "1993/94", "clubName": "S.C. Corinthians Paulista" },
-      { "season": "1994/95", "clubName": "S.C. Corinthians Paulista" },
+      { "season": "1992/93", "clubName": "Sport Club Corinthians Paulista", "apps": 19, "goals": 2 },
+      { "season": "1993/94", "clubName": "S.C. Corinthians Paulista", "apps": 27, "goals": 0 },
+      { "season": "1994/95", "clubName": "S.C. Corinthians Paulista", "apps": 15, "goals": 0 },
       { "season": "1995/96", "clubName": "S.C. Corinthians Paulista" },
       { "season": "1996/97", "clubName": "Bayer 04 Leverkusen", "apps": 23, "goals": 0 },
       { "season": "1997/98", "clubName": "Inter Milan", "apps": 20, "goals": 0 },
       { "season": "1998/99", "clubName": "Inter Milan", "apps": 13, "goals": 0 },
       { "season": "1999/00", "club": "bologna-1909", "apps": 19, "goals": 0 },
-      { "season": "2000/01", "clubName": "Olympiacos F.C." },
-      { "season": "2001/02", "clubName": "Olympiacos F.C." },
-      { "season": "2002/03", "clubName": "Olympiacos F.C." },
+      { "season": "2000/01", "clubName": "Olympiacos F.C.", "apps": 18, "goals": 0 },
+      { "season": "2001/02", "clubName": "Olympiacos F.C.", "apps": 15, "goals": 0 },
+      { "season": "2002/03", "clubName": "Olympiacos F.C.", "apps": 16, "goals": 2 },
       { "season": "2003/04", "club": "genoa-cfc-1893", "apps": 19, "goals": 1 },
-      { "season": "2004/05", "clubName": "Santos F.C." },
-      { "season": "2006/07", "clubName": "AC Omonia" },
-      { "season": "2006/07", "clubName": "Guarani Futebol Clube" },
-      { "season": "2008/09", "clubName": "SC Rheindorf Altach" },
-      { "season": "2008/09", "clubName": "Londrina E.C." }
+      { "season": "2004/05", "clubName": "Santos F.C.", "apps": 14, "goals": 1 },
+      { "season": "2005/06", "clubName": "Guarani Futebol Clube (SP)", "apps": 1, "goals": 0 },
+      { "season": "2006/07", "clubName": "AC Omonia", "apps": 15, "goals": 1 },
+      { "season": "2006/07", "clubName": "Guarani Futebol Clube", "apps": 1, "goals": 0 },
+      { "season": "2008/09", "clubName": "SC Rheindorf Altach", "apps": 18, "goals": 1 },
+      { "season": "2008/09", "clubName": "Londrina E.C.", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

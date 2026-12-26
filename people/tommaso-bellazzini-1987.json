@@ -6,58 +6,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2011,
+    "stature": 137,
+    "primeYear": 2010,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 156,
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 137,
         "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
         "heading": 80,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 194,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
+        "pace": 118,
+        "acceleration": 137,
+        "agility": 213,
+        "balance": 175,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 137,
         "leadership": 118,
         "flair": 213,
-        "determination": 156,
-        "aggression": 118,
+        "determination": 137,
+        "aggression": 99,
         "bravery": 118,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 61,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 194,
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 175,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +76,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -96,7 +100,13 @@
       { "season": "2013/14", "clubName": "Vicenza Calcio" },
       { "season": "2013/14", "club": "lecce-1908", "apps": 8, "goals": 0 },
       { "season": "2014/15", "club": "venezia-1907", "apps": 33, "goals": 9 },
-      { "season": "2015/16", "club": "ac-pavia-1911-ssd-1911", "apps": 13, "goals": 3 }
+      { "season": "2015/16", "club": "ac-pavia-1911-ssd-1911", "apps": 13, "goals": 3 },
+      { "season": "2016/17", "club": "pistoiese-fc-1921" },
+      { "season": "2017/18", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "2017/18", "clubName": "AC Rezzato" },
+      { "season": "2018/19", "club": "us-alessandria-calcio-1912-1912", "apps": 34, "goals": 1 },
+      { "season": "2019/20", "clubName": "AS Giana Erminio" },
+      { "season": "2020/21", "clubName": "Aglianese Calcio 1923", "apps": 26, "goals": 7 }
     ]
   },
   "sources": [

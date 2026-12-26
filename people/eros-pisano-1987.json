@@ -12,38 +12,38 @@
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 99,
-        "longShots": 137,
+        "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 213,
+        "longPassing": 137,
+        "crossing": 175,
         "heading": 99,
         "tackling": 175,
         "sliding": 175
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 99,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 137,
-        "determination": 194,
+        "leadership": 137,
+        "flair": 118,
+        "determination": 175,
         "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 156
       },
@@ -52,12 +52,12 @@
         "marking": 156,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "vision": 118,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },
@@ -98,8 +98,15 @@
       { "season": "2014/15", "club": "palermo-1900" },
       { "season": "2015/16", "club": "hellas-verona-1903", "apps": 34, "goals": 5 },
       { "season": "2016/17", "club": "hellas-verona-1903", "apps": 25, "goals": 3 },
+      { "season": "2017/18", "clubName": "Bristol City", "apps": 16, "goals": 0 },
+      { "season": "2018/19", "clubName": "Bristol City", "apps": 15, "goals": 2 },
       { "season": "2019/20", "club": "pisa-sc-1909" },
-      { "season": "2020/21", "club": "pisa-sc-1909", "apps": 0, "goals": 0 }
+      { "season": "2020/21", "club": "pisa-sc-1909", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "feralpisalo-2009", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "clubName": "FC Lumezzane" },
+      { "season": "2023/24", "clubName": "FC Lumezzane", "apps": 36, "goals": 3 },
+      { "season": "2024/25", "clubName": "FC Lumezzane", "apps": 17, "goals": 1 },
+      { "season": "2025/26", "club": "ac-chievoverona-1929", "apps": 17, "goals": 0 }
     ]
   },
   "sources": [

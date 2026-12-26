@@ -5,42 +5,45 @@
   "appearance": { "height": 184, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 175,
-    "primeYear": 2004,
+    "stature": 156,
+    "primeYear": 2003,
     "mainClub": "cagliari-1920",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
+        "ballControl": 156,
+        "dribbling": 118,
         "finishing": 80,
         "longShots": 118,
-        "shortPassing": 156,
+        "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 118,
+        "crossing": 99,
         "heading": 156,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
-        "strength": 175,
+        "strength": 194,
         "stamina": 213,
         "elevation": 156,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 194,
-        "flair": 80,
-        "determination": 213,
+        "leadership": 156,
+        "flair": 99,
+        "determination": 194,
         "aggression": 175,
         "bravery": 175,
         "stability": 175,
@@ -48,14 +51,14 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 175,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 137,
-        "decisions": 156,
-        "communication": 175,
-        "gameReading": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
         "tacticalDiscipline": 194,
         "gameManagement": 156
       },
@@ -72,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -100,6 +103,7 @@
       { "season": "2004/05", "club": "como-1907" },
       { "season": "2005/06", "club": "cagliari-1920", "apps": 28, "goals": 2 },
       { "season": "2006/07", "club": "atalanta-1907", "apps": 5, "goals": 0 },
+      { "season": "2007/08", "clubName": "CA River Plate Montevideo", "apps": 2, "goals": 0 },
       { "season": "2008/09", "clubName": "Club Atlético River Plate" },
       { "season": "2008/09", "clubName": "Club Atlético River Plate" }
     ]

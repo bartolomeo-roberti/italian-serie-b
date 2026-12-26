@@ -6,58 +6,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 156,
-    "primeYear": 2015,
+    "stature": 194,
+    "primeYear": 2017,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 175,
-        "finishing": 137,
-        "longShots": 156,
+        "finishing": 156,
+        "longShots": 194,
         "shortPassing": 213,
         "longPassing": 194,
         "crossing": 156,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 156,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 118,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 99,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 194,
         "workRate": 156,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 175,
-        "determination": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 175,
+        "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
+        "positioning": 156,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 175,
         "vision": 213,
         "decisions": 194,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,12 +80,12 @@
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -128,6 +132,16 @@
       { "season": "2014/15", "club": "pescara-1936" },
       { "season": "2015/16", "club": "us-livorno-1915-1915" },
       { "season": "2015/16", "clubName": "CD Leganés", "apps": 37, "goals": 7 },
+      { "season": "2016/17", "clubName": "CD Leganés", "apps": 34, "goals": 5 },
+      { "season": "2017/18", "clubName": "CD Leganés", "apps": 29, "goals": 5 },
+      { "season": "2018/19", "clubName": "SL Benfica" },
+      { "season": "2019/20", "clubName": "SL Benfica", "apps": 22, "goals": 2 },
+      { "season": "2020/21", "clubName": "SL Benfica", "apps": 20, "goals": 1 },
+      { "season": "2021/22", "clubName": "Al-Gharafa SC" },
+      { "season": "2021/22", "clubName": "Botafogo de Futebol e Regatas" },
+      { "season": "2022/23", "clubName": "Botafogo de Futebol e Regatas", "apps": 16, "goals": 0 },
+      { "season": "2023/24", "clubName": "Fluminense Football Club", "apps": 5, "goals": 0 },
+      { "season": "2024/25", "clubName": "Panserraikos" },
       { "season": "2025/26", "clubName": "Panserraikos F.C." }
     ]
   },

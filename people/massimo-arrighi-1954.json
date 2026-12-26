@@ -8,55 +8,55 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1979,
+    "primeYear": 1980,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 118,
         "dribbling": 80,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
-        "heading": 175,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 99,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 156,
-        "elevation": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 175,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 80,
-        "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,12 +76,12 @@
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 156,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -96,7 +96,10 @@
       { "season": "1980/81", "club": "varese-calcio-1910", "apps": 28, "goals": 0 },
       { "season": "1981/82", "club": "varese-calcio-1910", "apps": 28, "goals": 0 },
       { "season": "1982/83", "club": "s-s-arezzo-1923", "apps": 18, "goals": 0 },
-      { "season": "1984/85", "club": "novara-calcio-1908", "apps": 23, "goals": 0 }
+      { "season": "1983/84", "clubName": "Civitanovese", "apps": 28, "goals": 1 },
+      { "season": "1984/85", "club": "novara-calcio-1908", "apps": 23, "goals": 0 },
+      { "season": "1985/86", "club": "s-c-ravenna-sport-1913", "apps": 30, "goals": 0 },
+      { "season": "1986/87", "club": "s-c-ravenna-sport-1913", "apps": 33, "goals": 0 }
     ]
   },
   "sources": [

@@ -5,59 +5,59 @@
   "appearance": { "height": 185 },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2009,
+    "stature": 156,
+    "primeYear": 2008,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 213,
         "dribbling": 213,
-        "finishing": 156,
-        "longShots": 137,
-        "shortPassing": 137,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
         "longPassing": 118,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 99,
         "tackling": 61,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
-        "balance": 156,
-        "strength": 137,
+        "balance": 175,
+        "strength": 118,
         "stamina": 156,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
+        "elevation": 99,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 137,
-        "leadership": 118,
-        "flair": 194,
+        "leadership": 99,
+        "flair": 213,
         "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
+        "aggression": 99,
+        "bravery": 118,
         "stability": 137,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
-        "offTheBall": 175,
+        "marking": 42,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 137,
+        "vision": 156,
         "decisions": 137,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -85,6 +85,7 @@
       }
     },
     "career": [
+      { "season": "2000/01", "club": "bologna-1909" },
       { "season": "2001/02", "club": "bologna-1909", "apps": 6, "goals": 0 },
       { "season": "2002/03", "club": "bologna-1909", "apps": 11, "goals": 2 },
       { "season": "2003/04", "club": "atalanta-1907", "apps": 6, "goals": 0 },
@@ -105,7 +106,11 @@
       { "season": "2014/15", "club": "us-cremonese-1903" },
       { "season": "2014/15", "club": "lecce-1908" },
       { "season": "2015/16", "club": "novara-calcio-1908" },
-      { "season": "2015/16", "club": "rimini-fc-1912", "apps": 12, "goals": 0 }
+      { "season": "2015/16", "club": "rimini-fc-1912", "apps": 12, "goals": 0 },
+      { "season": "2017/18", "clubName": "Sasso Marconi 1924", "apps": 26, "goals": 2 },
+      { "season": "2018/19", "clubName": "Sasso Marconi 1924", "apps": 29, "goals": 3 },
+      { "season": "2019/20", "clubName": "Sasso Marconi 1924", "apps": 22, "goals": 3 },
+      { "season": "2020/21", "clubName": "Sasso Marconi 1924" }
     ]
   },
   "sources": [

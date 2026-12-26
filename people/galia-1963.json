@@ -5,7 +5,11 @@
   "appearance": { "height": 177, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 1990,
@@ -107,6 +111,7 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "4-4-2",
     "spells": [
       { "team": "como-1907", "from": 2003, "to": 2004 }
     ]

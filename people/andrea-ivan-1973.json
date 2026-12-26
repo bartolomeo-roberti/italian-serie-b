@@ -7,7 +7,7 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2003,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
@@ -24,69 +24,69 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 61,
-        "agility": 137,
-        "balance": 118,
-        "strength": 137,
-        "stamina": 118,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
         "elevation": 175,
         "reactions": 194,
-        "flexibility": 156,
+        "flexibility": 175,
         "robustness": 137
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 137,
-        "leadership": 137,
+        "leadership": 99,
         "flair": 61,
         "determination": 156,
         "aggression": 99,
-        "bravery": 156,
-        "stability": 156,
+        "bravery": 175,
+        "stability": 137,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 23,
-        "offTheBall": 23,
+        "positioning": 156,
+        "marking": 7,
+        "offTheBall": 7,
         "anticipation": 175,
         "vision": 99,
         "decisions": 156,
         "communication": 175,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
-        "reflexes": 213,
-        "shotStopping": 213,
-        "handling": 194,
-        "parrying": 194,
-        "aerialCommand": 175,
+        "reflexes": 194,
+        "shotStopping": 194,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 156,
         "oneOnOnes": 194,
-        "gkPositioning": 194,
-        "distribution": 137,
-        "sweeping": 137,
-        "penaltySaving": 175
+        "gkPositioning": 156,
+        "distribution": 61,
+        "sweeping": 80,
+        "penaltySaving": 156
       },
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 156,
-        "versatility": 61,
-        "adaptability": 137,
+        "versatility": 99,
+        "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 118,
         "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1992/93", "clubName": "U.S. Poggibonsi" },
-      { "season": "1993/94", "clubName": "U.S. Poggibonsi" },
+      { "season": "1993/94", "clubName": "U.S. Poggibonsi", "apps": 33, "goals": 0 },
       { "season": "1994/95", "club": "ascoli-calcio-1898-fc-1898", "apps": 3, "goals": 0 },
       { "season": "1995/96", "club": "siena-fc-1904", "apps": 29, "goals": 0 },
       { "season": "1996/97", "club": "siena-fc-1904", "apps": 30, "goals": 0 },
@@ -102,7 +102,10 @@
       { "season": "2005/06", "club": "atalanta-1907", "apps": 4, "goals": 0 },
       { "season": "2006/07", "club": "atalanta-1907", "apps": 1, "goals": 0 },
       { "season": "2007/08", "club": "atalanta-1907" },
-      { "season": "2009/10", "clubName": "UD Ibiza-Eivissa" }
+      { "season": "2009/10", "clubName": "UD Ibiza-Eivissa" },
+      { "season": "2012/13", "clubName": "FC Scandicci 1908" },
+      { "season": "2012/13", "clubName": "USD FiesoleCaldine" },
+      { "season": "2013/14", "clubName": "USD FiesoleCaldine", "apps": 25, "goals": 0 }
     ]
   },
   "sources": [

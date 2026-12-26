@@ -4,8 +4,12 @@
   "nationality": "ITA",
   "appearance": { "height": 171 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 2023,

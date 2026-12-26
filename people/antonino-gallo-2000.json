@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 137,
-    "primeYear": 2021,
+    "stature": 175,
+    "primeYear": 2024,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 175,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 194,
-        "heading": 80,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 99,
         "tackling": 156,
         "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
         "balance": 156,
-        "strength": 99,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
-        "leadership": 99,
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
         "flair": 156,
-        "determination": 156,
+        "determination": 175,
         "aggression": 118,
         "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 137,
         "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,21 +73,26 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2018/19", "club": "palermo-1900" },
+      { "season": "2019/20", "clubName": "Virtus Francavilla Calcio" },
       { "season": "2020/21", "club": "lecce-1908", "apps": 15, "goals": 0 },
-      { "season": "2021/22", "club": "lecce-1908", "apps": 26, "goals": 1 }
+      { "season": "2021/22", "club": "lecce-1908", "apps": 26, "goals": 1 },
+      { "season": "2022/23", "club": "lecce-1908", "apps": 32, "goals": 0 },
+      { "season": "2023/24", "club": "lecce-1908", "apps": 35, "goals": 0 },
+      { "season": "2024/25", "club": "lecce-1908", "apps": 31, "goals": 0 },
+      { "season": "2025/26", "club": "lecce-1908", "apps": 37, "goals": 0 }
     ]
   },
   "sources": [

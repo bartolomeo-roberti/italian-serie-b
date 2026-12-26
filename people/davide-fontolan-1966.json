@@ -4,8 +4,11 @@
   "nationality": "ITA",
   "appearance": { "height": 182 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "left",
     "stature": 175,
     "primeYear": 1991,

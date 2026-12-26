@@ -12,8 +12,12 @@
     "features": "Small and wiry; dark complexion; intense, competitive gaze; typical South American slight build giving him quick feet and agility despite limited stature."
   },
   "player": {
-    "role": "forward",
-    "mainPosition": "CAM",
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 1962,

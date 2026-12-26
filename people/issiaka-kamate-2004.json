@@ -6,6 +6,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "RAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 80,
     "primeYear": 2024,

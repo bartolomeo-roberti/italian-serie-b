@@ -6,19 +6,24 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 2 },
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 42,
-    "primeYear": 2014,
+    "stature": 23,
+    "primeYear": 2018,
     "mainClub": "bologna-1909",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 137,
-        "finishing": 80,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 61,
         "tackling": 61,
         "sliding": 61
@@ -27,37 +32,37 @@
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 137,
-        "strength": 80,
-        "stamina": 118,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 137,
         "elevation": 80,
-        "reactions": 118,
-        "flexibility": 137,
-        "robustness": 80
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 118
       },
       "mental": {
-        "composure": 99,
-        "workRate": 118,
-        "leadership": 42,
-        "flair": 137,
-        "determination": 118,
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 61,
+        "flair": 213,
+        "determination": 137,
         "aggression": 80,
-        "bravery": 80,
-        "stability": 80,
-        "concentration": 80,
-        "thinkingSpeed": 118
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 80,
+        "positioning": 99,
         "marking": 42,
-        "offTheBall": 118,
-        "anticipation": 99,
-        "vision": 118,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
         "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,22 +77,32 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 80,
-        "sportsmanship": 118,
-        "roleLearning": 99,
-        "consistency": 61,
-        "ambition": 118,
-        "bigGameTemperament": 61
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
       }
     },
     "career": [
+      { "season": "2011/12", "clubName": "Paris Saint-Germain B" },
+      { "season": "2012/13", "clubName": "Paris Saint-Germain B", "apps": 12, "goals": 1 },
       { "season": "2013/14", "club": "bologna-1909" },
       { "season": "2014/15", "club": "bologna-1909", "apps": 0, "goals": 0 },
-      { "season": "2015/16", "club": "s-s-arezzo-1923" }
+      { "season": "2015/16", "club": "s-s-arezzo-1923" },
+      { "season": "2016/17", "clubName": "FC Lorient B", "apps": 17, "goals": 7 },
+      { "season": "2017/18", "clubName": "Paris Saint-Germain B", "apps": 26, "goals": 2 },
+      { "season": "2018/19", "clubName": "Paris Saint-Germain B", "apps": 27, "goals": 6 },
+      { "season": "2019/20", "clubName": "El Mokawloon SC", "apps": 13, "goals": 1 },
+      { "season": "2020/21", "clubName": "El Mokawloon SC", "apps": 23, "goals": 1 },
+      { "season": "2021/22", "clubName": "El Mokawloon SC", "apps": 19, "goals": 1 },
+      { "season": "2022/23", "clubName": "Modern Sport Club", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "clubName": "Al-Ansar FC", "apps": 15, "goals": 3 }
     ]
   },
   "sources": [

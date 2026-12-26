@@ -4,8 +4,13 @@
   "nationality": "ALG",
   "appearance": { "height": 183 },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "LAM", "level": 2 }
+    ],
     "foot": "left",
     "stature": 156,
     "primeYear": 2019,
@@ -13,50 +18,50 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 194,
-        "heading": 80,
-        "tackling": 137,
-        "sliding": 137
+        "heading": 99,
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 156,
+        "balance": 175,
         "strength": 99,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 194,
         "leadership": 118,
-        "flair": 194,
+        "flair": 175,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 137,
+        "stability": 156,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
+        "marking": 156,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
         "decisions": 137,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,16 +77,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 194,
-        "adaptability": 156,
-        "injuryResistance": 118,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -92,6 +97,7 @@
       { "season": "2018/19", "club": "spal-1907", "apps": 35, "goals": 3 },
       { "season": "2019/20", "club": "spal-1907", "apps": 8, "goals": 0 },
       { "season": "2020/21", "club": "lazio-1900" },
+      { "season": "2021/22", "club": "genoa-cfc-1893" },
       { "season": "2023/24", "club": "brescia-1911", "apps": 16, "goals": 0 },
       { "season": "2024/25", "clubName": "Panserraikos F.C." }
     ]

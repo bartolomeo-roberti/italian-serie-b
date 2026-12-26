@@ -7,33 +7,33 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 2015,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
         "heading": 80,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 118,
-        "strength": 118,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 118,
@@ -41,22 +41,22 @@
         "leadership": 118,
         "flair": 118,
         "determination": 213,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 118,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 118,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,21 +76,30 @@
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2013/14", "clubName": "Vicenza Calcio" },
+      { "season": "2013/14", "clubName": "Vicenza Calcio", "apps": 10, "goals": 0 },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 30, "goals": 1 },
       { "season": "2015/16", "club": "lr-vicenza-1902", "apps": 9, "goals": 0 },
       { "season": "2016/17", "club": "brescia-1911", "apps": 19, "goals": 0 },
       { "season": "2017/18", "club": "ac-cesena", "apps": 8, "goals": 1 },
-      { "season": "2017/18", "club": "us-cremonese-1903" }
+      { "season": "2017/18", "club": "us-cremonese-1903" },
+      { "season": "2018/19", "club": "siena-fc-1904", "apps": 25, "goals": 0 },
+      { "season": "2019/20", "clubName": "US Pergolettese 1932" },
+      { "season": "2020/21", "club": "lucchese-1905-1905" },
+      { "season": "2021/22", "clubName": "Sparta Novaromentino" },
+      { "season": "2022/23", "club": "ssd-citta-di-acireale-1946-1946" },
+      { "season": "2022/23", "clubName": "Union Clodiense Chioggia" },
+      { "season": "2023/24", "club": "fc-trapani-1905-1905", "apps": 19, "goals": 4 },
+      { "season": "2024/25", "clubName": "FC Bassano", "apps": 26, "goals": 3 },
+      { "season": "2025/26", "clubName": "SSD Atletico Ascoli", "apps": 32, "goals": 5 }
     ]
   },
   "sources": [

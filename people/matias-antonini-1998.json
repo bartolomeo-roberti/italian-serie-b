@@ -8,20 +8,20 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2025,
+    "primeYear": 2024,
     "mainClub": "unione-sportiva-catanzaro-1927",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 118,
-        "longShots": 118,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 80,
         "heading": 213,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
@@ -29,35 +29,35 @@
         "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 156,
         "leadership": 137,
-        "flair": 118,
+        "flair": 80,
         "determination": 175,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 156,
+        "offTheBall": 99,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,17 +74,22 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2020/21", "clubName": "ASD NibionnOggiono", "apps": 29, "goals": 0 },
+      { "season": "2021/22", "club": "s-c-ravenna-sport-1913", "apps": 36, "goals": 6 },
+      { "season": "2022/23", "club": "taranto-sport-1927", "apps": 37, "goals": 3 },
+      { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927" },
+      { "season": "2023/24", "club": "taranto-sport-1927" },
       { "season": "2024/25", "club": "unione-sportiva-catanzaro-1927", "apps": 17, "goals": 0 },
       { "season": "2025/26", "club": "unione-sportiva-catanzaro-1927", "apps": 36, "goals": 3 }
     ]

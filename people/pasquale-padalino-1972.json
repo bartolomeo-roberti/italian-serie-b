@@ -11,7 +11,7 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
+    "mainPosition": "CDF",
     "foot": "left",
     "stature": 175,
     "primeYear": 1997,
@@ -112,6 +112,7 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "4-3-3",
     "spells": [
       { "team": "calcio-foggia-1920-1920", "from": 2018, "to": 2019 }
     ]

@@ -16,9 +16,9 @@
         "finishing": 213,
         "longShots": 175,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
-        "heading": 213,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 194,
         "tackling": 61,
         "sliding": 61
       },
@@ -26,22 +26,22 @@
         "pace": 175,
         "acceleration": 175,
         "agility": 156,
-        "balance": 175,
-        "strength": 194,
+        "balance": 156,
+        "strength": 175,
         "stamina": 175,
-        "elevation": 194,
-        "reactions": 194,
-        "flexibility": 156,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 194,
-        "workRate": 175,
-        "leadership": 156,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 156,
-        "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
@@ -49,14 +49,14 @@
       "tactical": {
         "positioning": 194,
         "marking": 42,
-        "offTheBall": 194,
+        "offTheBall": 213,
         "anticipation": 175,
-        "vision": 156,
+        "vision": 137,
         "decisions": 156,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,13 +72,13 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
       }
@@ -93,8 +93,8 @@
       { "season": "1959/60", "club": "venezia-1907", "apps": 35, "goals": 10 },
       { "season": "1960/61", "club": "parma-1913", "apps": 25, "goals": 5 },
       { "season": "1960/61", "club": "venezia-1907", "apps": 5, "goals": 1 },
-      { "season": "1961/62", "club": "savona-fbc-1907" },
-      { "season": "1962/63", "clubName": "A.S.D. Mestrina 1929" }
+      { "season": "1961/62", "club": "savona-fbc-1907", "apps": 24, "goals": 6 },
+      { "season": "1962/63", "clubName": "A.S.D. Mestrina 1929", "apps": 25, "goals": 9 }
     ]
   },
   "sources": [

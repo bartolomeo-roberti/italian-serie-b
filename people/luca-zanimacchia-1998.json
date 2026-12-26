@@ -4,8 +4,15 @@
   "nationality": "ITA",
   "appearance": { "height": 178 },
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "RAM",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "left",
     "stature": 137,
     "primeYear": 2021,

@@ -4,54 +4,54 @@
   "nationality": "ITA",
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "RFW",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1959,
+    "stature": 156,
+    "primeYear": 1958,
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 156,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 99,
         "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 137,
-        "heading": 194,
-        "tackling": 99,
-        "sliding": 99
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
         "balance": 156,
-        "strength": 175,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 175,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 80,
-        "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
+        "marking": 80,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 137,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
@@ -73,21 +73,22 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "1951/52", "club": "ac-pavia-1911-ssd-1911", "apps": 9, "goals": 2 },
       { "season": "1952/53", "clubName": "Unione Sportiva Antonio Toma Maglie" },
       { "season": "1953/54", "clubName": "Inter Milan" },
       { "season": "1954/55", "club": "us-alessandria-calcio-1912-1912", "apps": 18, "goals": 1 },
-      { "season": "1955/56", "club": "brescia-1911" },
+      { "season": "1955/56", "club": "brescia-1911", "apps": 17, "goals": 3 },
       { "season": "1956/57", "club": "us-sambenedettese-1923", "apps": 33, "goals": 11 },
       { "season": "1957/58", "club": "us-sambenedettese-1923", "apps": 29, "goals": 4 },
       { "season": "1958/59", "club": "us-sambenedettese-1923", "apps": 26, "goals": 5 },
@@ -95,7 +96,7 @@
       { "season": "1960/61", "club": "us-sambenedettese-1923", "apps": 28, "goals": 1 },
       { "season": "1961/62", "club": "us-sambenedettese-1923", "apps": 31, "goals": 1 },
       { "season": "1962/63", "club": "us-sambenedettese-1923", "apps": 36, "goals": 1 },
-      { "season": "1963/64", "club": "us-sambenedettese-1923" }
+      { "season": "1963/64", "club": "us-sambenedettese-1923", "apps": 25, "goals": 5 }
     ]
   },
   "sources": [

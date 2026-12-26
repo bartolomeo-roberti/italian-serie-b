@@ -330,7 +330,7 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 **Done when:** the named players are checked against evidence and the result is written in the plan.
 
-### M16: Level the goalkeepers' skills to the official almanac and check the players born before 1940, release v0.4.2 🔄
+### M16: Level the goalkeepers' skills to the official almanac and check the players born before 1940, release v0.4.2 ✅
 
 **Why:** The game's balance run of v0.3.0 found goalkeepers' core skills well under the official almanac's at the same stature (core mean minus stature, goalkeepers at 4 stars or more: 3 against 39), which lets shots through (2.99 goals a match against 2.73, hat-tricks 21.3 against 16.4 per 380 matches). The players born before 1940 average 3.8 stars against 4.2 to 4.4 for those born in the 1940s to 1970s; the owner asked for both after M15.
 
@@ -340,7 +340,7 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 - [x] Measure: the goalkeepers' skills against stature in both almanacs, and the stars of the players born before 1940 by Serie B seasons, counts and era
 - [x] Level the keepers' core skills to the official almanac's relation of core skills to stature; rebuild, validate, three flows
 - [x] Fix what the measure shows for the old players, compare a sample, re-rate the changed ones, rebuild, validate, three flows
-- [~] Release `v0.4.2`
+- [x] Release `v0.4.2`
 
 **Measured (keepers):** on v0.4.1 the mean of the six core skills minus stature, keepers at 4 stars or more, is 3 grid units here (420 keepers) and 39 in the official almanac (942), the figures football found; by stature the official core mean is 5.50 stars at 4, 5.70 at 4.5, 5.98 at 5, 6.23 at 5.5, 6.36 at 6, 6.71 at 6.5 and 6.92 at 7, and here it was 4.06, 4.61, 5.12, 5.61, 5.93, 6.43 and 6.87. The cause is `levelKeeper`, which put the core mean on the stature and ran only when a player was rated, so a stored rating kept the old level.
 
@@ -354,7 +354,63 @@ The same format and tooling as `all-time-legends`, in a separate repository, so 
 
 Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 16.4 per 380 matches) football found slightly high; the keepers are the one cause measured here, and football's harness can say how much of it they were.
 
+**Published:** `v0.4.2` is `3f0b6ae` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 30,229,333 bytes, identical to `build/almanac.json` at the tag; the topic and the tags `v0.1.0` to `v0.4.1` are kept.
+
 **Done when:** the keepers' skill means sit within a grid step of the official almanac's at 4 stars or more, the result for the players born before 1940 is written here, and `v0.4.2` is the latest release.
+
+### M17: Fill the coaches' formations, release v0.4.3 🔄
+
+**Why:** None of the 784 coaches has a `formation` or `otherFormations`, so the game gives each one the formations of his years instead of those his teams played; the owner asked for them to be filled, copying the ones that already exist in All-Time Legends and collecting the rest the way that almanac did.
+
+**Approach:** 63 of the coaches are also coaches of All-Time Legends (same Wikidata item); where it has formations for one of them they are copied. The others follow its method (its M-COACH-3 to M-COACH-9): a search-grounded model (Sonar Pro) is asked for every formation each coach used over his career, then, for the coaches still under two formations, for the system of play and line-ups of the team at each club and spell; a judge model (Haiku) reads each answer into the format's 25 formations, and a coach's formations are ranked by the years of the spells they come from. Nothing is deduced from other coaches or from the era: a coach with no evidence keeps none, and the game gives him the formations of his years as it does today. The result lives in `research/coach-formations.json`, which `write-people.ts` reads, so rewriting the people files keeps it.
+
+**Tasks:**
+- [x] Measure: the coaches in both almanacs (63, of which 46 have formations there; none of the 784 has any here); a pilot of 40 coaches for the yield and the cost of a query comes with the career pass
+- [x] `write-people.ts` reads `research/coach-formations.json` into the coach profile
+- [x] `coach-forms.ts` and the Sonar call: copy, career queue, spell queue, answer, apply
+- [x] Copy the formations from All-Time Legends
+- [x] Career pass for the other coaches
+- [x] Spell passes for the coaches still under two formations
+- [x] Rebuild, validate, three flows, load in the game
+- [ ] Release `v0.4.3`
+
+**Result:** 435 of the 784 coaches have at least one formation: 46 copied from All-Time Legends, 302 from the career pass, 58 from the line-ups of their spells and 80 from the system of play of their spells. By number of formations: none 349, one 141, two 141, three 61, four 50, five 42 (the five copied ones with six to eight keep them: the format sets no limit). The most common are 4-4-2 (241 coaches), 4-3-3 (174), 3-5-2 (140), 4-3-1-2 (78), 4-2-3-1 (66) and the pyramid 2-3-5 (55). The 349 without are mostly born before 1940 (247); the share without one falls from 9 in 13 for those born in the 1890s to 2 in 84 for the 1970s. The searches cost $18.3 at list price. The game gives these coaches the formations of the median year of their spells, as before. See `DECISIONS.md` DEC-15. Three new conformance rows read what M17 to M19 write: COA-003 (a coach's formations are formations of the format, without repeats), PLY-003 (the role is the line of the main position and the other positions are valid) and CAR-003 (no season after 2026-27, appearances from 0 to 70); the format sets no limit to the number of formations, so none is checked.
+
+**Done when:** every coach with evidence has his formations in his file, the counts by number of formations and by source are written here, and `v0.4.3` is the latest release.
+
+### M18: Compare the players' positions with All-Time Legends, released with M17 🔄
+
+**Why:** The owner looked at the positions here against those of the players who are also in All-Time Legends and saw some players set as right or left attacking midfielders whom he would also have set as forwards; he asked for a comparison before anything is changed.
+
+**Approach:** Match the players of both almanacs (same Wikidata item), compare the main position and the other positions with their levels, and list where they differ, wide attacking midfielders against wide forwards first. Then read how the rating prompt asks for positions and decide, from the numbers, whether the fix is a copy for the players in both, a rule in the prompt, or both; re-rate only the players whose positions change.
+
+**Tasks:**
+- [x] Measure: the players in both almanacs, how their main and other positions differ, and the share of wide attacking midfielders with no forward position here against there
+- [x] Fix what the measure shows, rebuild, validate, three flows
+- [ ] Released in `v0.4.3` with M17
+
+**Measure:** 869 players are in both almanacs. The main position is the same for 620 and differs for 249 (central defensive midfielder here and central midfielder there 48, attacking midfielder against central midfielder 31, left defender against central defender 24, right defender against central defender 21); the role differs for 71. All-Time Legends gave other positions to 555 of the 869; here none had any. Right and left attacking midfielders were 69 here (0.85%; 50 midfielders and 19 forwards by role) against 34 of 10,169 (0.33%) there; of the 18 that both hold, the other almanac sets 11 as wingers, 3 as attacking midfielders, 3 as flank midfielders and 1 as a defensive midfielder, which is the owner's observation.
+
+**Result:** copied for 782 players (the 87 goalkeepers are left alone) and reviewed for 894 others (`research/position-fixes.json`, 1,614 entries): 503 changed main position, 1,304 gained other positions. The most frequent moves are attacking midfielder to central midfielder (36), right to left winger (33) and attacking midfielder to right winger (22). Right and left attacking midfielders are now 26 (0.3%), 20 of them also able as a winger. Roles follow the line of the main position, so an attacking midfielder with a forward role is now a midfielder. PLY-003 found three players whom the new ratings had moved to attacking midfield with a forward role; they were reviewed (one became a centre forward), and `write-people.ts` now takes the role from the main position when no fix names one. See `DECISIONS.md` DEC-16.
+
+**Done when:** the differences are listed here with their count, the positions that change are written, and the result is in the plan.
+
+### M19: Fill the gaps in the players' careers from the sources, released with M17 and M18 🔄
+
+**Why:** The owner sees many gaps in the careers: 51,258 of the 110,276 career rows (46.5%) carry no appearances (13% in All-Time Legends), 3,071 players have seasons missing between their first and last row (7,398 seasons in all), and 235 players have no count in any row.
+
+**Approach:** Measure where each kind of gap comes from, then fill with the sources in order of cost: what the Wikipedia pages and the caches in `scripts/out/` already hold and was not read, the second source within DEC-2 (it stops at the first 403 or 429 and nothing works around it), then a search-grounded query per player as All-Time Legends did in its M-CAREER-2 to M-CAREER-4, ordered by stature and limited by what the key can spend. A figure is written only on a row where a source states it for that club and season, and no file names the second source.
+
+**Tasks:**
+- [x] Measure: rows without appearances by season, club type and birth decade, the missing seasons by cause, what the caches hold and where the second source stopped
+- [x] Fill what the Wikipedia pages and caches give, rebuild, validate, three flows
+- [x] Search-grounded pass for the rest, ordered by stature, within the budget
+- [x] Rate again the players whose rows changed
+- [ ] Released in `v0.4.3` with M17 and M18
+
+**Result:** the second source was read to the end (7,830 players, no 403 or 429). Rows without appearances: 51,258 of 110,276 (46.5%) before, 38,824 of 123,733 (31.4%) after; players with seasons missing between the first and the last row: 3,071 before and 2,022 after (7,398 seasons before, 4,183 after); players with no count in any row: 235 before, 30 after. 13,457 rows were added to 3,204 players (8,709 with figures, none for 2026-27 or before the player's 15th year) and figures were written on 17,182 existing rows: 7,695 where the club matched, 7,624 by the season rule (the player's only row that year, one cached club with league games), 1,863 from search-grounded queries for the 700 players of the highest stature (`DECISIONS.md` DEC-17; $7.35 at list price). The rows that are left are mostly seasons the second source holds no league game for. Searching the other 6,752 players would take 6,753 queries, about $70 at list price.
+
+**Done when:** the counts of rows without appearances and of missing seasons before and after are written here, with what is left and what it would take.
 
 ## Out of scope
 

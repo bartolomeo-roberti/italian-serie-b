@@ -4,30 +4,33 @@
   "nationality": "GER",
   "appearance": { "height": 171 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 137,
-    "primeYear": 1995,
+    "stature": 175,
+    "primeYear": 2000,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 80,
-        "longShots": 118,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 213,
-        "heading": 99,
-        "tackling": 175,
-        "sliding": 175
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 137,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
@@ -36,28 +39,28 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 99,
+        "flair": 137,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 137,
         "offTheBall": 137,
         "anticipation": 156,
         "vision": 137,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,15 +76,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
+        "professionalism": 156,
+        "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,12 +97,12 @@
       { "season": "1996/97", "clubName": "FC Bayern Munich", "apps": 11, "goals": 0 },
       { "season": "1997/98", "clubName": "FC Bayern Munich" },
       { "season": "1998/99", "club": "genoa-cfc-1893", "apps": 32, "goals": 2 },
-      { "season": "1999/00", "clubName": "Beşiktaş J.K." },
-      { "season": "2000/01", "clubName": "Beşiktaş J.K." },
+      { "season": "1999/00", "clubName": "Beşiktaş J.K.", "apps": 33, "goals": 4 },
+      { "season": "2000/01", "clubName": "Beşiktaş J.K.", "apps": 27, "goals": 2 },
       { "season": "2001/02", "clubName": "Borussia Mönchengladbach", "apps": 28, "goals": 4 },
       { "season": "2002/03", "clubName": "Borussia Mönchengladbach" },
-      { "season": "2003/04", "clubName": "Panathinaikos F.C." },
-      { "season": "2004/05", "clubName": "Panathinaikos F.C." }
+      { "season": "2003/04", "clubName": "Panathinaikos F.C.", "apps": 23, "goals": 1 },
+      { "season": "2004/05", "clubName": "Panathinaikos F.C.", "apps": 21, "goals": 2 }
     ]
   },
   "sources": [

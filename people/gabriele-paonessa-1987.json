@@ -6,6 +6,11 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "LAM",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LMF", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "left",
     "stature": 118,
     "primeYear": 2006,

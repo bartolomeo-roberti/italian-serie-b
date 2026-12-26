@@ -6,58 +6,64 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "CAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 61,
-    "primeYear": 2024,
+    "stature": 80,
+    "primeYear": 2019,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 156,
-        "finishing": 99,
+        "dribbling": 213,
+        "finishing": 61,
         "longShots": 80,
         "shortPassing": 99,
         "longPassing": 80,
         "crossing": 118,
         "heading": 61,
-        "tackling": 42,
-        "sliding": 42
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 137,
         "strength": 80,
         "stamina": 118,
-        "elevation": 61,
+        "elevation": 80,
         "reactions": 118,
         "flexibility": 137,
         "robustness": 99
       },
       "mental": {
         "composure": 80,
-        "workRate": 118,
-        "leadership": 42,
-        "flair": 156,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 194,
         "determination": 118,
         "aggression": 80,
         "bravery": 80,
         "stability": 80,
         "concentration": 80,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 23,
+        "positioning": 99,
+        "marking": 42,
         "offTheBall": 118,
-        "anticipation": 99,
+        "anticipation": 80,
         "vision": 99,
         "decisions": 80,
-        "communication": 61,
-        "gameReading": 80,
+        "communication": 80,
+        "gameReading": 61,
         "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,11 +80,11 @@
       "intangibles": {
         "naturalFitness": 118,
         "professionalism": 99,
-        "versatility": 118,
-        "adaptability": 118,
+        "versatility": 99,
+        "adaptability": 99,
         "injuryResistance": 99,
         "sportsmanship": 99,
-        "roleLearning": 99,
+        "roleLearning": 80,
         "consistency": 61,
         "ambition": 118,
         "bigGameTemperament": 61
@@ -94,7 +100,7 @@
       { "season": "2023/24", "club": "fidelis-andria-2018-1920" },
       { "season": "2023/24", "clubName": "FC Rapid București" },
       { "season": "2023/24", "clubName": "FC UTA Arad" },
-      { "season": "2024/25", "clubName": "FC Rapid București" },
+      { "season": "2024/25", "clubName": "FC Rapid București", "apps": 22, "goals": 0 },
       { "season": "2025/26", "clubName": "FC Rapid București" },
       { "season": "2026/27", "clubName": "FC Argeș" }
     ]

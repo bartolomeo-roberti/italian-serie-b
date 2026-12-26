@@ -8,56 +8,56 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 61,
-    "primeYear": 2018,
+    "primeYear": 2017,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 194,
-        "finishing": 61,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 118,
-        "tackling": 42,
-        "sliding": 118
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 175,
         "balance": 137,
         "strength": 118,
-        "stamina": 118,
+        "stamina": 137,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 137,
-        "robustness": 118
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 99,
         "workRate": 118,
-        "leadership": 118,
-        "flair": 213,
+        "leadership": 61,
+        "flair": 156,
         "determination": 137,
         "aggression": 118,
         "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
+        "stability": 99,
+        "concentration": 80,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 99,
         "marking": 42,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 118,
         "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,21 +73,32 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
+        "professionalism": 99,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 99,
+        "consistency": 80,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 80
       }
     },
     "career": [
       { "season": "2013/14", "clubName": "S.C. Olhanense" },
+      { "season": "2014/15", "clubName": "SC Olhanense", "apps": 25, "goals": 3 },
+      { "season": "2015/16", "clubName": "SC Olhanense", "apps": 33, "goals": 9 },
+      { "season": "2016/17", "club": "us-livorno-1915-1915", "apps": 31, "goals": 6 },
+      { "season": "2017/18", "club": "us-livorno-1915-1915", "apps": 31, "goals": 11 },
       { "season": "2018/19", "club": "us-livorno-1915-1915", "apps": 2, "goals": 0 },
-      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 2, "goals": 0 }
+      { "season": "2019/20", "club": "us-livorno-1915-1915", "apps": 2, "goals": 0 },
+      { "season": "2020/21", "club": "us-livorno-1915-1915" },
+      { "season": "2020/21", "clubName": "Vigor Campagnano GialloBlu" },
+      { "season": "2021/22", "clubName": "Vigor Campagnano GialloBlu", "apps": 26, "goals": 3 },
+      { "season": "2022/23", "clubName": "Virtus Francavilla Calcio", "apps": 29, "goals": 7 },
+      { "season": "2023/24", "clubName": "PS Barito Putera", "apps": 29, "goals": 6 },
+      { "season": "2024/25", "clubName": "PS Barito Putera", "apps": 24, "goals": 3 },
+      { "season": "2025/26", "clubName": "Giugliano Calcio 1928" }
     ]
   },
   "sources": [

@@ -6,58 +6,61 @@
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 1996,
+    "primeYear": 1997,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 118,
+        "dribbling": 118,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 156,
-        "crossing": 194,
+        "crossing": 213,
         "heading": 137,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 175,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 156,
         "strength": 156,
         "stamina": 213,
         "elevation": 137,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 194
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 194,
-        "flair": 137,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "leadership": 156,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
-        "offTheBall": 156,
-        "anticipation": 175,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +76,22 @@
       },
       "intangibles": {
         "naturalFitness": 194,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 194,
+        "adaptability": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1986/87", "clubName": "Cuoiovaldarno R.F.C." },
       { "season": "1987/88", "clubName": "Real Cerretese" },
       { "season": "1988/89", "clubName": "Real Cerretese" },
-      { "season": "1989/90", "clubName": "Cuoiovaldarno R.F.C." },
+      { "season": "1989/90", "clubName": "Cuoiovaldarno R.F.C.", "apps": 24, "goals": 0 },
       { "season": "1990/91", "clubName": "AS Siracusa", "apps": 27, "goals": 0 },
       { "season": "1991/92", "clubName": "AS Siracusa", "apps": 28, "goals": 1 },
       { "season": "1992/93", "club": "cosenza-calcio-1914", "apps": 34, "goals": 2 },
@@ -108,7 +111,8 @@
       { "season": "2005/06", "club": "us-livorno-1915-1915", "apps": 22, "goals": 0 },
       { "season": "2006/07", "club": "us-livorno-1915-1915", "apps": 25, "goals": 0 },
       { "season": "2007/08", "club": "us-livorno-1915-1915", "apps": 28, "goals": 0 },
-      { "season": "2008/09", "club": "como-1907", "apps": 22, "goals": 0 }
+      { "season": "2008/09", "club": "como-1907", "apps": 22, "goals": 0 },
+      { "season": "2009/10", "club": "como-1907" }
     ]
   },
   "sources": [

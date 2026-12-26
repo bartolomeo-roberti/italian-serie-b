@@ -4,16 +4,20 @@
   "nationality": "FRA",
   "appearance": { "height": 170 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "defender",
+    "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 175,
-    "primeYear": 2013,
+    "stature": 156,
+    "primeYear": 2014,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 156,
@@ -24,22 +28,22 @@
         "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 137,
         "stamina": 213,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
+        "composure": 137,
+        "workRate": 213,
         "leadership": 137,
-        "flair": 175,
+        "flair": 156,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
@@ -74,14 +78,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 194,
-        "adaptability": 175,
+        "versatility": 175,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -96,8 +100,9 @@
       { "season": "2013/14", "clubName": "SC Bastia", "apps": 28, "goals": 0 },
       { "season": "2014/15", "clubName": "SC Bastia", "apps": 35, "goals": 2 },
       { "season": "2015/16", "clubName": "SC Bastia", "apps": 34, "goals": 2 },
-      { "season": "2016/17", "clubName": "Lille OSC" },
-      { "season": "2017/18", "clubName": "FC Metz" }
+      { "season": "2016/17", "clubName": "Lille OSC", "apps": 22, "goals": 1 },
+      { "season": "2017/18", "clubName": "FC Metz" },
+      { "season": "2018/19", "clubName": "Gazélec Ajaccio", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

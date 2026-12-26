@@ -8,27 +8,27 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 99,
-    "primeYear": 2024,
+    "primeYear": 2025,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
         "ballControl": 156,
         "dribbling": 175,
-        "finishing": 137,
+        "finishing": 80,
         "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 118,
-        "tackling": 61,
-        "sliding": 61
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
-        "balance": 156,
-        "strength": 118,
+        "agility": 194,
+        "balance": 137,
+        "strength": 80,
         "stamina": 137,
         "elevation": 118,
         "reactions": 156,
@@ -39,8 +39,8 @@
         "composure": 118,
         "workRate": 137,
         "leadership": 118,
-        "flair": 194,
-        "determination": 156,
+        "flair": 156,
+        "determination": 137,
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
@@ -48,8 +48,8 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 175,
         "anticipation": 137,
         "vision": 118,
@@ -76,9 +76,9 @@
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
+        "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
         "bigGameTemperament": 118
@@ -86,6 +86,7 @@
     },
     "career": [
       { "season": "2022/23", "club": "genoa-cfc-1893" },
+      { "season": "2023/24", "club": "mantova-1911-1911", "apps": 25, "goals": 0 },
       { "season": "2024/25", "club": "mantova-1911-1911", "apps": 29, "goals": 4 },
       { "season": "2025/26", "club": "virtus-entella-1914", "apps": 12, "goals": 1 },
       { "season": "2026/27", "club": "ac-cesena", "apps": 15, "goals": 0 }

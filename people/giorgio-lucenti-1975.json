@@ -6,6 +6,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "left",
     "stature": 175,
     "primeYear": 2001,

@@ -12,52 +12,52 @@
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 175,
-        "longShots": 137,
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 99,
-        "longPassing": 61,
-        "crossing": 80,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 137,
-        "tackling": 23,
-        "sliding": 23
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
-        "balance": 137,
+        "agility": 213,
+        "balance": 156,
         "strength": 137,
         "stamina": 118,
-        "elevation": 137,
-        "reactions": 156,
+        "elevation": 156,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 61
+        "robustness": 118
       },
       "mental": {
-        "composure": 137,
-        "workRate": 118,
-        "leadership": 61,
-        "flair": 213,
+        "composure": 118,
+        "workRate": 99,
+        "leadership": 118,
+        "flair": 175,
         "determination": 137,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 118,
-        "stability": 99,
-        "concentration": 99,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 23,
+        "positioning": 118,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
-        "vision": 99,
+        "vision": 118,
         "decisions": 118,
-        "communication": 80,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 61
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 99,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 61,
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 99,
-        "consistency": 80,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 80
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,8 +94,12 @@
       { "season": "2011/12", "club": "empoli-fc-1920" },
       { "season": "2011/12", "clubName": "C.D. Cuenca" },
       { "season": "2012/13", "club": "udinese-1896" },
-      { "season": "2013/14", "clubName": "Universidad Católica del Ecuador" },
-      { "season": "2014/15", "clubName": "Barcelona S.C." }
+      { "season": "2013/14", "clubName": "Universidad Católica del Ecuador", "apps": 8, "goals": 1 },
+      { "season": "2014/15", "clubName": "Barcelona S.C." },
+      { "season": "2016/17", "clubName": "Fuerza Amarilla SC", "apps": 7, "goals": 1 },
+      { "season": "2017/18", "clubName": "SD Aucas", "apps": 10, "goals": 1 },
+      { "season": "2018/19", "clubName": "CD América de Quito" },
+      { "season": "2019/20", "clubName": "Independiente Medellín" }
     ]
   },
   "sources": [

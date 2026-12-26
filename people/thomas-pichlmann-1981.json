@@ -7,31 +7,31 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2008,
+    "stature": 137,
+    "primeYear": 2007,
     "mainClub": "us-grosseto-1912-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
+        "dribbling": 99,
         "finishing": 213,
         "longShots": 156,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
+        "longPassing": 99,
+        "crossing": 99,
         "heading": 213,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 137,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 118,
         "robustness": 156
       },
@@ -40,7 +40,7 @@
         "workRate": 137,
         "leadership": 118,
         "flair": 118,
-        "determination": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 156,
         "stability": 137,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 80,
-        "offTheBall": 213,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 118,
+        "vision": 99,
         "decisions": 137,
         "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 99,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -89,20 +89,24 @@
       { "season": "2000/01", "clubName": "First Vienna FC", "apps": 19, "goals": 5 },
       { "season": "2001/02", "clubName": "DSV Leoben", "apps": 21, "goals": 2 },
       { "season": "2002/03", "clubName": "DSV Leoben", "apps": 32, "goals": 17 },
+      { "season": "2003/04", "clubName": "DSV Leoben" },
+      { "season": "2003/04", "clubName": "LASK Amateure OÖ" },
       { "season": "2004/05", "clubName": "ASKÖ Pasching" },
       { "season": "2004/05", "clubName": "SK Austria Kärnten" },
       { "season": "2005/06", "clubName": "ASKÖ Pasching" },
       { "season": "2005/06", "clubName": "SK Austria Kärnten" },
-      { "season": "2006/07", "clubName": "FK Austria Wien" },
+      { "season": "2006/07", "clubName": "FK Austria Wien", "apps": 23, "goals": 3 },
       { "season": "2007/08", "club": "us-grosseto-1912-1912" },
       { "season": "2008/09", "club": "us-grosseto-1912-1912", "apps": 39, "goals": 12 },
       { "season": "2009/10", "club": "us-grosseto-1912-1912", "apps": 26, "goals": 10 },
       { "season": "2010/11", "club": "hellas-verona-1903" },
       { "season": "2011/12", "club": "hellas-verona-1903", "apps": 21, "goals": 5 },
       { "season": "2012/13", "club": "spezia-calcio-1906", "apps": 21, "goals": 1 },
-      { "season": "2013/14", "clubName": "SC Wiener Neustadt" },
+      { "season": "2013/14", "clubName": "SC Wiener Neustadt", "apps": 34, "goals": 10 },
       { "season": "2014/15", "club": "us-grosseto-1912-1912", "apps": 32, "goals": 10 },
-      { "season": "2015/16", "clubName": "FC Wacker Innsbruck", "apps": 32, "goals": 20 }
+      { "season": "2015/16", "clubName": "FC Wacker Innsbruck", "apps": 32, "goals": 20 },
+      { "season": "2016/17", "clubName": "FC Wacker Innsbruck" },
+      { "season": "2017/18", "clubName": "SC Schwaz", "apps": 24, "goals": 14 }
     ]
   },
   "sources": [

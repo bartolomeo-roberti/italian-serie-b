@@ -6,45 +6,50 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 194,
-    "primeYear": 2007,
+    "primeYear": 2008,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 175,
-        "finishing": 175,
-        "longShots": 213,
-        "shortPassing": 213,
-        "longPassing": 194,
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 194,
+        "longPassing": 213,
         "crossing": 194,
         "heading": 80,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 61
       },
       "physical": {
         "pace": 99,
-        "acceleration": 99,
+        "acceleration": 118,
         "agility": 156,
-        "balance": 156,
+        "balance": 175,
         "strength": 99,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 80,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 194,
         "workRate": 137,
-        "leadership": 175,
+        "leadership": 156,
         "flair": 194,
-        "determination": 175,
-        "aggression": 99,
-        "bravery": 137,
+        "determination": 156,
+        "aggression": 80,
+        "bravery": 118,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 194
       },
       "tactical": {
@@ -53,11 +58,11 @@
         "offTheBall": 156,
         "anticipation": 175,
         "vision": 213,
-        "decisions": 194,
-        "communication": 175,
+        "decisions": 175,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 175
+        "tacticalDiscipline": 137,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,21 +77,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 118,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1998/99", "clubName": "FC Chiasso" },
-      { "season": "1999/00", "clubName": "U.S. Città di Pontedera S.S.D." },
+      { "season": "1999/00", "clubName": "U.S. Città di Pontedera S.S.D.", "apps": 22, "goals": 4 },
       { "season": "2000/01", "club": "ssd-virtus-ciseranobergamo-1909-1909" },
       { "season": "2001/02", "club": "ssd-virtus-ciseranobergamo-1909-1909" },
       { "season": "2001/02", "club": "u-s-avellino-1912-1912" },
@@ -101,7 +106,12 @@
       { "season": "2010/11", "club": "us-grosseto-1912-1912", "apps": 29, "goals": 10 },
       { "season": "2011/12", "club": "us-grosseto-1912-1912", "apps": 35, "goals": 7 },
       { "season": "2012/13", "club": "fc-pro-vercelli-1892-1892" },
-      { "season": "2013/14", "club": "us-cremonese-1903", "apps": 25, "goals": 2 }
+      { "season": "2013/14", "club": "us-cremonese-1903", "apps": 25, "goals": 2 },
+      { "season": "2014/15", "club": "mantova-1911-1911", "apps": 28, "goals": 4 },
+      { "season": "2015/16", "club": "mantova-1911-1911", "apps": 23, "goals": 0 },
+      { "season": "2016/17", "club": "mantova-1911-1911", "apps": 32, "goals": 6 },
+      { "season": "2017/18", "clubName": "AC Rezzato", "apps": 21, "goals": 4 },
+      { "season": "2018/19", "clubName": "AC Rezzato", "apps": 31, "goals": 1 }
     ]
   },
   "sources": [

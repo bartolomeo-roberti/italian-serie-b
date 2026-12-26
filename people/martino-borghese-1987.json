@@ -8,32 +8,32 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2011,
+    "primeYear": 2014,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 137,
+        "dribbling": 80,
+        "finishing": 118,
         "longShots": 118,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 80,
-        "balance": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
         "strength": 213,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
@@ -41,22 +41,22 @@
         "leadership": 137,
         "flair": 118,
         "determination": 175,
-        "aggression": 194,
-        "bravery": 213,
+        "aggression": 213,
+        "bravery": 194,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 137,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,12 +73,12 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
@@ -91,7 +91,7 @@
       { "season": "2007/08", "clubName": "U.S. Viterbese 1908" },
       { "season": "2008/09", "club": "pescara-1936" },
       { "season": "2008/09", "clubName": "Pol. Alghero" },
-      { "season": "2009/10", "clubName": "Pol. Alghero" },
+      { "season": "2009/10", "clubName": "Pol. Alghero", "apps": 29, "goals": 1 },
       { "season": "2010/11", "club": "as-gubbio-1910-1913", "apps": 29, "goals": 6 },
       { "season": "2011/12", "club": "ssc-bari-1908", "apps": 33, "goals": 3 },
       { "season": "2012/13", "club": "ssc-bari-1908" },
@@ -100,7 +100,12 @@
       { "season": "2014/15", "club": "varese-calcio-1910", "apps": 30, "goals": 4 },
       { "season": "2015/16", "club": "como-1907", "apps": 11, "goals": 0 },
       { "season": "2015/16", "club": "us-livorno-1915-1915", "apps": 4, "goals": 2 },
-      { "season": "2016/17", "club": "us-livorno-1915-1915", "apps": 28, "goals": 0 }
+      { "season": "2016/17", "club": "us-livorno-1915-1915", "apps": 28, "goals": 0 },
+      { "season": "2017/18", "club": "us-livorno-1915-1915", "apps": 10, "goals": 1 },
+      { "season": "2018/19", "club": "como-1907", "apps": 27, "goals": 7 },
+      { "season": "2019/20", "club": "us-1913-seregno-calcio-1913", "apps": 22, "goals": 1 },
+      { "season": "2020/21", "club": "us-1913-seregno-calcio-1913", "apps": 32, "goals": 1 },
+      { "season": "2021/22", "club": "us-1913-seregno-calcio-1913" }
     ]
   },
   "sources": [

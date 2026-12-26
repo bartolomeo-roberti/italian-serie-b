@@ -5,59 +5,62 @@
   "appearance": { "height": 170 },
   "player": {
     "role": "forward",
-    "mainPosition": "CAM",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 2004,
+    "primeYear": 2005,
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 213,
+        "ballControl": 175,
+        "dribbling": 156,
         "finishing": 194,
-        "longShots": 175,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 99
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 156,
         "strength": 118,
-        "stamina": 175,
-        "elevation": 118,
-        "reactions": 194,
-        "flexibility": 175,
+        "stamina": 156,
+        "elevation": 80,
+        "reactions": 175,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 175,
-        "leadership": 194,
-        "flair": 213,
-        "determination": 194,
-        "aggression": 118,
-        "bravery": 156,
-        "stability": 175,
+        "composure": 175,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 61,
-        "offTheBall": 194,
+        "offTheBall": 175,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,15 +75,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
@@ -94,7 +97,7 @@
       { "season": "1995/96", "clubName": "Società Calcio Leffe", "apps": 23, "goals": 4 },
       { "season": "1996/97", "club": "calcio-lecco-1912-1912", "apps": 31, "goals": 8 },
       { "season": "1997/98", "club": "calcio-lecco-1912-1912", "apps": 33, "goals": 9 },
-      { "season": "1998/99", "clubName": "A.C. Lumezzane" },
+      { "season": "1998/99", "clubName": "A.C. Lumezzane", "apps": 31, "goals": 5 },
       { "season": "1999/00", "clubName": "Football Club Atletico Montichiari" },
       { "season": "2000/01", "clubName": "Valenzana Mado" },
       { "season": "2000/01", "clubName": "U.S.D. Atletico Catania" },
@@ -105,7 +108,7 @@
       { "season": "2005/06", "club": "u-c-albinoleffe-1998", "apps": 34, "goals": 5 },
       { "season": "2006/07", "club": "u-c-albinoleffe-1998", "apps": 18, "goals": 4 },
       { "season": "2007/08", "club": "u-c-albinoleffe-1998", "apps": 20, "goals": 2 },
-      { "season": "2008/09", "clubName": "U.S. Pergolettese 1932" }
+      { "season": "2008/09", "clubName": "U.S. Pergolettese 1932", "apps": 26, "goals": 3 }
     ]
   },
   "sources": [

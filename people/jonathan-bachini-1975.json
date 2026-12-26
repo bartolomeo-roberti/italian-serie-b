@@ -6,44 +6,47 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "RMF", "level": 2 }
+    ],
     "foot": "left",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 1998,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 213,
-        "finishing": 156,
-        "longShots": 175,
+        "finishing": 137,
+        "longShots": 194,
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
         "heading": 80,
-        "tackling": 80,
+        "tackling": 99,
         "sliding": 118
       },
       "physical": {
         "pace": 175,
-        "acceleration": 175,
+        "acceleration": 194,
         "agility": 194,
         "balance": 175,
         "strength": 118,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 175,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
+        "composure": 175,
+        "workRate": 137,
         "leadership": 118,
         "flair": 213,
-        "determination": 137,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 118,
+        "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 175
       },
@@ -73,21 +76,21 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 118,
+        "professionalism": 80,
         "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 118,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1992/93", "club": "udinese-1896" },
       { "season": "1993/94", "club": "udinese-1896" },
-      { "season": "1994/95", "club": "udinese-1896" },
+      { "season": "1994/95", "club": "udinese-1896", "apps": 12, "goals": 1 },
       { "season": "1995/96", "club": "udinese-1896" },
       { "season": "1995/96", "club": "us-alessandria-calcio-1912-1912" },
       { "season": "1996/97", "club": "lecce-1908", "apps": 23, "goals": 2 },
@@ -97,7 +100,9 @@
       { "season": "2000/01", "club": "juventus-1897" },
       { "season": "2001/02", "club": "parma-1913" },
       { "season": "2001/02", "club": "brescia-1911" },
-      { "season": "2002/03", "club": "parma-1913" },
+      { "season": "2002/03", "club": "parma-1913", "apps": 18, "goals": 1 },
+      { "season": "2003/04", "club": "brescia-1911", "apps": 25, "goals": 2 },
+      { "season": "2004/05", "club": "brescia-1911" },
       { "season": "2005/06", "club": "siena-fc-1904" }
     ]
   },

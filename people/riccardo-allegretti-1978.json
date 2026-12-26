@@ -5,7 +5,10 @@
   "appearance": { "height": 170 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 2007,

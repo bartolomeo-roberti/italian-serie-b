@@ -4,59 +4,63 @@
   "nationality": "AUT",
   "appearance": { "height": 178 },
   "player": {
-    "role": "forward",
-    "mainPosition": "CAM",
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2013,
+    "stature": 118,
+    "primeYear": 2012,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 194,
-        "finishing": 175,
+        "finishing": 156,
         "longShots": 213,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
         "heading": 80,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 156,
+        "pace": 137,
         "acceleration": 156,
         "agility": 175,
         "balance": 156,
         "strength": 118,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 118,
         "flair": 213,
-        "determination": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
         "marking": 61,
-        "offTheBall": 175,
-        "anticipation": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
         "vision": 175,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,19 +76,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 175,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2002/03", "clubName": "ASK Voitsberg", "apps": 18, "goals": 4 },
       { "season": "2003/04", "clubName": "DSV Leoben", "apps": 19, "goals": 1 },
       { "season": "2004/05", "clubName": "DSV Leoben", "apps": 17, "goals": 0 },
       { "season": "2005/06", "clubName": "DSV Leoben", "apps": 28, "goals": 2 },
@@ -93,11 +98,20 @@
       { "season": "2007/08", "clubName": "SK Sturm Graz", "apps": 35, "goals": 7 },
       { "season": "2008/09", "club": "us-triestina-calcio-1918-1918" },
       { "season": "2009/10", "club": "us-triestina-calcio-1918-1918", "apps": 14, "goals": 0 },
-      { "season": "2010/11", "clubName": "FK Austria Wien" },
-      { "season": "2011/12", "clubName": "FK Austria Wien" },
-      { "season": "2012/13", "clubName": "FK Austria Wien" },
-      { "season": "2013/14", "clubName": "FK Austria Wien" },
-      { "season": "2014/15", "clubName": "SK Sturm Graz", "apps": 24, "goals": 4 }
+      { "season": "2010/11", "clubName": "FK Austria Wien", "apps": 29, "goals": 6 },
+      { "season": "2011/12", "clubName": "FK Austria Wien", "apps": 21, "goals": 1 },
+      { "season": "2012/13", "clubName": "FK Austria Wien", "apps": 26, "goals": 3 },
+      { "season": "2013/14", "clubName": "FK Austria Wien", "apps": 18, "goals": 6 },
+      { "season": "2014/15", "clubName": "SK Sturm Graz", "apps": 24, "goals": 4 },
+      { "season": "2015/16", "clubName": "SK Sturm Graz", "apps": 17, "goals": 2 },
+      { "season": "2015/16", "clubName": "SK Sturm Graz II" },
+      { "season": "2016/17", "clubName": "SK Sturm Graz", "apps": 4, "goals": 0 },
+      { "season": "2017/18", "clubName": "FC Pune City (diss.)" },
+      { "season": "2017/18", "clubName": "SV Ried" },
+      { "season": "2018/19", "clubName": "FC Pune City (diss.)", "apps": 13, "goals": 2 },
+      { "season": "2019/20", "clubName": "Hyderabad FC", "apps": 15, "goals": 2 },
+      { "season": "2020/21", "clubName": "SV Lebring", "apps": 9, "goals": 3 },
+      { "season": "2021/22", "clubName": "SV Lebring", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

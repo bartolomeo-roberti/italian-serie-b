@@ -10,7 +10,10 @@
   "appearance": { "height": 180, "hairStyle": "crop", "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 2006,
@@ -22,47 +25,47 @@
         "finishing": 175,
         "longShots": 213,
         "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 175,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 99
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 156,
-        "acceleration": 175,
+        "acceleration": 156,
         "agility": 175,
         "balance": 175,
         "strength": 137,
-        "stamina": 194,
-        "elevation": 80,
-        "reactions": 175,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
-        "leadership": 156,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 194,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 156,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
-        "marking": 99,
-        "offTheBall": 175,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 213,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "tacticalDiscipline": 118,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,15 +80,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
@@ -110,7 +113,8 @@
       { "season": "2012/13", "club": "catania-1908", "apps": 30, "goals": 4 },
       { "season": "2013/14", "club": "catania-1908", "apps": 13, "goals": 1 },
       { "season": "2014/15", "club": "catania-1908" },
-      { "season": "2015/16", "clubName": "ASD Akragas 2018" }
+      { "season": "2015/16", "clubName": "ASD Akragas 2018" },
+      { "season": "2017/18", "club": "ssd-citta-di-acireale-1946-1946" }
     ]
   },
   "sources": [

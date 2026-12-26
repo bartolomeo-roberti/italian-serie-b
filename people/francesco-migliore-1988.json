@@ -8,55 +8,55 @@
     "mainPosition": "LDF",
     "foot": "left",
     "stature": 156,
-    "primeYear": 2016,
+    "primeYear": 2015,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 156,
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 213,
         "heading": 99,
-        "tackling": 175,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 156,
         "balance": 156,
-        "strength": 118,
+        "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
         "leadership": 137,
         "flair": 118,
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
-        "offTheBall": 137,
+        "marking": 137,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 137,
-        "decisions": 137,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -85,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "2008/09", "clubName": "R.A.E.C. Mons" },
+      { "season": "2008/09", "clubName": "R.A.E.C. Mons", "apps": 21, "goals": 0 },
       { "season": "2009/10", "clubName": "Giulianova Calcio", "apps": 31, "goals": 3 },
       { "season": "2010/11", "club": "f-c-crotone-1923", "apps": 31, "goals": 0 },
       { "season": "2011/12", "club": "f-c-crotone-1923", "apps": 24, "goals": 0 },
@@ -94,6 +94,7 @@
       { "season": "2014/15", "club": "spezia-calcio-1906", "apps": 32, "goals": 1 },
       { "season": "2015/16", "club": "spezia-calcio-1906", "apps": 39, "goals": 1 },
       { "season": "2016/17", "club": "spezia-calcio-1906", "apps": 36, "goals": 1 },
+      { "season": "2017/18", "club": "genoa-cfc-1893", "apps": 6, "goals": 0 },
       { "season": "2018/19", "club": "us-cremonese-1903", "apps": 24, "goals": 2 },
       { "season": "2019/20", "club": "us-cremonese-1903" }
     ]

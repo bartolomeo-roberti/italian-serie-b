@@ -15,40 +15,40 @@
         "ballControl": 99,
         "dribbling": 80,
         "finishing": 61,
-        "longShots": 61,
+        "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 99,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 175,
-        "elevation": 175,
+        "stamina": 156,
+        "elevation": 194,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 175,
         "leadership": 137,
         "flair": 80,
         "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
+        "aggression": 194,
+        "bravery": 213,
         "stability": 156,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 80,
         "anticipation": 175,
@@ -56,7 +56,7 @@
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
+        "consistency": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
@@ -102,8 +102,8 @@
       { "season": "1999/00", "club": "modena-f-c-1912", "apps": 12, "goals": 0 },
       { "season": "1999/00", "club": "fidelis-andria-2018-1920" },
       { "season": "2000/01", "club": "s-c-ravenna-sport-1913" },
-      { "season": "2001/02", "club": "s-c-ravenna-sport-1913" },
-      { "season": "2002/03", "clubName": "Football Club Atletico Montichiari" },
+      { "season": "2001/02", "club": "s-c-ravenna-sport-1913", "apps": 8, "goals": 1 },
+      { "season": "2002/03", "clubName": "Football Club Atletico Montichiari", "apps": 4, "goals": 0 },
       { "season": "2003/04", "clubName": "Football Club Atletico Montichiari" },
       { "season": "2006/07", "clubName": "F.B.C. Calangianus 1905" },
       { "season": "2007/08", "clubName": "F.B.C. Calangianus 1905" }

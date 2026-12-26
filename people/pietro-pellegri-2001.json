@@ -8,7 +8,7 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 118,
-    "primeYear": 2025,
+    "primeYear": 2017,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
@@ -17,47 +17,47 @@
         "finishing": 175,
         "longShots": 137,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 194,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
+        "pace": 137,
         "acceleration": 137,
-        "agility": 99,
-        "balance": 99,
+        "agility": 118,
+        "balance": 156,
         "strength": 213,
-        "stamina": 118,
+        "stamina": 99,
         "elevation": 213,
-        "reactions": 175,
-        "flexibility": 118,
-        "robustness": 80
+        "reactions": 156,
+        "flexibility": 99,
+        "robustness": 61
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
-        "leadership": 118,
+        "composure": 137,
+        "workRate": 99,
+        "leadership": 80,
         "flair": 137,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 175,
-        "stability": 137,
-        "concentration": 137,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 99,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 42,
         "offTheBall": 175,
-        "anticipation": 156,
+        "anticipation": 137,
         "vision": 118,
-        "decisions": 137,
-        "communication": 118,
+        "decisions": 118,
+        "communication": 99,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,21 +72,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
+        "naturalFitness": 99,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 42,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 80,
         "ambition": 175,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 99
       }
     },
     "career": [
+      { "season": "2016/17", "club": "genoa-cfc-1893" },
       { "season": "2017/18", "club": "genoa-cfc-1893" },
       { "season": "2018/19", "clubName": "AS Monaco FC", "apps": 3, "goals": 1 },
+      { "season": "2020/21", "clubName": "AS Monaco", "apps": 16, "goals": 1 },
+      { "season": "2021/22", "club": "milan-1899" },
+      { "season": "2021/22", "club": "torino" },
+      { "season": "2022/23", "club": "torino", "apps": 18, "goals": 2 },
+      { "season": "2023/24", "club": "torino", "apps": 24, "goals": 1 },
+      { "season": "2024/25", "club": "empoli-fc-1920" },
       { "season": "2025/26", "club": "empoli-fc-1920", "apps": 12, "goals": 3 }
     ]
   },

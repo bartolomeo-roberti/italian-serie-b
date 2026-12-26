@@ -5,45 +5,45 @@
   "appearance": { "height": 179 },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
-    "foot": "right",
-    "stature": 194,
-    "primeYear": 1966,
+    "mainPosition": "LDF",
+    "foot": "left",
+    "stature": 156,
+    "primeYear": 1971,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 80,
+        "dribbling": 118,
+        "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
+        "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 156,
         "heading": 175,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
         "pace": 156,
-        "acceleration": 156,
+        "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 175,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 175,
-        "reactions": 175,
+        "elevation": 156,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 175,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
         "concentration": 194,
         "thinkingSpeed": 156
       },
@@ -51,13 +51,13 @@
         "positioning": 213,
         "marking": 213,
         "offTheBall": 118,
-        "anticipation": 194,
+        "anticipation": 175,
         "vision": 137,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 194,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,7 +73,7 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
@@ -81,7 +81,7 @@
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,7 +99,7 @@
       { "season": "1973/74", "club": "ssc-napoli-1926", "apps": 10, "goals": 0 },
       { "season": "1974/75", "club": "ssc-napoli-1926", "apps": 7, "goals": 0 },
       { "season": "1975/76", "club": "ssc-napoli-1926", "apps": 8, "goals": 0 },
-      { "season": "1976/77", "clubName": "A.S.D. SanGiovanniValdarno" },
+      { "season": "1976/77", "clubName": "A.S.D. SanGiovanniValdarno", "apps": 35, "goals": 0 },
       { "season": "1977/78", "clubName": "A.S.D. SanGiovanniValdarno" }
     ]
   },

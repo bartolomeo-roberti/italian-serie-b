@@ -7,19 +7,19 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "left",
-    "stature": 156,
-    "primeYear": 2015,
+    "stature": 175,
+    "primeYear": 2022,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
-        "finishing": 99,
+        "finishing": 80,
         "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
         "crossing": 99,
-        "heading": 213,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
@@ -33,30 +33,30 @@
         "elevation": 194,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 156,
         "leadership": 175,
         "flair": 80,
         "determination": 175,
         "aggression": 156,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 175,
         "concentration": 194,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
-        "marking": 194,
+        "marking": 213,
         "offTheBall": 99,
         "anticipation": 194,
-        "vision": 137,
-        "decisions": 156,
+        "vision": 156,
+        "decisions": 175,
         "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -73,13 +73,13 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 156
       }
@@ -94,9 +94,19 @@
       { "season": "2013/14", "clubName": "SV Werder Bremen", "apps": 33, "goals": 0 },
       { "season": "2014/15", "clubName": "SV Werder Bremen", "apps": 7, "goals": 1 },
       { "season": "2015/16", "clubName": "SV Darmstadt 98", "apps": 34, "goals": 0 },
+      { "season": "2016/17", "clubName": "SV Werder Bremen", "apps": 5, "goals": 0 },
+      { "season": "2016/17", "clubName": "SV Werder Bremen II" },
+      { "season": "2017/18", "clubName": "SV Werder Bremen", "apps": 1, "goals": 0 },
+      { "season": "2017/18", "clubName": "SV Werder Bremen II" },
       { "season": "2018/19", "club": "benevento-calcio-1929" },
       { "season": "2019/20", "club": "benevento-calcio-1929", "apps": 33, "goals": 3 },
-      { "season": "2021/22", "club": "ac-monza-1912", "apps": 24, "goals": 0 }
+      { "season": "2020/21", "club": "benevento-calcio-1929", "apps": 25, "goals": 2 },
+      { "season": "2021/22", "club": "ac-monza-1912", "apps": 24, "goals": 0 },
+      { "season": "2022/23", "club": "ac-monza-1912", "apps": 31, "goals": 2 },
+      { "season": "2023/24", "club": "ac-monza-1912", "apps": 29, "goals": 1 },
+      { "season": "2024/25", "club": "ac-monza-1912", "apps": 14, "goals": 0 },
+      { "season": "2025/26", "club": "benevento-calcio-1929" },
+      { "season": "2025/26", "clubName": "US Folgore Caratese" }
     ]
   },
   "sources": [

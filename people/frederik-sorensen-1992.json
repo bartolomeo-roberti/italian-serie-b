@@ -16,7 +16,7 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "CDF",
     "foot": "right",
     "stature": 175,
     "primeYear": 2016,
@@ -26,49 +26,49 @@
         "ballControl": 118,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 213,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 175,
         "acceleration": 156,
-        "agility": 137,
+        "agility": 118,
         "balance": 156,
         "strength": 213,
         "stamina": 194,
         "elevation": 213,
         "reactions": 175,
-        "flexibility": 156,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 194,
         "leadership": 137,
-        "flair": 99,
-        "determination": 194,
+        "flair": 80,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 194,
-        "offTheBall": 118,
+        "marking": 175,
+        "offTheBall": 137,
         "anticipation": 175,
         "vision": 118,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -83,14 +83,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 194,
         "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
       }
@@ -113,6 +113,7 @@
       { "season": "2021/22", "club": "ternana-calcio-1925", "apps": 27, "goals": 2 },
       { "season": "2022/23", "club": "ternana-calcio-1925", "apps": 34, "goals": 1 },
       { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 16, "goals": 2 },
+      { "season": "2024/25", "club": "feralpisalo-2009" },
       { "season": "2025/26", "club": "feralpisalo-2009" },
       { "season": "2025/26", "clubName": "Union Brescia", "apps": 29, "goals": 1 }
     ]

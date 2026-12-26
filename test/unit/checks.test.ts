@@ -4,11 +4,13 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from '../checks/clubs.ts'
-import { checkCoachFiles, checkCoachProfile } from '../checks/coaches.ts'
+import { checkCoachFiles, checkCoachFormations, checkCoachProfile } from '../checks/coaches.ts'
 import {
   checkCareerFigures,
+  checkCareerRange,
   checkMainClubInRange,
   checkPerson,
+  checkPlayerPositions,
   checkRatings,
   checkStatureCounts,
 } from '../checks/players.ts'
@@ -339,8 +341,113 @@ test('COA-002 reports a missing people file and a file without a coach profile',
   )
 })
 
+test('COA-003 accepts valid formations and a person without a coach profile', () => {
+  assert.deepEqual(checkCoachFormations({ coach: {} }), [])
+  assert.deepEqual(checkCoachFormations({ coach: { formation: '4-4-2' } }), [])
+  assert.deepEqual(
+    checkCoachFormations({ coach: { formation: '4-4-2', otherFormations: ['4-3-3', '3-5-2', '4-2-3-1', '3-4-3'] } }),
+    [],
+  )
+  assert.deepEqual(checkCoachFormations({ name: { known: 'Player' }, player: {} }), [])
+})
+
+test('COA-003 rejects a repeat, an unknown formation and otherFormations without formation', () => {
+  const repeated = checkCoachFormations({ coach: { formation: '4-4-2', otherFormations: ['4-4-2'] } })
+  assert.ok(repeated.length > 0, 'expected a repeated formation to fail')
+
+  const unknown = checkCoachFormations({ coach: { formation: '9-9-9' } })
+  assert.ok(unknown.length > 0, 'expected an unknown formation to fail')
+
+  const othersOnly = checkCoachFormations({ coach: { otherFormations: ['4-4-2'] } })
+  assert.ok(othersOnly.length > 0, 'expected otherFormations without formation to fail')
+})
+
+test('PLY-003 accepts valid positions and a person without a player profile', () => {
+  assert.deepEqual(checkPlayerPositions({ player: { role: 'forward', mainPosition: 'CFW' } }), [])
+  assert.deepEqual(
+    checkPlayerPositions({
+      player: { role: 'defender', mainPosition: 'CDF', otherPositions: [{ position: 'RDF', level: 3 }] },
+    }),
+    [],
+  )
+  assert.deepEqual(checkPlayerPositions({ player: { role: 'goalkeeper', mainPosition: 'GK' } }), [])
+  assert.deepEqual(checkPlayerPositions({ coach: { stature: 137 } }), [])
+})
+
+test('PLY-003 rejects a role not matching the main position line', () => {
+  const failures = checkPlayerPositions({ player: { role: 'forward', mainPosition: 'CDF' } })
+  assert.ok(failures.length > 0, 'expected the role line check to fail')
+})
+
+test('PLY-003 rejects an other position equal to the main, GK in otherPositions and a repeat', () => {
+  const equalMain = checkPlayerPositions({
+    player: { role: 'defender', mainPosition: 'CDF', otherPositions: [{ position: 'CDF', level: 2 }] },
+  })
+  assert.ok(equalMain.length > 0, 'expected the main position repeat to fail')
+
+  const goalkeeper = checkPlayerPositions({
+    player: { role: 'defender', mainPosition: 'CDF', otherPositions: [{ position: 'GK', level: 2 }] },
+  })
+  assert.ok(goalkeeper.length > 0, 'expected GK in otherPositions to fail')
+
+  const repeated = checkPlayerPositions({
+    player: {
+      role: 'defender',
+      mainPosition: 'CDF',
+      otherPositions: [
+        { position: 'RDF', level: 2 },
+        { position: 'RDF', level: 3 },
+      ],
+    },
+  })
+  assert.ok(repeated.length > 0, 'expected a repeated other position to fail')
+})
+
+test('PLY-003 rejects a goalkeeper with otherPositions', () => {
+  const failures = checkPlayerPositions({
+    player: { role: 'goalkeeper', mainPosition: 'GK', otherPositions: [{ position: 'CDF', level: 2 }] },
+  })
+  assert.ok(failures.length > 0, 'expected a goalkeeper with otherPositions to fail')
+})
+
+test('PLY-003 rejects levels 0, 5 and 2.5', () => {
+  for (const level of [0, 5, 2.5]) {
+    const failures = checkPlayerPositions({
+      player: { role: 'defender', mainPosition: 'CDF', otherPositions: [{ position: 'RDF', level }] },
+    })
+    assert.ok(failures.length > 0, `expected level ${level} to fail`)
+  }
+})
+
+test('CAR-003 accepts seasons to 2026 and apps from 0 to 70, and a person without a player profile', () => {
+  assert.deepEqual(
+    checkCareerRange({
+      player: {
+        career: [
+          { season: '2024/25', clubName: 'Some Club', apps: 0 },
+          { season: '2025/26', clubName: 'Some Club', apps: 70 },
+          { season: '2026/27', clubName: 'Some Club' },
+          { season: '2023/24', clubName: 'Some Club' },
+        ],
+      },
+    }),
+    [],
+  )
+  assert.deepEqual(checkCareerRange({ coach: { stature: 137 } }), [])
+})
+
+test('CAR-003 rejects a season starting after 2026 and apps over 70', () => {
+  const late = checkCareerRange({ player: { career: [{ season: '2027/28', clubName: 'Some Club', apps: 1 }] } })
+  assert.ok(late.length > 0, 'expected a 2027/28 row to fail')
+
+  const manyApps = checkCareerRange({ player: { career: [{ season: '2024/25', clubName: 'Some Club', apps: 71 }] } })
+  assert.ok(manyApps.length > 0, 'expected apps 71 to fail')
+})
+
 test('the player checks skip a person who is a coach and never a player', () => {
   const coach = { name: { known: 'A Coach' }, born: '1950', nationality: 'ITA', coach: { stature: 137, spells: [{ team: 'x', from: 1990, to: 1991 }] } }
   const almanac = { manifest: {}, people: new Map([['a-coach-1950', coach]]), clubs: new Map() }
-  for (const id of ['PLY-001', 'CAR-001', 'CAR-002', 'GAM-001']) assert.deepEqual(CHECKS[id](almanac), [], id)
+  for (const id of ['PLY-001', 'PLY-003', 'CAR-001', 'CAR-002', 'CAR-003', 'GAM-001']) {
+    assert.deepEqual(CHECKS[id](almanac), [], id)
+  }
 })

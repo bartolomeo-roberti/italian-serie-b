@@ -5,42 +5,45 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 1952,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 175,
+        "ballControl": 175,
+        "dribbling": 194,
         "finishing": 213,
-        "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 99
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 137,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 156,
+        "pace": 137,
         "acceleration": 156,
         "agility": 175,
         "balance": 156,
         "strength": 137,
-        "stamina": 156,
-        "elevation": 99,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 194,
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
-        "leadership": 175,
+        "composure": 194,
+        "workRate": 137,
+        "leadership": 137,
         "flair": 194,
         "determination": 175,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 137,
         "stability": 156,
         "concentration": 156,
@@ -48,15 +51,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +74,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -88,10 +91,10 @@
       { "season": "1944/45", "club": "mantova-1911-1911" },
       { "season": "1945/46", "club": "mantova-1911-1911" },
       { "season": "1946/47", "club": "mantova-1911-1911" },
-      { "season": "1947/48", "club": "pistoiese-fc-1921" },
+      { "season": "1947/48", "club": "pistoiese-fc-1921", "apps": 19, "goals": 2 },
       { "season": "1948/49", "club": "a-c-reggiana-1919-1919", "apps": 31, "goals": 13 },
       { "season": "1949/50", "club": "a-c-reggiana-1919-1919", "apps": 24, "goals": 6 },
-      { "season": "1950/51", "club": "udinese-1896" },
+      { "season": "1950/51", "club": "udinese-1896", "apps": 10, "goals": 3 },
       { "season": "1951/52", "club": "fc-valdagno", "apps": 33, "goals": 14 },
       { "season": "1952/53", "club": "fc-valdagno", "apps": 24, "goals": 9 },
       { "season": "1953/54", "club": "ac-monza-1912", "apps": 29, "goals": 4 },

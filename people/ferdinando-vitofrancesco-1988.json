@@ -12,16 +12,16 @@
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 175,
+        "dribbling": 175,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 175,
-        "heading": 99,
-        "tackling": 175,
-        "sliding": 175
+        "longPassing": 156,
+        "crossing": 194,
+        "heading": 80,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
@@ -30,18 +30,18 @@
         "balance": 156,
         "strength": 99,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 194,
-        "leadership": 118,
-        "flair": 137,
-        "determination": 175,
-        "aggression": 156,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 137,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
@@ -50,12 +50,12 @@
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 137,
+        "offTheBall": 175,
         "anticipation": 156,
         "vision": 137,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -93,7 +93,18 @@
       { "season": "2011/12", "club": "as-cittadella-1973", "apps": 41, "goals": 3 },
       { "season": "2012/13", "club": "as-cittadella-1973", "apps": 33, "goals": 0 },
       { "season": "2013/14", "club": "a-c-perugia-calcio-1905", "apps": 29, "goals": 1 },
-      { "season": "2014/15", "club": "us-alessandria-calcio-1912-1912", "apps": 35, "goals": 1 }
+      { "season": "2014/15", "club": "us-alessandria-calcio-1912-1912", "apps": 35, "goals": 1 },
+      { "season": "2015/16", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 2 },
+      { "season": "2016/17", "club": "lecce-1908", "apps": 30, "goals": 0 },
+      { "season": "2017/18", "club": "feralpisalo-2009", "apps": 34, "goals": 0 },
+      { "season": "2018/19", "clubName": "Audace Cerignola" },
+      { "season": "2019/20", "clubName": "Rende Calcio 1968" },
+      { "season": "2020/21", "clubName": "USD Lavello", "apps": 31, "goals": 0 },
+      { "season": "2021/22", "clubName": "Casarano Calcio" },
+      { "season": "2021/22", "clubName": "USD Lavello" },
+      { "season": "2022/23", "clubName": "Casarano Calcio", "apps": 26, "goals": 2 },
+      { "season": "2023/24", "clubName": "Varese FC", "apps": 34, "goals": 1 },
+      { "season": "2024/25", "clubName": "Varese FC", "apps": 34, "goals": 3 }
     ]
   },
   "sources": [

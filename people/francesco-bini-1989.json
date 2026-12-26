@@ -6,57 +6,57 @@
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "left",
-    "stature": 118,
-    "primeYear": 2013,
+    "foot": "right",
+    "stature": 80,
+    "primeYear": 2014,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
+        "dribbling": 118,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "shortPassing": 118,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 118,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 137,
         "strength": 213,
         "stamina": 156,
         "elevation": 175,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 137,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
+        "composure": 118,
+        "workRate": 156,
         "leadership": 137,
         "flair": 118,
-        "determination": 194,
+        "determination": 175,
         "aggression": 175,
         "bravery": 213,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 118,
-        "anticipation": 175,
+        "anticipation": 137,
         "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -77,11 +77,11 @@
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,7 +94,16 @@
       { "season": "2012/13", "club": "piacenza-1919" },
       { "season": "2012/13", "club": "treviso-f-b-c-1993-1909" },
       { "season": "2013/14", "club": "mantova-1911-1911", "apps": 27, "goals": 2 },
-      { "season": "2014/15", "clubName": "A.S. Pro Piacenza 1919" }
+      { "season": "2014/15", "clubName": "A.S. Pro Piacenza 1919", "apps": 35, "goals": 3 },
+      { "season": "2015/16", "clubName": "Pro Piacenza 1919 (- 2019)", "apps": 28, "goals": 2 },
+      { "season": "2016/17", "clubName": "Pro Piacenza 1919 (- 2019)", "apps": 35, "goals": 1 },
+      { "season": "2017/18", "club": "piacenza-1919", "apps": 21, "goals": 1 },
+      { "season": "2018/19", "clubName": "ASDC Gozzano", "apps": 17, "goals": 0 },
+      { "season": "2019/20", "clubName": "ASD Carpaneto Chero", "apps": 18, "goals": 5 },
+      { "season": "2020/21", "clubName": "US Folgore Caratese", "apps": 30, "goals": 0 },
+      { "season": "2021/22", "club": "ac-legnano-1913", "apps": 31, "goals": 1 },
+      { "season": "2022/23", "clubName": "Franciacorta FC", "apps": 32, "goals": 5 },
+      { "season": "2023/24", "clubName": "Pro Palazzolo", "apps": 23, "goals": 0 }
     ]
   },
   "sources": [

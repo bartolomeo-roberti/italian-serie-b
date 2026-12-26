@@ -6,57 +6,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 80,
+    "stature": 42,
     "primeYear": 1986,
     "mainClub": "cagliari-1920",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 99
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 61,
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 118,
-        "strength": 99,
-        "stamina": 213,
-        "elevation": 80,
-        "reactions": 118,
-        "flexibility": 99,
-        "robustness": 118
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 80,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
       },
       "mental": {
-        "composure": 99,
+        "composure": 61,
         "workRate": 213,
-        "leadership": 99,
-        "flair": 99,
+        "leadership": 61,
+        "flair": 42,
         "determination": 213,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 61
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 80,
-        "offTheBall": 99,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 99,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "positioning": 61,
+        "marking": 61,
+        "offTheBall": 61,
+        "anticipation": 61,
+        "vision": 61,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,24 +71,25 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 99
+        "naturalFitness": 99,
+        "professionalism": 213,
+        "versatility": 61,
+        "adaptability": 61,
+        "injuryResistance": 80,
+        "sportsmanship": 175,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 175,
+        "bigGameTemperament": 42
       }
     },
     "career": [
       { "season": "1982/83", "club": "cagliari-1920", "apps": 4, "goals": 0 },
       { "season": "1983/84", "club": "cagliari-1920", "apps": 1, "goals": 0 },
+      { "season": "1984/85", "clubName": "AS Lodigiani Calcio 1972", "apps": 25, "goals": 0 },
       { "season": "1986/87", "club": "latina-calcio-1932-1945", "apps": 24, "goals": 2 },
       { "season": "1987/88", "club": "latina-calcio-1932-1945", "apps": 32, "goals": 0 },
-      { "season": "1988/89", "clubName": "S.S. Teramo Calcio" }
+      { "season": "1988/89", "clubName": "S.S. Teramo Calcio", "apps": 25, "goals": 0 }
     ]
   },
   "sources": [

@@ -13,38 +13,38 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 213,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
-        "balance": 156,
-        "strength": 194,
-        "stamina": 156,
+        "balance": 137,
+        "strength": 175,
+        "stamina": 175,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
         "leadership": 137,
         "flair": 118,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 194,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 194,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -72,13 +72,13 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
@@ -94,7 +94,16 @@
       { "season": "2012/13", "club": "u-c-albinoleffe-1998" },
       { "season": "2012/13", "club": "como-1907", "apps": 19, "goals": 0 },
       { "season": "2013/14", "clubName": "Castel Rigone Calcio" },
-      { "season": "2014/15", "club": "varese-calcio-1910", "apps": 26, "goals": 1 }
+      { "season": "2014/15", "club": "varese-calcio-1910", "apps": 26, "goals": 1 },
+      { "season": "2016/17", "club": "varese-calcio-1910", "apps": 23, "goals": 1 },
+      { "season": "2017/18", "club": "calcio-lecco-1912-1912", "apps": 31, "goals": 2 },
+      { "season": "2018/19", "clubName": "ASD Fanfulla", "apps": 28, "goals": 0 },
+      { "season": "2019/20", "club": "us-1913-seregno-calcio-1913", "apps": 12, "goals": 0 },
+      { "season": "2020/21", "club": "ac-legnano-1913", "apps": 34, "goals": 1 },
+      { "season": "2021/22", "clubName": "GS Arconatese", "apps": 29, "goals": 2 },
+      { "season": "2022/23", "clubName": "GS Arconatese", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "clubName": "GS Arconatese", "apps": 31, "goals": 0 },
+      { "season": "2024/25", "clubName": "GS Arconatese", "apps": 33, "goals": 3 }
     ]
   },
   "sources": [

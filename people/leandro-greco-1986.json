@@ -6,53 +6,53 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
-    "foot": "right",
-    "stature": 156,
-    "primeYear": 2013,
+    "foot": "left",
+    "stature": 175,
+    "primeYear": 2012,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 137,
         "finishing": 118,
-        "longShots": 137,
+        "longShots": 156,
         "shortPassing": 213,
-        "longPassing": 194,
+        "longPassing": 213,
         "crossing": 156,
-        "heading": 99,
+        "heading": 80,
         "tackling": 99,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
-        "agility": 156,
+        "acceleration": 99,
+        "agility": 137,
         "balance": 156,
-        "strength": 118,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 80,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 194,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 156,
         "flair": 156,
-        "determination": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 194
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 175,
-        "vision": 213,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 194,
         "decisions": 194,
         "communication": 175,
         "gameReading": 175,
@@ -72,7 +72,7 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
@@ -81,7 +81,7 @@
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -98,7 +98,7 @@
       { "season": "2010/11", "club": "piacenza-1919" },
       { "season": "2010/11", "club": "piacenza-1919" },
       { "season": "2011/12", "club": "roma-1927", "apps": 19, "goals": 0 },
-      { "season": "2012/13", "clubName": "Olympiacos F.C." },
+      { "season": "2012/13", "clubName": "Olympiacos F.C.", "apps": 24, "goals": 0 },
       { "season": "2013/14", "club": "us-livorno-1915-1915", "apps": 32, "goals": 4 },
       { "season": "2014/15", "club": "genoa-cfc-1893" },
       { "season": "2014/15", "club": "genoa-cfc-1893" },
@@ -117,6 +117,8 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "4-4-2",
+    "otherFormations": ["3-5-2"],
     "spells": [
       { "team": "fc-sudtirol-1974", "from": 2022, "to": 2023 },
       { "team": "frosinone-calcio-1928", "from": 2024, "to": 2025 }

@@ -12,10 +12,10 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 194,
+        "longShots": 118,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 137,
         "heading": 118,
@@ -25,37 +25,37 @@
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 137,
-        "balance": 156,
+        "agility": 118,
+        "balance": 137,
         "strength": 156,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 99,
-        "determination": 175,
-        "aggression": 137,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
         "marking": 137,
         "offTheBall": 118,
-        "anticipation": 156,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -71,14 +71,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
@@ -89,15 +89,15 @@
       { "season": "1957/58", "clubName": "A.S.D. Riccione 1929" },
       { "season": "1958/59", "clubName": "A.S.D. Riccione 1929" },
       { "season": "1959/60", "clubName": "A.S.D. Riccione 1929" },
-      { "season": "1960/61", "clubName": "AC Cesena" },
-      { "season": "1961/62", "clubName": "AC Cesena" },
-      { "season": "1962/63", "clubName": "AC Cesena" },
-      { "season": "1963/64", "clubName": "AC Cesena" },
-      { "season": "1964/65", "club": "pisa-sc-1909" },
+      { "season": "1960/61", "clubName": "AC Cesena", "apps": 20, "goals": 1 },
+      { "season": "1961/62", "clubName": "AC Cesena", "apps": 30, "goals": 1 },
+      { "season": "1962/63", "clubName": "AC Cesena", "apps": 30, "goals": 0 },
+      { "season": "1963/64", "clubName": "AC Cesena", "apps": 33, "goals": 0 },
+      { "season": "1964/65", "club": "pisa-sc-1909", "apps": 34, "goals": 1 },
       { "season": "1965/66", "club": "pisa-sc-1909", "apps": 35, "goals": 4 },
-      { "season": "1966/67", "clubName": "Vis Pesaro dal 1898" },
-      { "season": "1967/68", "clubName": "Vis Pesaro dal 1898" },
-      { "season": "1968/69", "clubName": "Vis Pesaro dal 1898" }
+      { "season": "1966/67", "clubName": "Vis Pesaro dal 1898", "apps": 27, "goals": 0 },
+      { "season": "1967/68", "clubName": "Vis Pesaro dal 1898", "apps": 33, "goals": 0 },
+      { "season": "1968/69", "clubName": "Vis Pesaro dal 1898", "apps": 34, "goals": 1 }
     ]
   },
   "sources": [

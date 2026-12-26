@@ -5,59 +5,59 @@
   "appearance": { "height": 181 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 2004,
+    "primeYear": 2006,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 61,
         "longShots": 80,
         "shortPassing": 118,
         "longPassing": 99,
         "crossing": 80,
-        "heading": 118,
-        "tackling": 137,
-        "sliding": 118
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 80,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 118,
-        "strength": 137,
-        "stamina": 137,
-        "elevation": 118,
-        "reactions": 99,
-        "flexibility": 99,
+        "strength": 118,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 118,
         "robustness": 118
       },
       "mental": {
-        "composure": 99,
+        "composure": 118,
         "workRate": 213,
         "leadership": 99,
-        "flair": 61,
+        "flair": 80,
         "determination": 213,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 118,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 99,
         "concentration": 118,
-        "thinkingSpeed": 99
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 118,
-        "marking": 118,
-        "offTheBall": 80,
-        "anticipation": 99,
-        "vision": 80,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 99,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 213,
         "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 80,
+        "roleLearning": 137,
+        "consistency": 99,
         "ambition": 137,
-        "bigGameTemperament": 80
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -89,12 +89,13 @@
       { "season": "2003/04", "clubName": "Danubio F.C." },
       { "season": "2003/04", "clubName": "Ferro Carril Oeste" },
       { "season": "2004/05", "clubName": "Club de Gimnasia y Esgrima La Plata" },
-      { "season": "2005/06", "clubName": "F.C. Penafiel" },
+      { "season": "2005/06", "clubName": "F.C. Penafiel", "apps": 14, "goals": 0 },
       { "season": "2006/07", "clubName": "Celano F.C. Marsica" },
       { "season": "2006/07", "clubName": "Quilmes Atlético Club" },
       { "season": "2007/08", "clubName": "Celano F.C. Marsica" },
       { "season": "2008/09", "club": "u-s-salernitana-1919-1919", "apps": 6, "goals": 0 },
-      { "season": "2009/10", "clubName": "Atletico Roma F.C." }
+      { "season": "2009/10", "clubName": "Atletico Roma F.C." },
+      { "season": "2010/11", "clubName": "Atletico Roma" }
     ]
   },
   "sources": [

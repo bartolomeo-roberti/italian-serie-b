@@ -7,56 +7,56 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 99,
+    "stature": 80,
     "primeYear": 2014,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
         "ballControl": 80,
-        "dribbling": 118,
-        "finishing": 118,
+        "dribbling": 80,
+        "finishing": 80,
         "longShots": 118,
-        "shortPassing": 99,
-        "longPassing": 99,
+        "shortPassing": 118,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 194,
-        "tackling": 137,
-        "sliding": 137
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 118,
-        "balance": 137,
+        "balance": 156,
         "strength": 213,
-        "stamina": 137,
+        "stamina": 175,
         "elevation": 213,
-        "reactions": 118,
-        "flexibility": 118,
-        "robustness": 137
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 118,
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 118,
-        "determination": 175,
+        "determination": 194,
         "aggression": 194,
         "bravery": 213,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
+        "positioning": 175,
+        "marking": 194,
         "offTheBall": 118,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,19 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 156,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2009/10", "club": "parma-1913" },
       { "season": "2010/11", "club": "parma-1913" },
       { "season": "2010/11", "clubName": "Atletico Roma F.C." },
       { "season": "2010/11", "clubName": "Viareggio Calcio" },
@@ -95,7 +96,17 @@
       { "season": "2013/14", "club": "parma-1913" },
       { "season": "2013/14", "clubName": "ND Gorica", "apps": 17, "goals": 0 },
       { "season": "2014/15", "club": "f-c-crotone-1923", "apps": 16, "goals": 1 },
-      { "season": "2015/16", "clubName": "NK Maribor" }
+      { "season": "2015/16", "clubName": "NK Maribor" },
+      { "season": "2016/17", "clubName": "Lupa Roma FC" },
+      { "season": "2017/18", "clubName": "ASDC Gozzano" },
+      { "season": "2018/19", "clubName": "ASDC Gozzano", "apps": 27, "goals": 2 },
+      { "season": "2019/20", "clubName": "US Folgore Caratese" },
+      { "season": "2020/21", "clubName": "Cjarlins Muzane" },
+      { "season": "2020/21", "club": "rimini-fc-1912" },
+      { "season": "2021/22", "clubName": "Alma Juventus Fano 1906" },
+      { "season": "2021/22", "clubName": "US Folgore Caratese" },
+      { "season": "2022/23", "clubName": "Correggese Calcio 1948" },
+      { "season": "2022/23", "club": "s-c-ravenna-sport-1913" }
     ]
   },
   "sources": [

@@ -11,12 +11,12 @@
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
-        "ballControl": 42,
-        "dribbling": 23,
+        "ballControl": 23,
+        "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 23,
+        "shortPassing": 23,
+        "longPassing": 42,
         "crossing": 7,
         "heading": 23,
         "tackling": 7,
@@ -25,7 +25,7 @@
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 137,
+        "agility": 156,
         "balance": 137,
         "strength": 156,
         "stamina": 137,
@@ -35,23 +35,23 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
+        "composure": 175,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 175,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 194,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 23,
-        "offTheBall": 23,
-        "anticipation": 175,
-        "vision": 118,
+        "positioning": 175,
+        "marking": 7,
+        "offTheBall": 7,
+        "anticipation": 156,
+        "vision": 99,
         "decisions": 156,
         "communication": 175,
         "gameReading": 156,
@@ -63,34 +63,35 @@
         "shotStopping": 194,
         "handling": 175,
         "parrying": 175,
-        "aerialCommand": 156,
-        "oneOnOnes": 175,
+        "aerialCommand": 194,
+        "oneOnOnes": 156,
         "gkPositioning": 156,
-        "distribution": 80,
+        "distribution": 99,
         "sweeping": 80,
-        "penaltySaving": 175
+        "penaltySaving": 156
       },
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 99,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "1941/42", "club": "ac-prato-1908" },
       { "season": "1942/43", "club": "ac-prato-1908" },
       { "season": "1943/44", "club": "ac-prato-1908" },
       { "season": "1944/45", "club": "ac-prato-1908" },
       { "season": "1945/46", "club": "ac-prato-1908" },
       { "season": "1946/47", "club": "ac-prato-1908" },
-      { "season": "1947/48", "club": "ac-prato-1908" },
-      { "season": "1948/49", "club": "parma-1913" },
+      { "season": "1947/48", "club": "ac-prato-1908", "apps": 32, "goals": 0 },
+      { "season": "1948/49", "club": "parma-1913", "apps": 24, "goals": 0 },
       { "season": "1949/50", "clubName": "Società Sportiva Signa 1914" },
       { "season": "1953/54", "clubName": "Società Sportiva Signa 1914" }
     ]

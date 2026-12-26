@@ -8,17 +8,17 @@
     "mainPosition": "LDF",
     "foot": "left",
     "stature": 137,
-    "primeYear": 2015,
+    "primeYear": 2016,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 156,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 156,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 213,
+        "crossing": 194,
         "heading": 80,
         "tackling": 156,
         "sliding": 156
@@ -28,31 +28,31 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 80,
-        "stamina": 194,
-        "elevation": 80,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 194,
         "leadership": 118,
         "flair": 137,
-        "determination": 175,
+        "determination": 194,
         "aggression": 137,
         "bravery": 156,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
+        "marking": 137,
         "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 137,
+        "anticipation": 137,
+        "vision": 118,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -91,7 +91,7 @@
       { "season": "2011/12", "club": "juventus-1897" },
       { "season": "2012/13", "club": "juventus-1897" },
       { "season": "2012/13", "club": "venezia-1907", "apps": 14, "goals": 0 },
-      { "season": "2013/14", "clubName": "Vicenza Calcio" },
+      { "season": "2013/14", "clubName": "Vicenza Calcio", "apps": 24, "goals": 0 },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 19, "goals": 0 },
       { "season": "2015/16", "club": "lr-vicenza-1902", "apps": 36, "goals": 2 },
       { "season": "2016/17", "club": "lr-vicenza-1902", "apps": 19, "goals": 0 },
@@ -99,7 +99,9 @@
       { "season": "2018/19", "club": "ascoli-calcio-1898-fc-1898", "apps": 25, "goals": 0 },
       { "season": "2019/20", "club": "frosinone-calcio-1928", "apps": 12, "goals": 0 },
       { "season": "2020/21", "club": "frosinone-calcio-1928", "apps": 14, "goals": 0 },
-      { "season": "2021/22", "club": "frosinone-calcio-1928", "apps": 0, "goals": 0 }
+      { "season": "2021/22", "club": "frosinone-calcio-1928", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "clubName": "ASD Chieri Calcio" },
+      { "season": "2023/24", "clubName": "ASD Chieri Calcio", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

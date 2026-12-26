@@ -13,47 +13,47 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 137,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 175,
-        "flexibility": 137,
+        "reactions": 156,
+        "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 194,
-        "flair": 118,
+        "leadership": 213,
+        "flair": 61,
         "determination": 194,
         "aggression": 194,
         "bravery": 194,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 118,
+        "marking": 194,
+        "offTheBall": 80,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
+        "vision": 99,
+        "decisions": 137,
         "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 175,
@@ -75,13 +75,13 @@
         "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -95,12 +95,12 @@
       { "season": "2001/02", "club": "genoa-cfc-1893" },
       { "season": "2002/03", "clubName": "Al Ahli FC" },
       { "season": "2002/03", "clubName": "Espérance Sportive de Tunis" },
-      { "season": "2003/04", "clubName": "Espérance Sportive de Tunis" },
-      { "season": "2004/05", "clubName": "Espérance Sportive de Tunis" },
-      { "season": "2005/06", "clubName": "Espérance Sportive de Tunis" },
-      { "season": "2006/07", "clubName": "Al Ahli FC" },
+      { "season": "2003/04", "clubName": "Espérance Sportive de Tunis", "apps": 2, "goals": 0 },
+      { "season": "2004/05", "clubName": "Espérance Sportive de Tunis", "apps": 2, "goals": 0 },
+      { "season": "2005/06", "clubName": "Espérance Sportive de Tunis", "apps": 14, "goals": 2 },
+      { "season": "2006/07", "clubName": "Al Ahli FC", "apps": 11, "goals": 2 },
       { "season": "2007/08", "clubName": "Espérance Sportive de Tunis" },
-      { "season": "2008/09", "clubName": "Espérance Sportive de Tunis" }
+      { "season": "2008/09", "clubName": "Espérance Sportive de Tunis", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

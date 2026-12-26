@@ -8,17 +8,17 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2015,
+    "primeYear": 2016,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
+        "ballControl": 99,
+        "dribbling": 80,
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
+        "crossing": 80,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
@@ -26,38 +26,38 @@
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
         "elevation": 194,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 175,
-        "flair": 80,
+        "leadership": 156,
+        "flair": 61,
         "determination": 194,
-        "aggression": 175,
+        "aggression": 194,
         "bravery": 194,
         "stability": 175,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
+        "marking": 194,
         "offTheBall": 80,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,7 +76,7 @@
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
@@ -85,7 +85,7 @@
       }
     },
     "career": [
-      { "season": "2006/07", "clubName": "F.C. Carpenedolo S.S.D." },
+      { "season": "2006/07", "clubName": "F.C. Carpenedolo S.S.D.", "apps": 25, "goals": 3 },
       { "season": "2007/08", "club": "u-c-sampdoria-1946" },
       { "season": "2007/08", "clubName": "Foligno Calcio" },
       { "season": "2008/09", "club": "lr-vicenza-1902", "apps": 29, "goals": 3 },
@@ -101,7 +101,8 @@
       { "season": "2017/18", "club": "a-c-perugia-calcio-1905", "apps": 37, "goals": 3 },
       { "season": "2018/19", "club": "benevento-calcio-1929", "apps": 30, "goals": 2 },
       { "season": "2019/20", "club": "benevento-calcio-1929", "apps": 15, "goals": 0 },
-      { "season": "2020/21", "club": "pescara-1936" }
+      { "season": "2020/21", "club": "pescara-1936" },
+      { "season": "2021/22", "club": "us-triestina-calcio-1918-1918", "apps": 27, "goals": 0 }
     ]
   },
   "sources": [

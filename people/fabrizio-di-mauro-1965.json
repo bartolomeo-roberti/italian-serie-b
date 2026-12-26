@@ -5,7 +5,10 @@
   "appearance": { "height": 175 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "left",
     "stature": 175,
     "primeYear": 1991,

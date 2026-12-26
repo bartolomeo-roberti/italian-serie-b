@@ -8,7 +8,7 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 175,
-    "primeYear": 1991,
+    "primeYear": 1992,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
@@ -17,26 +17,26 @@
         "finishing": 213,
         "longShots": 175,
         "shortPassing": 137,
-        "longPassing": 99,
-        "crossing": 118,
-        "heading": 99,
-        "tackling": 80,
-        "sliding": 80
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
         "balance": 156,
         "strength": 156,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
+        "elevation": 137,
+        "reactions": 194,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 156,
         "leadership": 137,
         "flair": 156,
@@ -45,15 +45,15 @@
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 61,
+        "positioning": 194,
+        "marking": 42,
         "offTheBall": 213,
-        "anticipation": 175,
+        "anticipation": 213,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 137,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -96,7 +96,7 @@
       { "season": "1993/94", "club": "brescia-1911", "apps": 31, "goals": 6 },
       { "season": "1994/95", "club": "ssc-napoli-1926", "apps": 12, "goals": 0 },
       { "season": "1995/96", "club": "brescia-1911", "apps": 18, "goals": 2 },
-      { "season": "1996/97", "clubName": "U.S.D. Atletico Catania" },
+      { "season": "1996/97", "clubName": "U.S.D. Atletico Catania", "apps": 21, "goals": 4 },
       { "season": "1997/98", "clubName": "U.S.D. Atletico Catania" },
       { "season": "1998/99", "club": "us-alessandria-calcio-1912-1912" },
       { "season": "1998/99", "clubName": "A.C. Cuneo 1905 Olmo" },
@@ -108,6 +108,8 @@
   },
   "coach": {
     "stature": 99,
+    "formation": "4-4-2",
+    "otherFormations": ["4-3-3", "4-2-3-1"],
     "spells": [
       { "team": "f-c-crotone-1923", "from": 2009, "to": 2010 },
       { "team": "torino", "from": 2010, "to": 2011 },

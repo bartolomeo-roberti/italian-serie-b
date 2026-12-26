@@ -6,58 +6,64 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
-    "foot": "right",
-    "stature": 61,
-    "primeYear": 2019,
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
+    "foot": "left",
+    "stature": 118,
+    "primeYear": 2024,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 194,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 118,
-        "heading": 42,
-        "tackling": 61,
-        "sliding": 61
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
         "acceleration": 194,
         "agility": 213,
-        "balance": 175,
-        "strength": 61,
-        "stamina": 80,
-        "elevation": 61,
-        "reactions": 137,
-        "flexibility": 156,
-        "robustness": 80
+        "balance": 194,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 175,
+        "flexibility": 175,
+        "robustness": 118
       },
       "mental": {
-        "composure": 99,
-        "workRate": 80,
-        "leadership": 61,
+        "composure": 156,
+        "workRate": 118,
+        "leadership": 99,
         "flair": 213,
-        "determination": 118,
-        "aggression": 61,
-        "bravery": 80,
-        "stability": 99,
-        "concentration": 80,
-        "thinkingSpeed": 137
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 42,
-        "offTheBall": 118,
-        "anticipation": 99,
-        "vision": 118,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
-        "tacticalDiscipline": 80,
-        "gameManagement": 61
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +78,29 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 99,
-        "versatility": 118,
-        "adaptability": 99,
-        "injuryResistance": 80,
-        "sportsmanship": 99,
-        "roleLearning": 99,
-        "consistency": 61,
-        "ambition": 118,
-        "bigGameTemperament": 61
+        "naturalFitness": 137,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2019/20", "club": "a-c-perugia-calcio-1905" }
+      { "season": "2017/18", "clubName": "NAC Breda", "apps": 25, "goals": 2 },
+      { "season": "2018/19", "clubName": "NAC Breda", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "club": "a-c-perugia-calcio-1905" },
+      { "season": "2020/21", "clubName": "CD Castellón", "apps": 10, "goals": 0 },
+      { "season": "2021/22", "clubName": "Volos FC", "apps": 20, "goals": 2 },
+      { "season": "2022/23", "clubName": "AEK Athens" },
+      { "season": "2022/23", "clubName": "Volos FC" },
+      { "season": "2023/24", "clubName": "AEK Athens", "apps": 5, "goals": 0 },
+      { "season": "2024/25", "clubName": "AEK Athens", "apps": 15, "goals": 1 },
+      { "season": "2025/26", "clubName": "Al-Khaleej FC", "apps": 28, "goals": 4 }
     ]
   },
   "sources": [

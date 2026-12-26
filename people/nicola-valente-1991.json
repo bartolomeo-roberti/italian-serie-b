@@ -6,6 +6,11 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "LMF",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "RMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2022,

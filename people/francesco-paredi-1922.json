@@ -6,57 +6,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 1945,
+    "stature": 118,
+    "primeYear": 1948,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
         "ballControl": 99,
         "dribbling": 61,
-        "finishing": 23,
-        "longShots": 42,
-        "shortPassing": 99,
-        "longPassing": 118,
-        "crossing": 61,
-        "heading": 213,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
         "tackling": 213,
         "sliding": 175
       },
       "physical": {
         "pace": 99,
         "acceleration": 80,
-        "agility": 80,
+        "agility": 99,
         "balance": 137,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 194,
-        "reactions": 156,
-        "flexibility": 80,
-        "robustness": 175
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 194,
-        "leadership": 175,
+        "leadership": 137,
         "flair": 42,
         "determination": 213,
-        "aggression": 194,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 99
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
+        "positioning": 175,
+        "marking": 213,
         "offTheBall": 61,
-        "anticipation": 175,
-        "vision": 80,
+        "anticipation": 137,
+        "vision": 99,
         "decisions": 137,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +71,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,11 +90,11 @@
       { "season": "1943/44", "club": "atalanta-1907" },
       { "season": "1944/45", "club": "atalanta-1907" },
       { "season": "1945/46", "club": "atalanta-1907" },
-      { "season": "1946/47", "club": "piacenza-1919" },
-      { "season": "1947/48", "club": "piacenza-1919" },
-      { "season": "1948/49", "club": "spal-1907" },
+      { "season": "1946/47", "club": "piacenza-1919", "apps": 23, "goals": 0 },
+      { "season": "1947/48", "club": "piacenza-1919", "apps": 32, "goals": 0 },
+      { "season": "1948/49", "club": "spal-1907", "apps": 37, "goals": 0 },
       { "season": "1949/50", "club": "us-1913-seregno-calcio-1913" },
-      { "season": "1950/51", "club": "us-1913-seregno-calcio-1913" }
+      { "season": "1950/51", "club": "us-1913-seregno-calcio-1913", "apps": 20, "goals": 0 }
     ]
   },
   "sources": [

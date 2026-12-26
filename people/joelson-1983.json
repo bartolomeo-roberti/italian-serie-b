@@ -6,58 +6,62 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 2008,
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 175,
+        "finishing": 156,
         "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 118
       },
       "physical": {
         "pace": 194,
-        "acceleration": 194,
-        "agility": 213,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 175,
         "strength": 99,
         "stamina": 156,
-        "elevation": 99,
-        "reactions": 175,
-        "flexibility": 175,
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
+        "composure": 137,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 213,
-        "determination": 194,
-        "aggression": 99,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 99,
-        "thinkingSpeed": 175
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 42,
-        "offTheBall": 194,
+        "marking": 118,
+        "offTheBall": 175,
         "anticipation": 156,
         "vision": 156,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -75,18 +79,19 @@
         "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 118,
+        "adaptability": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 194,
+        "consistency": 118,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2002/03", "club": "ac-pavia-1911-ssd-1911", "apps": 28, "goals": 6 },
       { "season": "2002/03", "club": "atalanta-1907" },
+      { "season": "2003/04", "club": "ac-pavia-1911-ssd-1911", "apps": 31, "goals": 8 },
       { "season": "2004/05", "club": "u-c-albinoleffe-1998", "apps": 27, "goals": 2 },
       { "season": "2005/06", "club": "u-c-albinoleffe-1998", "apps": 32, "goals": 5 },
       { "season": "2006/07", "club": "u-c-albinoleffe-1998", "apps": 16, "goals": 1 },
@@ -98,7 +103,10 @@
       { "season": "2011/12", "club": "us-cremonese-1903" },
       { "season": "2011/12", "clubName": "U.S. Pergolettese 1932" },
       { "season": "2012/13", "club": "siena-fc-1904" },
-      { "season": "2015/16", "club": "calcio-lecco-1912-1912", "apps": 19, "goals": 3 }
+      { "season": "2015/16", "club": "calcio-lecco-1912-1912", "apps": 19, "goals": 3 },
+      { "season": "2016/17", "clubName": "AC Ponte San Pietro", "apps": 23, "goals": 8 },
+      { "season": "2017/18", "clubName": "USD Caravaggio", "apps": 24, "goals": 1 },
+      { "season": "2018/19", "clubName": "Ciliverghe Calcio", "apps": 18, "goals": 2 }
     ]
   },
   "sources": [

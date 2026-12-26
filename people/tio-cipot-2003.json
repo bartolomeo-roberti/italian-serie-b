@@ -6,58 +6,65 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 80,
-    "primeYear": 2023,
+    "stature": 118,
+    "primeYear": 2024,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 61,
+        "tackling": 99,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 156,
         "strength": 80,
-        "stamina": 118,
-        "elevation": 80,
-        "reactions": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 99
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 118,
-        "leadership": 80,
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
         "flair": 213,
-        "determination": 137,
-        "aggression": 80,
-        "bravery": 99,
-        "stability": 99,
-        "concentration": 80,
-        "thinkingSpeed": 137
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 42,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 137,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 156,
         "decisions": 118,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +79,28 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 80,
-        "ambition": 156,
-        "bigGameTemperament": 99
+        "consistency": 118,
+        "ambition": 175,
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2023/24", "club": "spezia-calcio-1906", "apps": 9, "goals": 0 }
+      { "season": "2019/20", "clubName": "NS Mura" },
+      { "season": "2020/21", "clubName": "NS Mura" },
+      { "season": "2021/22", "clubName": "NS Mura", "apps": 19, "goals": 2 },
+      { "season": "2022/23", "clubName": "NS Mura" },
+      { "season": "2022/23", "club": "spezia-calcio-1906" },
+      { "season": "2023/24", "club": "spezia-calcio-1906", "apps": 9, "goals": 0 },
+      { "season": "2024/25", "clubName": "Grazer AK 1902", "apps": 27, "goals": 7 },
+      { "season": "2025/26", "clubName": "Grazer AK 1902" },
+      { "season": "2025/26", "clubName": "NK Maribor" }
     ]
   },
   "sources": [

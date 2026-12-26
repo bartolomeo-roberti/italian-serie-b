@@ -19,59 +19,65 @@
   },
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 4 },
+      { "position": "RAM", "level": 4 },
+      { "position": "LMF", "level": 3 },
+      { "position": "CAM", "level": 4 }
+    ],
     "foot": "right",
     "stature": 250,
     "primeYear": 1997,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 232,
+        "ballControl": 250,
         "dribbling": 232,
         "finishing": 232,
         "longShots": 250,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 194,
-        "heading": 118,
-        "tackling": 61,
-        "sliding": 61
+        "shortPassing": 232,
+        "longPassing": 232,
+        "crossing": 213,
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
+        "pace": 213,
+        "acceleration": 232,
         "agility": 232,
         "balance": 213,
         "strength": 156,
         "stamina": 194,
-        "elevation": 118,
-        "reactions": 213,
-        "flexibility": 175,
-        "robustness": 156
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 137
       },
       "mental": {
-        "composure": 232,
+        "composure": 250,
         "workRate": 194,
-        "leadership": 213,
-        "flair": 232,
-        "determination": 213,
-        "aggression": 80,
-        "bravery": 156,
-        "stability": 194,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "leadership": 232,
+        "flair": 250,
+        "determination": 232,
+        "aggression": 99,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 42,
-        "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 213,
-        "decisions": 213,
-        "communication": 194,
-        "gameReading": 213,
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 213,
+        "gameReading": 232,
         "tacticalDiscipline": 194,
-        "gameManagement": 213
+        "gameManagement": 232
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -87,15 +93,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 213,
-        "versatility": 194,
-        "adaptability": 194,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 213,
         "injuryResistance": 137,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 194,
-        "ambition": 213,
-        "bigGameTemperament": 232
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 250
       }
     },
     "career": [
@@ -122,7 +128,7 @@
       { "season": "2011/12", "club": "juventus-1897", "apps": 23, "goals": 3 },
       { "season": "2012/13", "clubName": "Sydney FC", "apps": 24, "goals": 14 },
       { "season": "2013/14", "clubName": "Sydney FC", "apps": 23, "goals": 10 },
-      { "season": "2014/15", "clubName": "Odisha FC" }
+      { "season": "2014/15", "clubName": "Odisha FC", "apps": 10, "goals": 1 }
     ]
   },
   "sources": [

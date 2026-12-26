@@ -14,14 +14,14 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 42,
+        "longShots": 61,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
-        "heading": 175,
+        "crossing": 118,
+        "heading": 156,
         "tackling": 213,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
         "pace": 137,
@@ -29,35 +29,35 @@
         "agility": 118,
         "balance": 156,
         "strength": 156,
-        "stamina": 213,
+        "stamina": 175,
         "elevation": 156,
-        "reactions": 156,
-        "flexibility": 118,
+        "reactions": 175,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 61,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
         "determination": 175,
         "aggression": 156,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 175,
+        "offTheBall": 118,
+        "anticipation": 194,
         "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,12 +76,12 @@
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,6 +94,7 @@
       { "season": "1978/79", "club": "unione-sportiva-catanzaro-1927", "apps": 25, "goals": 0 },
       { "season": "1979/80", "club": "unione-sportiva-catanzaro-1927", "apps": 26, "goals": 0 },
       { "season": "1980/81", "club": "unione-sportiva-catanzaro-1927", "apps": 22, "goals": 0 },
+      { "season": "1981/82", "club": "ascoli-calcio-1898-fc-1898" },
       { "season": "1982/83", "club": "ascoli-calcio-1898-fc-1898", "apps": 24, "goals": 0 },
       { "season": "1983/84", "club": "ascoli-calcio-1898-fc-1898", "apps": 20, "goals": 0 },
       { "season": "1984/85", "club": "ascoli-calcio-1898-fc-1898", "apps": 10, "goals": 0 },
@@ -103,6 +104,8 @@
   },
   "coach": {
     "stature": 99,
+    "formation": "4-2-3-1",
+    "otherFormations": ["4-4-2"],
     "spells": [
       { "team": "f-c-crotone-1923", "from": 2010, "to": 2012 },
       { "team": "us-grosseto-1912-1912", "from": 2012, "to": 2013 },

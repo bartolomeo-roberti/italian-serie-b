@@ -7,8 +7,8 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2009,
+    "stature": 137,
+    "primeYear": 2018,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
@@ -17,47 +17,47 @@
         "finishing": 175,
         "longShots": 137,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
+        "longPassing": 99,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 156,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 80,
+        "balance": 137,
         "strength": 213,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 175
+        "flexibility": 99,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
+        "composure": 137,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 137,
-        "determination": 156,
+        "flair": 99,
+        "determination": 213,
         "aggression": 156,
         "bravery": 175,
-        "stability": 137,
+        "stability": 118,
         "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,22 +72,22 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "adaptability": 118,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2003/04", "clubName": "E.S. Wasquehal" },
       { "season": "2004/05", "clubName": "U.S. Russi" },
-      { "season": "2005/06", "clubName": "Società Calcistica Gela" },
+      { "season": "2005/06", "clubName": "Società Calcistica Gela", "apps": 21, "goals": 3 },
       { "season": "2006/07", "club": "s-s-arezzo-1923" },
       { "season": "2006/07", "club": "ss-juve-stabia-1907" },
       { "season": "2007/08", "club": "s-s-arezzo-1923" },
@@ -102,8 +102,13 @@
       { "season": "2013/14", "club": "casertana-fc-1908", "apps": 19, "goals": 2 },
       { "season": "2014/15", "club": "novara-calcio-1908" },
       { "season": "2014/15", "club": "aurora-pro-patria-1919-1919", "apps": 25, "goals": 5 },
-      { "season": "2015/16", "clubName": "A.S. Martina Franca 1947" },
-      { "season": "2018/19", "club": "cosenza-calcio-1914" }
+      { "season": "2015/16", "clubName": "A.S. Martina Franca 1947", "apps": 27, "goals": 13 },
+      { "season": "2016/17", "club": "cosenza-calcio-1914", "apps": 29, "goals": 11 },
+      { "season": "2017/18", "club": "cosenza-calcio-1914", "apps": 32, "goals": 3 },
+      { "season": "2018/19", "club": "cosenza-calcio-1914" },
+      { "season": "2019/20", "clubName": "Virtus Francavilla Calcio", "apps": 12, "goals": 0 },
+      { "season": "2020/21", "club": "potenza-calcio", "apps": 16, "goals": 6 },
+      { "season": "2021/22", "club": "potenza-calcio", "apps": 10, "goals": 0 }
     ]
   },
   "sources": [

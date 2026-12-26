@@ -6,22 +6,26 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 61,
-    "primeYear": 2023,
+    "stature": 80,
+    "primeYear": 2025,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 137,
         "dribbling": 194,
         "finishing": 118,
-        "longShots": 99,
-        "shortPassing": 137,
+        "longShots": 118,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
         "heading": 80,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
@@ -30,34 +34,34 @@
         "balance": 156,
         "strength": 80,
         "stamina": 137,
-        "elevation": 99,
-        "reactions": 156,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 156,
         "robustness": 118
       },
       "mental": {
-        "composure": 137,
-        "workRate": 137,
-        "leadership": 80,
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 118,
         "flair": 194,
         "determination": 137,
-        "aggression": 80,
-        "bravery": 99,
+        "aggression": 118,
+        "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
+        "positioning": 118,
+        "marking": 118,
         "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 156,
+        "anticipation": 118,
+        "vision": 137,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,20 +76,22 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 118,
         "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2023/24", "club": "u-c-sampdoria-1946" }
+      { "season": "2023/24", "club": "u-c-sampdoria-1946" },
+      { "season": "2024/25", "clubName": "FC Annecy", "apps": 6, "goals": 0 },
+      { "season": "2025/26", "clubName": "Yverdon Sport FC", "apps": 16, "goals": 2 }
     ]
   },
   "sources": [

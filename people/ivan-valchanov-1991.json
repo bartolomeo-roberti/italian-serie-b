@@ -8,56 +8,56 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 42,
-    "primeYear": 2014,
+    "primeYear": 2016,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 137,
-        "finishing": 61,
-        "longShots": 118,
+        "finishing": 99,
+        "longShots": 99,
         "shortPassing": 118,
-        "longPassing": 118,
+        "longPassing": 99,
         "crossing": 118,
-        "heading": 61,
-        "tackling": 61,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 137,
-        "balance": 118,
+        "agility": 175,
+        "balance": 156,
         "strength": 118,
-        "stamina": 118,
-        "elevation": 118,
-        "reactions": 118,
-        "flexibility": 118,
-        "robustness": 118
+        "stamina": 175,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
         "composure": 118,
-        "workRate": 118,
-        "leadership": 118,
-        "flair": 175,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 118,
-        "marking": 118,
+        "marking": 61,
         "offTheBall": 137,
         "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 99,
+        "gameReading": 99,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,26 +72,36 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 175,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 175,
-        "bigGameTemperament": 118
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "2009/10", "clubName": "FC Chavdar Etropole" },
-      { "season": "2010/11", "clubName": "FC Chavdar Etropole" },
+      { "season": "2010/11", "clubName": "FC Chavdar Etropole", "apps": 22, "goals": 3 },
       { "season": "2011/12", "clubName": "FC Chavdar Etropole" },
       { "season": "2012/13", "club": "novara-calcio-1908" },
       { "season": "2013/14", "clubName": "Lyubimetz 2007" },
-      { "season": "2014/15", "clubName": "PFC Slavia Sofia" },
-      { "season": "2016/17", "clubName": "PFC Cherno More Varna" }
+      { "season": "2014/15", "clubName": "PFC Slavia Sofia", "apps": 23, "goals": 0 },
+      { "season": "2015/16", "clubName": "Cherno More Varna" },
+      { "season": "2015/16", "clubName": "Slavia Sofia" },
+      { "season": "2016/17", "clubName": "PFC Cherno More Varna", "apps": 33, "goals": 6 },
+      { "season": "2017/18", "clubName": "Etar Veliko Tarnovo" },
+      { "season": "2017/18", "clubName": "Septemvri Sofia" },
+      { "season": "2018/19", "clubName": "Etar Veliko Tarnovo" },
+      { "season": "2018/19", "clubName": "Vitosha Bistritsa" },
+      { "season": "2019/20", "clubName": "Pirin Blagoevgrad", "apps": 17, "goals": 3 },
+      { "season": "2020/21", "clubName": "Lokomotiv Gorna Oryahovitsa" },
+      { "season": "2020/21", "clubName": "Minyor Pernik" },
+      { "season": "2021/22", "clubName": "Minyor Pernik", "apps": 18, "goals": 0 }
     ]
   },
   "sources": [

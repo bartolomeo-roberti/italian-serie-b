@@ -5,58 +5,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 99,
+    "stature": 118,
     "primeYear": 1961,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 137,
-        "finishing": 156,
-        "longShots": 175,
-        "shortPassing": 137,
+        "finishing": 213,
+        "longShots": 213,
+        "shortPassing": 156,
         "longPassing": 118,
         "crossing": 118,
         "heading": 80,
-        "tackling": 80,
+        "tackling": 99,
         "sliding": 99
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 137,
-        "balance": 118,
-        "strength": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 80,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 118
+        "elevation": 118,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 99,
-        "flair": 156,
-        "determination": 213,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "leadership": 118,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 80,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 137,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 99
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +74,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 137,
-        "bigGameTemperament": 99
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -89,11 +92,11 @@
       { "season": "1960/61", "club": "palermo-1900", "apps": 18, "goals": 2 },
       { "season": "1961/62", "club": "ac-monza-1912", "apps": 18, "goals": 3 },
       { "season": "1962/63", "club": "ac-monza-1912", "apps": 7, "goals": 0 },
-      { "season": "1963/64", "club": "fc-valdagno" },
-      { "season": "1964/65", "clubName": "AC Cesena" },
-      { "season": "1965/66", "clubName": "A.S.D. Nardò Calcio" },
-      { "season": "1966/67", "clubName": "A.S.D. Nardò Calcio" },
-      { "season": "1967/68", "clubName": "A.S.D. Nardò Calcio" }
+      { "season": "1963/64", "club": "fc-valdagno", "apps": 15, "goals": 0 },
+      { "season": "1964/65", "clubName": "AC Cesena", "apps": 24, "goals": 0 },
+      { "season": "1965/66", "clubName": "A.S.D. Nardò Calcio", "apps": 24, "goals": 0 },
+      { "season": "1966/67", "clubName": "A.S.D. Nardò Calcio", "apps": 8, "goals": 0 },
+      { "season": "1967/68", "clubName": "A.S.D. Nardò Calcio", "apps": 17, "goals": 1 }
     ]
   },
   "sources": [

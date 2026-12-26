@@ -13,9 +13,9 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 80,
+        "dribbling": 99,
         "finishing": 175,
-        "longShots": 118,
+        "longShots": 137,
         "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
@@ -25,27 +25,27 @@
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
-        "agility": 99,
-        "balance": 156,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
         "strength": 213,
         "stamina": 175,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
         "determination": 175,
         "aggression": 175,
-        "bravery": 194,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 156,
@@ -53,10 +53,10 @@
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -98,7 +98,18 @@
       { "season": "2012/13", "club": "as-reggina-1914-1914" },
       { "season": "2013/14", "club": "as-reggina-1914-1914", "apps": 33, "goals": 7 },
       { "season": "2014/15", "club": "as-cittadella-1973", "apps": 32, "goals": 7 },
-      { "season": "2015/16", "club": "como-1907", "apps": 27, "goals": 1 }
+      { "season": "2015/16", "club": "como-1907", "apps": 27, "goals": 1 },
+      { "season": "2016/17", "club": "feralpisalo-2009", "apps": 30, "goals": 8 },
+      { "season": "2017/18", "club": "pordenone-fc-1920", "apps": 24, "goals": 7 },
+      { "season": "2018/19", "clubName": "SS Monopoli 1966", "apps": 32, "goals": 7 },
+      { "season": "2019/20", "club": "rimini-fc-1912", "apps": 25, "goals": 5 },
+      { "season": "2020/21", "club": "cavese-1919-1919" },
+      { "season": "2020/21", "club": "as-gubbio-1910-1913" },
+      { "season": "2021/22", "clubName": "AZ Picerno", "apps": 29, "goals": 7 },
+      { "season": "2022/23", "clubName": "AZ Picerno" },
+      { "season": "2022/23", "clubName": "Vis Pesaro 1898" },
+      { "season": "2023/24", "clubName": "FC Bassano" },
+      { "season": "2024/25", "clubName": "AC Magenta" }
     ]
   },
   "sources": [

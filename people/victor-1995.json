@@ -6,20 +6,24 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 61,
-    "primeYear": 2014,
+    "primeYear": 2022,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 213,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 80,
-        "heading": 61,
+        "ballControl": 156,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 137,
+        "heading": 99,
         "tackling": 61,
         "sliding": 61
       },
@@ -28,36 +32,36 @@
         "acceleration": 213,
         "agility": 194,
         "balance": 137,
-        "strength": 80,
-        "stamina": 118,
-        "elevation": 80,
-        "reactions": 118,
-        "flexibility": 137,
-        "robustness": 99
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
+        "reactions": 137,
+        "flexibility": 156,
+        "robustness": 118
       },
       "mental": {
-        "composure": 80,
+        "composure": 99,
         "workRate": 99,
-        "leadership": 42,
-        "flair": 175,
-        "determination": 99,
-        "aggression": 80,
-        "bravery": 80,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
         "stability": 80,
         "concentration": 80,
-        "thinkingSpeed": 99
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 80,
+        "positioning": 99,
         "marking": 42,
-        "offTheBall": 99,
-        "anticipation": 80,
-        "vision": 80,
-        "decisions": 61,
-        "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "offTheBall": 137,
+        "anticipation": 99,
+        "vision": 118,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,25 +76,38 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 99,
+        "naturalFitness": 137,
+        "professionalism": 80,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 118,
         "sportsmanship": 99,
         "roleLearning": 99,
-        "consistency": 61,
-        "ambition": 118,
-        "bigGameTemperament": 61
+        "consistency": 80,
+        "ambition": 156,
+        "bigGameTemperament": 80
       }
     },
     "career": [
+      { "season": "2012/13", "club": "ac-chievoverona-1929" },
       { "season": "2013/14", "club": "ac-chievoverona-1929" },
       { "season": "2014/15", "club": "brescia-1911" },
       { "season": "2014/15", "club": "pescara-1936" },
       { "season": "2015/16", "club": "brescia-1911" },
       { "season": "2015/16", "clubName": "S.S. Teramo Calcio" },
-      { "season": "2016/17", "clubName": "NK Istra 1961" }
+      { "season": "2016/17", "clubName": "NK Istra 1961" },
+      { "season": "2017/18", "clubName": "Fermana FC", "apps": 26, "goals": 3 },
+      { "season": "2018/19", "clubName": "Alma Juventus Fano 1906" },
+      { "season": "2018/19", "clubName": "Fermana FC" },
+      { "season": "2019/20", "clubName": "Virtusvecomp Verona", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "clubName": "KF Vllaznia", "apps": 24, "goals": 3 },
+      { "season": "2021/22", "clubName": "KF Vllaznia", "apps": 26, "goals": 8 },
+      { "season": "2022/23", "clubName": "FK Partizani", "apps": 26, "goals": 13 },
+      { "season": "2023/24", "clubName": "Nasaf Qarshi", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "clubName": "FK Partizani" },
+      { "season": "2024/25", "clubName": "FK Bylis" },
+      { "season": "2025/26", "clubName": "FC Drenica", "apps": 5, "goals": 0 },
+      { "season": "2025/26", "clubName": "FK Partizani" }
     ]
   },
   "sources": [

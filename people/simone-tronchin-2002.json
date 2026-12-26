@@ -5,30 +5,30 @@
   "appearance": { "height": 185 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2025,
     "mainClub": "fc-sudtirol-1974",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
+        "ballControl": 137,
+        "dribbling": 137,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 118,
-        "tackling": 213,
-        "sliding": 175
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 137,
-        "strength": 137,
+        "strength": 118,
         "stamina": 213,
         "elevation": 118,
         "reactions": 137,
@@ -36,27 +36,27 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 156,
-        "bravery": 156,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
+        "positioning": 118,
+        "marking": 118,
         "offTheBall": 118,
-        "anticipation": 137,
+        "anticipation": 118,
         "vision": 118,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,19 +72,25 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 194,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2019/20", "clubName": "Prodeco Calcio Montebelluna", "apps": 22, "goals": 2 },
+      { "season": "2020/21", "club": "lr-vicenza-1902" },
+      { "season": "2021/22", "clubName": "Virtusvecomp Verona", "apps": 19, "goals": 1 },
+      { "season": "2022/23", "clubName": "Virtusvecomp Verona", "apps": 30, "goals": 1 },
+      { "season": "2023/24", "club": "lr-vicenza-1902", "apps": 23, "goals": 0 },
+      { "season": "2024/25", "club": "as-cittadella-1973", "apps": 23, "goals": 2 },
       { "season": "2025/26", "club": "fc-sudtirol-1974", "apps": 34, "goals": 1 }
     ]
   },

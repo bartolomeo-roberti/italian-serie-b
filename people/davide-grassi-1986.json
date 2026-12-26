@@ -8,56 +8,56 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 2014,
+    "primeYear": 2013,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 42,
-        "finishing": 23,
-        "longShots": 42,
-        "shortPassing": 61,
-        "longPassing": 61,
-        "crossing": 42,
+        "ballControl": 99,
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 80,
         "heading": 213,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
+        "pace": 80,
         "acceleration": 80,
-        "agility": 80,
-        "balance": 118,
-        "strength": 194,
-        "stamina": 137,
+        "agility": 99,
+        "balance": 137,
+        "strength": 213,
+        "stamina": 156,
         "elevation": 194,
-        "reactions": 118,
-        "flexibility": 99,
-        "robustness": 137
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 99,
-        "workRate": 213,
-        "leadership": 99,
-        "flair": 42,
-        "determination": 213,
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
+        "determination": 175,
         "aggression": 175,
-        "bravery": 194,
-        "stability": 118,
+        "bravery": 213,
+        "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 80
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
-        "offTheBall": 42,
-        "anticipation": 118,
-        "vision": 42,
-        "decisions": 80,
-        "communication": 99,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 61
+        "positioning": 156,
+        "marking": 175,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 156,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,11 +94,14 @@
       { "season": "2010/11", "club": "us-triestina-calcio-1918-1918" },
       { "season": "2011/12", "club": "us-triestina-calcio-1918-1918" },
       { "season": "2011/12", "clubName": "Football Club Molenbeek Brussels Strombeek" },
-      { "season": "2012/13", "clubName": "Dundee F.C." },
-      { "season": "2013/14", "clubName": "Aris Limassol F.C." },
+      { "season": "2012/13", "clubName": "Dundee F.C.", "apps": 11, "goals": 0 },
+      { "season": "2013/14", "clubName": "Aris Limassol F.C.", "apps": 23, "goals": 1 },
       { "season": "2014/15", "clubName": "VfL Osnabrück", "apps": 20, "goals": 0 },
       { "season": "2015/16", "clubName": "FC Rapid București" },
-      { "season": "2016/17", "clubName": "Sarawak Football Association" }
+      { "season": "2016/17", "clubName": "Sarawak Football Association", "apps": 20, "goals": 1 },
+      { "season": "2017/18", "clubName": "Kerkyraikos" },
+      { "season": "2017/18", "clubName": "Nea Salamina Famagusta" },
+      { "season": "2018/19", "club": "a-c-reggiana-1919-1919" }
     ]
   },
   "sources": [

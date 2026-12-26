@@ -7,21 +7,21 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 2007,
     "mainClub": "s-s-arezzo-1923",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 80,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
@@ -33,16 +33,16 @@
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
-        "leadership": 156,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 80,
-        "determination": 194,
+        "determination": 175,
         "aggression": 213,
-        "bravery": 213,
+        "bravery": 194,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 118
@@ -54,9 +54,9 @@
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 99,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 118,
+        "professionalism": 99,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -90,7 +90,7 @@
       { "season": "2001/02", "clubName": "Giulianova Calcio" },
       { "season": "2001/02", "clubName": "A.S. Martina Franca 1947" },
       { "season": "2001/02", "club": "ssc-bari-1908" },
-      { "season": "2002/03", "clubName": "S.S. Teramo Calcio" },
+      { "season": "2002/03", "clubName": "S.S. Teramo Calcio", "apps": 29, "goals": 3 },
       { "season": "2003/04", "club": "u-c-sampdoria-1946", "apps": 25, "goals": 0 },
       { "season": "2004/05", "club": "u-c-sampdoria-1946", "apps": 3, "goals": 0 },
       { "season": "2005/06", "club": "s-s-arezzo-1923", "apps": 35, "goals": 2 },
@@ -101,7 +101,8 @@
       { "season": "2010/11", "club": "palermo-1900", "apps": 1, "goals": 0 },
       { "season": "2011/12", "club": "lecce-1908", "apps": 12, "goals": 0 },
       { "season": "2012/13", "club": "varese-calcio-1910", "apps": 14, "goals": 0 },
-      { "season": "2013/14", "clubName": "Giulianova Calcio" }
+      { "season": "2013/14", "clubName": "Giulianova Calcio" },
+      { "season": "2014/15", "clubName": "Giulianova Calcio" }
     ]
   },
   "sources": [

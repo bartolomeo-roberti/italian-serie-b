@@ -5,32 +5,36 @@
   "appearance": { "height": 180 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
-    "primeYear": 2003,
+    "primeYear": 2004,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 175,
+        "dribbling": 194,
+        "finishing": 213,
         "longShots": 213,
-        "shortPassing": 194,
-        "longPassing": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 156,
         "heading": 99,
         "tackling": 80,
-        "sliding": 118
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
+        "pace": 156,
+        "acceleration": 175,
         "agility": 175,
         "balance": 156,
-        "strength": 118,
+        "strength": 99,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 175,
         "flexibility": 156,
         "robustness": 137
@@ -41,21 +45,21 @@
         "leadership": 137,
         "flair": 194,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 118,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 194
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
         "marking": 61,
-        "offTheBall": 175,
+        "offTheBall": 213,
         "anticipation": 175,
-        "vision": 213,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
+        "vision": 194,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -74,19 +78,19 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 156,
-        "adaptability": 137,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 156
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1997/98", "clubName": "Club Social y Deportivo Colo-Colo" },
-      { "season": "1998/99", "clubName": "Club Social y Deportivo Colo-Colo" },
+      { "season": "1998/99", "clubName": "Club Social y Deportivo Colo-Colo", "apps": 1, "goals": 0 },
       { "season": "1999/00", "clubName": "Club Social y Deportivo Colo-Colo" },
       { "season": "2001/02", "club": "f-c-crotone-1923" },
       { "season": "2002/03", "club": "ssc-bari-1908", "apps": 26, "goals": 5 },

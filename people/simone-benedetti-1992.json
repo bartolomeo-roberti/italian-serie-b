@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 118,
+        "crossing": 61,
         "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
         "balance": 137,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 118,
+        "flair": 61,
         "determination": 175,
-        "aggression": 194,
+        "aggression": 175,
         "bravery": 194,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 213,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 118,
+        "marking": 194,
+        "offTheBall": 61,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 99,
         "decisions": 137,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,12 +74,12 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 137
       }
@@ -96,9 +96,17 @@
       { "season": "2015/16", "club": "virtus-entella-1914" },
       { "season": "2016/17", "club": "virtus-entella-1914", "apps": 19, "goals": 0 },
       { "season": "2017/18", "club": "virtus-entella-1914", "apps": 26, "goals": 0 },
+      { "season": "2018/19", "club": "pisa-sc-1909" },
+      { "season": "2018/19", "club": "virtus-entella-1914" },
       { "season": "2019/20", "club": "pisa-sc-1909", "apps": 30, "goals": 1 },
       { "season": "2020/21", "club": "pisa-sc-1909", "apps": 0, "goals": 0 },
-      { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912", "apps": 16, "goals": 0 }
+      { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912", "apps": 16, "goals": 0 },
+      { "season": "2022/23", "club": "u-s-avellino-1912-1912" },
+      { "season": "2022/23", "club": "feralpisalo-2009" },
+      { "season": "2023/24", "club": "u-s-avellino-1912-1912", "apps": 12, "goals": 0 },
+      { "season": "2024/25", "club": "u-s-avellino-1912-1912" },
+      { "season": "2024/25", "club": "lucchese-1905-1905" },
+      { "season": "2025/26", "clubName": "Derthona FBC" }
     ]
   },
   "sources": [

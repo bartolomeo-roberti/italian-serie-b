@@ -7,7 +7,7 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1971,
     "mainClub": "s-s-arezzo-1923",
     "attributes": {
@@ -16,11 +16,11 @@
         "dribbling": 80,
         "finishing": 42,
         "longShots": 61,
-        "shortPassing": 137,
+        "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 175,
-        "tackling": 213,
+        "heading": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
@@ -28,24 +28,24 @@
         "acceleration": 118,
         "agility": 118,
         "balance": 156,
-        "strength": 175,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 156,
         "flair": 118,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
-        "bravery": 175,
-        "stability": 156,
+        "bravery": 194,
+        "stability": 175,
         "concentration": 213,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 194,
@@ -54,10 +54,10 @@
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,26 +74,27 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 194,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 194,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1966/67", "clubName": "A.S.D. Solbiatese Calcio 1911" },
-      { "season": "1967/68", "clubName": "A.S.D. Solbiatese Calcio 1911" },
-      { "season": "1968/69", "clubName": "A.S.D. Solbiatese Calcio 1911" },
+      { "season": "1967/68", "clubName": "A.S.D. Solbiatese Calcio 1911", "apps": 38, "goals": 0 },
+      { "season": "1968/69", "clubName": "A.S.D. Solbiatese Calcio 1911", "apps": 36, "goals": 0 },
       { "season": "1969/70", "club": "s-s-arezzo-1923", "apps": 36, "goals": 0 },
       { "season": "1970/71", "club": "s-s-arezzo-1923", "apps": 36, "goals": 0 },
       { "season": "1971/72", "club": "s-s-arezzo-1923", "apps": 37, "goals": 0 },
       { "season": "1972/73", "club": "s-s-arezzo-1923", "apps": 37, "goals": 0 },
       { "season": "1973/74", "club": "s-s-arezzo-1923", "apps": 37, "goals": 0 },
-      { "season": "1974/75", "club": "s-s-arezzo-1923", "apps": 30, "goals": 0 }
+      { "season": "1974/75", "club": "s-s-arezzo-1923", "apps": 30, "goals": 0 },
+      { "season": "1975/76", "club": "us-livorno-1915-1915", "apps": 32, "goals": 1 }
     ]
   },
   "sources": [

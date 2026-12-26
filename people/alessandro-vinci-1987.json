@@ -5,7 +5,7 @@
   "appearance": { "height": 183 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "foot": "right",
     "stature": 118,
     "primeYear": 2010,
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
         "crossing": 118,
-        "heading": 175,
+        "heading": 156,
         "tackling": 213,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
         "balance": 137,
-        "strength": 175,
+        "strength": 156,
         "stamina": 156,
         "elevation": 156,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 118,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 80,
         "determination": 175,
-        "aggression": 156,
+        "aggression": 175,
         "bravery": 175,
         "stability": 137,
-        "concentration": 213,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
+        "positioning": 156,
+        "marking": 194,
+        "offTheBall": 80,
+        "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -98,7 +98,11 @@
       { "season": "2013/14", "club": "fc-pro-vercelli-1892-1892" },
       { "season": "2013/14", "clubName": "Vicenza Calcio" },
       { "season": "2014/15", "clubName": "Paganese Calcio 1926", "apps": 30, "goals": 2 },
-      { "season": "2015/16", "club": "s-s-arezzo-1923" }
+      { "season": "2015/16", "club": "s-s-arezzo-1923" },
+      { "season": "2016/17", "clubName": "FC Scandicci 1908" },
+      { "season": "2017/18", "clubName": "FC Scandicci 1908", "apps": 18, "goals": 2 },
+      { "season": "2018/19", "clubName": "FC Scandicci 1908", "apps": 28, "goals": 3 },
+      { "season": "2019/20", "clubName": "FC Scandicci 1908", "apps": 13, "goals": 0 }
     ]
   },
   "sources": [

@@ -9,14 +9,21 @@ import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { OUT, ROOT, args, commit, ratingOf, readJsonl, starsOf, type Change, type Doc } from './lib/almanac.ts'
 import { levelKeeper } from './lib/anchors.ts'
+import { isFormation, readFormationFile } from './lib/coachforms.ts'
+import { POSITIONS, lineOf, readPositionFile, type PositionFix } from './lib/positionfix.ts'
 
 const isObject = (value: unknown): value is Doc =>
   Boolean(value) && typeof value === 'object' && !Array.isArray(value)
 
 const CAREER_KEYS = ['season', 'club', 'clubName', 'apps', 'goals', 'conceded'] as const
 
-/** The format coach profile of a research coach: his rating's stature and his spells in the order given. */
-export function coachProfile(coach: Doc, rating: Doc, clubIds?: ReadonlySet<string>): Doc {
+/** The format coach profile of a research coach: his rating's stature, formations and spells in the order given. */
+export function coachProfile(
+  coach: Doc,
+  rating: Doc,
+  clubIds?: ReadonlySet<string>,
+  formations?: readonly string[],
+): Doc {
   if (!isObject(coach)) throw new Error('coach is not an object')
   const label = coach.id ?? coach.name?.known ?? '(no id)'
   if (!isObject(rating)) throw new Error(`coach ${label}: rating is not an object`)
@@ -32,11 +39,29 @@ export function coachProfile(coach: Doc, rating: Doc, clubIds?: ReadonlySet<stri
     }
     return { team: spell.team, from: spell.from, to: spell.to }
   })
-  return { stature: rating.stature, spells: copied }
+  const wanted = formations ?? []
+  const seen = new Set<string>()
+  for (const value of wanted) {
+    if (!isFormation(value)) {
+      throw new Error(`coach ${label}: formations names ${JSON.stringify(value)}, which is not a formation`)
+    }
+    if (seen.has(value)) throw new Error(`coach ${label}: formations repeats ${JSON.stringify(value)}`)
+    seen.add(value)
+  }
+  if (wanted.length === 0) return { stature: rating.stature, spells: copied }
+  const profile: Doc = { stature: rating.stature, formation: wanted[0] }
+  if (wanted.length > 1) profile.otherFormations = wanted.slice(1)
+  profile.spells = copied
+  return profile
 }
 
 /** Builds a format person document for a coach who is not a player: no player profile, only his coach profile. */
-export function coachOnlyDoc(coach: Doc, rating: Doc, clubIds?: ReadonlySet<string>): Doc {
+export function coachOnlyDoc(
+  coach: Doc,
+  rating: Doc,
+  clubIds?: ReadonlySet<string>,
+  formations?: readonly string[],
+): Doc {
   if (!isObject(coach)) throw new Error('coach is not an object')
   const label = coach.id ?? '(no id)'
   const known = coach.name?.known
@@ -46,7 +71,7 @@ export function coachOnlyDoc(coach: Doc, rating: Doc, clubIds?: ReadonlySet<stri
   const doc: Doc = { name, born: String(coach.born) }
   if (coach.died !== undefined && coach.died !== null) doc.died = String(coach.died)
   doc.nationality = coach.nationality
-  doc.coach = coachProfile(coach, rating, clubIds)
+  doc.coach = coachProfile(coach, rating, clubIds, formations)
   doc.sources = [{ type: 'wikidata', reference: coach.q }]
   return doc
 }
@@ -71,10 +96,14 @@ export function personDoc(
   legend?: Doc | null,
   clubIds?: ReadonlySet<string>,
   coach?: Doc,
+  fix?: PositionFix | null,
 ): Doc {
   if (!isObject(person)) throw new Error('person is not an object')
   if (!isObject(rating)) throw new Error(`person ${person.id ?? '(no id)'}: rating is not an object`)
   const label = person.id ?? '(no id)'
+  if (fix && (person.role === 'goalkeeper' || rating.mainPosition === 'GK')) {
+    throw new Error(`person ${label}: position fix on a goalkeeper`)
+  }
   if (typeof person.mainClub !== 'string' || !person.mainClub) {
     throw new Error(`person ${label}: mainClub is missing`)
   }
@@ -112,14 +141,18 @@ export function personDoc(
   })
 
   const player: Doc = {
-    role: person.role,
-    mainPosition: rating.mainPosition,
+    // The role is the line of the main position, so a rating that moves a forward to attacking midfield (or back) cannot leave the two disagreeing.
+    role: fix ? fix.role : POSITIONS.includes(rating.mainPosition) ? lineOf(rating.mainPosition) : person.role,
+    mainPosition: fix ? fix.mainPosition : rating.mainPosition,
     foot: rating.foot,
     stature: rating.stature,
     primeYear: rating.primeYear,
     mainClub: person.mainClub,
     attributes: levelledAttributes(person.role, rating),
     career,
+  }
+  if (fix && Array.isArray(fix.otherPositions) && fix.otherPositions.length > 0) {
+    player.otherPositions = fix.otherPositions.map((other) => ({ position: other.position, level: other.level }))
   }
 
   const doc: Doc = {
@@ -169,6 +202,8 @@ async function run(): Promise<void> {
     if (typeof record?.id === 'string') ratingsById.set(record.id, record)
   }
   const coaches = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'coaches.json'), 'utf8')) as Doc[]
+  const coachFormations = readFormationFile(path.join(ROOT, 'research', 'coach-formations.json'))
+  const positionFixes = readPositionFile(path.join(ROOT, 'research', 'position-fixes.json'))
   const coachRatingsById = new Map<string, Doc>()
   for (const record of readJsonl(path.join(OUT, 'coach-ratings.jsonl'))) {
     if (typeof record?.id === 'string') coachRatingsById.set(record.id, record)
@@ -216,8 +251,12 @@ async function run(): Promise<void> {
     }
     const coach = coachesById.get(person.id)
     const coachRating = coachRatingsById.get(person.id)
-    const profile = coach && coach.player === true && coachRating ? coachProfile(coach, coachRating, clubIds) : undefined
-    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds, profile) })
+    const profile =
+      coach && coach.player === true && coachRating
+        ? coachProfile(coach, coachRating, clubIds, coachFormations[coach.id]?.formations)
+        : undefined
+    const fix = typeof person.id === 'string' ? positionFixes[person.id] : undefined
+    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds, profile, fix) })
     writtenPersonIds.add(person.id)
   }
 
@@ -233,7 +272,11 @@ async function run(): Promise<void> {
       continue
     }
     if (limit !== null && changes.length >= limit) continue
-    changes.push({ kind: 'person', id: coach.id, doc: coachOnlyDoc(coach, rating, clubIds) })
+    changes.push({
+      kind: 'person',
+      id: coach.id,
+      doc: coachOnlyDoc(coach, rating, clubIds, coachFormations[coach.id]?.formations),
+    })
     coachFiles++
   }
 

@@ -5,58 +5,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 61,
-    "primeYear": 1958,
+    "primeYear": 1962,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 42,
-        "longPassing": 42,
-        "crossing": 61,
-        "heading": 42,
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 213,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 61,
         "tackling": 42,
         "sliding": 42
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 99,
-        "strength": 61,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 80,
+        "strength": 80,
         "stamina": 99,
-        "elevation": 61,
-        "reactions": 80,
+        "elevation": 80,
+        "reactions": 99,
         "flexibility": 99,
         "robustness": 80
       },
       "mental": {
-        "composure": 61,
-        "workRate": 99,
-        "leadership": 42,
-        "flair": 61,
-        "determination": 99,
-        "aggression": 61,
-        "bravery": 80,
-        "stability": 61,
-        "concentration": 61,
-        "thinkingSpeed": 61
+        "composure": 99,
+        "workRate": 194,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 213,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 42,
+        "positioning": 80,
         "marking": 42,
-        "offTheBall": 61,
-        "anticipation": 61,
-        "vision": 42,
-        "decisions": 42,
-        "communication": 42,
-        "gameReading": 42,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "offTheBall": 118,
+        "anticipation": 80,
+        "vision": 99,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,22 +75,23 @@
       },
       "intangibles": {
         "naturalFitness": 99,
-        "professionalism": 80,
-        "versatility": 61,
-        "adaptability": 61,
-        "injuryResistance": 80,
-        "sportsmanship": 80,
-        "roleLearning": 61,
-        "consistency": 42,
-        "ambition": 80,
-        "bigGameTemperament": 42
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
       }
     },
     "career": [
-      { "season": "1958/59", "club": "calcio-padova-1910" },
-      { "season": "1959/60", "club": "calcio-padova-1910" },
-      { "season": "1961/62", "clubName": "A.S.D. Mestrina 1929" },
-      { "season": "1962/63", "club": "calcio-padova-1910", "apps": 2, "goals": 0 }
+      { "season": "1958/59", "club": "calcio-padova-1910", "apps": 2, "goals": 0 },
+      { "season": "1959/60", "club": "calcio-padova-1910", "apps": 1, "goals": 0 },
+      { "season": "1961/62", "clubName": "A.S.D. Mestrina 1929", "apps": 24, "goals": 8 },
+      { "season": "1962/63", "club": "calcio-padova-1910", "apps": 2, "goals": 0 },
+      { "season": "1963/64", "club": "ssc-ancona-1905", "apps": 20, "goals": 3 }
     ]
   },
   "sources": [

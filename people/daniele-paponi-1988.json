@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2014,
+    "stature": 99,
+    "primeYear": 2019,
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 194,
+        "longShots": 156,
         "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
+        "longPassing": 118,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 80,
-        "sliding": 61
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
+        "agility": 99,
+        "balance": 137,
         "strength": 213,
-        "stamina": 175,
+        "stamina": 137,
         "elevation": 194,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 194,
-        "leadership": 99,
-        "flair": 99,
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 118,
         "determination": 156,
         "aggression": 156,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
-        "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 99,
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 80
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,13 +75,13 @@
         "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -100,7 +100,17 @@
       { "season": "2013/14", "clubName": "CF Montréal" },
       { "season": "2014/15", "club": "bologna-1909" },
       { "season": "2014/15", "club": "ssc-ancona-1905", "apps": 23, "goals": 4 },
-      { "season": "2015/16", "club": "latina-calcio-1932-1945", "apps": 12, "goals": 1 }
+      { "season": "2015/16", "club": "latina-calcio-1932-1945", "apps": 12, "goals": 1 },
+      { "season": "2016/17", "club": "latina-calcio-1932-1945" },
+      { "season": "2016/17", "club": "ss-juve-stabia-1907" },
+      { "season": "2017/18", "club": "ss-juve-stabia-1907", "apps": 24, "goals": 7 },
+      { "season": "2018/19", "club": "ss-juve-stabia-1907", "apps": 31, "goals": 12 },
+      { "season": "2019/20", "club": "piacenza-1919", "apps": 23, "goals": 13 },
+      { "season": "2020/21", "club": "calcio-padova-1910", "apps": 16, "goals": 0 },
+      { "season": "2021/22", "club": "ssc-bari-1908", "apps": 16, "goals": 3 },
+      { "season": "2022/23", "clubName": "Imolese Calcio 1919" },
+      { "season": "2023/24", "clubName": "Fermana FC" },
+      { "season": "2024/25", "clubName": "Castelfidardo Calcio" }
     ]
   },
   "sources": [

@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2009,
+    "stature": 175,
+    "primeYear": 2014,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 156,
+        "dribbling": 137,
         "finishing": 99,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 137,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
         "crossing": 99,
         "heading": 156,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 137,
-        "balance": 156,
+        "agility": 156,
+        "balance": 175,
         "strength": 175,
         "stamina": 213,
         "elevation": 156,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 80,
+        "leadership": 175,
+        "flair": 118,
         "determination": 194,
         "aggression": 175,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 156,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
+        "roleLearning": 175,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,10 +94,19 @@
       { "season": "2010/11", "club": "u-c-sampdoria-1946", "apps": 22, "goals": 0 },
       { "season": "2011/12", "club": "u-c-sampdoria-1946", "apps": 8, "goals": 0 },
       { "season": "2012/13", "club": "cagliari-1920", "apps": 31, "goals": 3 },
+      { "season": "2013/14", "club": "cagliari-1920", "apps": 33, "goals": 0 },
+      { "season": "2014/15", "club": "cagliari-1920", "apps": 28, "goals": 1 },
       { "season": "2015/16", "club": "cagliari-1920", "apps": 16, "goals": 0 },
+      { "season": "2016/17", "club": "cagliari-1920", "apps": 18, "goals": 2 },
+      { "season": "2017/18", "club": "cagliari-1920", "apps": 17, "goals": 0 },
       { "season": "2018/19", "club": "brescia-1911" },
+      { "season": "2019/20", "club": "brescia-1911", "apps": 24, "goals": 2 },
       { "season": "2020/21", "club": "brescia-1911", "apps": 18, "goals": 2 },
-      { "season": "2020/21", "club": "pescara-1936" }
+      { "season": "2020/21", "club": "pescara-1936" },
+      { "season": "2021/22", "club": "virtus-entella-1914", "apps": 24, "goals": 1 },
+      { "season": "2022/23", "clubName": "Olbia Calcio 1905" },
+      { "season": "2022/23", "club": "virtus-entella-1914" },
+      { "season": "2023/24", "clubName": "Olbia Calcio 1905", "apps": 31, "goals": 4 }
     ]
   },
   "sources": [

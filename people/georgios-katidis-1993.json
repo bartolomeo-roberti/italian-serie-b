@@ -6,58 +6,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 80,
     "primeYear": 2012,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 175,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 99,
-        "tackling": 99,
+        "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 137,
+        "pace": 175,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 156,
         "strength": 118,
-        "stamina": 118,
+        "stamina": 137,
         "elevation": 99,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 99
+        "robustness": 118
       },
       "mental": {
-        "composure": 118,
-        "workRate": 99,
+        "composure": 137,
+        "workRate": 80,
         "leadership": 80,
-        "flair": 175,
+        "flair": 213,
         "determination": 137,
         "aggression": 118,
         "bravery": 118,
-        "stability": 80,
+        "stability": 99,
         "concentration": 80,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 80,
-        "offTheBall": 118,
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 156,
         "anticipation": 118,
-        "vision": 137,
-        "decisions": 99,
+        "vision": 156,
+        "decisions": 118,
         "communication": 99,
         "gameReading": 99,
         "tacticalDiscipline": 80,
-        "gameManagement": 80
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,13 +78,13 @@
       "intangibles": {
         "naturalFitness": 118,
         "professionalism": 61,
-        "versatility": 118,
-        "adaptability": 99,
-        "injuryResistance": 99,
-        "sportsmanship": 42,
-        "roleLearning": 80,
+        "versatility": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 80,
+        "roleLearning": 99,
         "consistency": 80,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 99
       }
     },
@@ -89,9 +93,16 @@
       { "season": "2010/11", "clubName": "Aris Thessaloniki F.C." },
       { "season": "2011/12", "clubName": "Aris Thessaloniki F.C." },
       { "season": "2011/12", "clubName": "Aris Thessaloniki F.C." },
-      { "season": "2012/13", "clubName": "AEK Athens F.C." },
+      { "season": "2012/13", "clubName": "AEK Athens F.C.", "apps": 20, "goals": 2 },
       { "season": "2013/14", "club": "novara-calcio-1908", "apps": 10, "goals": 0 },
-      { "season": "2015/16", "clubName": "Levadiakos F.C." }
+      { "season": "2014/15", "clubName": "Levadiakos" },
+      { "season": "2014/15", "clubName": "Veria 1960" },
+      { "season": "2015/16", "clubName": "Levadiakos F.C." },
+      { "season": "2016/17", "clubName": "FF Jaro", "apps": 10, "goals": 3 },
+      { "season": "2016/17", "clubName": "Panegialios FC" },
+      { "season": "2017/18", "clubName": "SC Olympia Radotin", "apps": 22, "goals": 8 },
+      { "season": "2018/19", "clubName": "FK Pribram", "apps": 7, "goals": 0 },
+      { "season": "2021/22", "clubName": "Pedes Irodotos" }
     ]
   },
   "sources": [

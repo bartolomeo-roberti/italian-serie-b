@@ -13,50 +13,50 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 99,
-        "longShots": 118,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 175,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 137
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
-        "balance": 137,
-        "strength": 80,
+        "balance": 156,
+        "strength": 99,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
+        "elevation": 99,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 175,
+        "composure": 137,
+        "workRate": 194,
         "leadership": 118,
         "flair": 137,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 118,
         "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -73,18 +73,19 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
+        "consistency": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2008/09", "clubName": "SK Dynamo Ceske Budejovice" },
       { "season": "2009/10", "clubName": "SK Dynamo České Budějovice" },
       { "season": "2009/10", "clubName": "FK Čáslav", "apps": 15, "goals": 0 },
       { "season": "2010/11", "clubName": "SK Dynamo České Budějovice", "apps": 13, "goals": 2 },
@@ -92,7 +93,17 @@
       { "season": "2012/13", "clubName": "SK Slavia Prague", "apps": 25, "goals": 4 },
       { "season": "2013/14", "clubName": "SK Slavia Prague", "apps": 23, "goals": 0 },
       { "season": "2014/15", "clubName": "SK Slavia Prague" },
-      { "season": "2015/16", "club": "u-s-avellino-1912-1912", "apps": 9, "goals": 1 }
+      { "season": "2015/16", "club": "u-s-avellino-1912-1912", "apps": 9, "goals": 1 },
+      { "season": "2016/17", "clubName": "Bohemians Prague 1905" },
+      { "season": "2016/17", "clubName": "FC Slovan Liberec" },
+      { "season": "2017/18", "clubName": "SK Dynamo Ceske Budejovice" },
+      { "season": "2017/18", "clubName": "Partick Thistle FC" },
+      { "season": "2018/19", "clubName": "FK Pribram", "apps": 20, "goals": 0 },
+      { "season": "2019/20", "clubName": "FC Slavoj Vysehrad", "apps": 21, "goals": 4 },
+      { "season": "2020/21", "clubName": "FC Slavoj Vysehrad", "apps": 6, "goals": 0 },
+      { "season": "2023/24", "clubName": "SU Bad Leonfelden", "apps": 27, "goals": 0 },
+      { "season": "2024/25", "clubName": "SU Bad Leonfelden", "apps": 29, "goals": 1 },
+      { "season": "2025/26", "clubName": "SU Bad Leonfelden", "apps": 28, "goals": 1 }
     ]
   },
   "sources": [

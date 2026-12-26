@@ -11,7 +11,11 @@
   },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "LDM", "level": 3 },
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 2003,
@@ -113,6 +117,8 @@
   },
   "coach": {
     "stature": 175,
+    "formation": "3-4-2-1",
+    "otherFormations": ["3-4-3", "3-5-2"],
     "spells": [
       { "team": "f-c-crotone-1923", "from": 2015, "to": 2016 }
     ]

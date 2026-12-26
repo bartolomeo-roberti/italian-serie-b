@@ -5,59 +5,59 @@
   "appearance": { "height": 173 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 118,
+    "stature": 80,
     "primeYear": 2013,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 137,
-        "strength": 156,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 118,
         "workRate": 213,
         "leadership": 118,
-        "flair": 99,
-        "determination": 194,
+        "flair": 118,
+        "determination": 213,
         "aggression": 213,
-        "bravery": 213,
-        "stability": 118,
+        "bravery": 194,
+        "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
-        "marking": 156,
-        "offTheBall": 99,
-        "anticipation": 137,
+        "marking": 137,
+        "offTheBall": 118,
+        "anticipation": 118,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -79,7 +79,7 @@
         "injuryResistance": 137,
         "sportsmanship": 118,
         "roleLearning": 118,
-        "consistency": 99,
+        "consistency": 118,
         "ambition": 137,
         "bigGameTemperament": 118
       }
@@ -98,7 +98,12 @@
       { "season": "2013/14", "club": "benevento-calcio-1929", "apps": 24, "goals": 3 },
       { "season": "2014/15", "clubName": "Club Olimpia" },
       { "season": "2015/16", "clubName": "Club Nacional" },
-      { "season": "2016/17", "clubName": "Unión Comercio" }
+      { "season": "2016/17", "clubName": "Unión Comercio" },
+      { "season": "2017/18", "clubName": "Ayacucho FC" },
+      { "season": "2018/19", "clubName": "Panachaiki FC" },
+      { "season": "2019/20", "clubName": "Club 12 de Octubre de Itauguá", "apps": 14, "goals": 2 },
+      { "season": "2019/20", "clubName": "Guaireña FC", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "clubName": "Club 12 de Octubre de Itauguá", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

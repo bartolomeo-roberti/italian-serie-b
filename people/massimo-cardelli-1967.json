@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 80,
-    "primeYear": 1990,
+    "stature": 99,
+    "primeYear": 1993,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 99,
         "tackling": 137,
-        "sliding": 137
+        "sliding": 118
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 118,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 137,
         "strength": 137,
-        "stamina": 137,
-        "elevation": 99,
-        "reactions": 118,
-        "flexibility": 99,
-        "robustness": 118
+        "stamina": 213,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 99,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 80,
-        "flair": 61,
+        "leadership": 118,
+        "flair": 99,
         "determination": 213,
-        "aggression": 213,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 99,
-        "concentration": 118,
-        "thinkingSpeed": 99
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 118,
-        "offTheBall": 80,
-        "anticipation": 99,
-        "vision": 99,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 137,
-        "gameManagement": 80
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,19 +72,20 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 99,
-        "bigGameTemperament": 99
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "1985/86", "club": "empoli-fc-1920" },
       { "season": "1986/87", "club": "us-sambenedettese-1923" },
       { "season": "1987/88", "club": "us-sambenedettese-1923", "apps": 16, "goals": 0 },
       { "season": "1988/89", "club": "us-sambenedettese-1923" },
@@ -92,8 +93,8 @@
       { "season": "1990/91", "club": "associazione-calcio-riunite-messina-1947", "apps": 5, "goals": 0 },
       { "season": "1991/92", "club": "associazione-calcio-riunite-messina-1947" },
       { "season": "1992/93", "club": "s-s-arezzo-1923" },
-      { "season": "1993/94", "clubName": "Forlì F.C." },
-      { "season": "1997/98", "clubName": "S.S. Teramo Calcio" }
+      { "season": "1993/94", "clubName": "Forlì F.C.", "apps": 30, "goals": 4 },
+      { "season": "1997/98", "clubName": "S.S. Teramo Calcio", "apps": 17, "goals": 0 }
     ]
   },
   "sources": [

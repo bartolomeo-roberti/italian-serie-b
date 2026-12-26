@@ -4,55 +4,59 @@
   "nationality": "ITA",
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 156,
-    "primeYear": 1957,
+    "primeYear": 1962,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 213,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 175,
         "longShots": 213,
         "shortPassing": 194,
-        "longPassing": 175,
+        "longPassing": 213,
         "crossing": 156,
         "heading": 118,
-        "tackling": 99,
-        "sliding": 99
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 118,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 194,
         "leadership": 156,
-        "flair": 175,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 175,
+        "offTheBall": 156,
+        "anticipation": 156,
         "vision": 194,
-        "decisions": 175,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 156,
@@ -71,31 +75,31 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "1956/57", "clubName": "Inter Milan" },
       { "season": "1957/58", "club": "novara-calcio-1908", "apps": 30, "goals": 10 },
-      { "season": "1958/59", "clubName": "Inter Milan" },
+      { "season": "1958/59", "clubName": "Inter Milan", "apps": 4, "goals": 1 },
       { "season": "1959/60", "club": "mantova-1911-1911", "apps": 29, "goals": 5 },
       { "season": "1960/61", "club": "brescia-1911", "apps": 29, "goals": 7 },
       { "season": "1961/62", "club": "brescia-1911", "apps": 24, "goals": 0 },
       { "season": "1962/63", "club": "brescia-1911", "apps": 19, "goals": 2 },
       { "season": "1963/64", "club": "brescia-1911", "apps": 35, "goals": 1 },
       { "season": "1964/65", "club": "brescia-1911", "apps": 35, "goals": 0 },
-      { "season": "1965/66", "club": "brescia-1911" },
-      { "season": "1966/67", "club": "brescia-1911" },
-      { "season": "1967/68", "club": "brescia-1911" }
+      { "season": "1965/66", "club": "brescia-1911", "apps": 34, "goals": 1 },
+      { "season": "1966/67", "club": "brescia-1911", "apps": 31, "goals": 0 },
+      { "season": "1967/68", "club": "brescia-1911", "apps": 28, "goals": 0 }
     ]
   },
   "sources": [

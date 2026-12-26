@@ -4,8 +4,11 @@
   "nationality": "ITA",
   "appearance": { "height": 182 },
   "player": {
-    "role": "forward",
-    "mainPosition": "LFW",
+    "role": "midfielder",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 99,
     "primeYear": 2024,

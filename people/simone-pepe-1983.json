@@ -6,58 +6,65 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RMF", "level": 2 },
+      { "position": "CAM", "level": 2 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 232,
-    "primeYear": 2010,
+    "stature": 213,
+    "primeYear": 2009,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 194,
-        "finishing": 137,
-        "longShots": 118,
+        "finishing": 156,
+        "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 194,
+        "crossing": 213,
         "heading": 99,
         "tackling": 99,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
         "pace": 232,
         "acceleration": 232,
         "agility": 194,
         "balance": 175,
-        "strength": 156,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 232,
-        "leadership": 156,
-        "flair": 194,
+        "composure": 156,
+        "workRate": 213,
+        "leadership": 137,
+        "flair": 175,
         "determination": 213,
-        "aggression": 194,
-        "bravery": 194,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 80,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 156,
+        "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,21 +81,21 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
       { "season": "2001/02", "club": "roma-1927" },
-      { "season": "2002/03", "clubName": "S.S. Teramo Calcio" },
+      { "season": "2002/03", "clubName": "S.S. Teramo Calcio", "apps": 31, "goals": 11 },
       { "season": "2002/03", "club": "roma-1927" },
-      { "season": "2002/03", "club": "calcio-lecco-1912-1912" },
+      { "season": "2002/03", "club": "calcio-lecco-1912-1912", "apps": 5, "goals": 0 },
       { "season": "2003/04", "club": "palermo-1900", "apps": 19, "goals": 1 },
       { "season": "2004/05", "club": "piacenza-1919", "apps": 30, "goals": 12 },
       { "season": "2005/06", "club": "palermo-1900" },

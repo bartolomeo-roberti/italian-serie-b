@@ -6,19 +6,26 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LAM", "level": 3 },
+      { "position": "CAM", "level": 3 },
+      { "position": "CFW", "level": 3 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2020,
+    "stature": 137,
+    "primeYear": 2021,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 194,
         "finishing": 99,
         "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
         "heading": 80,
         "tackling": 80,
         "sliding": 80
@@ -28,17 +35,17 @@
         "acceleration": 213,
         "agility": 194,
         "balance": 156,
-        "strength": 80,
+        "strength": 99,
         "stamina": 156,
         "elevation": 99,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 118
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
         "composure": 118,
-        "workRate": 156,
-        "leadership": 80,
+        "workRate": 137,
+        "leadership": 99,
         "flair": 194,
         "determination": 156,
         "aggression": 99,
@@ -48,16 +55,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 61,
         "offTheBall": 175,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 137,
         "decisions": 118,
-        "communication": 99,
-        "gameReading": 99,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,26 +79,31 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 99,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2014/15", "club": "ac-cesena" },
       { "season": "2015/16", "club": "ac-cesena", "apps": 4, "goals": 1 },
       { "season": "2016/17", "club": "ac-cesena", "apps": 8, "goals": 1 },
       { "season": "2017/18", "club": "ac-cesena", "apps": 30, "goals": 3 },
+      { "season": "2018/19", "club": "genoa-cfc-1893", "apps": 3, "goals": 0 },
       { "season": "2019/20", "club": "fc-trapani-1905-1905" },
       { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 15, "goals": 3 },
       { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 34, "goals": 2 },
-      { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 4, "goals": 0 }
+      { "season": "2022/23", "club": "lr-vicenza-1902", "apps": 33, "goals": 8 },
+      { "season": "2023/24", "club": "spal-1907", "apps": 23, "goals": 5 },
+      { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 4, "goals": 0 },
+      { "season": "2025/26", "clubName": "AC Trento", "apps": 29, "goals": 8 }
     ]
   },
   "sources": [

@@ -13,24 +13,24 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 99,
-        "longShots": 118,
+        "dribbling": 137,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 156,
-        "crossing": 213,
+        "longPassing": 137,
+        "crossing": 175,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 156
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 99,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 156
@@ -38,25 +38,25 @@
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 137,
+        "leadership": 118,
+        "flair": 118,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 156,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 137,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 118,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,14 +72,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 156,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -87,6 +87,8 @@
     "career": [
       { "season": "2003/04", "clubName": "Racing Club de Montevideo" },
       { "season": "2005/06", "clubName": "Club Atlético River Plate" },
+      { "season": "2006/07", "clubName": "CA River Plate Montevideo", "apps": 12, "goals": 1 },
+      { "season": "2006/07", "clubName": "Xerez CD" },
       { "season": "2007/08", "clubName": "Xerez C.D." },
       { "season": "2008/09", "clubName": "West Ham United F.C." },
       { "season": "2008/09", "clubName": "Club Atlético River Plate" },
@@ -102,8 +104,11 @@
       { "season": "2015/16", "clubName": "Club Sol de América" },
       { "season": "2016/17", "club": "benevento-calcio-1929", "apps": 30, "goals": 1 },
       { "season": "2017/18", "club": "spezia-calcio-1906", "apps": 38, "goals": 2 },
+      { "season": "2018/19", "club": "ternana-calcio-1925" },
+      { "season": "2018/19", "club": "u-s-salernitana-1919-1919" },
       { "season": "2019/20", "club": "u-s-salernitana-1919-1919", "apps": 24, "goals": 0 },
-      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 14, "goals": 0 }
+      { "season": "2020/21", "club": "u-s-salernitana-1919-1919", "apps": 14, "goals": 0 },
+      { "season": "2021/22", "club": "us-triestina-calcio-1918-1918", "apps": 27, "goals": 0 }
     ]
   },
   "sources": [

@@ -6,58 +6,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2009,
     "mainClub": "gallipoli-calcio",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 213,
-        "finishing": 156,
-        "longShots": 213,
-        "shortPassing": 156,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 156,
+        "crossing": 137,
         "heading": 118,
-        "tackling": 80,
-        "sliding": 118
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
         "pace": 99,
-        "acceleration": 118,
-        "agility": 156,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 213,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 137,
-        "concentration": 137,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
-        "offTheBall": 156,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 175,
+        "vision": 137,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +76,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -98,7 +102,9 @@
       { "season": "2013/14", "club": "u-s-salernitana-1919-1919" },
       { "season": "2013/14", "club": "hellas-verona-1903" },
       { "season": "2014/15", "clubName": "L'Aquila Calcio 1927" },
-      { "season": "2015/16", "club": "a-c-r-messina-1900" }
+      { "season": "2015/16", "club": "a-c-r-messina-1900", "apps": 33, "goals": 3 },
+      { "season": "2016/17", "club": "a-c-r-messina-1900" },
+      { "season": "2018/19", "clubName": "UC Sinalunghese", "apps": 33, "goals": 1 }
     ]
   },
   "sources": [

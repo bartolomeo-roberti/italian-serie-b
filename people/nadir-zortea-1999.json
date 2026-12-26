@@ -7,18 +7,18 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2020,
+    "stature": 156,
+    "primeYear": 2024,
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 61,
-        "longShots": 118,
-        "shortPassing": 137,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 156,
+        "crossing": 194,
         "heading": 80,
         "tackling": 137,
         "sliding": 137
@@ -26,36 +26,36 @@
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
+        "agility": 194,
+        "balance": 175,
         "strength": 99,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 137
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 194,
         "leadership": 118,
         "flair": 137,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 118,
+        "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 137,
-        "offTheBall": 137,
+        "marking": 99,
+        "offTheBall": 175,
         "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -73,20 +73,27 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
+        "professionalism": 156,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2019/20", "club": "us-cremonese-1903", "apps": 23, "goals": 1 },
-      { "season": "2020/21", "club": "us-cremonese-1903", "apps": 0, "goals": 0 }
+      { "season": "2020/21", "club": "us-cremonese-1903", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "u-s-salernitana-1919-1919", "apps": 29, "goals": 1 },
+      { "season": "2022/23", "club": "atalanta-1907" },
+      { "season": "2022/23", "club": "sassuolo-1920" },
+      { "season": "2023/24", "club": "atalanta-1907" },
+      { "season": "2023/24", "club": "frosinone-calcio-1928" },
+      { "season": "2024/25", "club": "cagliari-1920", "apps": 35, "goals": 6 },
+      { "season": "2025/26", "club": "bologna-1909", "apps": 32, "goals": 0 }
     ]
   },
   "sources": [

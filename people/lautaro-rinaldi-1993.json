@@ -13,50 +13,50 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
         "crossing": 99,
-        "heading": 61,
+        "heading": 99,
         "tackling": 42,
         "sliding": 42
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 137,
-        "strength": 80,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
+        "balance": 99,
+        "strength": 99,
         "stamina": 118,
-        "elevation": 80,
-        "reactions": 118,
-        "flexibility": 118,
-        "robustness": 80
+        "elevation": 99,
+        "reactions": 99,
+        "flexibility": 99,
+        "robustness": 99
       },
       "mental": {
         "composure": 80,
-        "workRate": 137,
+        "workRate": 118,
         "leadership": 61,
-        "flair": 213,
-        "determination": 156,
+        "flair": 118,
+        "determination": 137,
         "aggression": 99,
-        "bravery": 99,
+        "bravery": 156,
         "stability": 80,
         "concentration": 80,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 99
       },
       "tactical": {
         "positioning": 80,
         "marking": 42,
-        "offTheBall": 156,
-        "anticipation": 99,
-        "vision": 99,
+        "offTheBall": 99,
+        "anticipation": 80,
+        "vision": 80,
         "decisions": 80,
         "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 61,
         "gameManagement": 42
       },
       "goalkeeping": {
@@ -73,21 +73,31 @@
       },
       "intangibles": {
         "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 80,
-        "sportsmanship": 118,
-        "roleLearning": 80,
+        "professionalism": 137,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
         "consistency": 61,
-        "ambition": 137,
-        "bigGameTemperament": 61
+        "ambition": 213,
+        "bigGameTemperament": 80
       }
     },
     "career": [
-      { "season": "2014/15", "clubName": "Argentinos Juniors" },
-      { "season": "2016/17", "clubName": "Panathinaikos F.C." },
-      { "season": "2017/18", "club": "brescia-1911", "apps": 6, "goals": 0 }
+      { "season": "2014/15", "clubName": "Argentinos Juniors", "apps": 28, "goals": 7 },
+      { "season": "2015/16", "clubName": "AA Argentinos Juniors", "apps": 8, "goals": 2 },
+      { "season": "2016/17", "clubName": "Panathinaikos F.C.", "apps": 8, "goals": 0 },
+      { "season": "2017/18", "club": "brescia-1911", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "clubName": "Universidad San Martín de Porres" },
+      { "season": "2019/20", "clubName": "CA Aldosivi" },
+      { "season": "2019/20", "clubName": "CA Temperley", "apps": 10, "goals": 1 },
+      { "season": "2020/21", "clubName": "CA Aldosivi", "apps": 6, "goals": 0 },
+      { "season": "2022/23", "clubName": "WSG Tirol", "apps": 12, "goals": 1 },
+      { "season": "2022/23", "clubName": "WSG Tirol II" },
+      { "season": "2023/24", "clubName": "Deportes La Serena" },
+      { "season": "2023/24", "clubName": "Rampla Juniors FC" },
+      { "season": "2024/25", "clubName": "Rampla Juniors FC" }
     ]
   },
   "sources": [

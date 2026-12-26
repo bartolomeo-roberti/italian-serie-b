@@ -7,40 +7,40 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1982,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 213,
+        "dribbling": 156,
+        "finishing": 194,
         "longShots": 156,
         "shortPassing": 137,
-        "longPassing": 99,
+        "longPassing": 118,
         "crossing": 118,
-        "heading": 194,
+        "heading": 137,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
         "balance": 156,
-        "strength": 156,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 137,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 137,
-        "determination": 175,
+        "flair": 156,
+        "determination": 213,
         "aggression": 118,
         "bravery": 156,
         "stability": 156,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 118,
         "marking": 80,
         "offTheBall": 213,
-        "anticipation": 194,
+        "anticipation": 213,
         "vision": 137,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,12 +74,12 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -88,7 +88,7 @@
       { "season": "1977/78", "clubName": "S.S. Maceratese 1922" },
       { "season": "1978/79", "clubName": "S.S. Maceratese 1922" },
       { "season": "1979/80", "clubName": "S.S. Maceratese 1922" },
-      { "season": "1980/81", "clubName": "S.S. Maceratese 1922" },
+      { "season": "1980/81", "clubName": "S.S. Maceratese 1922", "apps": 32, "goals": 16 },
       { "season": "1981/82", "club": "a-c-perugia-calcio-1905", "apps": 20, "goals": 4 },
       { "season": "1982/83", "club": "a-c-perugia-calcio-1905", "apps": 29, "goals": 10 },
       { "season": "1983/84", "club": "a-c-perugia-calcio-1905", "apps": 35, "goals": 6 },
@@ -97,11 +97,11 @@
       { "season": "1986/87", "club": "s-s-arezzo-1923", "apps": 27, "goals": 3 },
       { "season": "1987/88", "club": "a-c-perugia-calcio-1905", "apps": 31, "goals": 8 },
       { "season": "1988/89", "club": "a-c-perugia-calcio-1905", "apps": 26, "goals": 2 },
-      { "season": "1989/90", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1990/91", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1991/92", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1992/93", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1993/94", "clubName": "S.S. Chieti Calcio" }
+      { "season": "1989/90", "clubName": "S.S. Chieti Calcio", "apps": 26, "goals": 5 },
+      { "season": "1990/91", "clubName": "S.S. Chieti Calcio", "apps": 30, "goals": 4 },
+      { "season": "1991/92", "clubName": "S.S. Chieti Calcio", "apps": 33, "goals": 5 },
+      { "season": "1992/93", "clubName": "S.S. Chieti Calcio", "apps": 23, "goals": 3 },
+      { "season": "1993/94", "clubName": "S.S. Chieti Calcio", "apps": 22, "goals": 0 }
     ]
   },
   "sources": [

@@ -2,11 +2,13 @@
 // The conformance adapter uses it to execute rows, and the security test runs SEC-001 through it.
 import type { Doc } from '../../scripts/lib/almanac.ts'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from './clubs.ts'
-import { checkCoachProfile, checkCoachFiles } from './coaches.ts'
+import { checkCoachProfile, checkCoachFiles, checkCoachFormations } from './coaches.ts'
 import {
   checkCareerFigures,
+  checkCareerRange,
   checkMainClubInRange,
   checkPerson,
+  checkPlayerPositions,
   checkRatings,
   checkStatureCounts,
 } from './players.ts'
@@ -69,6 +71,10 @@ export const CHECKS: Record<string, CheckRunner> = {
     })
     return [...peopleFailures, ...researchFailures]
   },
+  'CAR-003': (almanac) =>
+    sorted(players(almanac.people)).flatMap(([id, doc]) =>
+      checkCareerRange(doc).map((problem) => `people/${id}.json: ${problem}`),
+    ),
   'RAT-001': (almanac) => {
     const peopleFailures = sorted(almanac.people).flatMap(([id, doc]) =>
       checkRatings(doc).map((problem) => `people/${id}.json: ${problem}`),
@@ -79,6 +85,10 @@ export const CHECKS: Record<string, CheckRunner> = {
     return [...peopleFailures, ...pilotFailures]
   },
   'PLY-002': (almanac) => checkStatureCounts(almanac.people),
+  'PLY-003': (almanac) =>
+    sorted(players(almanac.people)).flatMap(([id, doc]) =>
+      checkPlayerPositions(doc).map((problem) => `people/${id}.json: ${problem}`),
+    ),
   'COA-001': (almanac) => {
     const clubIds = new Set(almanac.clubs.keys())
     return sorted(almanac.people).flatMap(([id, doc]) =>
@@ -86,6 +96,10 @@ export const CHECKS: Record<string, CheckRunner> = {
     )
   },
   'COA-002': (almanac) => checkCoachFiles(almanac.researchCoaches ?? [], almanac.people),
+  'COA-003': (almanac) =>
+    sorted(almanac.people).flatMap(([id, doc]) =>
+      checkCoachFormations(doc).map((problem) => `people/${id}.json: ${problem}`),
+    ),
   'SEC-001': (almanac) =>
     [
       ...sorted(almanac.clubs).map(([id, doc]) => ['clubs', id, doc] as const),

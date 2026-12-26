@@ -5,6 +5,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 175,
     "primeYear": 1957,
@@ -101,6 +105,7 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "3-4-3",
     "spells": [
       { "team": "ssc-bari-1908", "from": 1972, "to": 1974 }
     ]

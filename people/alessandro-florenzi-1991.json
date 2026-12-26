@@ -12,8 +12,17 @@
     "features": "Florenzi has a compact, energetic build. He often carries himself with a determined posture, ready to sprint or tackle."
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "defender",
+    "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RDM", "level": 2 },
+      { "position": "RMF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RFW", "level": 3 },
+      { "position": "LMF", "level": 3 },
+      { "position": "LDF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 232,
     "primeYear": 2015,
@@ -22,14 +31,14 @@
       "technical": {
         "ballControl": 194,
         "dribbling": 194,
-        "finishing": 156,
-        "longShots": 194,
-        "shortPassing": 213,
-        "longPassing": 213,
+        "finishing": 137,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 194,
         "crossing": 213,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 194,
@@ -41,17 +50,17 @@
         "elevation": 99,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 232,
-        "leadership": 213,
+        "leadership": 194,
         "flair": 194,
-        "determination": 232,
-        "aggression": 137,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 175,
-        "stability": 175,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 194
       },
@@ -59,9 +68,9 @@
         "positioning": 175,
         "marking": 137,
         "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 213,
-        "decisions": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
         "communication": 194,
         "gameReading": 194,
         "tacticalDiscipline": 194,
@@ -84,15 +93,16 @@
         "professionalism": 213,
         "versatility": 232,
         "adaptability": 213,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 194,
-        "roleLearning": 194,
+        "roleLearning": 213,
         "consistency": 175,
-        "ambition": 213,
-        "bigGameTemperament": 213
+        "ambition": 194,
+        "bigGameTemperament": 194
       }
     },
     "career": [
+      { "season": "2010/11", "club": "roma-1927", "apps": 1, "goals": 0 },
       { "season": "2011/12", "club": "f-c-crotone-1923", "apps": 35, "goals": 11 },
       { "season": "2012/13", "club": "roma-1927", "apps": 36, "goals": 3 },
       { "season": "2013/14", "club": "roma-1927", "apps": 37, "goals": 6 },
@@ -101,9 +111,9 @@
       { "season": "2016/17", "club": "roma-1927", "apps": 9, "goals": 0 },
       { "season": "2017/18", "club": "roma-1927", "apps": 32, "goals": 1 },
       { "season": "2018/19", "club": "roma-1927", "apps": 29, "goals": 3 },
-      { "season": "2019/20", "club": "roma-1927" },
+      { "season": "2019/20", "club": "roma-1927", "apps": 14, "goals": 0 },
       { "season": "2020/21", "club": "roma-1927" },
-      { "season": "2020/21", "clubName": "Valencia CF" },
+      { "season": "2020/21", "clubName": "Valencia CF", "apps": 12, "goals": 0 },
       { "season": "2020/21", "clubName": "Paris Saint-Germain FC", "apps": 21, "goals": 2 },
       { "season": "2021/22", "club": "roma-1927" },
       { "season": "2021/22", "club": "milan-1899", "apps": 24, "goals": 2 },

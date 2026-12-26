@@ -6,6 +6,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "RDF", "level": 2 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 2007,
@@ -13,50 +17,50 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
-        "finishing": 118,
+        "dribbling": 156,
+        "finishing": 99,
         "longShots": 118,
-        "shortPassing": 137,
+        "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 194,
-        "heading": 80,
-        "tackling": 80,
+        "crossing": 213,
+        "heading": 99,
+        "tackling": 99,
         "sliding": 118
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 137,
-        "strength": 118,
-        "stamina": 156,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
+        "composure": 137,
+        "workRate": 213,
         "leadership": 118,
-        "flair": 156,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,15 +76,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
+        "consistency": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -97,11 +101,14 @@
       { "season": "2007/08", "club": "piacenza-1919", "apps": 19, "goals": 2 },
       { "season": "2008/09", "club": "piacenza-1919", "apps": 30, "goals": 2 },
       { "season": "2009/10", "clubName": "Royal Excelsior Mouscron" },
+      { "season": "2010/11", "clubName": "AE Pafos (- 2014)" },
       { "season": "2011/12", "clubName": "AEP Paphos F.C." },
       { "season": "2011/12", "clubName": "Alki Larnaca F.C." },
-      { "season": "2012/13", "clubName": "Alki Larnaca F.C." },
+      { "season": "2012/13", "clubName": "Alki Larnaca F.C.", "apps": 20, "goals": 3 },
       { "season": "2014/15", "clubName": "Racing Club de Ferrol", "apps": 27, "goals": 0 },
-      { "season": "2015/16", "clubName": "A.S. Pro Piacenza 1919" }
+      { "season": "2015/16", "clubName": "A.S. Pro Piacenza 1919", "apps": 28, "goals": 0 },
+      { "season": "2016/17", "clubName": "Pro Piacenza 1919 (- 2019)", "apps": 35, "goals": 0 },
+      { "season": "2017/18", "clubName": "Pro Piacenza 1919 (- 2019)", "apps": 32, "goals": 0 }
     ]
   },
   "sources": [

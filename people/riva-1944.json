@@ -14,6 +14,9 @@
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "left",
     "stature": 250,
     "primeYear": 1969,

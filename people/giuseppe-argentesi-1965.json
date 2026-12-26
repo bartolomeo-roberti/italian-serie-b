@@ -14,11 +14,11 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
@@ -29,35 +29,35 @@
         "agility": 118,
         "balance": 156,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 175,
-        "reactions": 156,
-        "flexibility": 118,
+        "reactions": 175,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 61,
-        "determination": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
-        "stability": 156,
+        "stability": 175,
         "concentration": 213,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
-        "offTheBall": 80,
+        "marking": 213,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 156,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
@@ -80,8 +80,8 @@
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -97,6 +97,7 @@
       { "season": "1993/94", "club": "ac-prato-1908", "apps": 20, "goals": 1 },
       { "season": "1994/95", "club": "ac-prato-1908", "apps": 11, "goals": 0 },
       { "season": "1995/96", "club": "us-alessandria-calcio-1912-1912", "apps": 30, "goals": 0 },
+      { "season": "1996/97", "clubName": "FC Ponsacco 1920", "apps": 29, "goals": 1 },
       { "season": "1997/98", "club": "fc-pro-vercelli-1892-1892", "apps": 30, "goals": 1 },
       { "season": "1998/99", "club": "ac-prato-1908", "apps": 28, "goals": 1 },
       { "season": "1999/00", "club": "ac-prato-1908", "apps": 24, "goals": 3 },

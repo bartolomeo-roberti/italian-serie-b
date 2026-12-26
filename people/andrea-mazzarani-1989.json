@@ -6,58 +6,64 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2010,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 175,
-        "longShots": 175,
-        "shortPassing": 194,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 175,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
         "acceleration": 194,
         "agility": 194,
-        "balance": 156,
-        "strength": 99,
+        "balance": 175,
+        "strength": 118,
         "stamina": 156,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
-        "leadership": 118,
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 213,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 137,
+        "determination": 175,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 137,
         "marking": 61,
         "offTheBall": 194,
         "anticipation": 175,
         "vision": 194,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,14 +84,14 @@
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 137,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "2007/08", "clubName": "Atletico Roma F.C." },
+      { "season": "2007/08", "clubName": "Atletico Roma F.C.", "apps": 27, "goals": 4 },
       { "season": "2008/09", "club": "udinese-1896" },
       { "season": "2009/10", "club": "f-c-crotone-1923", "apps": 19, "goals": 3 },
       { "season": "2010/11", "club": "modena-f-c-1912", "apps": 37, "goals": 9 },
@@ -95,7 +101,17 @@
       { "season": "2013/14", "club": "modena-f-c-1912", "apps": 33, "goals": 9 },
       { "season": "2014/15", "club": "virtus-entella-1914", "apps": 33, "goals": 7 },
       { "season": "2015/16", "club": "modena-f-c-1912", "apps": 14, "goals": 3 },
-      { "season": "2018/19", "club": "u-s-salernitana-1919-1919", "apps": 15, "goals": 1 }
+      { "season": "2016/17", "club": "catania-1908" },
+      { "season": "2017/18", "club": "catania-1908", "apps": 31, "goals": 7 },
+      { "season": "2018/19", "club": "u-s-salernitana-1919-1919", "apps": 15, "goals": 1 },
+      { "season": "2019/20", "club": "catania-1908", "apps": 27, "goals": 7 },
+      { "season": "2020/21", "club": "us-livorno-1915-1915" },
+      { "season": "2021/22", "club": "carrarese-calcio-1908-1908" },
+      { "season": "2021/22", "clubName": "US Pergolettese 1932" },
+      { "season": "2022/23", "clubName": "US Pergolettese 1932", "apps": 24, "goals": 0 },
+      { "season": "2023/24", "clubName": "US Pergolettese 1932", "apps": 32, "goals": 7 },
+      { "season": "2024/25", "clubName": "US Folgore Caratese" },
+      { "season": "2024/25", "clubName": "AC Magenta" }
     ]
   },
   "sources": [

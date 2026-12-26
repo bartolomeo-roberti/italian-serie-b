@@ -5,56 +5,59 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 1948,
     "mainClub": "siracusa-calcio-1924-1924",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 213,
-        "finishing": 137,
-        "longShots": 137,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 118,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 137,
         "sliding": 118
       },
       "physical": {
         "pace": 99,
         "acceleration": 118,
-        "agility": 175,
-        "balance": 175,
+        "agility": 118,
+        "balance": 137,
         "strength": 137,
-        "stamina": 99,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
+        "reactions": 137,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
+        "composure": 137,
+        "workRate": 213,
         "leadership": 137,
-        "flair": 213,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
+        "flair": 118,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 118,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 175,
-        "decisions": 156,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -71,16 +74,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -93,7 +96,7 @@
       { "season": "1942/43", "club": "us-triestina-calcio-1918-1918" },
       { "season": "1945/46", "club": "us-triestina-calcio-1918-1918" },
       { "season": "1946/47", "clubName": "AS Siracusa" },
-      { "season": "1947/48", "clubName": "AS Siracusa" },
+      { "season": "1947/48", "clubName": "AS Siracusa", "apps": 29, "goals": 1 },
       { "season": "1948/49", "club": "siracusa-calcio-1924-1924", "apps": 29, "goals": 3 },
       { "season": "1949/50", "club": "catania-1908", "apps": 4, "goals": 1 }
     ]

@@ -6,43 +6,43 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2023,
+    "stature": 137,
+    "primeYear": 2024,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 99,
-        "longShots": 99,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 156,
-        "heading": 99,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 80,
         "tackling": 118,
-        "sliding": 118
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
-        "balance": 137,
+        "balance": 156,
         "strength": 99,
         "stamina": 213,
         "elevation": 99,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 118
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 194,
-        "leadership": 99,
-        "flair": 137,
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 156,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 118,
+        "stability": 137,
         "concentration": 118,
         "thinkingSpeed": 137
       },
@@ -74,18 +74,24 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
         "consistency": 118,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2019/20", "club": "novara-calcio-1908", "apps": 15, "goals": 1 },
+      { "season": "2020/21", "clubName": "Juventus Next Gen", "apps": 15, "goals": 0 },
+      { "season": "2021/22", "clubName": "Juventus Next Gen", "apps": 27, "goals": 0 },
+      { "season": "2022/23", "club": "juventus-1897" },
+      { "season": "2022/23", "clubName": "Juventus Next Gen", "apps": 19, "goals": 0 },
       { "season": "2023/24", "club": "pisa-sc-1909", "apps": 31, "goals": 3 },
-      { "season": "2024/25", "club": "us-cremonese-1903", "apps": 19, "goals": 1 }
+      { "season": "2024/25", "club": "us-cremonese-1903", "apps": 19, "goals": 1 },
+      { "season": "2025/26", "club": "us-cremonese-1903", "apps": 29, "goals": 0 }
     ]
   },
   "sources": [

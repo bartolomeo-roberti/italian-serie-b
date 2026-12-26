@@ -7,32 +7,32 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2012,
+    "stature": 80,
+    "primeYear": 2014,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
+        "dribbling": 80,
         "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 118,
-        "tackling": 137,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 99,
+        "pace": 118,
         "acceleration": 118,
         "agility": 118,
         "balance": 118,
-        "strength": 137,
+        "strength": 118,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 137,
-        "flexibility": 118,
+        "reactions": 118,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
@@ -40,23 +40,23 @@
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
-        "determination": 213,
-        "aggression": 137,
+        "determination": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 118,
         "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 118,
         "offTheBall": 118,
         "anticipation": 118,
         "vision": 118,
         "decisions": 118,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "naturalFitness": 137,
+        "professionalism": 213,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 118,
         "bigGameTemperament": 118
       }
     },
@@ -96,7 +96,10 @@
       { "season": "2013/14", "club": "ss-barletta-1922-1922" },
       { "season": "2013/14", "clubName": "SC-ESV Parndorf 1919" },
       { "season": "2014/15", "clubName": "TSV Hartberg", "apps": 28, "goals": 0 },
-      { "season": "2016/17", "clubName": "S.S. Racing Club Roma" }
+      { "season": "2015/16", "clubName": "SS Racing Club Roma" },
+      { "season": "2016/17", "clubName": "S.S. Racing Club Roma", "apps": 4, "goals": 0 },
+      { "season": "2017/18", "clubName": "DSV Leoben", "apps": 23, "goals": 3 },
+      { "season": "2018/19", "clubName": "DSV Leoben", "apps": 13, "goals": 2 }
     ]
   },
   "sources": [

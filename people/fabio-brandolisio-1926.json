@@ -12,27 +12,27 @@
     "attributes": {
       "technical": {
         "ballControl": 61,
-        "dribbling": 42,
+        "dribbling": 61,
         "finishing": 42,
-        "longShots": 61,
+        "longShots": 42,
         "shortPassing": 80,
         "longPassing": 61,
         "crossing": 61,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 61,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 80,
-        "balance": 99,
-        "strength": 99,
-        "stamina": 137,
-        "elevation": 80,
-        "reactions": 99,
-        "flexibility": 99,
-        "robustness": 118
+        "balance": 80,
+        "strength": 80,
+        "stamina": 99,
+        "elevation": 61,
+        "reactions": 80,
+        "flexibility": 80,
+        "robustness": 80
       },
       "mental": {
         "composure": 80,
@@ -40,23 +40,23 @@
         "leadership": 61,
         "flair": 42,
         "determination": 213,
-        "aggression": 175,
-        "bravery": 175,
+        "aggression": 99,
+        "bravery": 213,
         "stability": 80,
-        "concentration": 99,
+        "concentration": 80,
         "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 99,
+        "positioning": 80,
+        "marking": 61,
         "offTheBall": 61,
         "anticipation": 80,
         "vision": 61,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
-        "tacticalDiscipline": 118,
-        "gameManagement": 61
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,23 +71,23 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 99,
         "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 118,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 80,
         "sportsmanship": 137,
         "roleLearning": 99,
-        "consistency": 80,
-        "ambition": 137,
+        "consistency": 61,
+        "ambition": 99,
         "bigGameTemperament": 61
       }
     },
     "career": [
       { "season": "1948/49", "clubName": "Associazione Sportiva Libertas Trieste" },
-      { "season": "1949/50", "club": "us-triestina-calcio-1918-1918" },
-      { "season": "1950/51", "club": "us-triestina-calcio-1918-1918" },
-      { "season": "1951/52", "clubName": "Valle d'Aosta Calcio" },
+      { "season": "1949/50", "club": "us-triestina-calcio-1918-1918", "apps": 7, "goals": 0 },
+      { "season": "1950/51", "club": "us-triestina-calcio-1918-1918", "apps": 5, "goals": 0 },
+      { "season": "1951/52", "clubName": "Valle d'Aosta Calcio", "apps": 2, "goals": 0 },
       { "season": "1952/53", "clubName": "Associazione Calcio Sampierdarenese" },
       { "season": "1953/54", "club": "atletico-piombino-1921", "apps": 9, "goals": 0 }
     ]

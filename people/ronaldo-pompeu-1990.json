@@ -5,58 +5,58 @@
   "appearance": { "height": 178 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2015,
+    "stature": 137,
+    "primeYear": 2017,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "finishing": 99,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
         "crossing": 118,
         "heading": 80,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 137,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
         "balance": 137,
-        "strength": 137,
+        "strength": 118,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 156,
+        "elevation": 80,
+        "reactions": 137,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 118,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
+        "determination": 213,
+        "aggression": 99,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
+        "positioning": 118,
+        "marking": 99,
         "offTheBall": 118,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 156,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
+        "versatility": 175,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -94,7 +94,15 @@
       { "season": "2014/15", "club": "fc-pro-vercelli-1892-1892", "apps": 16, "goals": 3 },
       { "season": "2015/16", "club": "u-s-salernitana-1919-1919", "apps": 9, "goals": 0 },
       { "season": "2016/17", "club": "u-s-salernitana-1919-1919", "apps": 31, "goals": 1 },
-      { "season": "2017/18", "club": "novara-calcio-1908", "apps": 22, "goals": 0 }
+      { "season": "2017/18", "club": "novara-calcio-1908", "apps": 22, "goals": 0 },
+      { "season": "2018/19", "club": "novara-calcio-1908", "apps": 25, "goals": 1 },
+      { "season": "2019/20", "club": "calcio-padova-1910", "apps": 22, "goals": 4 },
+      { "season": "2020/21", "club": "calcio-padova-1910", "apps": 29, "goals": 9 },
+      { "season": "2021/22", "club": "calcio-padova-1910", "apps": 34, "goals": 7 },
+      { "season": "2022/23", "club": "lr-vicenza-1902", "apps": 25, "goals": 3 },
+      { "season": "2023/24", "club": "lr-vicenza-1902", "apps": 35, "goals": 4 },
+      { "season": "2024/25", "club": "lr-vicenza-1902", "apps": 17, "goals": 1 },
+      { "season": "2025/26", "clubName": "CD Castellón", "apps": 16, "goals": 1 }
     ]
   },
   "sources": [

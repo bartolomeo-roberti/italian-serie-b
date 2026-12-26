@@ -7,8 +7,8 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 1963,
+    "stature": 137,
+    "primeYear": 1965,
     "mainClub": "calcio-foggia-1920-1920",
     "attributes": {
       "technical": {
@@ -17,7 +17,7 @@
         "finishing": 118,
         "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 213,
         "tackling": 213,
@@ -32,32 +32,32 @@
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 156,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 118,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,28 +72,28 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1958/59", "clubName": "ASD FBC Saronno 1910" },
-      { "season": "1959/60", "club": "ssc-ancona-1905" },
+      { "season": "1959/60", "club": "ssc-ancona-1905", "apps": 1, "goals": 0 },
       { "season": "1960/61", "club": "ssc-ancona-1905" },
       { "season": "1961/62", "club": "lucchese-1905-1905", "apps": 17, "goals": 1 },
       { "season": "1962/63", "club": "calcio-foggia-1920-1920", "apps": 14, "goals": 0 },
       { "season": "1963/64", "club": "calcio-foggia-1920-1920", "apps": 30, "goals": 0 },
-      { "season": "1964/65", "club": "calcio-foggia-1920-1920" },
-      { "season": "1965/66", "club": "calcio-foggia-1920-1920" },
-      { "season": "1966/67", "club": "calcio-foggia-1920-1920" },
+      { "season": "1964/65", "club": "calcio-foggia-1920-1920", "apps": 30, "goals": 0 },
+      { "season": "1965/66", "club": "calcio-foggia-1920-1920", "apps": 25, "goals": 0 },
+      { "season": "1966/67", "club": "calcio-foggia-1920-1920", "apps": 19, "goals": 0 },
       { "season": "1967/68", "club": "calcio-foggia-1920-1920", "apps": 6, "goals": 0 },
       { "season": "1968/69", "club": "calcio-foggia-1920-1920" }
     ]

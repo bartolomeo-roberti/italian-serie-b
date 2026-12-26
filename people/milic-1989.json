@@ -12,58 +12,62 @@
   "player": {
     "role": "defender",
     "mainPosition": "LDF",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "left",
     "stature": 175,
-    "primeYear": 2015,
+    "primeYear": 2014,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 61,
-        "longShots": 118,
+        "dribbling": 137,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 156,
+        "longPassing": 175,
         "crossing": 213,
         "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
         "pace": 213,
-        "acceleration": 213,
+        "acceleration": 194,
         "agility": 175,
         "balance": 156,
-        "strength": 99,
-        "stamina": 194,
+        "strength": 137,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 137,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 156,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 137,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,7 +87,7 @@
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 137,
         "ambition": 156,
@@ -91,9 +95,10 @@
       }
     },
     "career": [
+      { "season": "2007/08", "clubName": "HNK Hajduk Split" },
       { "season": "2008/09", "clubName": "HNK Hajduk Split" },
       { "season": "2008/09", "clubName": "HNK Hajduk Split" },
-      { "season": "2009/10", "clubName": "Djurgårdens IF Fotboll" },
+      { "season": "2009/10", "clubName": "Djurgårdens IF Fotboll", "apps": 10, "goals": 0 },
       { "season": "2010/11", "clubName": "Djurgårdens IF Fotboll" },
       { "season": "2011/12", "clubName": "NK Istra 1961", "apps": 26, "goals": 1 },
       { "season": "2011/12", "clubName": "NK Istra" },
@@ -107,7 +112,7 @@
       { "season": "2018/19", "club": "f-c-crotone-1923" },
       { "season": "2019/20", "club": "f-c-crotone-1923" },
       { "season": "2019/20", "clubName": "Esteghlal F.C." },
-      { "season": "2020/21", "clubName": "Esteghlal F.C." },
+      { "season": "2020/21", "clubName": "Esteghlal F.C.", "apps": 12, "goals": 1 },
       { "season": "2022/23", "clubName": "NK Zrinski Osječko 1664" }
     ]
   },

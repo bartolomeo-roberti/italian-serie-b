@@ -7,19 +7,19 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2017,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 137,
+        "dribbling": 156,
         "finishing": 80,
         "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 194,
-        "heading": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 175,
+        "heading": 99,
         "tackling": 156,
         "sliding": 156
       },
@@ -28,33 +28,33 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 80,
+        "strength": 99,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 118,
         "flair": 137,
         "determination": 156,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
+        "marking": 137,
         "offTheBall": 156,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 118,
         "decisions": 137,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "versatility": 156,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,9 +90,14 @@
       { "season": "2013/14", "clubName": "A.S. Martina Franca 1947" },
       { "season": "2014/15", "club": "f-c-crotone-1923", "apps": 22, "goals": 0 },
       { "season": "2015/16", "club": "f-c-crotone-1923", "apps": 15, "goals": 1 },
+      { "season": "2016/17", "club": "venezia-1907" },
       { "season": "2017/18", "club": "venezia-1907", "apps": 20, "goals": 0 },
       { "season": "2018/19", "club": "venezia-1907", "apps": 21, "goals": 0 },
-      { "season": "2020/21", "club": "a-c-reggiana-1919-1919", "apps": 13, "goals": 0 }
+      { "season": "2019/20", "club": "ac-cesena" },
+      { "season": "2020/21", "club": "a-c-reggiana-1919-1919", "apps": 13, "goals": 0 },
+      { "season": "2021/22", "club": "fidelis-andria-2018-1920" },
+      { "season": "2021/22", "club": "potenza-calcio" },
+      { "season": "2023/24", "clubName": "La Fiorita 1967" }
     ]
   },
   "sources": [

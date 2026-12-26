@@ -12,23 +12,23 @@
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 118,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "heading": 194,
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 137,
+        "acceleration": 118,
         "agility": 118,
-        "balance": 137,
-        "strength": 194,
+        "balance": 156,
+        "strength": 213,
         "stamina": 175,
         "elevation": 194,
         "reactions": 156,
@@ -40,24 +40,24 @@
         "workRate": 175,
         "leadership": 137,
         "flair": 118,
-        "determination": 194,
-        "aggression": 213,
+        "determination": 175,
+        "aggression": 194,
         "bravery": 194,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
         "vision": 118,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -93,7 +93,7 @@
       { "season": "1978/79", "club": "taranto-sport-1927", "apps": 15, "goals": 1 },
       { "season": "1979/80", "club": "matera-1933-1933", "apps": 32, "goals": 2 },
       { "season": "1980/81", "club": "matera-1933-1933", "apps": 32, "goals": 0 },
-      { "season": "1981/82", "clubName": "A.S.D. Imperia" },
+      { "season": "1981/82", "clubName": "A.S.D. Imperia", "apps": 25, "goals": 2 },
       { "season": "1982/83", "club": "matera-1933-1933", "apps": 33, "goals": 6 },
       { "season": "1983/84", "clubName": "Civitanovese Calcio", "apps": 29, "goals": 4 },
       { "season": "1984/85", "clubName": "Civitanovese Calcio", "apps": 29, "goals": 2 },

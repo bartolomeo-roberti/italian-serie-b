@@ -6,58 +6,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 61,
-    "primeYear": 2014,
+    "stature": 23,
+    "primeYear": 2013,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 213,
-        "finishing": 80,
-        "longShots": 194,
-        "shortPassing": 137,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 99,
-        "heading": 42,
-        "tackling": 61,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 42,
         "sliding": 61
       },
       "physical": {
         "pace": 137,
-        "acceleration": 156,
-        "agility": 175,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 118,
-        "strength": 61,
-        "stamina": 80,
-        "elevation": 42,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 118,
         "reactions": 118,
-        "flexibility": 99,
-        "robustness": 42
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 99,
-        "workRate": 61,
-        "leadership": 42,
+        "composure": 118,
+        "workRate": 118,
+        "leadership": 118,
         "flair": 213,
-        "determination": 80,
-        "aggression": 61,
-        "bravery": 61,
-        "stability": 80,
-        "concentration": 61,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 80,
+        "positioning": 118,
         "marking": 42,
-        "offTheBall": 99,
-        "anticipation": 80,
+        "offTheBall": 137,
+        "anticipation": 118,
         "vision": 137,
-        "decisions": 80,
-        "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +76,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 61,
-        "professionalism": 61,
-        "versatility": 80,
-        "adaptability": 80,
-        "injuryResistance": 42,
-        "sportsmanship": 99,
-        "roleLearning": 61,
-        "consistency": 42,
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 118,
-        "bigGameTemperament": 42
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -93,10 +97,16 @@
       { "season": "2010/11", "club": "varese-calcio-1910", "apps": 0, "goals": 0 },
       { "season": "2011/12", "clubName": "Football Club Molenbeek Brussels Strombeek" },
       { "season": "2011/12", "clubName": "Standard Liège" },
-      { "season": "2012/13", "clubName": "PFC Cherno More Varna" },
-      { "season": "2013/14", "clubName": "PFC Cherno More Varna" },
-      { "season": "2014/15", "clubName": "PFC CSKA Sofia" },
-      { "season": "2015/16", "clubName": "FC Pirin Blagoevgrad", "apps": 3, "goals": 0 }
+      { "season": "2012/13", "clubName": "PFC Cherno More Varna", "apps": 24, "goals": 5 },
+      { "season": "2013/14", "clubName": "PFC Cherno More Varna", "apps": 35, "goals": 2 },
+      { "season": "2014/15", "clubName": "PFC CSKA Sofia", "apps": 11, "goals": 1 },
+      { "season": "2015/16", "clubName": "FC Pirin Blagoevgrad", "apps": 3, "goals": 0 },
+      { "season": "2016/17", "clubName": "FC Drita" },
+      { "season": "2016/17", "clubName": "CD Eldense" },
+      { "season": "2018/19", "clubName": "FC Drita", "apps": 3, "goals": 0 },
+      { "season": "2019/20", "clubName": "FK Panevezys", "apps": 16, "goals": 1 },
+      { "season": "2019/20", "clubName": "Roma City FC" },
+      { "season": "2021/22", "clubName": "FC Magpies" }
     ]
   },
   "sources": [

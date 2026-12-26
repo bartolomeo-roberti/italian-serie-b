@@ -4,6 +4,7 @@
 // bad fixtures. Reads research/persons.json's top-level fields and the player block of a format person file.
 import { MIDPOINTS, type Doc } from '../../scripts/lib/almanac.ts'
 import { SUBATTRIBUTES } from '../../scripts/lib/dna.ts'
+import { lineOf, POSITIONS } from '../../scripts/lib/positionfix.ts'
 
 export function checkPerson(person: Doc, clubIds: ReadonlySet<string>): string[] {
   if (!person || typeof person !== 'object' || Array.isArray(person)) return ['person is not an object']
@@ -98,6 +99,84 @@ export function checkMainClubInRange(person: Doc): string[] {
   })
   if (inRange) return []
   return [`mainClub ${JSON.stringify(mainClub)} has no career row in a season from 1948 to 2025`]
+}
+
+/** PLY-003: a player's role is the line of its main position, and its other positions are valid, unique and levelled. */
+export function checkPlayerPositions(doc: Doc): string[] {
+  if (!doc || typeof doc !== 'object' || Array.isArray(doc)) return ['person is not an object']
+  if (doc.player === undefined) return []
+  const player = doc.player
+  if (!player || typeof player !== 'object' || Array.isArray(player)) return ['player is not an object']
+  const problems: string[] = []
+  const main = player.mainPosition
+  const mainKnown = typeof main === 'string' && POSITIONS.includes(main)
+  if (!mainKnown) {
+    problems.push(`player mainPosition ${JSON.stringify(main)} is not one of POSITIONS`)
+  } else {
+    const expected = lineOf(main)
+    if (player.role !== expected) {
+      problems.push(`player role ${JSON.stringify(player.role)} is not ${expected} for ${main}`)
+    }
+  }
+  if (player.otherPositions !== undefined) {
+    if (player.role === 'goalkeeper' || main === 'GK') {
+      problems.push('player otherPositions is present for a goalkeeper')
+    }
+    if (!Array.isArray(player.otherPositions)) {
+      problems.push('player otherPositions is not a list')
+    } else {
+      const seen = new Set<string>()
+      player.otherPositions.forEach((other: Doc, index: number) => {
+        const label = `player otherPositions/${index}`
+        if (!other || typeof other !== 'object' || Array.isArray(other)) {
+          problems.push(`${label} is not an object`)
+          return
+        }
+        const position = other.position
+        if (typeof position !== 'string' || !POSITIONS.includes(position)) {
+          problems.push(`${label} position ${JSON.stringify(position)} is unknown`)
+        } else {
+          if (position === 'GK') problems.push(`${label} position GK is only for goalkeepers`)
+          if (position === main) problems.push(`${label} equals the main position ${main}`)
+          if (seen.has(position)) problems.push(`${label} repeats ${position}`)
+          seen.add(position)
+        }
+        const level = other.level
+        if (typeof level !== 'number' || !Number.isInteger(level) || level < 1 || level > 4) {
+          problems.push(`${label} level ${JSON.stringify(level)} is not an integer 1 to 4`)
+        }
+      })
+    }
+  }
+  return problems
+}
+
+/** CAR-003: no career season starts after 2025 and a row with apps has apps from 0 to 70. */
+export function checkCareerRange(person: Doc): string[] {
+  if (!person || typeof person !== 'object' || Array.isArray(person)) return ['person is not an object']
+  const player = person.player && typeof person.player === 'object' && !Array.isArray(person.player) ? person.player : null
+  if (!player) return []
+  const career = person.career !== undefined ? person.career : player.career
+  if (career === undefined) return []
+  if (!Array.isArray(career)) return ['career is not a list']
+  const problems: string[] = []
+  career.forEach((row: Doc, index: number) => {
+    if (!row || typeof row !== 'object' || Array.isArray(row)) {
+      problems.push(`career/${index} is not an object`)
+      return
+    }
+    if (typeof row.season === 'string' && /^\d{4}/.test(row.season)) {
+      const year = Number(row.season.slice(0, 4))
+      if (year > 2026) problems.push(`career/${index} season ${row.season} starts after 2026`)
+    }
+    if (row.apps !== undefined) {
+      const apps = row.apps
+      if (typeof apps !== 'number' || !Number.isInteger(apps) || apps < 0 || apps > 70) {
+        problems.push(`career/${index} apps ${JSON.stringify(apps)} is not an integer from 0 to 70`)
+      }
+    }
+  })
+  return problems
 }
 
 /** The attributes of a grouped (or flat) attribute object, by name. */

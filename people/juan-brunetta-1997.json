@@ -6,19 +6,26 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CDM", "level": 2 },
+      { "position": "LMF", "level": 2 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2019,
+    "stature": 156,
+    "primeYear": 2023,
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 156,
-        "longShots": 194,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 213,
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 194,
         "heading": 80,
         "tackling": 80,
         "sliding": 118
@@ -31,15 +38,15 @@
         "strength": 118,
         "stamina": 156,
         "elevation": 118,
-        "reactions": 175,
-        "flexibility": 175,
-        "robustness": 137
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
+        "composure": 194,
+        "workRate": 137,
         "leadership": 137,
-        "flair": 213,
+        "flair": 194,
         "determination": 175,
         "aggression": 118,
         "bravery": 137,
@@ -49,13 +56,13 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 175,
-        "vision": 194,
+        "vision": 213,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 137,
         "gameManagement": 137
       },
@@ -74,19 +81,28 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2016/17", "clubName": "Arsenal FC", "apps": 23, "goals": 4 },
+      { "season": "2017/18", "clubName": "Club Atlético Belgrano", "apps": 13, "goals": 1 },
+      { "season": "2018/19", "clubName": "Club Atlético Belgrano", "apps": 21, "goals": 2 },
       { "season": "2019/20", "clubName": "Godoy Cruz Antonio Tomba", "apps": 19, "goals": 6 },
-      { "season": "2021/22", "club": "parma-1913", "apps": 25, "goals": 1 }
+      { "season": "2020/21", "club": "parma-1913" },
+      { "season": "2021/22", "club": "parma-1913", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "clubName": "Santos Laguna" },
+      { "season": "2023/24", "clubName": "Santos Laguna" },
+      { "season": "2023/24", "clubName": "Tigres UANL" },
+      { "season": "2024/25", "clubName": "Tigres UANL" },
+      { "season": "2025/26", "clubName": "Tigres UANL" }
     ]
   },
   "sources": [

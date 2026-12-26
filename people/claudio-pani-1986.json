@@ -7,56 +7,56 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2009,
+    "stature": 99,
+    "primeYear": 2008,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
+        "finishing": 61,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
         "heading": 80,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
         "balance": 137,
         "strength": 118,
-        "stamina": 213,
-        "elevation": 99,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 118,
-        "flair": 99,
+        "flair": 118,
         "determination": 175,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
-        "marking": 137,
+        "marking": 80,
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 137,
-        "decisions": 156,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 213,
+        "gameReading": 137,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "naturalFitness": 156,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -99,7 +99,12 @@
       { "season": "2013/14", "club": "piacenza-1919" },
       { "season": "2014/15", "club": "savona-fbc-1907" },
       { "season": "2014/15", "club": "campobasso-fc-1919" },
-      { "season": "2015/16", "clubName": "Valletta F.C." }
+      { "season": "2015/16", "clubName": "Valletta F.C.", "apps": 27, "goals": 1 },
+      { "season": "2016/17", "clubName": "Valletta FC", "apps": 26, "goals": 0 },
+      { "season": "2017/18", "clubName": "Valletta FC", "apps": 12, "goals": 1 },
+      { "season": "2018/19", "clubName": "Sliema Wanderers", "apps": 17, "goals": 1 },
+      { "season": "2019/20", "clubName": "Sliema Wanderers", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "clubName": "Costa Orientale Sarda" }
     ]
   },
   "sources": [

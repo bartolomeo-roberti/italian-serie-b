@@ -12,51 +12,51 @@
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 118,
         "dribbling": 80,
         "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "longShots": 80,
+        "shortPassing": 99,
+        "longPassing": 118,
         "crossing": 80,
-        "heading": 213,
+        "heading": 194,
         "tackling": 213,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
-        "strength": 194,
-        "stamina": 175,
+        "strength": 175,
+        "stamina": 156,
         "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 61,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
-        "offTheBall": 80,
+        "marking": 213,
+        "offTheBall": 99,
         "anticipation": 175,
         "vision": 99,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -93,7 +93,7 @@
       { "season": "1983/84", "clubName": "G.S.D. Rosignano Sei Rose" },
       { "season": "1984/85", "clubName": "G.S.D. Rosignano Sei Rose" },
       { "season": "1985/86", "clubName": "Cuoiovaldarno R.F.C." },
-      { "season": "1986/87", "clubName": "Cuoiovaldarno R.F.C." },
+      { "season": "1986/87", "clubName": "Cuoiovaldarno R.F.C.", "apps": 33, "goals": 1 },
       { "season": "1987/88", "club": "associazione-calcio-riunite-messina-1947", "apps": 24, "goals": 1 },
       { "season": "1988/89", "club": "associazione-calcio-riunite-messina-1947", "apps": 29, "goals": 0 },
       { "season": "1989/90", "club": "associazione-calcio-riunite-messina-1947", "apps": 33, "goals": 1 },
@@ -101,8 +101,8 @@
       { "season": "1991/92", "club": "us-livorno-1915-1915" },
       { "season": "1992/93", "club": "us-livorno-1915-1915" },
       { "season": "1993/94", "club": "us-livorno-1915-1915", "apps": 26, "goals": 1 },
-      { "season": "1994/95", "clubName": "A.S.D. Cecina" },
-      { "season": "1995/96", "clubName": "A.S.D. Cecina" }
+      { "season": "1994/95", "clubName": "A.S.D. Cecina", "apps": 27, "goals": 3 },
+      { "season": "1995/96", "clubName": "A.S.D. Cecina", "apps": 26, "goals": 0 }
     ]
   },
   "sources": [

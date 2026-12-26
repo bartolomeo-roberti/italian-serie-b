@@ -7,20 +7,20 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2023,
+    "stature": 137,
+    "primeYear": 2025,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 137,
         "finishing": 80,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 99,
-        "heading": 118,
-        "tackling": 194,
+        "crossing": 118,
+        "heading": 80,
+        "tackling": 213,
         "sliding": 175
       },
       "physical": {
@@ -33,16 +33,16 @@
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 118,
         "flair": 118,
-        "determination": 213,
-        "aggression": 175,
-        "bravery": 175,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 156
@@ -56,7 +56,7 @@
         "decisions": 137,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -75,7 +75,7 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 156,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -85,10 +85,17 @@
       }
     },
     "career": [
+      { "season": "2017/18", "clubName": "Stabæk Fotball" },
+      { "season": "2017/18", "clubName": "Stabæk Fotball II", "apps": 20, "goals": 1 },
       { "season": "2018/19", "clubName": "Stabæk Fotball", "apps": 14, "goals": 1 },
       { "season": "2019/20", "clubName": "Stabæk Fotball" },
       { "season": "2020/21", "club": "u-c-sampdoria-1946", "apps": 6, "goals": 0 },
-      { "season": "2023/24", "club": "u-c-sampdoria-1946", "apps": 18, "goals": 0 }
+      { "season": "2021/22", "club": "u-c-sampdoria-1946", "apps": 19, "goals": 0 },
+      { "season": "2022/23", "club": "lecce-1908", "apps": 21, "goals": 0 },
+      { "season": "2023/24", "club": "u-c-sampdoria-1946", "apps": 18, "goals": 0 },
+      { "season": "2024/25", "clubName": "FC Midtjylland", "apps": 12, "goals": 0 },
+      { "season": "2024/25", "clubName": "Viking FK", "apps": 27, "goals": 3 },
+      { "season": "2025/26", "clubName": "Viking FK", "apps": 26, "goals": 6 }
     ]
   },
   "sources": [

@@ -14,6 +14,12 @@
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 2 },
+      { "position": "RFW", "level": 1 },
+      { "position": "LAM", "level": 2 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 2021,
@@ -21,50 +27,50 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
+        "dribbling": 194,
         "finishing": 194,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 194,
-        "tackling": 42,
-        "sliding": 42
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 137,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 194,
-        "agility": 156,
-        "balance": 156,
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 175,
+        "balance": 175,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 194,
-        "reactions": 194,
-        "flexibility": 137,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
+        "composure": 156,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 156,
+        "flair": 175,
         "determination": 175,
-        "aggression": 118,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 42,
-        "offTheBall": 213,
+        "marking": 118,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 99,
         "decisions": 137,
         "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -80,19 +86,20 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2013/14", "clubName": "USD Lavagnese 1919" },
       { "season": "2014/15", "club": "spezia-calcio-1906" },
       { "season": "2015/16", "club": "roma-1927", "apps": 6, "goals": 2 },
       { "season": "2016/17", "club": "roma-1927" },
@@ -104,7 +111,7 @@
       { "season": "2019/20", "clubName": "FK Partizan" },
       { "season": "2019/20", "club": "a-c-perugia-calcio-1905" },
       { "season": "2020/21", "clubName": "Unión Deportiva Almería" },
-      { "season": "2021/22", "clubName": "Unión Deportiva Almería" },
+      { "season": "2021/22", "clubName": "Unión Deportiva Almería", "apps": 36, "goals": 18 },
       { "season": "2022/23", "clubName": "Real Sociedad" },
       { "season": "2023/24", "clubName": "Real Sociedad", "apps": 26, "goals": 3 },
       { "season": "2024/25", "clubName": "Real Sociedad" },

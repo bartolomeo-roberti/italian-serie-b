@@ -5,7 +5,10 @@
   "appearance": { "height": 180 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 99,
     "primeYear": 2010,
@@ -14,33 +17,33 @@
       "technical": {
         "ballControl": 175,
         "dribbling": 175,
-        "finishing": 118,
-        "longShots": 137,
+        "finishing": 80,
+        "longShots": 118,
         "shortPassing": 213,
         "longPassing": 194,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 118,
+        "heading": 80,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 137,
-        "balance": 137,
-        "strength": 80,
-        "stamina": 118,
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 156,
+        "strength": 118,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 118
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 118,
-        "leadership": 118,
+        "workRate": 137,
+        "leadership": 137,
         "flair": 213,
-        "determination": 137,
+        "determination": 156,
         "aggression": 118,
         "bravery": 118,
         "stability": 137,
@@ -50,11 +53,11 @@
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 213,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 137,
         "gameManagement": 137
@@ -72,11 +75,11 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
@@ -85,6 +88,7 @@
       }
     },
     "career": [
+      { "season": "2005/06", "clubName": "CA Tiro Federal Argentino (Rosario)" },
       { "season": "2006/07", "clubName": "Tiro Federal" },
       { "season": "2007/08", "clubName": "A.C. Sangiustese" },
       { "season": "2008/09", "club": "lr-vicenza-1902" },

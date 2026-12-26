@@ -6,51 +6,56 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RAM", "level": 3 },
+      { "position": "RMF", "level": 2 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 1997,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 156,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 156,
+        "crossing": 194,
         "heading": 118,
-        "tackling": 80,
+        "tackling": 61,
         "sliding": 80
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
-        "balance": 156,
+        "balance": 175,
         "strength": 118,
         "stamina": 175,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 194,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 213,
         "determination": 175,
-        "aggression": 99,
-        "bravery": 118,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
-        "offTheBall": 175,
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 194,
         "anticipation": 156,
         "vision": 156,
         "decisions": 137,
@@ -72,24 +77,24 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1987/88", "clubName": "Internapoli F.C." },
       { "season": "1987/88", "clubName": "S.S.D. Puteolana 1902 Internapoli" },
       { "season": "1988/89", "club": "empoli-fc-1920" },
-      { "season": "1989/90", "clubName": "SS Turris Calcio" },
-      { "season": "1990/91", "clubName": "SS Turris Calcio" },
+      { "season": "1989/90", "clubName": "SS Turris Calcio", "apps": 27, "goals": 0 },
+      { "season": "1990/91", "clubName": "SS Turris Calcio", "apps": 31, "goals": 5 },
       { "season": "1991/92", "club": "empoli-fc-1920", "apps": 31, "goals": 10 },
       { "season": "1992/93", "club": "ac-cesena", "apps": 34, "goals": 3 },
       { "season": "1993/94", "club": "ssc-bari-1908", "apps": 36, "goals": 6 },
@@ -112,6 +117,8 @@
   },
   "coach": {
     "stature": 99,
+    "formation": "4-3-3",
+    "otherFormations": ["4-4-2"],
     "spells": [
       { "team": "asd-lanciano-calcio-1920", "from": 2012, "to": 2013 },
       { "team": "ssc-bari-1908", "from": 2013, "to": 2014 },

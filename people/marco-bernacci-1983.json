@@ -7,12 +7,12 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2007,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 118,
         "dribbling": 99,
         "finishing": 213,
         "longShots": 156,
@@ -24,23 +24,23 @@
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 175,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
+        "composure": 194,
         "workRate": 156,
         "leadership": 137,
-        "flair": 137,
-        "determination": 194,
+        "flair": 118,
+        "determination": 175,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
@@ -48,13 +48,13 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 118,
         "offTheBall": 213,
-        "anticipation": 194,
+        "anticipation": 175,
         "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 137,
         "gameManagement": 137
@@ -76,11 +76,11 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },
@@ -99,9 +99,12 @@
       { "season": "2011/12", "club": "modena-f-c-1912" },
       { "season": "2012/13", "club": "us-livorno-1915-1915" },
       { "season": "2012/13", "clubName": "A.C. Bellaria Igea Marina" },
-      { "season": "2013/14", "clubName": "Forlì F.C." },
-      { "season": "2014/15", "clubName": "A.C. Bellaria Igea Marina" },
-      { "season": "2015/16", "clubName": "A.P.D. Ribelle 1927" }
+      { "season": "2013/14", "clubName": "Forlì F.C.", "apps": 18, "goals": 3 },
+      { "season": "2014/15", "clubName": "A.C. Bellaria Igea Marina", "apps": 26, "goals": 10 },
+      { "season": "2015/16", "clubName": "A.P.D. Ribelle 1927", "apps": 30, "goals": 11 },
+      { "season": "2016/17", "clubName": "Calcio Del Duca Ribelle" },
+      { "season": "2017/18", "clubName": "Tre Fiori FC", "apps": 19, "goals": 15 },
+      { "season": "2020/21", "clubName": "AC Libertas", "apps": 14, "goals": 8 }
     ]
   },
   "sources": [

@@ -5,7 +5,7 @@
   "appearance": { "height": 175 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 156,
     "primeYear": 1970,
@@ -110,6 +110,8 @@
   },
   "coach": {
     "stature": 137,
+    "formation": "4-5-1",
+    "otherFormations": ["4-4-2", "4-3-2-1", "4-3-3"],
     "spells": [
       { "team": "asd-nocerina-1910", "from": 1978, "to": 1979 },
       { "team": "lecce-1908", "from": 1979, "to": 1981 },

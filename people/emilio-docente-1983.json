@@ -7,40 +7,40 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2006,
+    "stature": 99,
+    "primeYear": 2007,
     "mainClub": "rimini-fc-1912",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 156,
-        "longShots": 118,
+        "dribbling": 137,
+        "finishing": 213,
+        "longShots": 137,
         "shortPassing": 99,
         "longPassing": 80,
-        "crossing": 118,
-        "heading": 80,
-        "tackling": 80,
-        "sliding": 80
+        "crossing": 99,
+        "heading": 137,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 137,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 99,
+        "strength": 118,
+        "stamina": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
-        "leadership": 99,
-        "flair": 156,
-        "determination": 156,
+        "workRate": 99,
+        "leadership": 80,
+        "flair": 137,
+        "determination": 213,
         "aggression": 118,
         "bravery": 137,
         "stability": 118,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 80,
-        "offTheBall": 194,
-        "anticipation": 156,
-        "vision": 118,
+        "positioning": 137,
+        "marking": 23,
+        "offTheBall": 213,
+        "anticipation": 175,
+        "vision": 99,
         "decisions": 118,
-        "communication": 118,
+        "communication": 99,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,21 +72,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 118,
+        "consistency": 99,
         "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "1999/00", "clubName": "Terranova Gela" },
       { "season": "2000/01", "clubName": "Società Calcistica Gela" },
-      { "season": "2001/02", "clubName": "Società Calcistica Gela" },
+      { "season": "2001/02", "clubName": "Società Calcistica Gela", "apps": 15, "goals": 1 },
       { "season": "2002/03", "club": "a-c-r-messina-1900", "apps": 8, "goals": 1 },
       { "season": "2003/04", "club": "a-c-r-messina-1900" },
       { "season": "2003/04", "club": "rimini-fc-1912", "apps": 32, "goals": 7 },
@@ -103,7 +104,13 @@
       { "season": "2011/12", "club": "ternana-calcio-1925", "apps": 29, "goals": 1 },
       { "season": "2012/13", "club": "fc-trapani-1905-1905", "apps": 16, "goals": 3 },
       { "season": "2013/14", "clubName": "Forlì F.C." },
-      { "season": "2015/16", "clubName": "U.S.D. Calcio Delta Porto Tolle" }
+      { "season": "2014/15", "clubName": "Forlì FC", "apps": 28, "goals": 10 },
+      { "season": "2015/16", "clubName": "U.S.D. Calcio Delta Porto Tolle", "apps": 13, "goals": 2 },
+      { "season": "2016/17", "clubName": "La Fiorita 1967" },
+      { "season": "2020/21", "clubName": "Cattolica Calcio 1923" },
+      { "season": "2021/22", "clubName": "Cattolica Calcio 1923" },
+      { "season": "2021/22", "clubName": "SS Folgore/Falciano" },
+      { "season": "2022/23", "clubName": "SS Cosmos" }
     ]
   },
   "sources": [

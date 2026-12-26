@@ -13,13 +13,13 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 118,
-        "longShots": 99,
+        "dribbling": 80,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
-        "heading": 213,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
@@ -32,23 +32,23 @@
         "stamina": 175,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 194
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
         "leadership": 156,
         "flair": 118,
-        "determination": 194,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 137
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
         "offTheBall": 118,
         "anticipation": 175,
@@ -76,7 +76,7 @@
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 194,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
@@ -88,7 +88,7 @@
       { "season": "1967/68", "clubName": "Conegliano Calcio" },
       { "season": "1968/69", "club": "varese-calcio-1910" },
       { "season": "1969/70", "club": "varese-calcio-1910" },
-      { "season": "1970/71", "clubName": "A.S.D.C. Verbania" },
+      { "season": "1970/71", "clubName": "A.S.D.C. Verbania", "apps": 33, "goals": 0 },
       { "season": "1971/72", "club": "varese-calcio-1910", "apps": 16, "goals": 0 },
       { "season": "1972/73", "club": "varese-calcio-1910", "apps": 33, "goals": 0 },
       { "season": "1973/74", "club": "varese-calcio-1910", "apps": 37, "goals": 1 },
@@ -96,7 +96,7 @@
       { "season": "1975/76", "club": "bologna-1909", "apps": 12, "goals": 0 },
       { "season": "1976/77", "club": "bologna-1909", "apps": 16, "goals": 1 },
       { "season": "1977/78", "club": "bologna-1909", "apps": 9, "goals": 0 },
-      { "season": "1978/79", "club": "genoa-cfc-1893" }
+      { "season": "1978/79", "club": "genoa-cfc-1893", "apps": 24, "goals": 0 }
     ]
   },
   "sources": [

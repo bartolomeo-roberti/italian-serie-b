@@ -6,18 +6,18 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 1948,
     "mainClub": "taranto-sport-1927",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 99,
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 137,
         "longShots": 156,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 118,
         "heading": 213,
         "tackling": 194,
         "sliding": 175
@@ -25,38 +25,38 @@
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 80,
-        "balance": 156,
-        "strength": 175,
-        "stamina": 156,
+        "agility": 99,
+        "balance": 137,
+        "strength": 194,
+        "stamina": 175,
         "elevation": 194,
-        "reactions": 137,
-        "flexibility": 99,
-        "robustness": 137
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 175,
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 118,
+        "determination": 194,
         "aggression": 175,
         "bravery": 213,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 99
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 175,
+        "positioning": 194,
+        "marking": 194,
         "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 99,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -71,27 +71,29 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1942/43", "clubName": "G.S.F. Giovanni Grion Pola" },
       { "season": "1945/46", "club": "brindisi-fc-1912" },
-      { "season": "1947/48", "club": "taranto-sport-1927" },
-      { "season": "1948/49", "club": "taranto-sport-1927" },
+      { "season": "1946/47", "clubName": "US Arsenaltaranto" },
+      { "season": "1947/48", "club": "taranto-sport-1927", "apps": 32, "goals": 4 },
+      { "season": "1948/49", "club": "taranto-sport-1927", "apps": 36, "goals": 3 },
       { "season": "1949/50", "club": "taranto-sport-1927", "apps": 36, "goals": 5 },
       { "season": "1950/51", "club": "taranto-sport-1927" },
-      { "season": "1951/52", "club": "taranto-sport-1927" },
-      { "season": "1952/53", "club": "taranto-sport-1927" }
+      { "season": "1951/52", "club": "taranto-sport-1927", "apps": 30, "goals": 7 },
+      { "season": "1952/53", "club": "taranto-sport-1927" },
+      { "season": "1959/60", "clubName": "Vigevano Calcio" }
     ]
   },
   "sources": [

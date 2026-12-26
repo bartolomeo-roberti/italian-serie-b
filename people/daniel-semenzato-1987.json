@@ -4,19 +4,19 @@
   "nationality": "ITA",
   "player": {
     "role": "defender",
-    "mainPosition": "LDF",
-    "foot": "left",
-    "stature": 118,
-    "primeYear": 2009,
+    "mainPosition": "RDF",
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 2019,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 137,
         "heading": 137,
         "tackling": 156,
@@ -26,7 +26,7 @@
         "pace": 137,
         "acceleration": 137,
         "agility": 118,
-        "balance": 118,
+        "balance": 137,
         "strength": 137,
         "stamina": 213,
         "elevation": 118,
@@ -37,8 +37,8 @@
       "mental": {
         "composure": 118,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 80,
+        "leadership": 137,
+        "flair": 99,
         "determination": 213,
         "aggression": 156,
         "bravery": 156,
@@ -47,16 +47,16 @@
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 99,
-        "anticipation": 118,
-        "vision": 99,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 118,
         "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,13 +78,13 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2006/07", "clubName": "Football Club Atletico Montichiari" },
+      { "season": "2006/07", "clubName": "Football Club Atletico Montichiari", "apps": 28, "goals": 0 },
       { "season": "2007/08", "club": "portogruaro-calcio-asd-1990", "apps": 1, "goals": 0 },
       { "season": "2008/09", "club": "venezia-1907", "apps": 26, "goals": 1 },
       { "season": "2009/10", "club": "frosinone-calcio-1928", "apps": 17, "goals": 0 },
@@ -94,7 +94,17 @@
       { "season": "2012/13", "club": "lecce-1908" },
       { "season": "2013/14", "clubName": "Bassano Virtus 55 S.T." },
       { "season": "2013/14", "club": "treviso-f-b-c-1993-1909" },
-      { "season": "2019/20", "club": "pordenone-fc-1920", "apps": 15, "goals": 0 }
+      { "season": "2014/15", "clubName": "FC Bassano", "apps": 30, "goals": 3 },
+      { "season": "2015/16", "clubName": "FC Bassano", "apps": 18, "goals": 0 },
+      { "season": "2016/17", "club": "pordenone-fc-1920", "apps": 35, "goals": 4 },
+      { "season": "2017/18", "club": "catania-1908", "apps": 26, "goals": 0 },
+      { "season": "2018/19", "club": "pordenone-fc-1920", "apps": 34, "goals": 2 },
+      { "season": "2019/20", "club": "pordenone-fc-1920", "apps": 15, "goals": 0 },
+      { "season": "2020/21", "club": "ssc-bari-1908", "apps": 29, "goals": 0 },
+      { "season": "2021/22", "clubName": "Vigor Campagnano GialloBlu" },
+      { "season": "2022/23", "clubName": "Vigor Campagnano GialloBlu", "apps": 25, "goals": 3 },
+      { "season": "2023/24", "clubName": "Luparense FC" },
+      { "season": "2024/25", "club": "asd-licata-calcio-1931" }
     ]
   },
   "sources": [

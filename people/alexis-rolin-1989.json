@@ -8,29 +8,29 @@
     "mainPosition": "CDF",
     "foot": "left",
     "stature": 118,
-    "primeYear": 2011,
+    "primeYear": 2012,
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 80,
         "heading": 213,
-        "tackling": 213,
-        "sliding": 175
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
+        "agility": 99,
         "balance": 137,
-        "strength": 213,
+        "strength": 156,
         "stamina": 137,
-        "elevation": 194,
+        "elevation": 213,
         "reactions": 137,
         "flexibility": 118,
         "robustness": 137
@@ -38,26 +38,26 @@
       "mental": {
         "composure": 137,
         "workRate": 137,
-        "leadership": 137,
-        "flair": 118,
+        "leadership": 118,
+        "flair": 61,
         "determination": 156,
         "aggression": 156,
-        "bravery": 175,
+        "bravery": 213,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 118,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 80,
+        "anticipation": 137,
+        "vision": 99,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,21 +75,30 @@
         "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "2010/11", "clubName": "Club Nacional", "apps": 3, "goals": 0 },
       { "season": "2011/12", "clubName": "Club Nacional de Football", "apps": 27, "goals": 3 },
       { "season": "2012/13", "club": "catania-1908", "apps": 11, "goals": 0 },
       { "season": "2013/14", "club": "catania-1908", "apps": 25, "goals": 0 },
       { "season": "2014/15", "club": "catania-1908" },
-      { "season": "2016/17", "clubName": "Club Olimpia" }
+      { "season": "2015/16", "clubName": "CA Boca Juniors", "apps": 3, "goals": 0 },
+      { "season": "2016/17", "clubName": "Club Olimpia" },
+      { "season": "2017/18", "clubName": "Club Nacional" },
+      { "season": "2018/19", "clubName": "Universidad de Concepción", "apps": 12, "goals": 0 },
+      { "season": "2019/20", "clubName": "CA Rentistas" },
+      { "season": "2020/21", "clubName": "Independiente Medellín", "apps": 8, "goals": 0 },
+      { "season": "2020/21", "clubName": "CA Rentistas", "apps": 13, "goals": 0 },
+      { "season": "2021/22", "clubName": "CA Rentistas" },
+      { "season": "2022/23", "clubName": "IA Potencia" }
     ]
   },
   "sources": [

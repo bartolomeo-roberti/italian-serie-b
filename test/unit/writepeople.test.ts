@@ -5,6 +5,7 @@ import assert from 'node:assert/strict'
 import { coachOnlyDoc, coachProfile, personDoc, siblingIdOf } from '../../scripts/write-people.ts'
 import { starsOf, type Doc } from '../../scripts/lib/almanac.ts'
 import { GK_CORE, gkKeepingForStature } from '../../scripts/lib/anchors.ts'
+import type { PositionFix } from '../../scripts/lib/positionfix.ts'
 
 function ratingOf(overrides: Doc = {}): Doc {
   return {
@@ -285,4 +286,145 @@ test('personDoc adds the coach profile after player only when given', () => {
 
   const withoutCoach = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']))
   assert.ok(!('coach' in withoutCoach))
+})
+
+test('coachProfile and coachOnlyDoc write the formations in order with the first as formation', () => {
+  const clubIds = new Set(['milan-1899', 'piacenza-1919'])
+  const spells = [
+    { team: 'milan-1899', from: 2011, to: 2013 },
+    { team: 'piacenza-1919', from: 2015, to: 2016 },
+  ]
+  const formations = ['4-3-3', '3-5-2', '4-4-2']
+  assert.deepEqual(coachProfile(coachOf(), coachRatingOf(), clubIds, formations), {
+    stature: 118,
+    formation: '4-3-3',
+    otherFormations: ['3-5-2', '4-4-2'],
+    spells,
+  })
+  const doc = coachOnlyDoc(coachOf({ player: false }), coachRatingOf(), clubIds, formations)
+  assert.deepEqual(doc.coach, {
+    stature: 118,
+    formation: '4-3-3',
+    otherFormations: ['3-5-2', '4-4-2'],
+    spells,
+  })
+})
+
+test('one formation gives formation and no otherFormations', () => {
+  const clubIds = new Set(['milan-1899', 'piacenza-1919'])
+  const profile = coachProfile(coachOf(), coachRatingOf(), clubIds, ['4-2-3-1'])
+  assert.deepEqual(profile, {
+    stature: 118,
+    formation: '4-2-3-1',
+    spells: [
+      { team: 'milan-1899', from: 2011, to: 2013 },
+      { team: 'piacenza-1919', from: 2015, to: 2016 },
+    ],
+  })
+  assert.ok(!('otherFormations' in profile))
+  const doc = coachOnlyDoc(coachOf({ player: false }), coachRatingOf(), clubIds, ['4-2-3-1'])
+  assert.equal(doc.coach.formation, '4-2-3-1')
+  assert.ok(!('otherFormations' in doc.coach))
+})
+
+test('coachProfile and coachOnlyDoc throw for an off-list or repeated formation', () => {
+  const clubIds = new Set(['milan-1899', 'piacenza-1919'])
+  for (const formations of [['9-9-9'], ['4-4-2', '4-4-2']]) {
+    for (const build of [
+      () => coachProfile(coachOf(), coachRatingOf(), clubIds, formations),
+      () => coachOnlyDoc(coachOf({ player: false }), coachRatingOf(), clubIds, formations),
+    ]) {
+      assert.throws(build, (error: unknown) => {
+        assert.ok(error instanceof Error)
+        assert.match(error.message, /abate-1986/)
+        assert.match(error.message, /formations/)
+        return true
+      })
+    }
+  }
+})
+
+test('no formations leaves coachProfile and coachOnlyDoc exactly as before', () => {
+  const clubIds = new Set(['milan-1899', 'piacenza-1919'])
+  const spells = [
+    { team: 'milan-1899', from: 2011, to: 2013 },
+    { team: 'piacenza-1919', from: 2015, to: 2016 },
+  ]
+  const expected = { stature: 118, spells }
+  for (const formations of [undefined, []]) {
+    const profile = coachProfile(coachOf(), coachRatingOf(), clubIds, formations)
+    assert.deepEqual(profile, expected)
+    assert.ok(!('formation' in profile))
+    assert.ok(!('otherFormations' in profile))
+    const doc = coachOnlyDoc(coachOf({ player: false }), coachRatingOf(), clubIds, formations)
+    assert.deepEqual(doc.coach, expected)
+    assert.ok(!('formation' in doc.coach))
+    assert.ok(!('otherFormations' in doc.coach))
+  }
+})
+
+test('personDoc applies a position fix over the rating main, role and other positions', () => {
+  const fix: PositionFix = {
+    mainPosition: 'CDM',
+    role: 'midfielder',
+    otherPositions: [
+      { position: 'CMF', level: 3 },
+      { position: 'CDF', level: 2 },
+    ],
+    methods: ['review'],
+  }
+  const doc = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']), undefined, fix)
+  assert.equal(doc.player.mainPosition, 'CDM')
+  assert.equal(doc.player.role, 'midfielder')
+  assert.deepEqual(doc.player.otherPositions, [
+    { position: 'CMF', level: 3 },
+    { position: 'CDF', level: 2 },
+  ])
+  // levelledAttributes still receives the person's original role
+  assert.deepEqual(doc.player.attributes, ratingOf().attributes)
+})
+
+test('personDoc omits otherPositions when the fix has none and leaves the doc as before without a fix', () => {
+  for (const otherPositions of [undefined, []]) {
+    const fix: PositionFix = { mainPosition: 'CDM', role: 'midfielder', methods: ['review'] }
+    if (otherPositions) fix.otherPositions = otherPositions
+    const doc = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']), undefined, fix)
+    assert.equal(doc.player.mainPosition, 'CDM')
+    assert.equal(doc.player.role, 'midfielder')
+    assert.ok(!('otherPositions' in doc.player))
+  }
+  const plain = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']))
+  assert.equal(plain.player.mainPosition, ratingOf().mainPosition)
+  assert.equal(plain.player.role, 'defender')
+  assert.ok(!('otherPositions' in plain.player))
+  const withNull = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']), undefined, null)
+  assert.deepEqual(withNull, plain)
+})
+
+test('personDoc throws for a position fix on a goalkeeper person or a goalkeeper main', () => {
+  const fix: PositionFix = { mainPosition: 'CDM', role: 'midfielder', methods: ['review'] }
+  const clubIds = new Set(['milan-1899'])
+  const cases: Doc[][] = [
+    [personOf({ role: 'goalkeeper' }), ratingOf({ mainPosition: 'CDF' })],
+    [personOf(), ratingOf({ mainPosition: 'GK' })],
+    [personOf({ role: 'goalkeeper' }), ratingOf({ mainPosition: 'GK' })],
+  ]
+  for (const [person, rating] of cases) {
+    assert.throws(
+      () => personDoc(person, rating, null, clubIds, undefined, fix),
+      (error: unknown) => {
+        assert.ok(error instanceof Error)
+        assert.equal(error.message, 'person abate-1986: position fix on a goalkeeper')
+        return true
+      },
+    )
+  }
+})
+
+test('personDoc sets the role to the line of the rated main position when there is no position fix', () => {
+  const person = { id: 'ada-1990', name: { known: 'Ada' }, role: 'forward', mainClub: 'club-a', career: [] }
+  const rating = { mainPosition: 'CAM', foot: 'right', stature: 80, primeYear: 2015, attributes: {} }
+  const doc = personDoc(person, rating, null)
+  assert.equal(doc.player.mainPosition, 'CAM')
+  assert.equal(doc.player.role, 'midfielder')
 })

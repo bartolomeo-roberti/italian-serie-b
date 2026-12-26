@@ -4,8 +4,11 @@
   "nationality": "FRA",
   "appearance": { "height": 185 },
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2012,

@@ -8,18 +8,18 @@
     "mainPosition": "CDM",
     "foot": "left",
     "stature": 156,
-    "primeYear": 2017,
+    "primeYear": 2024,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 137,
+        "dribbling": 118,
         "finishing": 99,
         "longShots": 137,
         "shortPassing": 213,
         "longPassing": 213,
-        "crossing": 156,
-        "heading": 118,
+        "crossing": 137,
+        "heading": 99,
         "tackling": 175,
         "sliding": 156
       },
@@ -27,23 +27,23 @@
         "pace": 99,
         "acceleration": 99,
         "agility": 137,
-        "balance": 175,
-        "strength": 156,
+        "balance": 156,
+        "strength": 137,
         "stamina": 194,
-        "elevation": 118,
-        "reactions": 175,
+        "elevation": 99,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 156,
         "flair": 118,
-        "determination": 194,
-        "aggression": 156,
+        "determination": 175,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 175,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
       },
@@ -52,11 +52,11 @@
         "marking": 156,
         "offTheBall": 118,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
+        "vision": 213,
+        "decisions": 194,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 213,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -89,7 +89,14 @@
       { "season": "2016/17", "club": "fc-trapani-1905-1905", "apps": 30, "goals": 0 },
       { "season": "2017/18", "club": "a-c-perugia-calcio-1905", "apps": 34, "goals": 1 },
       { "season": "2018/19", "club": "hellas-verona-1903", "apps": 21, "goals": 1 },
-      { "season": "2023/24", "clubName": "Real Oviedo", "apps": 37, "goals": 3 }
+      { "season": "2019/20", "clubName": "Sint-Truidense VV" },
+      { "season": "2020/21", "clubName": "Club León FC" },
+      { "season": "2020/21", "clubName": "Sint-Truidense VV" },
+      { "season": "2021/22", "clubName": "Club León FC" },
+      { "season": "2022/23", "clubName": "FC Famalicão", "apps": 33, "goals": 3 },
+      { "season": "2023/24", "clubName": "Real Oviedo", "apps": 37, "goals": 3 },
+      { "season": "2024/25", "clubName": "Real Oviedo", "apps": 39, "goals": 4 },
+      { "season": "2025/26", "clubName": "Real Oviedo", "apps": 32, "goals": 0 }
     ]
   },
   "sources": [

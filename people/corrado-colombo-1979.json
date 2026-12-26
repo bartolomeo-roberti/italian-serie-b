@@ -13,9 +13,9 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
+        "dribbling": 118,
         "finishing": 99,
-        "longShots": 80,
+        "longShots": 99,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
@@ -29,21 +29,21 @@
         "agility": 118,
         "balance": 156,
         "strength": 213,
-        "stamina": 194,
-        "elevation": 194,
+        "stamina": 175,
+        "elevation": 213,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
+        "composure": 99,
+        "workRate": 194,
         "leadership": 137,
         "flair": 118,
         "determination": 175,
-        "aggression": 175,
+        "aggression": 156,
         "bravery": 194,
-        "stability": 156,
+        "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
       },
@@ -51,12 +51,12 @@
         "positioning": 156,
         "marking": 118,
         "offTheBall": 156,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 137,
         "gameReading": 118,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,14 +72,14 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 156,
         "bigGameTemperament": 118
       }
@@ -107,9 +107,12 @@
       { "season": "2010/11", "club": "spezia-calcio-1906", "apps": 27, "goals": 3 },
       { "season": "2011/12", "clubName": "AC Tuttocuoio 1957 San Miniato SSD" },
       { "season": "2011/12", "club": "pistoiese-fc-1921" },
-      { "season": "2012/13", "clubName": "AC Tuttocuoio 1957 San Miniato SSD" },
-      { "season": "2013/14", "clubName": "AC Tuttocuoio 1957 San Miniato SSD" },
-      { "season": "2014/15", "clubName": "AC Tuttocuoio 1957 San Miniato SSD" }
+      { "season": "2012/13", "clubName": "AC Tuttocuoio 1957 San Miniato SSD", "apps": 27, "goals": 18 },
+      { "season": "2013/14", "clubName": "AC Tuttocuoio 1957 San Miniato SSD", "apps": 12, "goals": 4 },
+      { "season": "2014/15", "clubName": "AC Tuttocuoio 1957 San Miniato SSD", "apps": 31, "goals": 12 },
+      { "season": "2015/16", "club": "pistoiese-fc-1921" },
+      { "season": "2015/16", "clubName": "AC Tuttocuoio" },
+      { "season": "2016/17", "club": "pistoiese-fc-1921", "apps": 31, "goals": 9 }
     ]
   },
   "sources": [

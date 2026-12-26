@@ -5,59 +5,59 @@
   "appearance": { "height": 184 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2004,
+    "primeYear": 1999,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
         "heading": 137,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 137,
         "strength": 156,
-        "stamina": 213,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
-        "leadership": 175,
+        "composure": 118,
+        "workRate": 194,
+        "leadership": 137,
         "flair": 99,
-        "determination": 213,
+        "determination": 156,
         "aggression": 156,
         "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 137,
-        "offTheBall": 137,
+        "offTheBall": 118,
         "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -92,12 +92,12 @@
       { "season": "1997/98", "club": "a-c-perugia-calcio-1905", "apps": 10, "goals": 0 },
       { "season": "1998/99", "club": "fidelis-andria-2018-1920", "apps": 25, "goals": 2 },
       { "season": "1999/00", "club": "fidelis-andria-2018-1920", "apps": 20, "goals": 2 },
-      { "season": "2000/01", "clubName": "U.S. Viterbese 1908" },
+      { "season": "2000/01", "clubName": "U.S. Viterbese 1908", "apps": 26, "goals": 6 },
       { "season": "2001/02", "clubName": "L'Aquila Calcio 1927", "apps": 28, "goals": 4 },
       { "season": "2002/03", "clubName": "L'Aquila Calcio 1927", "apps": 30, "goals": 5 },
       { "season": "2003/04", "club": "pescara-1936", "apps": 22, "goals": 4 },
       { "season": "2004/05", "club": "pescara-1936", "apps": 26, "goals": 4 },
-      { "season": "2005/06", "clubName": "Atletico Roma F.C." },
+      { "season": "2005/06", "clubName": "Atletico Roma F.C.", "apps": 21, "goals": 2 },
       { "season": "2006/07", "clubName": "Atletico Roma F.C." }
     ]
   },

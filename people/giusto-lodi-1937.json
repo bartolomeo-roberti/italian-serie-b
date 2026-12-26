@@ -6,9 +6,12 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
-    "primeYear": 1966,
+    "primeYear": 1963,
     "mainClub": "potenza-calcio",
     "attributes": {
       "technical": {
@@ -19,44 +22,44 @@
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 137,
-        "tackling": 80,
-        "sliding": 80
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
+        "pace": 156,
         "acceleration": 156,
         "agility": 175,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 118,
-        "reactions": 194,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 156,
-        "leadership": 156,
-        "flair": 194,
+        "leadership": 137,
+        "flair": 213,
         "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 99,
+        "positioning": 175,
         "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -73,35 +76,35 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1955/56", "clubName": "F.C. Bolzano 1996" },
       { "season": "1956/57", "clubName": "F.C. Bolzano 1996" },
-      { "season": "1957/58", "clubName": "Vicenza Calcio" },
+      { "season": "1957/58", "clubName": "Vicenza Calcio", "apps": 1, "goals": 0 },
       { "season": "1958/59", "clubName": "Forlì F.C." },
-      { "season": "1959/60", "clubName": "Forlì F.C." },
-      { "season": "1960/61", "club": "us-livorno-1915-1915" },
-      { "season": "1961/62", "club": "us-livorno-1915-1915" },
-      { "season": "1962/63", "club": "potenza-calcio" },
+      { "season": "1959/60", "clubName": "Forlì F.C.", "apps": 1, "goals": 1 },
+      { "season": "1960/61", "club": "us-livorno-1915-1915", "apps": 24, "goals": 7 },
+      { "season": "1961/62", "club": "us-livorno-1915-1915", "apps": 14, "goals": 3 },
+      { "season": "1962/63", "club": "potenza-calcio", "apps": 34, "goals": 11 },
       { "season": "1963/64", "club": "potenza-calcio", "apps": 35, "goals": 4 },
       { "season": "1964/65", "club": "brescia-1911", "apps": 26, "goals": 3 },
       { "season": "1965/66", "club": "potenza-calcio", "apps": 33, "goals": 7 },
       { "season": "1966/67", "club": "genoa-cfc-1893", "apps": 21, "goals": 6 },
-      { "season": "1967/68", "club": "cosenza-calcio-1914" },
-      { "season": "1968/69", "club": "cosenza-calcio-1914" },
-      { "season": "1969/70", "club": "cosenza-calcio-1914" },
-      { "season": "1970/71", "club": "cosenza-calcio-1914" },
-      { "season": "1971/72", "club": "cosenza-calcio-1914" }
+      { "season": "1967/68", "club": "cosenza-calcio-1914", "apps": 30, "goals": 3 },
+      { "season": "1968/69", "club": "cosenza-calcio-1914", "apps": 34, "goals": 5 },
+      { "season": "1969/70", "club": "cosenza-calcio-1914", "apps": 10, "goals": 5 },
+      { "season": "1970/71", "club": "cosenza-calcio-1914", "apps": 33, "goals": 8 },
+      { "season": "1971/72", "club": "cosenza-calcio-1914", "apps": 11, "goals": 0 }
     ]
   },
   "sources": [

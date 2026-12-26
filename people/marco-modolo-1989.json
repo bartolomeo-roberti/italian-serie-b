@@ -6,58 +6,58 @@
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
-    "foot": "left",
+    "foot": "right",
     "stature": 156,
-    "primeYear": 2019,
+    "primeYear": 2020,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 99,
-        "longShots": 80,
+        "dribbling": 99,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 99,
-        "heading": 175,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 118,
+        "heading": 213,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 80,
-        "balance": 118,
-        "strength": 175,
-        "stamina": 137,
-        "elevation": 156,
-        "reactions": 137,
-        "flexibility": 99,
-        "robustness": 137
+        "agility": 118,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 194
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 213,
-        "flair": 80,
+        "flair": 118,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 99,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 156,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -95,10 +95,12 @@
       { "season": "2014/15", "club": "ac-carpi-1909", "apps": 3, "goals": 0 },
       { "season": "2015/16", "club": "ac-carpi-1909" },
       { "season": "2015/16", "club": "venezia-1907", "apps": 29, "goals": 4 },
+      { "season": "2016/17", "club": "venezia-1907", "apps": 34, "goals": 5 },
       { "season": "2017/18", "club": "venezia-1907", "apps": 36, "goals": 3 },
       { "season": "2018/19", "club": "venezia-1907", "apps": 32, "goals": 2 },
       { "season": "2019/20", "club": "venezia-1907", "apps": 32, "goals": 1 },
       { "season": "2020/21", "club": "venezia-1907", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 6, "goals": 0 },
       { "season": "2022/23", "club": "venezia-1907", "apps": 10, "goals": 0 },
       { "season": "2023/24", "club": "venezia-1907", "apps": 10, "goals": 0 }
     ]

@@ -8,31 +8,31 @@
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 175,
-    "primeYear": 2018,
+    "primeYear": 2020,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 156,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 156,
+        "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 175,
+        "crossing": 156,
         "heading": 99,
-        "tackling": 175,
+        "tackling": 156,
         "sliding": 156
       },
       "physical": {
         "pace": 213,
         "acceleration": 194,
-        "agility": 175,
-        "balance": 156,
+        "agility": 156,
+        "balance": 137,
         "strength": 99,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
@@ -43,8 +43,8 @@
         "determination": 175,
         "aggression": 137,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -52,12 +52,12 @@
         "marking": 156,
         "offTheBall": 137,
         "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 118,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,9 +77,9 @@
         "versatility": 175,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -88,7 +88,13 @@
       { "season": "2014/15", "club": "pescara-1936" },
       { "season": "2015/16", "club": "brescia-1911", "apps": 27, "goals": 0 },
       { "season": "2016/17", "club": "benevento-calcio-1929", "apps": 37, "goals": 0 },
+      { "season": "2017/18", "club": "benevento-calcio-1929", "apps": 31, "goals": 0 },
       { "season": "2018/19", "club": "lecce-1908", "apps": 33, "goals": 2 },
+      { "season": "2019/20", "club": "acf-fiorentina-1926", "apps": 16, "goals": 0 },
+      { "season": "2020/21", "club": "acf-fiorentina-1926", "apps": 28, "goals": 0 },
+      { "season": "2021/22", "club": "acf-fiorentina-1926", "apps": 23, "goals": 0 },
+      { "season": "2022/23", "club": "acf-fiorentina-1926", "apps": 17, "goals": 0 },
+      { "season": "2023/24", "club": "lecce-1908", "apps": 14, "goals": 0 },
       { "season": "2024/25", "club": "u-c-sampdoria-1946", "apps": 30, "goals": 2 },
       { "season": "2025/26", "club": "u-c-sampdoria-1946", "apps": 16, "goals": 0 }
     ]

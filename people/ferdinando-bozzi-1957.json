@@ -7,40 +7,40 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 1978,
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 99,
-        "finishing": 137,
-        "longShots": 118,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
+        "longPassing": 80,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 118,
-        "balance": 137,
-        "strength": 213,
-        "stamina": 175,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 213,
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 175,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 137,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 42,
         "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
+        "versatility": 99,
         "adaptability": 118,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -91,12 +91,17 @@
       { "season": "1978/79", "club": "us-sambenedettese-1923", "apps": 33, "goals": 2 },
       { "season": "1979/80", "club": "us-sambenedettese-1923", "apps": 9, "goals": 0 },
       { "season": "1980/81", "club": "ac-cesena", "apps": 28, "goals": 0 },
-      { "season": "1981/82", "clubName": "A.S.D. Francavilla" },
-      { "season": "1982/83", "clubName": "A.S.D. Sanremese" },
+      { "season": "1981/82", "clubName": "A.S.D. Francavilla", "apps": 28, "goals": 2 },
+      { "season": "1982/83", "clubName": "A.S.D. Sanremese", "apps": 27, "goals": 2 },
       { "season": "1983/84", "clubName": "Giulianova Calcio", "apps": 18, "goals": 1 },
       { "season": "1984/85", "clubName": "Pinerolo Football Club" },
       { "season": "1986/87", "clubName": "Associazione Sportiva Dilettantistica Saviglianese Calcio" },
-      { "season": "1987/88", "clubName": "Associazione Sportiva Dilettantistica Saviglianese Calcio" }
+      {
+        "season": "1987/88",
+        "clubName": "Associazione Sportiva Dilettantistica Saviglianese Calcio",
+        "apps": 30,
+        "goals": 0
+      }
     ]
   },
   "sources": [

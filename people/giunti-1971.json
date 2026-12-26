@@ -6,6 +6,9 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 1996,
@@ -113,6 +116,7 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "4-3-3",
     "spells": [
       { "team": "a-c-perugia-calcio-1905", "from": 2017, "to": 2018 }
     ]

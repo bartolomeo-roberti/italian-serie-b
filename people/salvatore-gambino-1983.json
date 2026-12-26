@@ -6,40 +6,44 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
-    "primeYear": 2012,
+    "primeYear": 2004,
     "mainClub": "fc-trapani-1905-1905",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 156,
         "longShots": 137,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 80,
-        "sliding": 61
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
         "balance": 156,
-        "strength": 118,
+        "strength": 80,
         "stamina": 156,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 99,
-        "flair": 175,
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 194,
         "determination": 156,
         "aggression": 118,
         "bravery": 118,
@@ -48,16 +52,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
-        "offTheBall": 156,
-        "anticipation": 137,
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 175,
+        "anticipation": 156,
         "vision": 137,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,10 +78,10 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
@@ -85,7 +89,8 @@
       }
     },
     "career": [
-      { "season": "2002/03", "clubName": "Borussia Dortmund" },
+      { "season": "2001/02", "clubName": "Borussia Dortmund II" },
+      { "season": "2002/03", "clubName": "Borussia Dortmund", "apps": 30, "goals": 6 },
       { "season": "2003/04", "clubName": "Borussia Dortmund" },
       { "season": "2004/05", "clubName": "Borussia Dortmund", "apps": 10, "goals": 0 },
       { "season": "2005/06", "clubName": "Borussia Dortmund", "apps": 15, "goals": 2 },
@@ -99,7 +104,8 @@
       { "season": "2012/13", "club": "fc-trapani-1905-1905", "apps": 18, "goals": 2 },
       { "season": "2013/14", "club": "fc-trapani-1905-1905", "apps": 29, "goals": 2 },
       { "season": "2014/15", "club": "us-grosseto-1912-1912", "apps": 21, "goals": 1 },
-      { "season": "2015/16", "clubName": "Westfalia Rhynern" }
+      { "season": "2015/16", "clubName": "Westfalia Rhynern" },
+      { "season": "2017/18", "clubName": "SV Westfalia Rhynern", "apps": 32, "goals": 4 }
     ]
   },
   "sources": [

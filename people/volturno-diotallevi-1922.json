@@ -5,58 +5,61 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 1949,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 137,
-        "heading": 118,
+        "ballControl": 80,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 99,
         "tackling": 118,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 118,
-        "agility": 118,
+        "agility": 99,
         "balance": 137,
-        "strength": 137,
+        "strength": 156,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 156
+        "elevation": 137,
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
+        "composure": 99,
         "workRate": 213,
         "leadership": 118,
-        "flair": 99,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "flair": 61,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 156,
+        "concentration": 118,
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 118,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "positioning": 99,
+        "marking": 80,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 80,
+        "decisions": 99,
+        "communication": 118,
+        "gameReading": 80,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +74,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -88,15 +91,17 @@
       { "season": "1939/40", "clubName": "Alma Juventus Fano 1906" },
       { "season": "1940/41", "clubName": "Alma Juventus Fano 1906" },
       { "season": "1941/42", "clubName": "Alma Juventus Fano 1906" },
-      { "season": "1942/43", "clubName": "Associazione Calcio Sampierdarenese" },
+      { "season": "1942/43", "clubName": "Associazione Calcio Sampierdarenese", "apps": 19, "goals": 5 },
       { "season": "1943/44", "clubName": "Forlì F.C." },
-      { "season": "1946/47", "club": "savona-fbc-1907" },
-      { "season": "1947/48", "club": "us-cremonese-1903" },
-      { "season": "1948/49", "club": "modena-f-c-1912" },
+      { "season": "1945/46", "clubName": "AC Sampierdarenese (1899-1946)", "apps": 22, "goals": 0 },
+      { "season": "1946/47", "club": "savona-fbc-1907", "apps": 31, "goals": 1 },
+      { "season": "1947/48", "club": "us-cremonese-1903", "apps": 32, "goals": 1 },
+      { "season": "1948/49", "club": "modena-f-c-1912", "apps": 27, "goals": 1 },
       { "season": "1949/50", "club": "modena-f-c-1912", "apps": 25, "goals": 1 },
       { "season": "1950/51", "club": "modena-f-c-1912", "apps": 14, "goals": 0 },
       { "season": "1951/52", "club": "modena-f-c-1912", "apps": 12, "goals": 0 },
       { "season": "1952/53", "club": "modena-f-c-1912", "apps": 5, "goals": 0 },
+      { "season": "1954/55", "clubName": "FC Lugano", "apps": 19, "goals": 0 },
       { "season": "1955/56", "clubName": "Alma Juventus Fano 1906" }
     ]
   },

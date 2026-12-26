@@ -10,22 +10,25 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 175,
-    "primeYear": 2019,
+    "stature": 194,
+    "primeYear": 2024,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 175,
+        "finishing": 194,
         "longShots": 194,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 175,
-        "heading": 80,
+        "heading": 118,
         "tackling": 80,
         "sliding": 118
       },
@@ -33,30 +36,30 @@
         "pace": 194,
         "acceleration": 213,
         "agility": 194,
-        "balance": 175,
-        "strength": 118,
+        "balance": 156,
+        "strength": 99,
         "stamina": 156,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 175,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
+        "composure": 156,
         "workRate": 156,
         "leadership": 137,
         "flair": 213,
         "determination": 175,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
+        "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
-        "marking": 61,
-        "offTheBall": 175,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 156,
         "vision": 175,
         "decisions": 156,
@@ -79,23 +82,24 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 118,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2011/12", "clubName": "CS Turnu Severin" },
-      { "season": "2012/13", "clubName": "FC Viitorul Constanța" },
+      { "season": "2010/11", "clubName": "CS Turnu-Severin (- 2013)" },
+      { "season": "2011/12", "clubName": "CS Turnu Severin", "apps": 4, "goals": 0 },
+      { "season": "2012/13", "clubName": "FC Viitorul Constanța", "apps": 7, "goals": 0 },
       { "season": "2013/14", "clubName": "FC Viitorul Constanța" },
       { "season": "2013/14", "clubName": "FCSB" },
-      { "season": "2014/15", "clubName": "FC Viitorul Constanța" },
+      { "season": "2014/15", "clubName": "FC Viitorul Constanța", "apps": 27, "goals": 5 },
       { "season": "2015/16", "club": "pescara-1936", "apps": 16, "goals": 1 },
       { "season": "2016/17", "club": "pescara-1936", "apps": 15, "goals": 1 },
       { "season": "2017/18", "clubName": "CS Universitatea Craiova", "apps": 21, "goals": 7 },
@@ -109,7 +113,7 @@
       { "season": "2022/23", "clubName": "Al-Raed FC" },
       { "season": "2023/24", "clubName": "CS Universitatea Craiova", "apps": 28, "goals": 11 },
       { "season": "2024/25", "clubName": "CS Universitatea Craiova", "apps": 27, "goals": 13 },
-      { "season": "2025/26", "clubName": "Zhejiang Professional F.C." }
+      { "season": "2025/26", "clubName": "Zhejiang Professional F.C.", "apps": 25, "goals": 13 }
     ]
   },
   "sources": [

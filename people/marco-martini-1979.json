@@ -12,52 +12,52 @@
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 213,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
         "heading": 175,
-        "tackling": 61,
-        "sliding": 80
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
-        "balance": 156,
-        "strength": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
         "stamina": 137,
         "elevation": 156,
-        "reactions": 175,
-        "flexibility": 137,
+        "reactions": 156,
+        "flexibility": 99,
         "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 118,
-        "leadership": 118,
-        "flair": 137,
+        "composure": 156,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 99,
         "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 137,
+        "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 61,
-        "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 156,
+        "marking": 42,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 99,
+        "tacticalDiscipline": 118,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -89,9 +89,9 @@
       { "season": "1998/99", "club": "calcio-padova-1910", "apps": 3, "goals": 0 },
       { "season": "1999/00", "clubName": "S.S. Chieti Calcio" },
       { "season": "1999/00", "clubName": "Alma Juventus Fano 1906" },
-      { "season": "2000/01", "clubName": "Vis Pesaro dal 1898" },
-      { "season": "2001/02", "clubName": "Vis Pesaro dal 1898" },
-      { "season": "2002/03", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "2000/01", "clubName": "Vis Pesaro dal 1898", "apps": 19, "goals": 1 },
+      { "season": "2001/02", "clubName": "Vis Pesaro dal 1898", "apps": 34, "goals": 6 },
+      { "season": "2002/03", "clubName": "Vis Pesaro dal 1898", "apps": 31, "goals": 2 },
       { "season": "2003/04", "clubName": "Vis Pesaro dal 1898" },
       { "season": "2004/05", "club": "us-sambenedettese-1923", "apps": 26, "goals": 9 },
       { "season": "2005/06", "club": "us-sambenedettese-1923", "apps": 16, "goals": 6 },
@@ -106,7 +106,10 @@
       { "season": "2012/13", "clubName": "A.C. Cuneo 1905 Olmo" },
       { "season": "2013/14", "clubName": "A.C. Cuneo 1905 Olmo" },
       { "season": "2014/15", "clubName": "Santarcangelo Calcio" },
-      { "season": "2014/15", "clubName": "Vis Pesaro dal 1898" }
+      { "season": "2014/15", "clubName": "Vis Pesaro dal 1898" },
+      { "season": "2015/16", "clubName": "La Fiorita 1967", "apps": 20, "goals": 19 },
+      { "season": "2016/17", "clubName": "La Fiorita 1967", "apps": 20, "goals": 26 },
+      { "season": "2017/18", "clubName": "SP Tre Penne", "apps": 11, "goals": 7 }
     ]
   },
   "sources": [

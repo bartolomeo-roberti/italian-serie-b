@@ -5,56 +5,56 @@
   "appearance": { "height": 172 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "foot": "right",
     "stature": 137,
     "primeYear": 1979,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
-        "heading": 194,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
         "pace": 137,
-        "acceleration": 118,
+        "acceleration": 137,
         "agility": 118,
-        "balance": 156,
-        "strength": 194,
+        "balance": 137,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 194,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
-        "leadership": 156,
-        "flair": 80,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
         "determination": 194,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 156,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 213,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 118
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -96,11 +96,12 @@
       { "season": "1981/82", "club": "modena-f-c-1912", "apps": 9, "goals": 0 },
       { "season": "1982/83", "clubName": "Alma Juventus Fano 1906", "apps": 25, "goals": 0 },
       { "season": "1983/84", "club": "rimini-fc-1912", "apps": 18, "goals": 0 },
-      { "season": "1986/87", "clubName": "Vis Pesaro dal 1898" }
+      { "season": "1986/87", "clubName": "Vis Pesaro dal 1898", "apps": 22, "goals": 0 }
     ]
   },
   "coach": {
     "stature": 118,
+    "formation": "5-3-2",
     "spells": [
       { "team": "calcio-padova-1910", "from": 1991, "to": 1994 },
       { "team": "torino", "from": 1996, "to": 1997 },

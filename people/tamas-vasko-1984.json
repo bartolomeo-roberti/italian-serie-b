@@ -12,39 +12,39 @@
     "mainClub": "u-s-avellino-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 99,
+        "longShots": 99,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 99,
+        "crossing": 80,
         "heading": 213,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 175
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 118,
+        "agility": 99,
         "balance": 137,
         "strength": 213,
         "stamina": 156,
         "elevation": 194,
         "reactions": 137,
-        "flexibility": 118,
+        "flexibility": 99,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
+        "composure": 118,
+        "workRate": 156,
         "leadership": 137,
         "flair": 80,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 137,
-        "concentration": 156,
+        "determination": 156,
+        "aggression": 194,
+        "bravery": 194,
+        "stability": 118,
+        "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
@@ -56,7 +56,7 @@
         "decisions": 118,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,20 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2002/03", "clubName": "Újpest FC" },
+      { "season": "2002/03", "clubName": "Újpest FC", "apps": 24, "goals": 2 },
       { "season": "2003/04", "clubName": "Újpest FC", "apps": 2, "goals": 0 },
       { "season": "2004/05", "clubName": "Tatabányai SC" },
       { "season": "2004/05", "clubName": "Újpest FC" },
@@ -100,7 +100,15 @@
       { "season": "2012/13", "clubName": "Kecskeméti TE", "apps": 26, "goals": 1 },
       { "season": "2013/14", "clubName": "Mezőkövesd-Zsóry SE" },
       { "season": "2013/14", "clubName": "Ferenc Puskás Football Academy" },
-      { "season": "2014/15", "clubName": "Dunaújváros FC" }
+      { "season": "2014/15", "clubName": "Dunaújváros FC" },
+      { "season": "2015/16", "clubName": "Békéscsaba 1912 Elöre SE" },
+      { "season": "2015/16", "clubName": "Dunaújváros FC" },
+      { "season": "2016/17", "clubName": "Vasas FC", "apps": 24, "goals": 6 },
+      { "season": "2017/18", "clubName": "Vasas FC", "apps": 26, "goals": 0 },
+      { "season": "2018/19", "clubName": "Vasas FC", "apps": 16, "goals": 1 },
+      { "season": "2020/21", "clubName": "Aqvital FC Csákvár" },
+      { "season": "2021/22", "clubName": "Aqvital FC Csákvár", "apps": 25, "goals": 4 },
+      { "season": "2022/23", "clubName": "Aqvital FC Csákvár", "apps": 31, "goals": 7 }
     ]
   },
   "sources": [

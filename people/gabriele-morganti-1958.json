@@ -16,10 +16,10 @@
         "dribbling": 99,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 137,
+        "shortPassing": 156,
         "longPassing": 137,
         "crossing": 99,
-        "heading": 156,
+        "heading": 137,
         "tackling": 213,
         "sliding": 194
       },
@@ -28,7 +28,7 @@
         "acceleration": 118,
         "agility": 118,
         "balance": 137,
-        "strength": 175,
+        "strength": 156,
         "stamina": 213,
         "elevation": 137,
         "reactions": 156,
@@ -40,23 +40,23 @@
         "workRate": 213,
         "leadership": 137,
         "flair": 80,
-        "determination": 175,
+        "determination": 194,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
+        "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 175,
-        "offTheBall": 99,
+        "offTheBall": 80,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,16 +94,16 @@
       { "season": "1981/82", "club": "spal-1907", "apps": 7, "goals": 0 },
       { "season": "1982/83", "club": "como-1907" },
       { "season": "1982/83", "clubName": "AC Cesena", "apps": 7, "goals": 0 },
-      { "season": "1983/84", "clubName": "Vicenza Calcio" },
+      { "season": "1983/84", "clubName": "Vicenza Calcio", "apps": 24, "goals": 0 },
       { "season": "1984/85", "club": "ssc-ancona-1905", "apps": 26, "goals": 0 },
       { "season": "1985/86", "club": "casertana-fc-1908", "apps": 32, "goals": 0 },
       { "season": "1986/87", "club": "casertana-fc-1908", "apps": 30, "goals": 1 },
       { "season": "1987/88", "club": "u-s-salernitana-1919-1919", "apps": 33, "goals": 0 },
-      { "season": "1988/89", "clubName": "A.S.D. Real S.M. Hyria Nola 2012" },
-      { "season": "1989/90", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1990/91", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1991/92", "clubName": "S.S. Chieti Calcio" },
-      { "season": "1992/93", "clubName": "S.S. Chieti Calcio" }
+      { "season": "1988/89", "clubName": "A.S.D. Real S.M. Hyria Nola 2012", "apps": 26, "goals": 0 },
+      { "season": "1989/90", "clubName": "S.S. Chieti Calcio", "apps": 30, "goals": 0 },
+      { "season": "1990/91", "clubName": "S.S. Chieti Calcio", "apps": 33, "goals": 0 },
+      { "season": "1991/92", "clubName": "S.S. Chieti Calcio", "apps": 24, "goals": 0 },
+      { "season": "1992/93", "clubName": "S.S. Chieti Calcio", "apps": 17, "goals": 1 }
     ]
   },
   "sources": [

@@ -5,58 +5,61 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 61,
+    "stature": 99,
     "primeYear": 1948,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 61,
-        "longPassing": 42,
-        "crossing": 80,
-        "heading": 61,
-        "tackling": 61,
-        "sliding": 61
+        "ballControl": 118,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 99,
-        "strength": 80,
-        "stamina": 137,
-        "elevation": 80,
-        "reactions": 99,
-        "flexibility": 99,
-        "robustness": 99
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 61,
-        "workRate": 194,
-        "leadership": 61,
-        "flair": 99,
+        "composure": 80,
+        "workRate": 213,
+        "leadership": 118,
+        "flair": 118,
         "determination": 213,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 80,
-        "concentration": 80,
-        "thinkingSpeed": 80
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 42,
+        "positioning": 118,
+        "marking": 118,
         "offTheBall": 80,
-        "anticipation": 80,
-        "vision": 61,
-        "decisions": 61,
-        "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -71,16 +74,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 61,
-        "adaptability": 80,
-        "injuryResistance": 99,
-        "sportsmanship": 99,
-        "roleLearning": 80,
-        "consistency": 61,
-        "ambition": 99,
-        "bigGameTemperament": 61
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -89,7 +92,9 @@
       { "season": "1944/45", "clubName": "S.G. Gallaratese A.S.D." },
       { "season": "1945/46", "clubName": "S.G. Gallaratese A.S.D." },
       { "season": "1946/47", "clubName": "S.G. Gallaratese A.S.D." },
-      { "season": "1948/49", "club": "venezia-1907", "apps": 16 }
+      { "season": "1947/48", "club": "venezia-1907", "apps": 27, "goals": 5 },
+      { "season": "1948/49", "club": "venezia-1907", "apps": 16 },
+      { "season": "1949/50", "club": "venezia-1907", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

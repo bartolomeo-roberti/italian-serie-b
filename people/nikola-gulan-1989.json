@@ -5,54 +5,60 @@
   "appearance": { "height": 183 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "LDF", "level": 3 },
+      { "position": "RDF", "level": 3 },
+      { "position": "CDF", "level": 2 },
+      { "position": "CMF", "level": 2 }
+    ],
     "foot": "left",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2009,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 137,
+        "dribbling": 137,
         "finishing": 80,
         "longShots": 118,
         "shortPassing": 156,
-        "longPassing": 213,
+        "longPassing": 156,
         "crossing": 213,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 137
+        "heading": 80,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
-        "balance": 156,
-        "strength": 99,
-        "stamina": 194,
+        "balance": 137,
+        "strength": 80,
+        "stamina": 213,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
+        "reactions": 137,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 118,
-        "flair": 156,
+        "flair": 137,
         "determination": 156,
         "aggression": 118,
-        "bravery": 137,
+        "bravery": 118,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
         "marking": 118,
         "offTheBall": 137,
         "anticipation": 137,
-        "vision": 175,
+        "vision": 156,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
@@ -74,18 +80,18 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 156,
+        "versatility": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "2006/07", "clubName": "FK Partizan" },
+      { "season": "2006/07", "clubName": "FK Partizan", "apps": 9, "goals": 0 },
       { "season": "2007/08", "club": "acf-fiorentina-1926" },
       { "season": "2008/09", "club": "acf-fiorentina-1926" },
       { "season": "2008/09", "club": "u-c-sampdoria-1946" },
@@ -93,9 +99,17 @@
       { "season": "2010/11", "club": "acf-fiorentina-1926", "apps": 6, "goals": 0 },
       { "season": "2011/12", "club": "acf-fiorentina-1926" },
       { "season": "2012/13", "club": "modena-f-c-1912", "apps": 20, "goals": 0 },
-      { "season": "2013/14", "clubName": "FK Partizan" },
+      { "season": "2013/14", "clubName": "FK Partizan", "apps": 10, "goals": 0 },
       { "season": "2014/15", "clubName": "RCD Mallorca", "apps": 30, "goals": 0 },
-      { "season": "2015/16", "clubName": "Royal Excel Mouscron" }
+      { "season": "2015/16", "clubName": "Royal Excel Mouscron", "apps": 14, "goals": 0 },
+      { "season": "2016/17", "clubName": "Royal Excel Mouscron (-2022)", "apps": 21, "goals": 0 },
+      { "season": "2017/18", "clubName": "Royal Excel Mouscron (-2022)" },
+      { "season": "2018/19", "clubName": "Royal Excel Mouscron (-2022)", "apps": 21, "goals": 0 },
+      { "season": "2019/20", "clubName": "BK Häcken" },
+      { "season": "2019/20", "clubName": "Hapoel Haifa" },
+      { "season": "2021/22", "clubName": "Balzan FC" },
+      { "season": "2022/23", "clubName": "FK Radnicki Belgrade" },
+      { "season": "2023/24", "clubName": "FK Kolubara Lazarevac" }
     ]
   },
   "sources": [

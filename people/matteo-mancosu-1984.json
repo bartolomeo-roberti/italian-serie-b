@@ -19,44 +19,44 @@
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 118,
-        "heading": 194,
-        "tackling": 61,
+        "heading": 213,
+        "tackling": 80,
         "sliding": 80
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 156,
-        "balance": 175,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 194,
         "reactions": 194,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 156,
+        "flair": 137,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 61,
+        "marking": 80,
         "offTheBall": 213,
         "anticipation": 213,
-        "vision": 137,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
@@ -94,7 +94,7 @@
       { "season": "2006/07", "clubName": "S.S. Villacidrese Calcio" },
       { "season": "2007/08", "clubName": "S.S. Villacidrese Calcio" },
       { "season": "2008/09", "clubName": "S.S. Villacidrese Calcio" },
-      { "season": "2009/10", "clubName": "S.S. Villacidrese Calcio" },
+      { "season": "2009/10", "clubName": "S.S. Villacidrese Calcio", "apps": 22, "goals": 7 },
       { "season": "2010/11", "club": "latina-calcio-1932-1945", "apps": 20, "goals": 5 },
       { "season": "2011/12", "clubName": "Vigor Lamezia", "apps": 37, "goals": 20 },
       { "season": "2012/13", "club": "fc-trapani-1905-1905", "apps": 29, "goals": 15 },
@@ -106,8 +106,11 @@
       { "season": "2016/17", "club": "bologna-1909" },
       { "season": "2016/17", "clubName": "CF Montréal", "apps": 26, "goals": 6 },
       { "season": "2017/18", "clubName": "CF Montréal", "apps": 20, "goals": 3 },
+      { "season": "2018/19", "club": "virtus-entella-1914" },
       { "season": "2019/20", "club": "virtus-entella-1914", "apps": 30, "goals": 4 },
-      { "season": "2020/21", "club": "virtus-entella-1914", "apps": 28, "goals": 6 }
+      { "season": "2020/21", "club": "virtus-entella-1914", "apps": 28, "goals": 6 },
+      { "season": "2021/22", "clubName": "Costa Orientale Sarda", "apps": 26, "goals": 10 },
+      { "season": "2022/23", "clubName": "Costa Orientale Sarda", "apps": 31, "goals": 10 }
     ]
   },
   "sources": [

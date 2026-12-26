@@ -5,59 +5,62 @@
   "appearance": { "height": 178 },
   "player": {
     "role": "forward",
-    "mainPosition": "RFW",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2015,
+    "stature": 99,
+    "primeYear": 2016,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 175,
         "dribbling": 213,
         "finishing": 156,
-        "longShots": 156,
+        "longShots": 137,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 175,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 118
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 194,
         "balance": 175,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 175,
+        "strength": 99,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 156,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 194,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 175
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 156,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
-        "offTheBall": 194,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "marking": 61,
+        "offTheBall": 175,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +76,27 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 118,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "sportsmanship": 137,
+        "roleLearning": 118,
+        "consistency": 99,
+        "ambition": 156,
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "2014/15", "club": "ternana-calcio-1925" },
       { "season": "2015/16", "club": "u-s-salernitana-1919-1919" },
       { "season": "2015/16", "club": "asd-lanciano-calcio-1920" },
-      { "season": "2020/21", "clubName": "Vancouver Whitecaps FC" }
+      { "season": "2016/17", "club": "a-c-r-messina-1900", "apps": 34, "goals": 7 },
+      { "season": "2017/18", "clubName": "Heart of Midlothian FC" },
+      { "season": "2018/19", "clubName": "Hull City", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "clubName": "Vancouver Whitecaps FC" },
+      { "season": "2020/21", "clubName": "Vancouver Whitecaps FC" },
+      { "season": "2021/22", "club": "a-c-r-messina-1900" }
     ]
   },
   "sources": [

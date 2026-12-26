@@ -6,58 +6,64 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "RMF", "level": 2 },
+      { "position": "LAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 99,
     "primeYear": 2003,
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
+        "ballControl": 156,
+        "dribbling": 137,
         "finishing": 213,
         "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 80
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 99,
+        "strength": 99,
+        "stamina": 80,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 80
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 194,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "composure": 137,
+        "workRate": 80,
+        "leadership": 80,
+        "flair": 213,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 175,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "positioning": 118,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 137,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 80,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +78,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 80,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -97,10 +103,10 @@
       { "season": "2008/09", "club": "mantova-1911-1911", "apps": 35, "goals": 1 },
       { "season": "2009/10", "club": "mantova-1911-1911" },
       { "season": "2010/11", "club": "us-alessandria-calcio-1912-1912", "apps": 11, "goals": 1 },
-      { "season": "2011/12", "clubName": "A.S. Pizzighettone" },
+      { "season": "2011/12", "clubName": "A.S. Pizzighettone", "apps": 36, "goals": 6 },
       { "season": "2012/13", "clubName": "U.S.D. Olginatese" },
       { "season": "2012/13", "clubName": "A.S.D. Sant'Angelo" },
-      { "season": "2013/14", "clubName": "A.C. Gozzano" },
+      { "season": "2013/14", "clubName": "A.C. Gozzano", "apps": 22, "goals": 1 },
       { "season": "2014/15", "clubName": "A.C. Crema 1908" }
     ]
   },

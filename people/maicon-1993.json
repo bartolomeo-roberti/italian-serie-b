@@ -5,54 +5,54 @@
   "appearance": { "height": 183 },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "CDF",
     "foot": "right",
     "stature": 118,
     "primeYear": 2013,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 99,
         "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 175,
-        "heading": 99,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 80,
+        "heading": 156,
         "tackling": 156,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 175,
         "balance": 156,
-        "strength": 118,
+        "strength": 213,
         "stamina": 175,
-        "elevation": 99,
+        "elevation": 175,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 118,
         "workRate": 175,
-        "leadership": 99,
-        "flair": 156,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 118,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 175,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 137,
         "concentration": 118,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
         "marking": 137,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 118,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
@@ -72,25 +72,27 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2011/12", "club": "as-reggina-1914-1914" },
+      { "season": "2012/13", "clubName": "US Città di Pontedera" },
       { "season": "2013/14", "club": "as-reggina-1914-1914", "apps": 34, "goals": 2 },
       { "season": "2014/15", "club": "us-livorno-1915-1915", "apps": 22, "goals": 2 },
       { "season": "2015/16", "club": "us-livorno-1915-1915", "apps": 6, "goals": 0 },
       { "season": "2016/17", "clubName": "Sport Club do Recife" },
-      { "season": "2018/19", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 }
+      { "season": "2018/19", "club": "us-livorno-1915-1915", "apps": 1, "goals": 0 },
+      { "season": "2019/20", "clubName": "FC Tulsa" }
     ]
   },
   "sources": [

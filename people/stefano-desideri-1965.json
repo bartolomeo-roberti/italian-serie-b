@@ -5,7 +5,11 @@
   "appearance": { "height": 176 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 1988,

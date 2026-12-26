@@ -7,29 +7,29 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 2014,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 137,
-        "finishing": 118,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
         "longShots": 156,
-        "shortPassing": 213,
+        "shortPassing": 194,
         "longPassing": 213,
-        "crossing": 156,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "crossing": 137,
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 99,
+        "agility": 137,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
@@ -37,24 +37,24 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 213,
         "leadership": 156,
-        "flair": 137,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
+        "flair": 118,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
-        "marking": 137,
+        "marking": 118,
         "offTheBall": 137,
         "anticipation": 156,
-        "vision": 213,
+        "vision": 194,
         "decisions": 175,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 175,
         "gameManagement": 156
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 175,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -89,7 +89,7 @@
       { "season": "2008/09", "club": "frosinone-calcio-1928", "apps": 1, "goals": 0 },
       { "season": "2009/10", "club": "frosinone-calcio-1928" },
       { "season": "2010/11", "club": "frosinone-calcio-1928" },
-      { "season": "2011/12", "clubName": "Kapfenberger SV" },
+      { "season": "2011/12", "clubName": "Kapfenberger SV", "apps": 10, "goals": 1 },
       { "season": "2012/13", "club": "frosinone-calcio-1928", "apps": 21, "goals": 2 },
       { "season": "2013/14", "club": "frosinone-calcio-1928", "apps": 23, "goals": 3 },
       { "season": "2014/15", "club": "frosinone-calcio-1928", "apps": 34, "goals": 3 },
@@ -98,10 +98,14 @@
       { "season": "2016/17", "club": "lr-vicenza-1902" },
       { "season": "2017/18", "club": "lr-vicenza-1902" },
       { "season": "2017/18", "club": "pisa-sc-1909", "apps": 35, "goals": 3 },
+      { "season": "2018/19", "club": "pisa-sc-1909", "apps": 33, "goals": 1 },
       { "season": "2019/20", "club": "pisa-sc-1909", "apps": 34, "goals": 1 },
       { "season": "2020/21", "club": "pisa-sc-1909", "apps": 0, "goals": 0 },
       { "season": "2021/22", "club": "pisa-sc-1909", "apps": 24, "goals": 0 },
-      { "season": "2022/23", "club": "pisa-sc-1909" }
+      { "season": "2022/23", "club": "pisa-sc-1909" },
+      { "season": "2023/24", "club": "lucchese-1905-1905", "apps": 34, "goals": 4 },
+      { "season": "2024/25", "club": "lucchese-1905-1905", "apps": 21, "goals": 0 },
+      { "season": "2025/26", "club": "treviso-f-b-c-1993-1909", "apps": 31, "goals": 3 }
     ]
   },
   "sources": [

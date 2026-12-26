@@ -18,15 +18,15 @@
         "shortPassing": 42,
         "longPassing": 42,
         "crossing": 7,
-        "heading": 23,
+        "heading": 7,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 61,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 156,
-        "balance": 137,
+        "balance": 156,
         "strength": 156,
         "stamina": 137,
         "elevation": 156,
@@ -37,37 +37,37 @@
       "mental": {
         "composure": 156,
         "workRate": 137,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 23,
         "determination": 156,
-        "aggression": 80,
+        "aggression": 99,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 7,
-        "offTheBall": 7,
-        "anticipation": 156,
-        "vision": 80,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 175,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 175,
+        "vision": 99,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 213,
         "shotStopping": 213,
-        "handling": 175,
-        "parrying": 175,
+        "handling": 213,
+        "parrying": 194,
         "aerialCommand": 175,
-        "oneOnOnes": 213,
-        "gkPositioning": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
         "distribution": 118,
-        "sweeping": 118,
+        "sweeping": 99,
         "penaltySaving": 156
       },
       "intangibles": {
@@ -77,9 +77,9 @@
         "adaptability": 118,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 118,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
@@ -93,12 +93,12 @@
       { "season": "1956/57", "club": "como-1907", "apps": 28 },
       { "season": "1957/58", "club": "ac-monza-1912", "apps": 4, "conceded": 7 },
       { "season": "1958/59", "club": "como-1907", "apps": 31, "conceded": 32 },
-      { "season": "1959/60", "clubName": "FC Lugano" },
+      { "season": "1959/60", "clubName": "FC Lugano", "apps": 18, "goals": 0 },
       { "season": "1960/61", "clubName": "FC Lugano" },
-      { "season": "1961/62", "clubName": "FC Lugano" },
-      { "season": "1962/63", "clubName": "FC Lugano" },
+      { "season": "1961/62", "clubName": "FC Lugano", "apps": 26, "goals": 0 },
+      { "season": "1962/63", "clubName": "FC Lugano", "apps": 26, "goals": 0 },
       { "season": "1963/64", "clubName": "FC Lugano" },
-      { "season": "1964/65", "clubName": "FC Lugano" }
+      { "season": "1964/65", "clubName": "FC Lugano", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

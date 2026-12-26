@@ -14,14 +14,14 @@
       "technical": {
         "ballControl": 118,
         "dribbling": 118,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 99,
-        "heading": 175,
-        "tackling": 175,
-        "sliding": 175
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 194
       },
       "physical": {
         "pace": 213,
@@ -30,33 +30,33 @@
         "balance": 175,
         "strength": 213,
         "stamina": 194,
-        "elevation": 175,
-        "reactions": 156,
+        "elevation": 194,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 118,
+        "flair": 99,
         "determination": 194,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 156,
-        "offTheBall": 137,
+        "marking": 175,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,15 +76,18 @@
         "professionalism": 175,
         "versatility": 175,
         "adaptability": 175,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 175,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2018/19", "clubName": "Football Club Mantois" },
+      { "season": "2019/20", "clubName": "Olympia Agnonese", "apps": 24, "goals": 1 },
+      { "season": "2020/21", "clubName": "Teramo Calcio 1913", "apps": 26, "goals": 0 },
       { "season": "2021/22", "club": "ternana-calcio-1925", "apps": 19, "goals": 0 },
       { "season": "2022/23", "club": "ternana-calcio-1925", "apps": 32, "goals": 1 },
       { "season": "2023/24", "club": "palermo-1900", "apps": 15, "goals": 1 },

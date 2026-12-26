@@ -7,7 +7,7 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2016,
     "mainClub": "fc-pro-vercelli-1892-1892",
     "attributes": {
@@ -15,49 +15,49 @@
         "ballControl": 156,
         "dribbling": 137,
         "finishing": 118,
-        "longShots": 137,
+        "longShots": 213,
         "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 137,
-        "heading": 80,
-        "tackling": 137,
+        "longPassing": 194,
+        "crossing": 156,
+        "heading": 99,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 137,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 175,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 137,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 137,
         "marking": 118,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 213,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 137,
+        "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 137,
+        "consistency": 118,
+        "ambition": 137,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -94,8 +94,14 @@
       { "season": "2016/17", "club": "fc-pro-vercelli-1892-1892" },
       { "season": "2016/17", "club": "virtus-entella-1914" },
       { "season": "2017/18", "club": "virtus-entella-1914", "apps": 24, "goals": 1 },
+      { "season": "2018/19", "club": "virtus-entella-1914", "apps": 30, "goals": 3 },
       { "season": "2019/20", "club": "virtus-entella-1914", "apps": 1, "goals": 0 },
-      { "season": "2023/24", "club": "calcio-lecco-1912-1912" }
+      { "season": "2020/21", "club": "ac-cesena", "apps": 17, "goals": 3 },
+      { "season": "2021/22", "club": "ac-cesena", "apps": 36, "goals": 2 },
+      { "season": "2022/23", "club": "calcio-lecco-1912-1912" },
+      { "season": "2022/23", "clubName": "FC Turris 1944" },
+      { "season": "2023/24", "club": "calcio-lecco-1912-1912" },
+      { "season": "2024/25", "clubName": "Guidonia Montecelio 1937 FC" }
     ]
   },
   "sources": [

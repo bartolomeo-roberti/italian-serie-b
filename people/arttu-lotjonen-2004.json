@@ -6,57 +6,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 42,
-    "primeYear": 2023,
+    "stature": 80,
+    "primeYear": 2024,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 61,
-        "finishing": 23,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
         "longShots": 42,
         "shortPassing": 61,
         "longPassing": 61,
-        "crossing": 42,
+        "crossing": 61,
         "heading": 213,
-        "tackling": 118,
-        "sliding": 99
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 61,
-        "balance": 99,
-        "strength": 194,
-        "stamina": 118,
-        "elevation": 213,
-        "reactions": 99,
-        "flexibility": 80,
-        "robustness": 118
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 118,
+        "strength": 213,
+        "stamina": 137,
+        "elevation": 194,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 137
       },
       "mental": {
         "composure": 80,
         "workRate": 137,
         "leadership": 61,
         "flair": 42,
-        "determination": 156,
-        "aggression": 137,
+        "determination": 137,
+        "aggression": 156,
         "bravery": 213,
         "stability": 99,
-        "concentration": 99,
+        "concentration": 118,
         "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 118,
+        "positioning": 137,
+        "marking": 156,
         "offTheBall": 42,
-        "anticipation": 99,
+        "anticipation": 118,
         "vision": 61,
         "decisions": 80,
         "communication": 80,
         "gameReading": 99,
         "tacticalDiscipline": 118,
-        "gameManagement": 42
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,19 +72,24 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 80,
+        "professionalism": 118,
+        "versatility": 99,
         "adaptability": 99,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
         "consistency": 80,
         "ambition": 137,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 80
       }
     },
     "career": [
-      { "season": "2023/24", "club": "u-c-sampdoria-1946" }
+      { "season": "2019/20", "clubName": "FC Jazz", "apps": 12, "goals": 0 },
+      { "season": "2020/21", "clubName": "FC Jazz", "apps": 17, "goals": 0 },
+      { "season": "2021/22", "clubName": "FC Jazz", "apps": 21, "goals": 1 },
+      { "season": "2023/24", "club": "u-c-sampdoria-1946" },
+      { "season": "2024/25", "clubName": "Kuopion Palloseura", "apps": 9, "goals": 0 },
+      { "season": "2025/26", "clubName": "Kuopion Palloseura", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

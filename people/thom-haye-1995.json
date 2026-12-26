@@ -7,44 +7,44 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 2024,
+    "stature": 118,
+    "primeYear": 2022,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 156,
         "finishing": 118,
-        "longShots": 137,
+        "longShots": 175,
         "shortPassing": 213,
         "longPassing": 213,
-        "crossing": 156,
+        "crossing": 175,
         "heading": 80,
         "tackling": 80,
         "sliding": 118
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 137,
         "agility": 156,
         "balance": 156,
         "strength": 118,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
+        "composure": 175,
+        "workRate": 137,
         "leadership": 137,
-        "flair": 137,
+        "flair": 156,
         "determination": 156,
         "aggression": 118,
         "bravery": 118,
-        "stability": 137,
-        "concentration": 156,
+        "stability": 156,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
@@ -55,8 +55,8 @@
         "vision": 213,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,9 +72,9 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
@@ -89,8 +89,18 @@
       { "season": "2013/14", "clubName": "AZ Alkmaar" },
       { "season": "2014/15", "clubName": "AZ Alkmaar", "apps": 28, "goals": 0 },
       { "season": "2015/16", "clubName": "AZ Alkmaar", "apps": 25, "goals": 1 },
+      { "season": "2016/17", "clubName": "Willem II Tilburg", "apps": 32, "goals": 3 },
+      { "season": "2017/18", "clubName": "Willem II Tilburg", "apps": 33, "goals": 2 },
       { "season": "2018/19", "club": "lecce-1908", "apps": 13, "goals": 0 },
-      { "season": "2024/25", "clubName": "Almere City FC" }
+      { "season": "2019/20", "clubName": "ADO Den Haag" },
+      { "season": "2019/20", "clubName": "NAC Breda" },
+      { "season": "2020/21", "clubName": "NAC Breda", "apps": 34, "goals": 0 },
+      { "season": "2021/22", "clubName": "SC Heerenveen" },
+      { "season": "2021/22", "clubName": "NAC Breda" },
+      { "season": "2022/23", "clubName": "SC Heerenveen", "apps": 31, "goals": 2 },
+      { "season": "2023/24", "clubName": "SC Heerenveen", "apps": 32, "goals": 4 },
+      { "season": "2024/25", "clubName": "Almere City FC" },
+      { "season": "2025/26", "clubName": "PERSIB Bandung", "apps": 28, "goals": 5 }
     ]
   },
   "sources": [

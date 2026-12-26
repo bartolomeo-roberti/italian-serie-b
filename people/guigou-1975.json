@@ -5,7 +5,12 @@
   "appearance": { "height": 176, "hairColour": "brown", "beardStyle": "none", "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "LMF",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CFW", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "left",
     "stature": 175,
     "primeYear": 2003,

@@ -7,20 +7,20 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2019,
+    "stature": 156,
+    "primeYear": 2020,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 99,
+        "dribbling": 118,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 61,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 175,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
@@ -33,31 +33,31 @@
         "elevation": 194,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 118
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 80,
+        "leadership": 137,
+        "flair": 118,
         "determination": 175,
         "aggression": 175,
         "bravery": 213,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 175,
-        "offTheBall": 99,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
-        "communication": 156,
+        "decisions": 137,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,22 +72,31 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 99,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2013/14", "club": "siena-fc-1904" },
+      { "season": "2015/16", "club": "benevento-calcio-1929" },
+      { "season": "2015/16", "club": "casertana-fc-1908" },
       { "season": "2016/17", "club": "spal-1907", "apps": 20, "goals": 3 },
+      { "season": "2017/18", "club": "torino", "apps": 6, "goals": 0 },
+      { "season": "2018/19", "club": "spal-1907", "apps": 27, "goals": 2 },
       { "season": "2019/20", "club": "spal-1907" },
+      { "season": "2020/21", "club": "udinese-1896", "apps": 30, "goals": 0 },
+      { "season": "2021/22", "club": "bologna-1909", "apps": 22, "goals": 0 },
+      { "season": "2022/23", "club": "bologna-1909", "apps": 13, "goals": 0 },
+      { "season": "2023/24", "club": "bologna-1909" },
+      { "season": "2023/24", "club": "frosinone-calcio-1928" },
       { "season": "2024/25", "club": "sassuolo-1920" }
     ]
   },

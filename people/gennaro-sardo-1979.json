@@ -8,41 +8,41 @@
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2008,
+    "primeYear": 2009,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 137,
+        "dribbling": 137,
         "finishing": 80,
-        "longShots": 99,
+        "longShots": 80,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 213,
+        "longPassing": 137,
+        "crossing": 194,
         "heading": 99,
         "tackling": 175,
         "sliding": 175
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 194,
         "agility": 175,
         "balance": 156,
         "strength": 137,
         "stamina": 213,
-        "elevation": 118,
-        "reactions": 175,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 137,
         "determination": 175,
-        "aggression": 175,
-        "bravery": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
@@ -50,13 +50,13 @@
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,10 +72,10 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -88,8 +88,8 @@
       { "season": "1997/98", "clubName": "U.S.D. Palmese" },
       { "season": "1998/99", "clubName": "S.S.C. Giugliano" },
       { "season": "1998/99", "clubName": "U.S.D. Palmese" },
-      { "season": "1999/00", "clubName": "Associazione Sportiva Dilettantistica Stasia Calcio" },
-      { "season": "2000/01", "clubName": "Associazione Sportiva Dilettantistica Stasia Calcio" },
+      { "season": "1999/00", "clubName": "Associazione Sportiva Dilettantistica Stasia Calcio", "apps": 23, "goals": 2 },
+      { "season": "2000/01", "clubName": "Associazione Sportiva Dilettantistica Stasia Calcio", "apps": 7, "goals": 1 },
       { "season": "2002/03", "club": "u-s-salernitana-1919-1919", "apps": 17, "goals": 0 },
       { "season": "2003/04", "club": "u-s-avellino-1912-1912", "apps": 41, "goals": 1 },
       { "season": "2004/05", "club": "piacenza-1919", "apps": 33, "goals": 1 },
@@ -99,7 +99,13 @@
       { "season": "2008/09", "club": "catania-1908" },
       { "season": "2009/10", "club": "ac-chievoverona-1929", "apps": 22, "goals": 3 },
       { "season": "2009/10", "club": "catania-1908" },
-      { "season": "2012/13", "clubName": "Inter Milan" }
+      { "season": "2010/11", "club": "ac-chievoverona-1929", "apps": 27, "goals": 2 },
+      { "season": "2011/12", "club": "ac-chievoverona-1929", "apps": 21, "goals": 1 },
+      { "season": "2012/13", "clubName": "Inter Milan", "apps": 23, "goals": 0 },
+      { "season": "2013/14", "club": "ac-chievoverona-1929", "apps": 30, "goals": 1 },
+      { "season": "2014/15", "club": "ac-chievoverona-1929", "apps": 9, "goals": 0 },
+      { "season": "2015/16", "club": "ac-chievoverona-1929", "apps": 6, "goals": 1 },
+      { "season": "2016/17", "club": "ac-chievoverona-1929", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

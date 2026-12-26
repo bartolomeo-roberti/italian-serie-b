@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2020,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
-        "heading": 194,
-        "tackling": 80,
-        "sliding": 80
+        "heading": 213,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
-        "strength": 175,
-        "stamina": 137,
-        "elevation": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
         "reactions": 175,
-        "flexibility": 118,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 99,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 61,
-        "offTheBall": 194,
+        "offTheBall": 213,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,19 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2007/08", "club": "atalanta-1907" },
       { "season": "2008/09", "club": "us-grosseto-1912-1912" },
       { "season": "2009/10", "club": "atalanta-1907" },
       { "season": "2009/10", "club": "us-grosseto-1912-1912" },
@@ -94,10 +95,19 @@
       { "season": "2011/12", "clubName": "U.S. Pergolettese 1932" },
       { "season": "2012/13", "club": "venezia-1907", "apps": 17, "goals": 1 },
       { "season": "2013/14", "club": "us-alessandria-calcio-1912-1912", "apps": 30, "goals": 10 },
+      { "season": "2014/15", "club": "us-alessandria-calcio-1912-1912", "apps": 35, "goals": 9 },
+      { "season": "2015/16", "club": "us-alessandria-calcio-1912-1912", "apps": 28, "goals": 5 },
+      { "season": "2016/17", "club": "us-alessandria-calcio-1912-1912" },
+      { "season": "2016/17", "club": "lecce-1908" },
+      { "season": "2017/18", "club": "us-alessandria-calcio-1912-1912", "apps": 28, "goals": 12 },
+      { "season": "2018/19", "club": "pisa-sc-1909", "apps": 27, "goals": 8 },
       { "season": "2019/20", "club": "pisa-sc-1909", "apps": 30, "goals": 15 },
       { "season": "2020/21", "club": "pisa-sc-1909", "apps": 0, "goals": 0 },
       { "season": "2021/22", "club": "us-alessandria-calcio-1912-1912", "apps": 24, "goals": 3 },
-      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 8, "goals": 0 }
+      { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 8, "goals": 0 },
+      { "season": "2023/24", "club": "u-s-avellino-1912-1912", "apps": 28, "goals": 3 },
+      { "season": "2024/25", "clubName": "Alcione Milano" },
+      { "season": "2025/26", "clubName": "Alcione Milano", "apps": 22, "goals": 5 }
     ]
   },
   "sources": [

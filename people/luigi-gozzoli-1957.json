@@ -7,7 +7,7 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 137,
     "primeYear": 1981,
     "mainClub": "pisa-sc-1909",
     "attributes": {
@@ -15,13 +15,13 @@
         "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 137,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 118,
@@ -30,7 +30,7 @@
         "balance": 156,
         "strength": 156,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
@@ -40,24 +40,24 @@
         "workRate": 213,
         "leadership": 156,
         "flair": 80,
-        "determination": 175,
+        "determination": 213,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 175,
+        "marking": 175,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 175,
+        "vision": 137,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 213,
-        "gameManagement": 156
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
@@ -87,7 +87,7 @@
     "career": [
       { "season": "1975/76", "clubName": "Imolese Calcio 1919" },
       { "season": "1976/77", "clubName": "Imolese Calcio 1919" },
-      { "season": "1977/78", "clubName": "A.S.D. Riccione 1929" },
+      { "season": "1977/78", "clubName": "A.S.D. Riccione 1929", "apps": 32, "goals": 1 },
       { "season": "1978/79", "club": "como-1907", "apps": 23, "goals": 2 },
       { "season": "1979/80", "club": "como-1907", "apps": 34, "goals": 0 },
       { "season": "1980/81", "club": "pisa-sc-1909", "apps": 36, "goals": 0 },

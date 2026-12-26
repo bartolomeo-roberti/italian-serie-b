@@ -4,8 +4,13 @@
   "nationality": "ROU",
   "appearance": { "height": 178 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 2012,

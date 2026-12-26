@@ -5,10 +5,10 @@
   "appearance": { "height": 178 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2021,
+    "stature": 137,
+    "primeYear": 2020,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
@@ -19,44 +19,44 @@
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 118,
-        "heading": 80,
-        "tackling": 137,
-        "sliding": 137
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
         "agility": 137,
-        "balance": 137,
-        "strength": 118,
+        "balance": 156,
+        "strength": 137,
         "stamina": 213,
         "elevation": 118,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 118,
-        "flair": 118,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 137,
         "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
+        "anticipation": 156,
+        "vision": 137,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 213,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -76,7 +76,7 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 137,
@@ -86,8 +86,15 @@
     },
     "career": [
       { "season": "2016/17", "club": "pisa-sc-1909" },
+      { "season": "2017/18", "clubName": "FC Bassano" },
+      { "season": "2018/19", "club": "lr-vicenza-1902", "apps": 36, "goals": 1 },
+      { "season": "2019/20", "club": "lr-vicenza-1902", "apps": 23, "goals": 2 },
       { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 18, "goals": 1 },
-      { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 34, "goals": 1 }
+      { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 34, "goals": 1 },
+      { "season": "2022/23", "club": "lr-vicenza-1902", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "club": "taranto-sport-1927", "apps": 36, "goals": 4 },
+      { "season": "2024/25", "club": "lr-vicenza-1902", "apps": 36, "goals": 2 },
+      { "season": "2025/26", "club": "lr-vicenza-1902", "apps": 26, "goals": 4 }
     ]
   },
   "sources": [

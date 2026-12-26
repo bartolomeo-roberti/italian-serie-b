@@ -4,58 +4,61 @@
   "nationality": "ITA",
   "appearance": { "height": 180 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2008,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 232,
+        "dribbling": 213,
         "finishing": 175,
-        "longShots": 175,
+        "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 194,
         "heading": 99,
-        "tackling": 80,
-        "sliding": 118
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 194,
-        "balance": 194,
-        "strength": 137,
+        "balance": 175,
+        "strength": 118,
         "stamina": 175,
-        "elevation": 137,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 156
+        "elevation": 118,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 175,
+        "composure": 156,
+        "workRate": 156,
         "leadership": 137,
-        "flair": 194,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "flair": 213,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 118,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 61,
+        "positioning": 156,
+        "marking": 80,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 175,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 137
       },
@@ -72,22 +75,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2003/04", "clubName": "S.E.F. Torres 1903" },
       { "season": "2004/05", "clubName": "Pol. Alghero" },
-      { "season": "2005/06", "clubName": "S.E.F. Torres 1903" },
+      { "season": "2005/06", "clubName": "S.E.F. Torres 1903", "apps": 29, "goals": 3 },
       { "season": "2006/07", "club": "ascoli-calcio-1898-fc-1898", "apps": 22, "goals": 1 },
       { "season": "2007/08", "club": "ascoli-calcio-1898-fc-1898", "apps": 40, "goals": 7 },
       { "season": "2008/09", "club": "ascoli-calcio-1898-fc-1898" },
@@ -98,7 +101,13 @@
       { "season": "2010/11", "club": "u-c-sampdoria-1946", "apps": 36, "goals": 5 },
       { "season": "2011/12", "club": "torino", "apps": 8, "goals": 0 },
       { "season": "2015/16", "club": "a-c-perugia-calcio-1905", "apps": 12, "goals": 1 },
-      { "season": "2016/17", "club": "a-c-perugia-calcio-1905", "apps": 35, "goals": 4 }
+      { "season": "2016/17", "club": "a-c-perugia-calcio-1905", "apps": 35, "goals": 4 },
+      { "season": "2017/18", "club": "siena-fc-1904", "apps": 32, "goals": 5 },
+      { "season": "2018/19", "club": "siena-fc-1904", "apps": 32, "goals": 6 },
+      { "season": "2019/20", "club": "siena-fc-1904", "apps": 11, "goals": 1 },
+      { "season": "2020/21", "clubName": "Sassari Latte Dolce" },
+      { "season": "2020/21", "club": "siena-fc-1904" },
+      { "season": "2021/22", "club": "siena-fc-1904", "apps": 35, "goals": 2 }
     ]
   },
   "sources": [

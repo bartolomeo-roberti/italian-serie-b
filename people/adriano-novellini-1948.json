@@ -5,41 +5,45 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 175,
+    "stature": 156,
     "primeYear": 1969,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 175,
-        "longShots": 213,
-        "shortPassing": 194,
-        "longPassing": 156,
+        "dribbling": 194,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 213,
+        "longPassing": 194,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 80
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
-        "agility": 194,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
         "balance": 175,
-        "strength": 137,
-        "stamina": 175,
-        "elevation": 118,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 80,
         "reactions": 175,
-        "flexibility": 175,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
         "workRate": 156,
-        "leadership": 156,
-        "flair": 213,
-        "determination": 175,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
         "stability": 156,
@@ -48,14 +52,14 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
-        "offTheBall": 194,
+        "marking": 80,
+        "offTheBall": 175,
         "anticipation": 175,
-        "vision": 194,
+        "vision": 213,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -78,9 +82,9 @@
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 194,
-        "bigGameTemperament": 156
+        "consistency": 137,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -96,7 +100,8 @@
       { "season": "1976/77", "club": "palermo-1900", "apps": 24, "goals": 4 },
       { "season": "1978/79", "clubName": "Iglesias Calcio" },
       { "season": "1979/80", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" },
-      { "season": "1980/81", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" }
+      { "season": "1980/81", "clubName": "Associazione Sportiva Dilettanti Carbonia Calcio" },
+      { "season": "1982/83", "clubName": "Carbonia Calcio", "apps": 30, "goals": 4 }
     ]
   },
   "sources": [

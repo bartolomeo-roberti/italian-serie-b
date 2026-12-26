@@ -6,58 +6,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "CDM", "level": 2 }
+    ],
     "foot": "left",
     "stature": 175,
-    "primeYear": 2011,
+    "primeYear": 2012,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 194,
-        "finishing": 175,
-        "longShots": 213,
+        "finishing": 156,
+        "longShots": 232,
         "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 175,
-        "heading": 61,
-        "tackling": 61,
-        "sliding": 61
+        "longPassing": 194,
+        "crossing": 213,
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 175,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
         "balance": 156,
-        "strength": 80,
-        "stamina": 118,
+        "strength": 99,
+        "stamina": 137,
         "elevation": 80,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 80
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 99
       },
       "mental": {
         "composure": 175,
-        "workRate": 99,
+        "workRate": 118,
         "leadership": 118,
-        "flair": 213,
+        "flair": 232,
         "determination": 137,
         "aggression": 80,
         "bravery": 99,
         "stability": 118,
-        "concentration": 137,
+        "concentration": 118,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 42,
-        "offTheBall": 156,
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 175,
         "anticipation": 156,
         "vision": 194,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,18 +77,19 @@
       },
       "intangibles": {
         "naturalFitness": 118,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 118,
+        "versatility": 175,
+        "adaptability": 156,
         "injuryResistance": 80,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 99,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2006/07", "club": "milan-1899" },
       { "season": "2007/08", "club": "bologna-1909", "apps": 22, "goals": 2 },
       { "season": "2008/09", "club": "as-reggina-1914-1914", "apps": 24, "goals": 1 },
       { "season": "2008/09", "club": "milan-1899" },
@@ -96,8 +101,15 @@
       { "season": "2013/14", "club": "palermo-1900", "apps": 14, "goals": 2 },
       { "season": "2014/15", "club": "lr-vicenza-1902", "apps": 37, "goals": 4 },
       { "season": "2015/16", "club": "cagliari-1920", "apps": 31, "goals": 4 },
+      { "season": "2016/17", "club": "cagliari-1920", "apps": 20, "goals": 2 },
+      { "season": "2017/18", "club": "lazio-1900", "apps": 2, "goals": 0 },
       { "season": "2018/19", "club": "u-s-salernitana-1919-1919", "apps": 9, "goals": 0 },
-      { "season": "2019/20", "club": "ss-juve-stabia-1907" }
+      { "season": "2019/20", "club": "ss-juve-stabia-1907" },
+      { "season": "2020/21", "club": "ac-cesena" },
+      { "season": "2021/22", "club": "ssc-bari-1908" },
+      { "season": "2021/22", "club": "taranto-sport-1927" },
+      { "season": "2022/23", "clubName": "Portici 1906" },
+      { "season": "2023/24", "clubName": "San Marzano Calcio", "apps": 21, "goals": 3 }
     ]
   },
   "sources": [

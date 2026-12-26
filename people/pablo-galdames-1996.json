@@ -17,58 +17,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
-    "foot": "right",
-    "stature": 80,
-    "primeYear": 2022,
+    "otherPositions": [
+      { "position": "CDM", "level": 3 }
+    ],
+    "foot": "left",
+    "stature": 118,
+    "primeYear": 2018,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 175,
         "dribbling": 156,
-        "finishing": 118,
-        "longShots": 137,
+        "finishing": 80,
+        "longShots": 118,
         "shortPassing": 213,
-        "longPassing": 175,
+        "longPassing": 194,
         "crossing": 137,
         "heading": 80,
-        "tackling": 99,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 137,
         "balance": 156,
-        "strength": 80,
-        "stamina": 137,
-        "elevation": 118,
+        "strength": 118,
+        "stamina": 156,
+        "elevation": 99,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 156,
+        "flair": 137,
         "determination": 137,
         "aggression": 118,
-        "bravery": 118,
-        "stability": 137,
-        "concentration": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 137,
+        "offTheBall": 118,
+        "anticipation": 156,
         "vision": 213,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 213,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -83,21 +86,33 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2013/14", "clubName": "Unión Española" },
-      { "season": "2022/23", "club": "genoa-cfc-1893", "apps": 4, "goals": 0 }
+      { "season": "2014/15", "clubName": "Unión Española", "apps": 14, "goals": 1 },
+      { "season": "2015/16", "clubName": "Unión Española", "apps": 26, "goals": 1 },
+      { "season": "2016/17", "clubName": "Unión Española", "apps": 31, "goals": 1 },
+      { "season": "2017/18", "clubName": "Unión Española" },
+      { "season": "2018/19", "clubName": "CA Vélez Sarsfield", "apps": 11, "goals": 1 },
+      { "season": "2019/20", "clubName": "CA Vélez Sarsfield" },
+      { "season": "2020/21", "clubName": "CA Vélez Sarsfield", "apps": 10, "goals": 0 },
+      { "season": "2021/22", "club": "genoa-cfc-1893" },
+      { "season": "2022/23", "club": "genoa-cfc-1893", "apps": 4, "goals": 0 },
+      { "season": "2023/24", "club": "genoa-cfc-1893" },
+      { "season": "2023/24", "clubName": "Clube de Regatas Vasco da Gama", "apps": 18, "goals": 0 },
+      { "season": "2024/25", "clubName": "CA Independiente", "apps": 22, "goals": 1 },
+      { "season": "2025/26", "clubName": "Burgos CF" }
     ]
   },
   "sources": [

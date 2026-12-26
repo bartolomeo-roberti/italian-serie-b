@@ -8,28 +8,28 @@
     "mainPosition": "CDF",
     "foot": "left",
     "stature": 156,
-    "primeYear": 2015,
+    "primeYear": 2022,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 80,
+        "crossing": 99,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 156,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 213,
         "reactions": 156,
         "flexibility": 118,
@@ -39,7 +39,7 @@
         "composure": 156,
         "workRate": 156,
         "leadership": 137,
-        "flair": 61,
+        "flair": 99,
         "determination": 175,
         "aggression": 156,
         "bravery": 175,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 194,
-        "offTheBall": 80,
-        "anticipation": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
         "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
@@ -88,7 +88,18 @@
       { "season": "2013/14", "club": "as-reggina-1914-1914", "apps": 11, "goals": 0 },
       { "season": "2014/15", "club": "as-reggina-1914-1914" },
       { "season": "2014/15", "club": "udinese-1896" },
-      { "season": "2015/16", "clubName": "Club Recreativo Granada", "apps": 20, "goals": 2 }
+      { "season": "2015/16", "clubName": "Club Recreativo Granada", "apps": 20, "goals": 2 },
+      { "season": "2016/17", "clubName": "Recreativo Granada", "apps": 26, "goals": 2 },
+      { "season": "2017/18", "clubName": "Górnik Zabrze" },
+      { "season": "2018/19", "clubName": "Górnik Zabrze", "apps": 32, "goals": 1 },
+      { "season": "2019/20", "clubName": "Górnik Zabrze", "apps": 33, "goals": 1 },
+      { "season": "2020/21", "clubName": "Górnik Zabrze" },
+      { "season": "2020/21", "clubName": "SC Heerenveen", "apps": 31, "goals": 2 },
+      { "season": "2022/23", "clubName": "SC Heerenveen", "apps": 33, "goals": 2 },
+      { "season": "2023/24", "clubName": "SC Heerenveen", "apps": 29, "goals": 3 },
+      { "season": "2024/25", "clubName": "SC Heerenveen", "apps": 13, "goals": 0 },
+      { "season": "2025/26", "clubName": "Górnik Zabrze" },
+      { "season": "2025/26", "clubName": "SC Heerenveen" }
     ]
   },
   "sources": [

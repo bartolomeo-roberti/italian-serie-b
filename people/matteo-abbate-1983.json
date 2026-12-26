@@ -8,56 +8,56 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2009,
+    "primeYear": 2010,
     "mainClub": "piacenza-1919",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 80,
+        "crossing": 118,
         "heading": 213,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 213,
+        "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
         "balance": 156,
-        "strength": 175,
+        "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 61,
-        "determination": 213,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 194,
         "aggression": 175,
-        "bravery": 213,
+        "bravery": 194,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 118
+        "concentration": 194,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 80,
-        "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,18 +73,19 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2002/03", "club": "piacenza-1919", "apps": 6, "goals": 0 },
       { "season": "2003/04", "club": "piacenza-1919", "apps": 12, "goals": 0 },
       { "season": "2004/05", "club": "piacenza-1919", "apps": 23, "goals": 0 },
       { "season": "2005/06", "club": "piacenza-1919", "apps": 8, "goals": 0 },
@@ -97,7 +98,10 @@
       { "season": "2012/13", "club": "fc-pro-vercelli-1892-1892" },
       { "season": "2013/14", "club": "us-cremonese-1903", "apps": 24, "goals": 0 },
       { "season": "2013/14", "club": "fc-pro-vercelli-1892-1892" },
-      { "season": "2014/15", "club": "ac-pavia-1911-ssd-1911", "apps": 19, "goals": 1 }
+      { "season": "2014/15", "club": "ac-pavia-1911-ssd-1911", "apps": 19, "goals": 1 },
+      { "season": "2015/16", "club": "ac-pavia-1911-ssd-1911", "apps": 9, "goals": 0 },
+      { "season": "2016/17", "club": "piacenza-1919", "apps": 20, "goals": 0 },
+      { "season": "2017/18", "clubName": "Pro Piacenza 1919 (- 2019)" }
     ]
   },
   "sources": [

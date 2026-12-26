@@ -5,21 +5,21 @@
   "appearance": { "height": 173 },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
-    "foot": "right",
+    "mainPosition": "LDF",
+    "foot": "left",
     "stature": 137,
     "primeYear": 2011,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 118,
-        "longShots": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
-        "heading": 194,
+        "heading": 156,
         "tackling": 213,
         "sliding": 194
       },
@@ -27,37 +27,37 @@
         "pace": 99,
         "acceleration": 99,
         "agility": 118,
-        "balance": 156,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 175,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "balance": 137,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 175,
         "leadership": 137,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 156,
-        "concentration": 213,
-        "thinkingSpeed": 137
+        "flair": 80,
+        "determination": 213,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,12 +76,12 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -96,7 +96,13 @@
       { "season": "2014/15", "club": "parma-1913" },
       { "season": "2014/15", "club": "u-s-salernitana-1919-1919" },
       { "season": "2014/15", "clubName": "ND Gorica", "apps": 28, "goals": 0 },
-      { "season": "2016/17", "club": "savona-fbc-1907" }
+      { "season": "2015/16", "club": "savona-fbc-1907" },
+      { "season": "2016/17", "club": "savona-fbc-1907" },
+      { "season": "2017/18", "club": "us-massese-1919-1919" },
+      { "season": "2017/18", "clubName": "Vivi Altotevere Sansepolcro" },
+      { "season": "2018/19", "clubName": "SSD Jesina Calcio", "apps": 30, "goals": 1 },
+      { "season": "2021/22", "clubName": "Porto d'Ascoli", "apps": 34, "goals": 1 },
+      { "season": "2022/23", "clubName": "Porto d'Ascoli", "apps": 32, "goals": 0 }
     ]
   },
   "sources": [

@@ -6,58 +6,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
-    "foot": "right",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
+    "foot": "left",
     "stature": 118,
-    "primeYear": 2008,
+    "primeYear": 2007,
     "mainClub": "treviso-f-b-c-1993-1909",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 213,
-        "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 156,
-        "heading": 99,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 213,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
+        "heading": 80,
         "tackling": 80,
         "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 156,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 137,
         "strength": 99,
-        "stamina": 156,
-        "elevation": 99,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 137,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 213,
-        "determination": 175,
+        "determination": 137,
         "aggression": 99,
         "bravery": 118,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 118,
         "marking": 80,
-        "offTheBall": 156,
+        "offTheBall": 137,
         "anticipation": 137,
         "vision": 213,
-        "decisions": 156,
-        "communication": 137,
+        "decisions": 137,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +75,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 118
       }
     },
@@ -92,12 +95,19 @@
       { "season": "2009/10", "club": "juventus-1897" },
       { "season": "2009/10", "club": "s-s-arezzo-1923", "apps": 29, "goals": 3 },
       { "season": "2009/10", "club": "u-s-avellino-1912-1912" },
-      { "season": "2010/11", "clubName": "Bassano Virtus 55 S.T." },
+      { "season": "2010/11", "clubName": "Bassano Virtus 55 S.T.", "apps": 27, "goals": 1 },
       { "season": "2011/12", "club": "calcio-foggia-1920-1920", "apps": 22, "goals": 5 },
       { "season": "2012/13", "club": "carrarese-calcio-1908-1908", "apps": 22, "goals": 1 },
       { "season": "2013/14", "club": "calcio-foggia-1920-1920", "apps": 30, "goals": 4 },
       { "season": "2014/15", "club": "ss-barletta-1922-1922", "apps": 29, "goals": 4 },
-      { "season": "2015/16", "clubName": "Santarcangelo Calcio" }
+      { "season": "2015/16", "clubName": "Santarcangelo Calcio", "apps": 33, "goals": 5 },
+      { "season": "2016/17", "club": "us-livorno-1915-1915", "apps": 28, "goals": 4 },
+      { "season": "2017/18", "clubName": "FC Bassano", "apps": 25, "goals": 2 },
+      { "season": "2018/19", "clubName": "AC Renate", "apps": 31, "goals": 1 },
+      { "season": "2019/20", "clubName": "Luparense FC", "apps": 19, "goals": 5 },
+      { "season": "2020/21", "clubName": "Luparense FC", "apps": 36, "goals": 6 },
+      { "season": "2021/22", "clubName": "Cjarlins Muzane", "apps": 30, "goals": 3 },
+      { "season": "2023/24", "clubName": "FC Clivense", "apps": 25, "goals": 2 }
     ]
   },
   "sources": [

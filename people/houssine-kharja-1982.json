@@ -5,30 +5,30 @@
   "appearance": { "height": 181 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "foot": "right",
-    "stature": 232,
-    "primeYear": 2010,
+    "stature": 194,
+    "primeYear": 2009,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 194,
-        "finishing": 175,
-        "longShots": 194,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 213,
         "longPassing": 194,
-        "crossing": 175,
+        "crossing": 156,
         "heading": 99,
         "tackling": 99,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 175,
-        "balance": 194,
-        "strength": 175,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
         "stamina": 194,
         "elevation": 118,
         "reactions": 194,
@@ -37,12 +37,12 @@
       },
       "mental": {
         "composure": 194,
-        "workRate": 194,
-        "leadership": 175,
+        "workRate": 175,
+        "leadership": 194,
         "flair": 194,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 194
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 194,
         "versatility": 175,
-        "adaptability": 194,
-        "injuryResistance": 175,
+        "adaptability": 175,
+        "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 194,
+        "consistency": 175,
         "ambition": 194,
-        "bigGameTemperament": 194
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -97,19 +97,19 @@
       { "season": "2002/03", "club": "ternana-calcio-1925", "apps": 28, "goals": 2 },
       { "season": "2003/04", "club": "ternana-calcio-1925", "apps": 35, "goals": 3 },
       { "season": "2004/05", "club": "ternana-calcio-1925", "apps": 33, "goals": 3 },
-      { "season": "2005/06", "club": "ternana-calcio-1925" },
+      { "season": "2005/06", "club": "ternana-calcio-1925", "apps": 12, "goals": 1 },
       { "season": "2006/07", "club": "ternana-calcio-1925" },
       { "season": "2007/08", "club": "piacenza-1919", "apps": 17, "goals": 2 },
       { "season": "2008/09", "club": "siena-fc-1904", "apps": 36, "goals": 5 },
       { "season": "2008/09", "club": "siena-fc-1904", "apps": 36, "goals": 5 },
       { "season": "2009/10", "club": "genoa-cfc-1893", "apps": 7, "goals": 3 },
-      { "season": "2010/11", "club": "genoa-cfc-1893" },
+      { "season": "2010/11", "club": "genoa-cfc-1893", "apps": 13, "goals": 0 },
       { "season": "2011/12", "club": "acf-fiorentina-1926", "apps": 19, "goals": 0 },
-      { "season": "2011/12", "clubName": "Inter Milan" },
+      { "season": "2011/12", "clubName": "Inter Milan", "apps": 15, "goals": 1 },
       { "season": "2012/13", "clubName": "Al-Arabi SC", "apps": 19, "goals": 2 },
-      { "season": "2014/15", "clubName": "FC Sochaux-Montbéliard" },
+      { "season": "2014/15", "clubName": "FC Sochaux-Montbéliard", "apps": 22, "goals": 1 },
       { "season": "2014/15", "club": "novara-calcio-1908" },
-      { "season": "2015/16", "clubName": "FCSB" }
+      { "season": "2015/16", "clubName": "FCSB", "apps": 8, "goals": 0 }
     ]
   },
   "sources": [

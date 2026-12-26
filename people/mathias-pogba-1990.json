@@ -8,56 +8,56 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 61,
-    "primeYear": 2013,
+    "primeYear": 2012,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
         "ballControl": 80,
         "dribbling": 80,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 80,
+        "longPassing": 61,
         "crossing": 80,
         "heading": 213,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 194,
+        "acceleration": 175,
         "agility": 99,
         "balance": 137,
-        "strength": 213,
-        "stamina": 137,
+        "strength": 232,
+        "stamina": 156,
         "elevation": 213,
         "reactions": 118,
         "flexibility": 99,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 99,
+        "composure": 80,
         "workRate": 137,
         "leadership": 80,
-        "flair": 99,
+        "flair": 80,
         "determination": 137,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 175,
+        "bravery": 194,
         "stability": 99,
         "concentration": 99,
-        "thinkingSpeed": 99
+        "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
+        "positioning": 99,
+        "marking": 61,
         "offTheBall": 118,
         "anticipation": 99,
-        "vision": 80,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 80,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 61,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,27 +72,33 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 99,
         "versatility": 99,
-        "adaptability": 118,
+        "adaptability": 99,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 99,
-        "consistency": 99,
+        "sportsmanship": 118,
+        "roleLearning": 80,
+        "consistency": 80,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 80
       }
     },
     "career": [
       { "season": "2009/10", "clubName": "Quimper Kerfeunteun F.C." },
       { "season": "2010/11", "clubName": "Wrexham A.F.C." },
       { "season": "2011/12", "clubName": "Wrexham A.F.C." },
-      { "season": "2012/13", "clubName": "Crewe Alexandra F.C." },
-      { "season": "2013/14", "clubName": "Crewe Alexandra F.C." },
+      { "season": "2012/13", "clubName": "Crewe Alexandra F.C.", "apps": 34, "goals": 12 },
+      { "season": "2013/14", "clubName": "Crewe Alexandra F.C.", "apps": 22, "goals": 5 },
       { "season": "2014/15", "club": "pescara-1936" },
       { "season": "2015/16", "clubName": "Crawley Town F.C." },
-      { "season": "2015/16", "clubName": "Partick Thistle F.C." }
+      { "season": "2015/16", "clubName": "Partick Thistle F.C." },
+      { "season": "2016/17", "clubName": "Partick Thistle FC" },
+      { "season": "2016/17", "clubName": "Sparta Rotterdam" },
+      { "season": "2016/17", "clubName": "Sparta Rotterdam U21" },
+      { "season": "2018/19", "clubName": "Tours FC (- 2025)" },
+      { "season": "2020/21", "clubName": "NK Tabor Sezana" },
+      { "season": "2021/22", "clubName": "ASM Belfort" }
     ]
   },
   "sources": [

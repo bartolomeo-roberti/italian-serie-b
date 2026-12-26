@@ -12,45 +12,45 @@
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 118,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 42,
         "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
-        "crossing": 213,
-        "heading": 118,
+        "crossing": 137,
+        "heading": 61,
         "tackling": 118,
         "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 137,
-        "balance": 118,
-        "strength": 118,
+        "agility": 213,
+        "balance": 156,
+        "strength": 80,
         "stamina": 137,
         "elevation": 118,
-        "reactions": 118,
-        "flexibility": 137,
+        "reactions": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
         "composure": 118,
         "workRate": 137,
         "leadership": 118,
-        "flair": 118,
+        "flair": 156,
         "determination": 137,
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
-        "concentration": 61,
-        "thinkingSpeed": 118
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 61,
-        "marking": 61,
-        "offTheBall": 118,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 137,
         "anticipation": 118,
         "vision": 118,
         "decisions": 118,
@@ -76,7 +76,7 @@
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 118,
@@ -89,7 +89,11 @@
       { "season": "2013/14", "club": "lazio-1900" },
       { "season": "2014/15", "club": "a-c-perugia-calcio-1905", "apps": 3, "goals": 0 },
       { "season": "2015/16", "clubName": "FC Zürich" },
-      { "season": "2017/18", "clubName": "AEK Athens F.C." }
+      { "season": "2016/17", "clubName": "AEK Athens" },
+      { "season": "2017/18", "clubName": "AEK Athens F.C." },
+      { "season": "2018/19", "clubName": "Botafogo FC" },
+      { "season": "2022/23", "clubName": "Hamrun Spartans", "apps": 14, "goals": 0 },
+      { "season": "2024/25", "clubName": "FC Francavilla 1931" }
     ]
   },
   "sources": [

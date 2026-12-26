@@ -5,59 +5,59 @@
   "appearance": { "height": 180 },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "CDF",
     "foot": "right",
     "stature": 42,
-    "primeYear": 2014,
+    "primeYear": 2017,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 61,
+        "ballControl": 42,
         "dribbling": 42,
-        "finishing": 23,
-        "longShots": 23,
-        "shortPassing": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 61,
         "longPassing": 61,
-        "crossing": 61,
-        "heading": 213,
-        "tackling": 137,
-        "sliding": 137
+        "crossing": 42,
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 80,
-        "balance": 118,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 137,
+        "balance": 137,
         "strength": 213,
         "stamina": 137,
-        "elevation": 194,
-        "reactions": 118,
-        "flexibility": 99,
-        "robustness": 137
+        "elevation": 156,
+        "reactions": 99,
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
         "composure": 80,
-        "workRate": 156,
-        "leadership": 99,
+        "workRate": 137,
+        "leadership": 61,
         "flair": 42,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 175,
+        "stability": 80,
         "concentration": 80,
-        "thinkingSpeed": 99
+        "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 118,
+        "positioning": 80,
+        "marking": 99,
         "offTheBall": 61,
-        "anticipation": 99,
-        "vision": 61,
-        "decisions": 80,
-        "communication": 99,
-        "gameReading": 80,
-        "tacticalDiscipline": 118,
-        "gameManagement": 61
+        "anticipation": 80,
+        "vision": 42,
+        "decisions": 61,
+        "communication": 61,
+        "gameReading": 61,
+        "tacticalDiscipline": 99,
+        "gameManagement": 42
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,13 +75,13 @@
         "naturalFitness": 137,
         "professionalism": 118,
         "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
         "roleLearning": 99,
-        "consistency": 80,
-        "ambition": 137,
-        "bigGameTemperament": 80
+        "consistency": 61,
+        "ambition": 118,
+        "bigGameTemperament": 61
       }
     },
     "career": [
@@ -89,7 +89,8 @@
       { "season": "2014/15", "club": "ac-monza-1912" },
       { "season": "2014/15", "club": "aurora-pro-patria-1919-1919" },
       { "season": "2015/16", "clubName": "Chesterfield F.C." },
-      { "season": "2016/17", "clubName": "Whitehawk F.C." }
+      { "season": "2016/17", "clubName": "Whitehawk F.C." },
+      { "season": "2017/18", "clubName": "Auckland City FC", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

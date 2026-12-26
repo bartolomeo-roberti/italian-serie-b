@@ -4,60 +4,63 @@
   "nationality": "ITA",
   "appearance": { "height": 172 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "LMF",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 }
+    ],
     "foot": "left",
-    "stature": 137,
-    "primeYear": 2007,
+    "stature": 156,
+    "primeYear": 2008,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 194,
-        "finishing": 156,
+        "finishing": 175,
         "longShots": 213,
         "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 213,
+        "longPassing": 175,
+        "crossing": 194,
         "heading": 99,
         "tackling": 99,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
-        "pace": 175,
+        "pace": 156,
         "acceleration": 175,
         "agility": 175,
         "balance": 156,
         "strength": 118,
-        "stamina": 194,
-        "elevation": 118,
-        "reactions": 156,
+        "stamina": 175,
+        "elevation": 99,
+        "reactions": 175,
         "flexibility": 156,
         "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 175,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 80,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +76,15 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
+        "professionalism": 194,
+        "versatility": 175,
+        "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -90,7 +93,7 @@
       { "season": "1998/99", "club": "calcio-foggia-1920-1920" },
       { "season": "1998/99", "club": "a-c-perugia-calcio-1905" },
       { "season": "1998/99", "clubName": "U.S. Viterbese 1908" },
-      { "season": "1999/00", "clubName": "U.S. Viterbese 1908" },
+      { "season": "1999/00", "clubName": "U.S. Viterbese 1908", "apps": 29, "goals": 7 },
       { "season": "2000/01", "club": "catania-1908" },
       { "season": "2000/01", "club": "a-c-perugia-calcio-1905" },
       { "season": "2001/02", "club": "s-s-arezzo-1923" },

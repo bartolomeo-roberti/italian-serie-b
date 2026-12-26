@@ -7,52 +7,52 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2020,
+    "stature": 175,
+    "primeYear": 2018,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 175,
+        "finishing": 194,
         "longShots": 137,
         "shortPassing": 118,
         "longPassing": 99,
         "crossing": 99,
         "heading": 213,
         "tackling": 99,
-        "sliding": 80
+        "sliding": 99
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 80,
-        "agility": 80,
-        "balance": 118,
-        "strength": 213,
-        "stamina": 137,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 232,
+        "stamina": 156,
         "elevation": 213,
-        "reactions": 156,
-        "flexibility": 99,
-        "robustness": 137
+        "reactions": 175,
+        "flexibility": 118,
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
-        "leadership": 99,
-        "flair": 99,
-        "determination": 175,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 156,
         "aggression": 175,
         "bravery": 194,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 61,
-        "offTheBall": 175,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
         "communication": 118,
         "gameReading": 118,
@@ -72,19 +72,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2011/12", "clubName": "ASD Sanvitese", "apps": 28, "goals": 8 },
+      { "season": "2012/13", "clubName": "Polisportiva Tamai", "apps": 8, "goals": 1 },
+      { "season": "2015/16", "clubName": "Polisportiva Tamai", "apps": 27, "goals": 13 },
       { "season": "2016/17", "club": "virtus-entella-1914", "apps": 17, "goals": 3 },
       { "season": "2017/18", "club": "virtus-entella-1914", "apps": 20, "goals": 3 },
       { "season": "2018/19", "club": "as-cittadella-1973", "apps": 18, "goals": 5 },
@@ -94,7 +97,8 @@
       { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 30, "goals": 7 },
       { "season": "2022/23", "club": "modena-f-c-1912", "apps": 29, "goals": 10 },
       { "season": "2023/24", "club": "ssc-bari-1908", "apps": 12, "goals": 2 },
-      { "season": "2024/25", "club": "as-cittadella-1973", "apps": 4, "goals": 0 }
+      { "season": "2024/25", "club": "as-cittadella-1973", "apps": 4, "goals": 0 },
+      { "season": "2025/26", "club": "as-cittadella-1973", "apps": 20, "goals": 2 }
     ]
   },
   "sources": [

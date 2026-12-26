@@ -5,7 +5,10 @@
   "appearance": { "height": 174 },
   "player": {
     "role": "forward",
-    "mainPosition": "LFW",
+    "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 118,
     "primeYear": 2022,

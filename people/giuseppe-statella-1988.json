@@ -6,57 +6,61 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "LMF", "level": 2 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 118,
-    "primeYear": 2012,
+    "stature": 80,
+    "primeYear": 2016,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 194,
-        "finishing": 137,
-        "longShots": 137,
+        "finishing": 156,
+        "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 175,
-        "heading": 61,
+        "heading": 99,
         "tackling": 80,
         "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 175,
         "strength": 118,
         "stamina": 156,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 194,
+        "flair": 213,
         "determination": 156,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 137,
         "vision": 156,
         "decisions": 137,
-        "communication": 118,
+        "communication": 137,
         "gameReading": 118,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -74,10 +78,10 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 156,
-        "adaptability": 137,
+        "versatility": 175,
+        "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
@@ -96,7 +100,17 @@
       { "season": "2012/13", "club": "ssc-bari-1908" },
       { "season": "2012/13", "club": "ac-pavia-1911-ssd-1911", "apps": 25, "goals": 3 },
       { "season": "2013/14", "club": "ssc-bari-1908", "apps": 3, "goals": 1 },
-      { "season": "2014/15", "club": "fc-pro-vercelli-1892-1892", "apps": 9, "goals": 0 }
+      { "season": "2014/15", "club": "fc-pro-vercelli-1892-1892", "apps": 9, "goals": 0 },
+      { "season": "2015/16", "club": "cosenza-calcio-1914", "apps": 32, "goals": 3 },
+      { "season": "2016/17", "club": "cosenza-calcio-1914", "apps": 35, "goals": 12 },
+      { "season": "2017/18", "club": "cosenza-calcio-1914" },
+      { "season": "2017/18", "club": "ternana-calcio-1925" },
+      { "season": "2018/19", "club": "unione-sportiva-catanzaro-1927", "apps": 32, "goals": 1 },
+      { "season": "2019/20", "club": "unione-sportiva-catanzaro-1927", "apps": 21, "goals": 0 },
+      { "season": "2020/21", "clubName": "US Vibonese" },
+      { "season": "2021/22", "club": "a-c-r-messina-1900" },
+      { "season": "2021/22", "clubName": "USD Lavello" },
+      { "season": "2022/23", "clubName": "Gelbison" }
     ]
   },
   "sources": [

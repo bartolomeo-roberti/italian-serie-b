@@ -4,8 +4,12 @@
   "nationality": "ITA",
   "appearance": { "height": 172 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "CAM",
+    "role": "forward",
+    "mainPosition": "LFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "RFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1987,
@@ -13,23 +17,23 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 213,
+        "dribbling": 156,
+        "finishing": 194,
         "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 61,
-        "sliding": 61
+        "shortPassing": 213,
+        "longPassing": 175,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
-        "strength": 137,
-        "stamina": 156,
+        "strength": 156,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 175,
         "flexibility": 137,
@@ -37,27 +41,27 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 194,
+        "flair": 175,
         "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
-        "marking": 42,
-        "offTheBall": 213,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 194,
         "decisions": 156,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +77,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -101,7 +105,7 @@
       { "season": "1993/94", "club": "asd-licata-calcio-1931", "apps": 30, "goals": 4 },
       { "season": "1994/95", "club": "catania-1908" },
       { "season": "1995/96", "clubName": "Società Calcistica Gela" },
-      { "season": "1996/97", "clubName": "Società Calcistica Gela" },
+      { "season": "1996/97", "clubName": "Società Calcistica Gela", "apps": 27, "goals": 1 },
       { "season": "1997/98", "club": "a-c-r-messina-1900" },
       { "season": "1998/99", "club": "a-c-r-messina-1900", "apps": 22, "goals": 0 },
       { "season": "1999/00", "club": "a-c-r-messina-1900", "apps": 13, "goals": 0 },

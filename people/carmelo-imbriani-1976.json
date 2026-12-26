@@ -5,9 +5,9 @@
   "appearance": { "height": 180 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2000,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
@@ -16,11 +16,11 @@
         "dribbling": 156,
         "finishing": 118,
         "longShots": 137,
-        "shortPassing": 213,
-        "longPassing": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 137,
         "heading": 80,
-        "tackling": 99,
+        "tackling": 80,
         "sliding": 118
       },
       "physical": {
@@ -29,34 +29,34 @@
         "agility": 156,
         "balance": 137,
         "strength": 80,
-        "stamina": 194,
-        "elevation": 80,
-        "reactions": 156,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 175,
+        "composure": 137,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 175,
+        "determination": 213,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 99,
+        "positioning": 137,
+        "marking": 118,
         "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 213,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "anticipation": 137,
+        "vision": 156,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,19 +72,20 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "naturalFitness": 137,
+        "professionalism": 213,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "roleLearning": 156,
+        "consistency": 118,
+        "ambition": 213,
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "1993/94", "club": "ssc-napoli-1926" },
       { "season": "1994/95", "club": "ssc-napoli-1926", "apps": 6, "goals": 1 },
       { "season": "1995/96", "club": "ssc-napoli-1926", "apps": 25, "goals": 2 },
       { "season": "1996/97", "club": "ssc-napoli-1926" },

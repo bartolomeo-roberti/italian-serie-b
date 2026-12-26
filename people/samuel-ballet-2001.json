@@ -4,8 +4,13 @@
   "nationality": "SUI",
   "appearance": { "height": 184 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "LFW", "level": 3 },
+      { "position": "CFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 61,
     "primeYear": 2023,

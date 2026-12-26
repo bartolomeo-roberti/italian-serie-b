@@ -8,14 +8,14 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 42,
-    "primeYear": 1959,
+    "primeYear": 1961,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
         "ballControl": 99,
         "dribbling": 118,
-        "finishing": 61,
-        "longShots": 61,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 80,
         "longPassing": 61,
         "crossing": 80,
@@ -26,38 +26,38 @@
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 175,
         "balance": 137,
-        "strength": 99,
+        "strength": 61,
         "stamina": 118,
         "elevation": 80,
         "reactions": 137,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 99
       },
       "mental": {
         "composure": 99,
         "workRate": 118,
         "leadership": 61,
-        "flair": 213,
-        "determination": 156,
+        "flair": 175,
+        "determination": 137,
         "aggression": 80,
         "bravery": 99,
         "stability": 99,
         "concentration": 99,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 23,
-        "offTheBall": 137,
-        "anticipation": 99,
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 194,
+        "anticipation": 137,
         "vision": 80,
-        "decisions": 80,
-        "communication": 61,
+        "decisions": 99,
+        "communication": 80,
         "gameReading": 80,
-        "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,26 +72,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
+        "naturalFitness": 137,
+        "professionalism": 118,
         "versatility": 99,
         "adaptability": 99,
-        "injuryResistance": 99,
-        "sportsmanship": 118,
-        "roleLearning": 80,
-        "consistency": 61,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 99,
+        "consistency": 80,
         "ambition": 137,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 80
       }
     },
     "career": [
       { "season": "1956/57", "club": "milan-1899" },
       { "season": "1957/58", "club": "milan-1899" },
       { "season": "1958/59", "club": "piacenza-1919" },
-      { "season": "1959/60", "club": "milan-1899" },
+      { "season": "1959/60", "club": "milan-1899", "apps": 1, "goals": 0 },
       { "season": "1960/61", "club": "us-triestina-calcio-1918-1918", "apps": 2, "goals": 0 },
       { "season": "1961/62", "club": "milan-1899" },
-      { "season": "1961/62", "club": "ss-barletta-1922-1922" },
+      { "season": "1961/62", "club": "ss-barletta-1922-1922", "apps": 11, "goals": 0 },
+      { "season": "1962/63", "clubName": "Rizzoli Milano", "apps": 16, "goals": 0 },
+      { "season": "1963/64", "clubName": "Rizzoli Milano", "apps": 8, "goals": 0 },
       { "season": "1964/65", "clubName": "ASD FBC Saronno 1910" }
     ]
   },

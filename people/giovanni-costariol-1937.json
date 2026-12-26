@@ -7,56 +7,56 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 61,
-    "primeYear": 1960,
+    "primeYear": 1962,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
         "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 213,
+        "shortPassing": 99,
+        "longPassing": 80,
         "crossing": 80,
-        "heading": 61,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 42,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
         "agility": 99,
-        "balance": 99,
+        "balance": 80,
         "strength": 80,
-        "stamina": 137,
-        "elevation": 80,
+        "stamina": 99,
+        "elevation": 61,
         "reactions": 99,
-        "flexibility": 99,
-        "robustness": 99
+        "flexibility": 80,
+        "robustness": 80
       },
       "mental": {
         "composure": 99,
         "workRate": 213,
-        "leadership": 99,
-        "flair": 80,
+        "leadership": 80,
+        "flair": 118,
         "determination": 213,
-        "aggression": 118,
+        "aggression": 194,
         "bravery": 137,
-        "stability": 99,
-        "concentration": 118,
+        "stability": 80,
+        "concentration": 99,
         "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 80,
-        "offTheBall": 80,
+        "positioning": 61,
+        "marking": 42,
+        "offTheBall": 99,
         "anticipation": 99,
         "vision": 99,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 99,
-        "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -71,25 +71,26 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 213,
-        "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 118,
+        "naturalFitness": 99,
+        "professionalism": 118,
+        "versatility": 80,
+        "adaptability": 80,
+        "injuryResistance": 80,
+        "sportsmanship": 99,
+        "roleLearning": 80,
         "consistency": 80,
-        "ambition": 137,
+        "ambition": 118,
         "bigGameTemperament": 80
       }
     },
     "career": [
       { "season": "1958/59", "club": "lazio-1900" },
       { "season": "1959/60", "club": "ss-barletta-1922-1922" },
-      { "season": "1960/61", "club": "cosenza-calcio-1914" },
+      { "season": "1960/61", "club": "cosenza-calcio-1914", "apps": 13, "goals": 2 },
       { "season": "1961/62", "club": "cosenza-calcio-1914", "apps": 6, "goals": 0 },
-      { "season": "1962/63", "clubName": "ASD Akragas 2018" },
-      { "season": "1963/64", "club": "as-reggina-1914-1914" }
+      { "season": "1962/63", "clubName": "ASD Akragas 2018", "apps": 33, "goals": 10 },
+      { "season": "1963/64", "club": "as-reggina-1914-1914", "apps": 24, "goals": 3 },
+      { "season": "1964/65", "clubName": "US Tevere Roma", "apps": 20, "goals": 2 }
     ]
   },
   "sources": [

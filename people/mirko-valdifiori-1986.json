@@ -7,33 +7,33 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 194,
+    "stature": 213,
     "primeYear": 2014,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 156,
+        "dribbling": 118,
         "finishing": 118,
-        "longShots": 137,
+        "longShots": 175,
         "shortPassing": 232,
         "longPassing": 232,
-        "crossing": 156,
+        "crossing": 175,
         "heading": 118,
-        "tackling": 99,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
         "pace": 80,
-        "acceleration": 99,
-        "agility": 156,
-        "balance": 175,
-        "strength": 118,
-        "stamina": 156,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 156,
+        "strength": 80,
+        "stamina": 137,
         "elevation": 118,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 194,
@@ -52,11 +52,11 @@
         "marking": 118,
         "offTheBall": 137,
         "anticipation": 175,
-        "vision": 232,
+        "vision": 213,
         "decisions": 194,
         "communication": 194,
         "gameReading": 194,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 175
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
+        "naturalFitness": 137,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 194,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,7 +99,14 @@
       { "season": "2013/14", "club": "empoli-fc-1920", "apps": 40, "goals": 0 },
       { "season": "2014/15", "club": "empoli-fc-1920" },
       { "season": "2015/16", "club": "ssc-napoli-1926", "apps": 6, "goals": 0 },
-      { "season": "2020/21", "club": "pescara-1936", "apps": 0, "goals": 0 }
+      { "season": "2016/17", "club": "ssc-napoli-1926" },
+      { "season": "2016/17", "club": "torino" },
+      { "season": "2017/18", "club": "torino", "apps": 13, "goals": 0 },
+      { "season": "2018/19", "club": "spal-1907", "apps": 15, "goals": 0 },
+      { "season": "2019/20", "club": "spal-1907", "apps": 22, "goals": 0 },
+      { "season": "2020/21", "club": "pescara-1936", "apps": 0, "goals": 0 },
+      { "season": "2022/23", "clubName": "Vis Pesaro 1898" },
+      { "season": "2023/24", "clubName": "Vis Pesaro 1898", "apps": 24, "goals": 0 }
     ]
   },
   "sources": [

@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 61,
-    "primeYear": 2015,
+    "stature": 99,
+    "primeYear": 2017,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 137,
-        "finishing": 42,
-        "longShots": 42,
+        "finishing": 61,
+        "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 118,
+        "longPassing": 99,
         "crossing": 137,
         "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 118,
+        "agility": 156,
+        "balance": 137,
+        "strength": 80,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 137,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 118
       },
       "mental": {
         "composure": 118,
-        "workRate": 175,
-        "leadership": 118,
+        "workRate": 156,
+        "leadership": 99,
         "flair": 118,
         "determination": 137,
-        "aggression": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 137,
         "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
@@ -87,14 +87,23 @@
     "career": [
       { "season": "2010/11", "clubName": "Club Atlético River Plate" },
       { "season": "2010/11", "clubName": "Club Atlético Rosario Central" },
-      { "season": "2011/12", "clubName": "Club Atlético River Plate" },
-      { "season": "2012/13", "clubName": "Club Atlético River Plate" },
+      { "season": "2011/12", "clubName": "Club Atlético River Plate", "apps": 17, "goals": 0 },
+      { "season": "2012/13", "clubName": "Club Atlético River Plate", "apps": 8, "goals": 0 },
       { "season": "2013/14", "clubName": "Club Atlético River Plate" },
       { "season": "2013/14", "clubName": "Quilmes Atlético Club" },
       { "season": "2014/15", "club": "pescara-1936" },
       { "season": "2015/16", "club": "pescara-1936" },
       { "season": "2015/16", "clubName": "Godoy Cruz Antonio Tomba", "apps": 15, "goals": 0 },
-      { "season": "2021/22", "clubName": "San Jose Earthquakes" }
+      { "season": "2016/17", "clubName": "CD Godoy Cruz Antonio Tomba", "apps": 27, "goals": 0 },
+      { "season": "2017/18", "clubName": "CD Godoy Cruz Antonio Tomba", "apps": 22, "goals": 1 },
+      { "season": "2018/19", "clubName": "CD Godoy Cruz Antonio Tomba", "apps": 11, "goals": 0 },
+      { "season": "2019/20", "clubName": "CA Lanús" },
+      { "season": "2019/20", "clubName": "Club Libertad Asunción", "apps": 10, "goals": 0 },
+      { "season": "2020/21", "clubName": "San Jose Earthquakes", "apps": 23, "goals": 0 },
+      { "season": "2021/22", "clubName": "San Jose Earthquakes", "apps": 19, "goals": 0 },
+      { "season": "2022/23", "clubName": "CS Independiente Rivadavia" },
+      { "season": "2023/24", "clubName": "CS Independiente Rivadavia", "apps": 26, "goals": 1 },
+      { "season": "2024/25", "clubName": "CS Independiente Rivadavia" }
     ]
   },
   "sources": [

@@ -6,22 +6,27 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "LMF", "level": 2 },
+      { "position": "LFW", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 2012,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
+        "dribbling": 156,
         "finishing": 194,
         "longShots": 213,
-        "shortPassing": 194,
+        "shortPassing": 175,
         "longPassing": 156,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 99
+        "heading": 99,
+        "tackling": 99,
+        "sliding": 118
       },
       "physical": {
         "pace": 137,
@@ -29,33 +34,33 @@
         "agility": 156,
         "balance": 156,
         "strength": 137,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 118,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 194,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 99,
         "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
       },
@@ -73,14 +78,14 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 156
       }
     },
@@ -101,11 +106,15 @@
       { "season": "2013/14", "club": "ac-cesena", "apps": 14, "goals": 2 },
       { "season": "2014/15", "club": "us-livorno-1915-1915", "apps": 15, "goals": 0 },
       { "season": "2015/16", "club": "modena-f-c-1912", "apps": 36, "goals": 6 },
-      { "season": "2018/19", "club": "calcio-padova-1910", "apps": 8, "goals": 0 }
+      { "season": "2016/17", "club": "us-cremonese-1903", "apps": 24, "goals": 6 },
+      { "season": "2017/18", "club": "calcio-padova-1910", "apps": 29, "goals": 4 },
+      { "season": "2018/19", "club": "calcio-padova-1910", "apps": 8, "goals": 0 },
+      { "season": "2019/20", "clubName": "US Pergolettese 1932" }
     ]
   },
   "coach": {
     "stature": 80,
+    "formation": "4-3-1-2",
     "spells": [
       { "team": "brescia-1911", "from": 2023, "to": 2024 }
     ]

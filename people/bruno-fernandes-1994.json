@@ -19,6 +19,11 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CMF", "level": 2 },
+      { "position": "RMF", "level": 2 },
+      { "position": "RAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 232,
     "primeYear": 2020,
@@ -29,19 +34,19 @@
         "dribbling": 194,
         "finishing": 194,
         "longShots": 232,
-        "shortPassing": 213,
+        "shortPassing": 232,
         "longPassing": 194,
         "crossing": 194,
-        "heading": 80,
+        "heading": 118,
         "tackling": 99,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
-        "pace": 175,
+        "pace": 156,
         "acceleration": 175,
         "agility": 175,
         "balance": 175,
-        "strength": 118,
+        "strength": 156,
         "stamina": 194,
         "elevation": 118,
         "reactions": 194,
@@ -85,10 +90,10 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 194,
         "versatility": 175,
-        "adaptability": 194,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 175,
@@ -105,8 +110,13 @@
       { "season": "2016/17", "club": "u-c-sampdoria-1946", "apps": 33, "goals": 5 },
       { "season": "2017/18", "clubName": "Sporting CP", "apps": 33, "goals": 11 },
       { "season": "2018/19", "clubName": "Sporting CP", "apps": 33, "goals": 20 },
-      { "season": "2019/20", "clubName": "Sporting CP" },
-      { "season": "2020/21", "clubName": "Manchester United F.C." }
+      { "season": "2019/20", "clubName": "Sporting CP", "apps": 17, "goals": 8 },
+      { "season": "2020/21", "clubName": "Manchester United F.C.", "apps": 37, "goals": 18 },
+      { "season": "2021/22", "clubName": "Manchester United", "apps": 36, "goals": 10 },
+      { "season": "2022/23", "clubName": "Manchester United", "apps": 37, "goals": 8 },
+      { "season": "2023/24", "clubName": "Manchester United", "apps": 35, "goals": 10 },
+      { "season": "2024/25", "clubName": "Manchester United", "apps": 36, "goals": 8 },
+      { "season": "2025/26", "clubName": "Manchester United", "apps": 35, "goals": 9 }
     ]
   },
   "sources": [

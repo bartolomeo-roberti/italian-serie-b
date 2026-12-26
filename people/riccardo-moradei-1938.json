@@ -3,8 +3,11 @@
   "born": "1938",
   "nationality": "ITA",
   "player": {
-    "role": "forward",
-    "mainPosition": "RFW",
+    "role": "midfielder",
+    "mainPosition": "CDM",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1961,

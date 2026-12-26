@@ -14,58 +14,62 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RDM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 232,
-    "primeYear": 2007,
+    "primeYear": 2006,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 175,
-        "finishing": 156,
-        "longShots": 213,
+        "finishing": 137,
+        "longShots": 156,
         "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 175,
+        "longPassing": 213,
+        "crossing": 156,
         "heading": 99,
-        "tackling": 99,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 175,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 156,
         "balance": 156,
-        "strength": 118,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 175,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 118
       },
       "mental": {
         "composure": 194,
         "workRate": 156,
         "leadership": 156,
-        "flair": 194,
-        "determination": 175,
+        "flair": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 194
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 156,
-        "marking": 80,
-        "offTheBall": 175,
+        "marking": 99,
+        "offTheBall": 156,
         "anticipation": 175,
         "vision": 213,
         "decisions": 194,
         "communication": 175,
-        "gameReading": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 156,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,14 +85,14 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 137,
         "injuryResistance": 118,
-        "sportsmanship": 175,
-        "roleLearning": 175,
+        "sportsmanship": 156,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 175,
+        "ambition": 137,
         "bigGameTemperament": 175
       }
     },
@@ -108,11 +112,12 @@
       { "season": "2008/09", "clubName": "SV Werder Bremen", "apps": 11, "goals": 0 },
       { "season": "2009/10", "clubName": "SV Werder Bremen", "apps": 13, "goals": 0 },
       { "season": "2010/11", "clubName": "SV Werder Bremen", "apps": 11, "goals": 0 },
+      { "season": "2011/12", "club": "novara-calcio-1908", "apps": 6, "goals": 0 },
       { "season": "2012/13", "club": "novara-calcio-1908" },
-      { "season": "2013/14", "clubName": "F.C. Copenhagen" },
+      { "season": "2013/14", "clubName": "F.C. Copenhagen", "apps": 10, "goals": 0 },
+      { "season": "2013/14", "clubName": "Sønderjyske Fodbold", "apps": 23, "goals": 3 },
       { "season": "2013/14", "clubName": "Sønderjyske Fodbold" },
-      { "season": "2013/14", "clubName": "Sønderjyske Fodbold" },
-      { "season": "2014/15", "clubName": "Sønderjyske Fodbold" },
+      { "season": "2014/15", "clubName": "Sønderjyske Fodbold", "apps": 25, "goals": 0 },
       { "season": "2014/15", "clubName": "Sønderjyske Fodbold" },
       { "season": "2015/16", "clubName": "Lyngby Boldklub", "apps": 9, "goals": 0 }
     ]

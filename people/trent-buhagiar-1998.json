@@ -5,58 +5,61 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 42,
-    "primeYear": 2017,
+    "primeYear": 2023,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 61,
+        "ballControl": 137,
+        "dribbling": 175,
+        "finishing": 80,
+        "longShots": 80,
         "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 118,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 80,
+        "crossing": 99,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 194,
         "balance": 137,
-        "strength": 118,
+        "strength": 99,
         "stamina": 137,
-        "elevation": 118,
+        "elevation": 99,
         "reactions": 137,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 137,
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 175,
         "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 99,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
-        "offTheBall": 137,
+        "positioning": 99,
+        "marking": 42,
+        "offTheBall": 156,
         "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 80,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +74,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 175,
-        "bigGameTemperament": 118
+        "naturalFitness": 156,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 80,
+        "ambition": 137,
+        "bigGameTemperament": 80
       }
     },
     "career": [
@@ -88,7 +91,13 @@
       { "season": "2015/16", "clubName": "Central Coast Mariners Academy" },
       { "season": "2016/17", "clubName": "Central Coast Mariners FC", "apps": 26, "goals": 2 },
       { "season": "2017/18", "clubName": "Central Coast Mariners FC", "apps": 19, "goals": 2 },
-      { "season": "2024/25", "club": "brescia-1911", "apps": 1, "goals": 0 }
+      { "season": "2019/20", "clubName": "Sydney FC", "apps": 18, "goals": 3 },
+      { "season": "2020/21", "clubName": "Sydney FC", "apps": 11, "goals": 1 },
+      { "season": "2021/22", "clubName": "Sydney FC", "apps": 23, "goals": 5 },
+      { "season": "2022/23", "clubName": "Newcastle United Jets", "apps": 24, "goals": 5 },
+      { "season": "2023/24", "clubName": "Newcastle United Jets", "apps": 23, "goals": 5 },
+      { "season": "2024/25", "club": "brescia-1911", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "clubName": "Tampines Rovers", "apps": 19, "goals": 6 }
     ]
   },
   "sources": [

@@ -4,59 +4,63 @@
   "nationality": "ITA",
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "RMF",
+    "otherPositions": [
+      { "position": "LMF", "level": 3 },
+      { "position": "CMF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 1994,
+    "primeYear": 1992,
     "mainClub": "pistoiese-fc-1921",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 194,
+        "ballControl": 194,
+        "dribbling": 175,
         "finishing": 156,
-        "longShots": 213,
+        "longShots": 156,
         "shortPassing": 213,
         "longPassing": 194,
-        "crossing": 194,
+        "crossing": 156,
         "heading": 80,
         "tackling": 99,
         "sliding": 118
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 194,
-        "balance": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
         "strength": 118,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 194,
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 175,
         "determination": 175,
         "aggression": 118,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
+        "stability": 175,
+        "concentration": 175,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 156,
-        "marking": 80,
-        "offTheBall": 175,
+        "marking": 99,
+        "offTheBall": 156,
         "anticipation": 175,
-        "vision": 194,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "vision": 213,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,14 +77,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -101,7 +105,7 @@
       { "season": "2000/01", "club": "pistoiese-fc-1921" },
       { "season": "2000/01", "club": "ternana-calcio-1925", "apps": 8, "goals": 1 },
       { "season": "2001/02", "club": "pistoiese-fc-1921", "apps": 21, "goals": 1 },
-      { "season": "2002/03", "club": "pistoiese-fc-1921" },
+      { "season": "2002/03", "club": "pistoiese-fc-1921", "apps": 14, "goals": 1 },
       { "season": "2003/04", "club": "aurora-pro-patria-1919-1919", "apps": 19, "goals": 3 },
       { "season": "2004/05", "club": "aurora-pro-patria-1919-1919", "apps": 15, "goals": 0 }
     ]

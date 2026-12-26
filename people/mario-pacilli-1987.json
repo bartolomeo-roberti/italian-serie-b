@@ -6,16 +6,20 @@
   "player": {
     "role": "forward",
     "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CAM", "level": 3 },
+      { "position": "RAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 118,
+    "stature": 99,
     "primeYear": 2010,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 213,
-        "finishing": 80,
-        "longShots": 80,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 61,
+        "longShots": 118,
         "shortPassing": 118,
         "longPassing": 118,
         "crossing": 137,
@@ -28,21 +32,21 @@
         "acceleration": 213,
         "agility": 175,
         "balance": 137,
-        "strength": 118,
-        "stamina": 156,
+        "strength": 80,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 118,
-        "workRate": 175,
+        "workRate": 213,
         "leadership": 118,
-        "flair": 175,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 118,
         "concentration": 118,
         "thinkingSpeed": 137
@@ -50,13 +54,13 @@
       "tactical": {
         "positioning": 118,
         "marking": 118,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 118,
         "vision": 118,
         "decisions": 118,
         "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,15 +76,15 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -96,7 +100,13 @@
       { "season": "2012/13", "club": "u-c-albinoleffe-1998" },
       { "season": "2013/14", "club": "fc-trapani-1905-1905", "apps": 21, "goals": 0 },
       { "season": "2014/15", "clubName": "L'Aquila Calcio 1927", "apps": 32, "goals": 7 },
-      { "season": "2015/16", "club": "us-cremonese-1903" }
+      { "season": "2015/16", "club": "us-cremonese-1903" },
+      { "season": "2016/17", "club": "lecce-1908", "apps": 29, "goals": 6 },
+      { "season": "2017/18", "club": "lecce-1908", "apps": 14, "goals": 0 },
+      { "season": "2018/19", "clubName": "Vigor Campagnano GialloBlu", "apps": 22, "goals": 7 },
+      { "season": "2019/20", "clubName": "Vigor Campagnano GialloBlu", "apps": 12, "goals": 1 },
+      { "season": "2020/21", "club": "casertana-fc-1908" },
+      { "season": "2021/22", "club": "taranto-sport-1927" }
     ]
   },
   "sources": [

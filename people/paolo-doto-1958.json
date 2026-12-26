@@ -5,6 +5,9 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "CFW", "level": 2 }
+    ],
     "foot": "right",
     "stature": 137,
     "primeYear": 1989,

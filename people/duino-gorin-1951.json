@@ -6,58 +6,62 @@
   "player": {
     "role": "forward",
     "mainPosition": "LFW",
-    "foot": "left",
-    "stature": 156,
-    "primeYear": 1975,
+    "otherPositions": [
+      { "position": "RFW", "level": 3 },
+      { "position": "CFW", "level": 2 }
+    ],
+    "foot": "right",
+    "stature": 137,
+    "primeYear": 1973,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 213,
-        "heading": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 156,
+        "heading": 99,
         "tackling": 80,
-        "sliding": 99
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
-        "acceleration": 194,
+        "acceleration": 213,
         "agility": 194,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 99,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 137
+        "balance": 175,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 194,
-        "determination": 137,
+        "flair": 175,
+        "determination": 156,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 137,
-        "marking": 80,
+        "marking": 61,
         "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 156,
+        "anticipation": 137,
+        "vision": 137,
         "decisions": 137,
         "communication": 118,
-        "gameReading": 137,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +76,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 137,
         "bigGameTemperament": 118
       }
@@ -99,7 +103,7 @@
       { "season": "1977/78", "club": "ac-monza-1912", "apps": 30, "goals": 3 },
       { "season": "1978/79", "club": "ac-monza-1912", "apps": 34, "goals": 1 },
       { "season": "1979/80", "club": "ac-monza-1912", "apps": 22, "goals": 1 },
-      { "season": "1980/81", "clubName": "S.S. Teramo Calcio" }
+      { "season": "1980/81", "clubName": "S.S. Teramo Calcio", "apps": 18, "goals": 0 }
     ]
   },
   "sources": [

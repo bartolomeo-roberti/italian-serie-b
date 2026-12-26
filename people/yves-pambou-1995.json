@@ -5,59 +5,63 @@
   "appearance": { "height": 171 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CAM",
+    "mainPosition": "CMF",
+    "otherPositions": [
+      { "position": "CDM", "level": 2 },
+      { "position": "LMF", "level": 2 }
+    ],
     "foot": "right",
     "stature": 61,
     "primeYear": 2017,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 175,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 213,
-        "longPassing": 156,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 137,
         "crossing": 118,
         "heading": 80,
-        "tackling": 80,
+        "tackling": 137,
         "sliding": 118
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 213,
-        "balance": 175,
-        "strength": 80,
-        "stamina": 137,
-        "elevation": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 213,
+        "elevation": 99,
         "reactions": 137,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 118
       },
       "mental": {
-        "composure": 137,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 175,
-        "determination": 118,
+        "composure": 118,
+        "workRate": 213,
+        "leadership": 99,
+        "flair": 118,
+        "determination": 137,
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
         "concentration": 118,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 118,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
+        "marking": 99,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 118,
+        "decisions": 118,
         "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameReading": 118,
+        "tacticalDiscipline": 137,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,27 +76,29 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 99,
         "ambition": 118,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
       { "season": "2013/14", "club": "as-reggina-1914-1914" },
+      { "season": "2014/15", "clubName": "Trélissac-Antonne Périgord FC" },
       { "season": "2015/16", "clubName": "FC DAC 1904 Dunajská Streda" },
       { "season": "2015/16", "clubName": "Trélissac FC" },
-      { "season": "2016/17", "clubName": "FC DAC 1904 Dunajská Streda" },
-      { "season": "2017/18", "clubName": "FC DAC 1904 Dunajská Streda" },
+      { "season": "2016/17", "clubName": "FC DAC 1904 Dunajská Streda", "apps": 20, "goals": 0 },
+      { "season": "2017/18", "clubName": "FC DAC 1904 Dunajská Streda", "apps": 18, "goals": 1 },
       { "season": "2018/19", "clubName": "Hapoel Petah Tikva F.C." },
       { "season": "2019/20", "clubName": "Grenoble Foot 38", "apps": 10, "goals": 0 },
-      { "season": "2020/21", "clubName": "CS Gaz Metan Mediaș" }
+      { "season": "2020/21", "clubName": "CS Gaz Metan Mediaș", "apps": 17, "goals": 0 },
+      { "season": "2024/25", "clubName": "Olympique Saumur", "apps": 24, "goals": 1 }
     ]
   },
   "sources": [

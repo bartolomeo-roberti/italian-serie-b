@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 99,
-    "primeYear": 1998,
+    "stature": 61,
+    "primeYear": 1999,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 194,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 118,
-        "heading": 80,
-        "tackling": 61,
-        "sliding": 61
+        "ballControl": 99,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 80,
+        "longPassing": 61,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 194,
-        "balance": 156,
+        "agility": 213,
+        "balance": 118,
         "strength": 99,
         "stamina": 137,
         "elevation": 99,
-        "reactions": 137,
-        "flexibility": 156,
-        "robustness": 118
+        "reactions": 118,
+        "flexibility": 118,
+        "robustness": 99
       },
       "mental": {
-        "composure": 99,
+        "composure": 80,
         "workRate": 118,
-        "leadership": 80,
-        "flair": 213,
-        "determination": 118,
+        "leadership": 61,
+        "flair": 118,
+        "determination": 137,
         "aggression": 99,
-        "bravery": 99,
-        "stability": 99,
-        "concentration": 99,
-        "thinkingSpeed": 118
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 99
       },
       "tactical": {
         "positioning": 99,
         "marking": 42,
         "offTheBall": 118,
         "anticipation": 99,
-        "vision": 118,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 80,
+        "vision": 80,
+        "decisions": 80,
+        "communication": 61,
+        "gameReading": 61,
         "tacticalDiscipline": 80,
-        "gameManagement": 61
+        "gameManagement": 42
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 137,
-        "bigGameTemperament": 80
+        "professionalism": 99,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 80,
+        "consistency": 80,
+        "ambition": 99,
+        "bigGameTemperament": 61
       }
     },
     "career": [
@@ -90,7 +90,14 @@
       { "season": "1999/00", "clubName": "FC Zürich" },
       { "season": "2000/01", "club": "f-c-crotone-1923" },
       { "season": "2001/02", "clubName": "SC Kriens", "apps": 1, "goals": 0 },
-      { "season": "2004/05", "clubName": "FC Wohlen", "apps": 30, "goals": 3 }
+      { "season": "2004/05", "clubName": "FC Wohlen", "apps": 30, "goals": 3 },
+      { "season": "2005/06", "clubName": "SC YF Juventus Zürich", "apps": 26, "goals": 2 },
+      { "season": "2006/07", "clubName": "FC Waidhofen/Ybbs (- 2011)", "apps": 14, "goals": 0 },
+      { "season": "2007/08", "clubName": "FC Waidhofen/Ybbs (- 2011)", "apps": 25, "goals": 0 },
+      { "season": "2008/09", "clubName": "FC Waidhofen/Ybbs (- 2011)", "apps": 9, "goals": 1 },
+      { "season": "2008/09", "clubName": "SC Zofingen", "apps": 8, "goals": 0 },
+      { "season": "2009/10", "clubName": "SC Zofingen", "apps": 24, "goals": 1 },
+      { "season": "2010/11", "clubName": "SC Zofingen" }
     ]
   },
   "sources": [

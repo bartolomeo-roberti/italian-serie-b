@@ -10,8 +10,12 @@
     "skinTone": "light"
   },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RMF",
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "CMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
     "foot": "right",
     "stature": 232,
     "primeYear": 1975,

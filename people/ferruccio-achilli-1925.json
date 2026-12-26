@@ -6,28 +6,28 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 1951,
-    "mainClub": "ssc-bari-1908",
+    "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
+        "ballControl": 118,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 80,
-        "tackling": 118,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 137,
-        "strength": 118,
+        "strength": 137,
         "stamina": 213,
         "elevation": 118,
         "reactions": 137,
@@ -35,27 +35,27 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
         "leadership": 118,
-        "flair": 118,
+        "flair": 99,
         "determination": 213,
         "aggression": 137,
         "bravery": 156,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 118,
-        "offTheBall": 137,
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -71,12 +71,12 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
@@ -84,11 +84,11 @@
       }
     },
     "career": [
-      { "season": "1947/48", "club": "lecce-1908" },
-      { "season": "1948/49", "club": "lecce-1908" },
+      { "season": "1947/48", "club": "lecce-1908", "apps": 20, "goals": 0 },
+      { "season": "1948/49", "club": "lecce-1908", "apps": 31, "goals": 0 },
       { "season": "1949/50", "club": "lecce-1908" },
       { "season": "1950/51", "club": "ssc-bari-1908", "apps": 24, "goals": 3 },
-      { "season": "1951/52", "club": "ssc-bari-1908" },
+      { "season": "1951/52", "club": "ssc-bari-1908", "apps": 8, "goals": 0 },
       { "season": "1952/53", "club": "ssc-bari-1908" },
       { "season": "1953/54", "club": "lecce-1908" }
     ]

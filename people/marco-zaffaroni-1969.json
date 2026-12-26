@@ -8,20 +8,20 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1991,
+    "primeYear": 1992,
     "mainClub": "taranto-sport-1927",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 80,
-        "finishing": 80,
+        "finishing": 61,
         "longShots": 99,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 99,
-        "heading": 175,
+        "heading": 213,
         "tackling": 194,
-        "sliding": 175
+        "sliding": 194
       },
       "physical": {
         "pace": 99,
@@ -30,17 +30,17 @@
         "balance": 156,
         "strength": 194,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 194,
-        "leadership": 213,
+        "leadership": 175,
         "flair": 80,
-        "determination": 213,
+        "determination": 194,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
@@ -48,15 +48,15 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
+        "positioning": 213,
+        "marking": 213,
         "offTheBall": 99,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
         "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -72,15 +72,15 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 213,
+        "naturalFitness": 175,
+        "professionalism": 194,
         "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 156,
         "consistency": 175,
-        "ambition": 175,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
@@ -88,17 +88,17 @@
       { "season": "1986/87", "clubName": "ASD FBC Saronno 1910" },
       { "season": "1987/88", "club": "torino" },
       { "season": "1988/89", "club": "torino" },
-      { "season": "1989/90", "clubName": "S.S.D. Casarano Calcio" },
+      { "season": "1989/90", "clubName": "S.S.D. Casarano Calcio", "apps": 34, "goals": 4 },
       { "season": "1990/91", "club": "taranto-sport-1927", "apps": 36, "goals": 1 },
       { "season": "1991/92", "club": "taranto-sport-1927", "apps": 19, "goals": 0 },
       { "season": "1992/93", "club": "taranto-sport-1927", "apps": 33, "goals": 0 },
-      { "season": "1993/94", "clubName": "A.S.D. Solbiatese Calcio 1911" },
-      { "season": "1994/95", "clubName": "A.S.D. Solbiatese Calcio 1911" },
+      { "season": "1993/94", "clubName": "A.S.D. Solbiatese Calcio 1911", "apps": 15, "goals": 3 },
+      { "season": "1994/95", "clubName": "A.S.D. Solbiatese Calcio 1911", "apps": 34, "goals": 0 },
       { "season": "1995/96", "club": "ac-legnano-1913", "apps": 32, "goals": 4 },
       { "season": "1996/97", "club": "ac-legnano-1913" },
       { "season": "1997/98", "club": "ac-legnano-1913" },
-      { "season": "1998/99", "clubName": "ASD FBC Saronno 1910" },
-      { "season": "1999/00", "clubName": "ASD FBC Saronno 1910" },
+      { "season": "1998/99", "clubName": "ASD FBC Saronno 1910", "apps": 33, "goals": 4 },
+      { "season": "1999/00", "clubName": "ASD FBC Saronno 1910", "apps": 33, "goals": 3 },
       { "season": "2000/01", "club": "aurora-pro-patria-1919-1919", "apps": 31, "goals": 1 },
       { "season": "2001/02", "club": "aurora-pro-patria-1919-1919", "apps": 34, "goals": 3 },
       { "season": "2002/03", "club": "aurora-pro-patria-1919-1919", "apps": 34, "goals": 5 },
@@ -111,6 +111,8 @@
   },
   "coach": {
     "stature": 80,
+    "formation": "3-5-2",
+    "otherFormations": ["5-4-1", "5-3-2", "3-4-3"],
     "spells": [
       { "team": "cosenza-calcio-1914", "from": 2021, "to": 2022 },
       { "team": "feralpisalo-2009", "from": 2023, "to": 2024 },

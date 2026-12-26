@@ -4,43 +4,47 @@
   "nationality": "URU",
   "appearance": { "height": 182 },
   "player": {
-    "role": "midfielder",
-    "mainPosition": "RAM",
+    "role": "forward",
+    "mainPosition": "RFW",
+    "otherPositions": [
+      { "position": "LFW", "level": 3 },
+      { "position": "CAM", "level": 2 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2017,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
         "ballControl": 175,
         "dribbling": 213,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 156,
         "heading": 80,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 118
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 213,
         "balance": 175,
-        "strength": 99,
-        "stamina": 156,
-        "elevation": 99,
+        "strength": 80,
+        "stamina": 137,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 175,
+        "robustness": 118
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
-        "leadership": 99,
+        "workRate": 118,
+        "leadership": 118,
         "flair": 213,
-        "determination": 156,
+        "determination": 137,
         "aggression": 118,
         "bravery": 118,
         "stability": 137,
@@ -48,16 +52,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
-        "offTheBall": 175,
+        "positioning": 118,
+        "marking": 118,
+        "offTheBall": 156,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 156,
         "decisions": 118,
         "communication": 137,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,7 +76,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 156,
         "adaptability": 156,
@@ -80,7 +84,7 @@
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 118,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 118
       }
     },
@@ -98,8 +102,14 @@
       { "season": "2015/16", "club": "varese-calcio-1910" },
       { "season": "2016/17", "club": "pisa-sc-1909", "apps": 25, "goals": 1 },
       { "season": "2017/18", "club": "ascoli-calcio-1898-fc-1898", "apps": 34, "goals": 3 },
+      { "season": "2018/19", "clubName": "CA Peñarol" },
+      { "season": "2019/20", "clubName": "Montevideo Wanderers" },
+      { "season": "2019/20", "clubName": "Club Nacional" },
+      { "season": "2020/21", "clubName": "Club Nacional" },
       { "season": "2021/22", "club": "as-cittadella-1973", "apps": 4, "goals": 0 },
-      { "season": "2022/23", "club": "as-cittadella-1973", "apps": 28, "goals": 0 }
+      { "season": "2022/23", "club": "as-cittadella-1973", "apps": 28, "goals": 0 },
+      { "season": "2023/24", "club": "u-s-avellino-1912-1912", "apps": 18, "goals": 0 },
+      { "season": "2025/26", "clubName": "Athletic Club Palermo", "apps": 21, "goals": 1 }
     ]
   },
   "sources": [

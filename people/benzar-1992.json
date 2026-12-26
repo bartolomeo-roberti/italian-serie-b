@@ -12,20 +12,24 @@
   "player": {
     "role": "defender",
     "mainPosition": "RDF",
+    "otherPositions": [
+      { "position": "CDF", "level": 3 },
+      { "position": "RMF", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 137,
+    "stature": 118,
     "primeYear": 2018,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 156,
-        "finishing": 80,
+        "finishing": 42,
         "longShots": 80,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 175,
-        "heading": 99,
+        "heading": 118,
         "tackling": 156,
         "sliding": 156
       },
@@ -42,26 +46,26 @@
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 194,
         "leadership": 118,
         "flair": 137,
-        "determination": 175,
+        "determination": 156,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 137,
         "marking": 137,
         "offTheBall": 156,
-        "anticipation": 137,
+        "anticipation": 118,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -80,8 +84,8 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
@@ -91,13 +95,13 @@
       }
     },
     "career": [
-      { "season": "2010/11", "clubName": "FC Viitorul Constanța" },
-      { "season": "2011/12", "clubName": "FC Viitorul Constanța" },
-      { "season": "2012/13", "clubName": "FC Viitorul Constanța" },
-      { "season": "2013/14", "clubName": "FC Viitorul Constanța" },
-      { "season": "2014/15", "clubName": "FC Viitorul Constanța" },
-      { "season": "2015/16", "clubName": "FC Viitorul Constanța" },
-      { "season": "2016/17", "clubName": "FC Viitorul Constanța" },
+      { "season": "2010/11", "clubName": "FC Viitorul Constanța", "apps": 23, "goals": 0 },
+      { "season": "2011/12", "clubName": "FC Viitorul Constanța", "apps": 19, "goals": 1 },
+      { "season": "2012/13", "clubName": "FC Viitorul Constanța", "apps": 24, "goals": 3 },
+      { "season": "2013/14", "clubName": "FC Viitorul Constanța", "apps": 28, "goals": 0 },
+      { "season": "2014/15", "clubName": "FC Viitorul Constanța", "apps": 29, "goals": 2 },
+      { "season": "2015/16", "clubName": "FC Viitorul Constanța", "apps": 22, "goals": 2 },
+      { "season": "2016/17", "clubName": "FC Viitorul Constanța", "apps": 25, "goals": 1 },
       { "season": "2017/18", "clubName": "FCSB" },
       { "season": "2018/19", "clubName": "FCSB", "apps": 21, "goals": 0 },
       { "season": "2019/20", "club": "a-c-perugia-calcio-1905" },

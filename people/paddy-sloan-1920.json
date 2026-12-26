@@ -3,43 +3,47 @@
   "born": "1920",
   "nationality": "IRL",
   "player": {
-    "role": "forward",
+    "role": "midfielder",
     "mainPosition": "LAM",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RAM", "level": 3 }
+    ],
     "foot": "right",
-    "stature": 194,
-    "primeYear": 1947,
+    "stature": 175,
+    "primeYear": 1948,
     "mainClub": "udinese-1896",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 194,
         "dribbling": 213,
-        "finishing": 194,
-        "longShots": 194,
-        "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 194,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 118
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
         "pace": 175,
-        "acceleration": 194,
+        "acceleration": 175,
         "agility": 194,
         "balance": 175,
-        "strength": 118,
+        "strength": 156,
         "stamina": 175,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 175,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 194,
-        "workRate": 175,
-        "leadership": 175,
+        "workRate": 156,
+        "leadership": 137,
         "flair": 213,
-        "determination": 194,
+        "determination": 175,
         "aggression": 118,
         "bravery": 137,
         "stability": 175,
@@ -47,16 +51,16 @@
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 99,
+        "positioning": 175,
+        "marking": 61,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 194,
+        "vision": 175,
         "decisions": 175,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 156
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -71,16 +75,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 194,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 175,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
-        "ambition": 194,
-        "bigGameTemperament": 194
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -98,10 +102,10 @@
       { "season": "1944/45", "clubName": "Manchester United F.C." },
       { "season": "1945/46", "clubName": "Brentford F.C." },
       { "season": "1945/46", "clubName": "Tranmere Rovers F.C." },
-      { "season": "1946/47", "clubName": "Arsenal F.C." },
+      { "season": "1946/47", "clubName": "Arsenal F.C.", "apps": 30, "goals": 1 },
       { "season": "1947/48", "clubName": "Arsenal F.C." },
       { "season": "1947/48", "clubName": "Sheffield United F.C." },
-      { "season": "1948/49", "club": "milan-1899" },
+      { "season": "1948/49", "club": "milan-1899", "apps": 30, "goals": 9 },
       { "season": "1949/50", "club": "udinese-1896", "apps": 23, "goals": 6 },
       { "season": "1950/51", "club": "brescia-1911", "apps": 19, "goals": 7 },
       { "season": "1951/52", "clubName": "Norwich City F.C." },

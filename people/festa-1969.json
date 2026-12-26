@@ -12,6 +12,9 @@
   "player": {
     "role": "defender",
     "mainPosition": "CDF",
+    "otherPositions": [
+      { "position": "RDF", "level": 3 }
+    ],
     "foot": "right",
     "stature": 194,
     "primeYear": 1998,
@@ -19,23 +22,23 @@
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 80,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 137,
         "longPassing": 137,
-        "crossing": 118,
-        "heading": 194,
+        "crossing": 99,
+        "heading": 213,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 99,
         "balance": 156,
         "strength": 194,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 194,
         "reactions": 175,
         "flexibility": 118,
@@ -47,23 +50,23 @@
         "leadership": 194,
         "flair": 80,
         "determination": 194,
-        "aggression": 213,
+        "aggression": 194,
         "bravery": 194,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 99,
         "anticipation": 175,
         "vision": 118,
         "decisions": 156,
         "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -79,14 +82,14 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 175
       }
     },
@@ -103,21 +106,23 @@
       { "season": "1994/95", "clubName": "Inter Milan", "apps": 26, "goals": 2 },
       { "season": "1995/96", "clubName": "Inter Milan", "apps": 31, "goals": 1 },
       { "season": "1996/97", "clubName": "Inter Milan" },
-      { "season": "1997/98", "clubName": "Middlesbrough F.C." },
-      { "season": "1998/99", "clubName": "Middlesbrough F.C." },
-      { "season": "1999/00", "clubName": "Middlesbrough F.C." },
-      { "season": "2000/01", "clubName": "Middlesbrough F.C." },
-      { "season": "2001/02", "clubName": "Middlesbrough F.C." },
+      { "season": "1997/98", "clubName": "Middlesbrough F.C.", "apps": 38, "goals": 2 },
+      { "season": "1998/99", "clubName": "Middlesbrough F.C.", "apps": 25, "goals": 2 },
+      { "season": "1999/00", "clubName": "Middlesbrough F.C.", "apps": 29, "goals": 2 },
+      { "season": "2000/01", "clubName": "Middlesbrough F.C.", "apps": 25, "goals": 2 },
+      { "season": "2001/02", "clubName": "Middlesbrough F.C.", "apps": 8, "goals": 1 },
       { "season": "2002/03", "clubName": "Portsmouth F.C." },
       { "season": "2003/04", "club": "cagliari-1920", "apps": 26, "goals": 2 },
       { "season": "2004/05", "clubName": "Nuorese Calcio" },
       { "season": "2005/06", "clubName": "Nuorese Calcio" },
       { "season": "2006/07", "clubName": "Nuorese Calcio", "apps": 29, "goals": 1 },
-      { "season": "2007/08", "clubName": "S.S. Tavolara Calcio" }
+      { "season": "2007/08", "clubName": "S.S. Tavolara Calcio", "apps": 3, "goals": 0 }
     ]
   },
   "coach": {
     "stature": 80,
+    "formation": "4-4-2",
+    "otherFormations": ["3-4-3"],
     "spells": [
       { "team": "como-1907", "from": 2015, "to": 2016 }
     ]

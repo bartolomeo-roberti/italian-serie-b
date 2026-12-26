@@ -14,58 +14,65 @@
   "player": {
     "role": "forward",
     "mainPosition": "CFW",
+    "otherPositions": [
+      { "position": "LAM", "level": 3 },
+      { "position": "CAM", "level": 4 },
+      { "position": "RAM", "level": 3 },
+      { "position": "LFW", "level": 1 },
+      { "position": "RFW", "level": 1 }
+    ],
     "foot": "right",
     "stature": 232,
-    "primeYear": 1992,
+    "primeYear": 1991,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 99,
+        "ballControl": 175,
+        "dribbling": 118,
         "finishing": 232,
-        "longShots": 175,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
+        "longShots": 194,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 137,
         "heading": 232,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 61
       },
       "physical": {
         "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "acceleration": 80,
+        "agility": 99,
         "balance": 156,
-        "strength": 213,
+        "strength": 232,
         "stamina": 175,
         "elevation": 213,
         "reactions": 194,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 194
       },
       "mental": {
-        "composure": 194,
-        "workRate": 175,
+        "composure": 213,
+        "workRate": 156,
         "leadership": 175,
-        "flair": 137,
+        "flair": 118,
         "determination": 194,
         "aggression": 156,
         "bravery": 194,
         "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 61,
         "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 137,
+        "anticipation": 194,
+        "vision": 156,
         "decisions": 175,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,33 +88,33 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 118,
+        "professionalism": 194,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 194,
         "ambition": 194,
-        "bigGameTemperament": 194
+        "bigGameTemperament": 213
       }
     },
     "career": [
-      { "season": "1982/83", "clubName": "AC Sparta Prague" },
-      { "season": "1983/84", "clubName": "AC Sparta Prague" },
-      { "season": "1984/85", "clubName": "FK Hvězda Cheb" },
-      { "season": "1985/86", "clubName": "FK Hvězda Cheb" },
-      { "season": "1986/87", "clubName": "AC Sparta Prague" },
-      { "season": "1987/88", "clubName": "AC Sparta Prague" },
-      { "season": "1988/89", "clubName": "AC Sparta Prague" },
-      { "season": "1989/90", "clubName": "AC Sparta Prague" },
+      { "season": "1982/83", "clubName": "AC Sparta Prague", "apps": 8, "goals": 1 },
+      { "season": "1983/84", "clubName": "AC Sparta Prague", "apps": 21, "goals": 3 },
+      { "season": "1984/85", "clubName": "FK Hvězda Cheb", "apps": 28, "goals": 4 },
+      { "season": "1985/86", "clubName": "FK Hvězda Cheb", "apps": 30, "goals": 13 },
+      { "season": "1986/87", "clubName": "AC Sparta Prague", "apps": 29, "goals": 18 },
+      { "season": "1987/88", "clubName": "AC Sparta Prague", "apps": 28, "goals": 11 },
+      { "season": "1988/89", "clubName": "AC Sparta Prague", "apps": 30, "goals": 13 },
+      { "season": "1989/90", "clubName": "AC Sparta Prague", "apps": 26, "goals": 13 },
       { "season": "1990/91", "club": "genoa-cfc-1893", "apps": 33, "goals": 15 },
       { "season": "1991/92", "club": "genoa-cfc-1893", "apps": 32, "goals": 11 },
       { "season": "1992/93", "club": "genoa-cfc-1893", "apps": 31, "goals": 10 },
       { "season": "1993/94", "club": "genoa-cfc-1893", "apps": 28, "goals": 9 },
       { "season": "1994/95", "club": "genoa-cfc-1893", "apps": 31, "goals": 12 },
-      { "season": "1995/96", "club": "genoa-cfc-1893" },
-      { "season": "1996/97", "clubName": "FK Viktoria Žižkov" }
+      { "season": "1995/96", "club": "genoa-cfc-1893", "apps": 8, "goals": 1 },
+      { "season": "1996/97", "clubName": "FK Viktoria Žižkov", "apps": 1, "goals": 0 }
     ]
   },
   "sources": [

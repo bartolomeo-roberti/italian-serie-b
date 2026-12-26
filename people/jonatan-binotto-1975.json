@@ -6,6 +6,10 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CAM",
+    "otherPositions": [
+      { "position": "RMF", "level": 3 },
+      { "position": "RFW", "level": 3 }
+    ],
     "foot": "right",
     "stature": 156,
     "primeYear": 1999,

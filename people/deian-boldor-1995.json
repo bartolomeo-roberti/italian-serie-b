@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 80,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 213,
-        "tackling": 175,
-        "sliding": 156
+        "dribbling": 61,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 61,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
-        "strength": 213,
-        "stamina": 137,
-        "elevation": 194,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 137
+        "pace": 61,
+        "acceleration": 61,
+        "agility": 61,
+        "balance": 99,
+        "strength": 156,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 99,
+        "flexibility": 80,
+        "robustness": 99
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "composure": 80,
+        "workRate": 99,
+        "leadership": 61,
+        "flair": 42,
+        "determination": 99,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 80,
+        "concentration": 80,
+        "thinkingSpeed": 80
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 99,
+        "marking": 118,
+        "offTheBall": 61,
+        "anticipation": 80,
+        "vision": 61,
+        "decisions": 80,
+        "communication": 80,
+        "gameReading": 80,
+        "tacticalDiscipline": 99,
+        "gameManagement": 61
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 99,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 61,
+        "ambition": 99,
+        "bigGameTemperament": 61
       }
     },
     "career": [
@@ -89,7 +89,7 @@
       { "season": "2012/13", "club": "roma-1927" },
       { "season": "2013/14", "club": "roma-1927" },
       { "season": "2014/15", "club": "pescara-1936", "apps": 1, "goals": 0 },
-      { "season": "2015/16", "club": "asd-lanciano-calcio-1920" },
+      { "season": "2015/16", "club": "asd-lanciano-calcio-1920", "apps": 5, "goals": 0 },
       { "season": "2016/17", "club": "hellas-verona-1903", "apps": 9, "goals": 1 },
       { "season": "2017/18", "club": "bologna-1909" },
       { "season": "2017/18", "clubName": "CF Montréal" },
@@ -98,8 +98,11 @@
       { "season": "2019/20", "club": "hellas-verona-1903" },
       { "season": "2019/20", "clubName": "Partizani Tirana" },
       { "season": "2020/21", "club": "potenza-calcio" },
-      { "season": "2021/22", "clubName": "FC Argeș" },
-      { "season": "2022/23", "clubName": "AFC Chindia Târgoviște", "apps": 22, "goals": 1 }
+      { "season": "2021/22", "clubName": "FC Argeș", "apps": 11, "goals": 0 },
+      { "season": "2022/23", "clubName": "AFC Chindia Târgoviște", "apps": 22, "goals": 1 },
+      { "season": "2023/24", "clubName": "ETO FC" },
+      { "season": "2024/25", "clubName": "ETO FC", "apps": 11, "goals": 1 },
+      { "season": "2025/26", "clubName": "ETO FC", "apps": 12, "goals": 1 }
     ]
   },
   "sources": [

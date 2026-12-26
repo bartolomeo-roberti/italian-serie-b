@@ -5,54 +5,54 @@
   "appearance": { "height": 174 },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 118,
-    "primeYear": 1996,
+    "primeYear": 1998,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 80,
         "longShots": 118,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 118,
-        "heading": 61,
-        "tackling": 118,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
         "pace": 118,
         "acceleration": 118,
-        "agility": 137,
+        "agility": 118,
         "balance": 137,
-        "strength": 80,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 80,
+        "elevation": 118,
         "reactions": 137,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 213,
         "leadership": 118,
-        "flair": 99,
+        "flair": 80,
         "determination": 213,
-        "aggression": 118,
-        "bravery": 137,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
+        "positioning": 137,
+        "marking": 137,
         "offTheBall": 118,
         "anticipation": 137,
-        "vision": 156,
+        "vision": 118,
         "decisions": 137,
         "communication": 137,
         "gameReading": 137,
@@ -79,13 +79,13 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 118
       }
     },
     "career": [
-      { "season": "1989/90", "clubName": "Adelaide Nicastro Calcio" },
+      { "season": "1989/90", "clubName": "Adelaide Nicastro Calcio", "apps": 20, "goals": 0 },
       { "season": "1990/91", "club": "as-reggina-1914-1914" },
       { "season": "1991/92", "club": "as-reggina-1914-1914" },
       { "season": "1991/92", "club": "unione-sportiva-catanzaro-1927" },
@@ -96,14 +96,18 @@
       { "season": "1996/97", "club": "as-reggina-1914-1914", "apps": 7, "goals": 0 },
       { "season": "1997/98", "club": "cosenza-calcio-1914", "apps": 25, "goals": 4 },
       { "season": "1998/99", "club": "cosenza-calcio-1914", "apps": 14, "goals": 1 },
-      { "season": "1999/00", "club": "cosenza-calcio-1914" },
-      { "season": "2002/03", "clubName": "Nocerina 1910" },
+      { "season": "1999/00", "club": "cosenza-calcio-1914", "apps": 24, "goals": 0 },
+      { "season": "2000/01", "clubName": "AS Lodigiani Calcio 1972", "apps": 29, "goals": 4 },
+      { "season": "2001/02", "clubName": "AS Lodigiani Calcio 1972", "apps": 18, "goals": 1 },
+      { "season": "2002/03", "clubName": "Nocerina 1910", "apps": 26, "goals": 2 },
       { "season": "2003/04", "clubName": "City Rende Football Club" },
-      { "season": "2004/05", "clubName": "City Rende Football Club" }
+      { "season": "2004/05", "clubName": "City Rende Football Club", "apps": 13, "goals": 0 }
     ]
   },
   "coach": {
     "stature": 99,
+    "formation": "3-4-3",
+    "otherFormations": ["3-4-1-2"],
     "spells": [
       { "team": "ternana-calcio-1925", "from": 2012, "to": 2014 },
       { "team": "ternana-calcio-1925", "from": 2015, "to": 2016 },

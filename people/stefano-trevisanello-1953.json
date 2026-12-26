@@ -8,56 +8,56 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1976,
+    "primeYear": 1977,
     "mainClub": "u-s-avellino-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 137,
+        "dribbling": 118,
         "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 118,
-        "heading": 137,
-        "tackling": 194,
-        "sliding": 175
+        "longShots": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 137,
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 156,
-        "strength": 156,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
+        "balance": 137,
+        "strength": 137,
         "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 156,
-        "flair": 80,
-        "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 175,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "positioning": 156,
+        "marking": 118,
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,19 +72,22 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
+      { "season": "1971/72", "club": "venezia-1907" },
+      { "season": "1972/73", "club": "venezia-1907", "apps": 28, "goals": 1 },
+      { "season": "1973/74", "club": "venezia-1907", "apps": 33, "goals": 1 },
       { "season": "1974/75", "club": "varese-calcio-1910", "apps": 5, "goals": 0 },
       { "season": "1975/76", "club": "u-s-avellino-1912-1912", "apps": 33, "goals": 4 },
       { "season": "1976/77", "club": "u-s-avellino-1912-1912", "apps": 38, "goals": 4 },
@@ -94,7 +97,9 @@
       { "season": "1980/81", "club": "pescara-1936", "apps": 26, "goals": 0 },
       { "season": "1981/82", "club": "a-c-reggiana-1919-1919", "apps": 31, "goals": 2 },
       { "season": "1982/83", "club": "ac-monza-1912", "apps": 29, "goals": 0 },
-      { "season": "1983/84", "club": "calcio-padova-1910", "apps": 25, "goals": 1 }
+      { "season": "1983/84", "club": "calcio-padova-1910", "apps": 25, "goals": 1 },
+      { "season": "1984/85", "club": "venezia-1907", "apps": 12, "goals": 0 },
+      { "season": "1985/86", "club": "venezia-1907", "apps": 12, "goals": 0 }
     ]
   },
   "sources": [
