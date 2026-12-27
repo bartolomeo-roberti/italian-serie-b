@@ -4,12 +4,15 @@
   "died": "2025",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "ac-cesena", "from": 1983, "to": 1984 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3948306" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TIW" }
+  }
 }

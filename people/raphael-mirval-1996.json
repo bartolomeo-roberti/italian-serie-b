@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 42,
+    "stature": 137,
     "primeYear": 2022,
     "mainClub": "a-c-perugia-calcio-1905",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 118,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 80,
-        "longPassing": 61,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 118,
+        "longPassing": 80,
         "crossing": 80,
-        "heading": 42,
-        "tackling": 23,
+        "heading": 99,
+        "tackling": 42,
         "sliding": 23
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 137,
-        "strength": 61,
-        "stamina": 99,
-        "elevation": 61,
-        "reactions": 99,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 156,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 80
+        "robustness": 99
       },
       "mental": {
-        "composure": 61,
-        "workRate": 80,
-        "leadership": 42,
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 80,
         "flair": 137,
-        "determination": 99,
-        "aggression": 61,
-        "bravery": 61,
-        "stability": 61,
-        "concentration": 61,
-        "thinkingSpeed": 99
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 61,
-        "marking": 23,
-        "offTheBall": 80,
-        "anticipation": 61,
-        "vision": 61,
-        "decisions": 61,
-        "communication": 42,
-        "gameReading": 42,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "positioning": 137,
+        "marking": 42,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
+        "naturalFitness": 137,
+        "professionalism": 118,
         "versatility": 99,
-        "adaptability": 99,
-        "injuryResistance": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
         "sportsmanship": 99,
-        "roleLearning": 80,
-        "consistency": 61,
+        "roleLearning": 99,
+        "consistency": 118,
         "ambition": 99,
-        "bigGameTemperament": 42
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -93,5 +93,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q28973541" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RPH" }
+  }
 }

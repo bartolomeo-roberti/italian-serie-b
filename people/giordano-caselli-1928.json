@@ -7,50 +7,50 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1951,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 80,
+        "ballControl": 99,
         "dribbling": 61,
-        "finishing": 23,
-        "longShots": 42,
-        "shortPassing": 118,
-        "longPassing": 137,
-        "crossing": 61,
-        "heading": 194,
-        "tackling": 213,
-        "sliding": 175
+        "finishing": 7,
+        "longShots": 23,
+        "shortPassing": 137,
+        "longPassing": 156,
+        "crossing": 23,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 99,
+        "pace": 156,
+        "acceleration": 137,
         "agility": 99,
         "balance": 156,
         "strength": 213,
-        "stamina": 156,
-        "elevation": 175,
+        "stamina": 137,
+        "elevation": 156,
         "reactions": 137,
-        "flexibility": 99,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 156,
         "leadership": 137,
-        "flair": 42,
+        "flair": 61,
         "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
-        "offTheBall": 61,
+        "marking": 194,
+        "offTheBall": 99,
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 99,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -91,5 +91,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q17992544" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GSE" }
+  }
 }

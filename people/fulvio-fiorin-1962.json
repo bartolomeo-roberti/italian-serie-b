@@ -3,7 +3,7 @@
   "born": "1962",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3"],
     "spells": [
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q41476270" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FVF" }
+  }
 }

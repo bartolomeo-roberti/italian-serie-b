@@ -3,7 +3,7 @@
   "born": "1973",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "3-5-2",
     "otherFormations": ["4-3-3", "3-4-3", "4-5-1", "4-4-2"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q168287" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HRA" }
+  }
 }

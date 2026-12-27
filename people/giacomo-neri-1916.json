@@ -4,12 +4,15 @@
   "died": "2010",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "us-alessandria-calcio-1912-1912", "from": 1953, "to": 1954 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q679494" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NEQ" }
+  }
 }

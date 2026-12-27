@@ -4,12 +4,15 @@
   "died": "1994",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "taranto-sport-1927", "from": 1956, "to": 1957 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16268204" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BPT" }
+  }
 }

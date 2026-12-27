@@ -7,55 +7,55 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1995,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 175,
+        "dribbling": 232,
         "finishing": 175,
         "longShots": 156,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 137,
+        "heading": 156,
         "tackling": 42,
         "sliding": 61
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 213,
+        "balance": 175,
+        "strength": 156,
         "stamina": 137,
         "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 118,
+        "workRate": 156,
         "leadership": 99,
-        "flair": 156,
+        "flair": 194,
         "determination": 137,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 118,
         "stability": 137,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 42,
+        "positioning": 118,
+        "marking": 61,
         "offTheBall": 175,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 137,
         "decisions": 118,
-        "communication": 99,
-        "gameReading": 118,
+        "communication": 80,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
         "gameManagement": 99
       },
@@ -74,13 +74,13 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 137,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 118,
         "bigGameTemperament": 118
       }
     },
@@ -104,5 +104,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1440325" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SHZ" }
+  }
 }

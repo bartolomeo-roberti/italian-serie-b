@@ -3,7 +3,7 @@
   "born": "1956",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "spells": [
       { "team": "siena-fc-1904", "from": 2000, "to": 2001 },
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q6999146" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SLW" }
+  }
 }

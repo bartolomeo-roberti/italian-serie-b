@@ -4,12 +4,15 @@
   "died": "2003",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "atletico-piombino-1921", "from": 1951, "to": 1952 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16912312" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OHI" }
+  }
 }

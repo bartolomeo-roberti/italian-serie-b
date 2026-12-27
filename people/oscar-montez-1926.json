@@ -3,7 +3,7 @@
   "born": "1926",
   "nationality": "ARG",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "calcio-padova-1910", "from": 1963, "to": 1964 },
       { "team": "u-s-salernitana-1919-1919", "from": 1966, "to": 1967 }
@@ -11,5 +11,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3886431" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OOZ" }
+  }
 }

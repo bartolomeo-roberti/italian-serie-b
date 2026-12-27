@@ -3,12 +3,15 @@
   "born": "1934",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "catania-1908", "from": 1980, "to": 1981 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q17280039" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DPJ" }
+  }
 }

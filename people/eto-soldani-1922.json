@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1948,
     "mainClub": "ssc-napoli-1926",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
-        "heading": 213,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
         "marking": 194,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,9 +79,9 @@
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -100,5 +100,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3733834" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ESD" }
+  }
 }

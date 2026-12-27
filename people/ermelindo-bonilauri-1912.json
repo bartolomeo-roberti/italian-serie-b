@@ -4,12 +4,15 @@
   "died": "1971",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "us-livorno-1915-1915", "from": 1949, "to": 1950 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1459106" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BIU" }
+  }
 }

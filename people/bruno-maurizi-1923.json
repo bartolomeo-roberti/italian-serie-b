@@ -7,7 +7,7 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1948,
     "mainClub": "pro-sesto-1913-1913",
     "attributes": {
@@ -19,43 +19,43 @@
         "shortPassing": 42,
         "longPassing": 61,
         "crossing": 7,
-        "heading": 7,
+        "heading": 23,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
-        "agility": 156,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 156,
-        "reactions": 194,
+        "agility": 137,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 118,
+        "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 137,
         "leadership": 137,
-        "flair": 42,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 156,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 156,
         "vision": 80,
         "decisions": 137,
         "communication": 156,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -63,23 +63,23 @@
         "reflexes": 194,
         "shotStopping": 194,
         "handling": 213,
-        "parrying": 175,
-        "aerialCommand": 156,
-        "oneOnOnes": 156,
-        "gkPositioning": 213,
-        "distribution": 99,
-        "sweeping": 99,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 232,
+        "distribution": 137,
+        "sweeping": 137,
         "penaltySaving": 156
       },
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 80,
-        "adaptability": 118,
+        "adaptability": 99,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 118,
         "roleLearning": 118,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 118,
         "bigGameTemperament": 118
       }
@@ -95,5 +95,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3645834" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BMA" }
+  }
 }

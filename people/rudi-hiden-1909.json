@@ -4,7 +4,7 @@
   "died": "1973",
   "nationality": "FRA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "u-s-salernitana-1919-1919", "from": 1950, "to": 1952 },
       { "team": "associazione-calcio-riunite-messina-1947", "from": 1952, "to": 1954 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q698733" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HID" }
+  }
 }

@@ -7,7 +7,7 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2020,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
@@ -16,72 +16,72 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 61,
-        "longPassing": 80,
+        "shortPassing": 80,
+        "longPassing": 99,
         "crossing": 7,
-        "heading": 7,
-        "tackling": 7,
-        "sliding": 7
+        "heading": 23,
+        "tackling": 23,
+        "sliding": 23
       },
       "physical": {
-        "pace": 61,
+        "pace": 80,
         "acceleration": 61,
-        "agility": 175,
-        "balance": 137,
+        "agility": 194,
+        "balance": 118,
         "strength": 175,
         "stamina": 137,
-        "elevation": 194,
-        "reactions": 213,
-        "flexibility": 175,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 213,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
-        "leadership": 137,
-        "flair": 42,
+        "workRate": 156,
+        "leadership": 156,
+        "flair": 61,
         "determination": 156,
-        "aggression": 99,
+        "aggression": 137,
         "bravery": 175,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 7,
-        "offTheBall": 7,
-        "anticipation": 175,
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
+        "anticipation": 194,
         "vision": 99,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 175,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
-        "reflexes": 213,
-        "shotStopping": 213,
-        "handling": 194,
-        "parrying": 194,
-        "aerialCommand": 213,
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 232,
         "oneOnOnes": 194,
-        "gkPositioning": 194,
-        "distribution": 156,
-        "sweeping": 137,
+        "gkPositioning": 213,
+        "distribution": 194,
+        "sweeping": 175,
         "penaltySaving": 175
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 99,
-        "adaptability": 156,
+        "versatility": 80,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q923884" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VBC" }
+  }
 }

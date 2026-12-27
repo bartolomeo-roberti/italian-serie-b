@@ -4,7 +4,7 @@
   "died": "1993",
   "nationality": "HUN",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["2-3-5"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q502942" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GYR" }
+  }
 }

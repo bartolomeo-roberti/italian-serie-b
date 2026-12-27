@@ -3,12 +3,15 @@
   "born": "1955",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "a-c-r-messina-1900", "from": 2003, "to": 2004 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q4013452" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VZP" }
+  }
 }

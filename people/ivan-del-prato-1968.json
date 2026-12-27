@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2004,
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 156,
-        "tackling": 213,
-        "sliding": 194
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 156,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 175,
+        "heading": 213,
+        "tackling": 250,
+        "sliding": 250
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 156,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 156,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 194
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 213,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 213,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 250
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 175,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 213,
+        "bravery": 250,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 194,
-        "offTheBall": 118,
-        "anticipation": 194,
-        "vision": 137,
-        "decisions": 175,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 194,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 213,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 213,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -111,5 +111,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3804683" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DRT" }
+  }
 }

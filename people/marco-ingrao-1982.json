@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 61,
+    "stature": 137,
     "primeYear": 2004,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
-        "heading": 61,
-        "tackling": 80,
-        "sliding": 61
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 118,
-        "strength": 99,
-        "stamina": 137,
-        "elevation": 80,
-        "reactions": 118,
-        "flexibility": 99,
-        "robustness": 99
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 99,
+        "composure": 137,
         "workRate": 175,
-        "leadership": 80,
-        "flair": 99,
-        "determination": 194,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 99,
-        "concentration": 99,
-        "thinkingSpeed": 118
+        "leadership": 118,
+        "flair": 118,
+        "determination": 156,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 61,
-        "offTheBall": 80,
-        "anticipation": 99,
-        "vision": 99,
-        "decisions": 99,
-        "communication": 99,
-        "gameReading": 80,
-        "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "positioning": 137,
+        "marking": 118,
+        "offTheBall": 118,
+        "anticipation": 137,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 213,
-        "versatility": 156,
-        "adaptability": 213,
-        "injuryResistance": 118,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 80,
+        "consistency": 137,
         "ambition": 175,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -106,5 +106,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1069522" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IGR" }
+  }
 }

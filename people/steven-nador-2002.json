@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 2025,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 80,
+        "ballControl": 118,
+        "dribbling": 99,
         "finishing": 61,
         "longShots": 61,
-        "shortPassing": 80,
-        "longPassing": 80,
+        "shortPassing": 118,
+        "longPassing": 118,
         "crossing": 80,
-        "heading": 194,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 175,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
         "balance": 156,
-        "strength": 213,
+        "strength": 194,
         "stamina": 137,
-        "elevation": 213,
+        "elevation": 194,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 99,
-        "flair": 61,
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
         "determination": 156,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 156,
-        "offTheBall": 80,
-        "anticipation": 118,
-        "vision": 80,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 80
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -78,10 +78,10 @@
         "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,5 +91,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q109757161" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TVD" }
+  }
 }

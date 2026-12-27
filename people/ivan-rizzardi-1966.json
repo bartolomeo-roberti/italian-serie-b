@@ -7,30 +7,30 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1989,
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
         "ballControl": 99,
         "dribbling": 80,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 99,
         "crossing": 80,
         "heading": 156,
-        "tackling": 213,
-        "sliding": 175
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
         "balance": 137,
         "strength": 156,
         "stamina": 156,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 156
@@ -39,18 +39,18 @@
         "composure": 137,
         "workRate": 156,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 213,
-        "offTheBall": 80,
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
@@ -73,9 +73,9 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 99,
-        "adaptability": 137,
+        "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
@@ -98,5 +98,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3804760" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IZD" }
+  }
 }

@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2024,
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 61,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 42,
-        "heading": 194,
+        "heading": 175,
         "tackling": 175,
         "sliding": 175
       },
       "physical": {
         "pace": 213,
-        "acceleration": 194,
-        "agility": 156,
-        "balance": 175,
-        "strength": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 232,
         "stamina": 194,
-        "elevation": 194,
+        "elevation": 175,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 61,
+        "flair": 80,
         "determination": 156,
-        "aggression": 175,
-        "bravery": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 175,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 80,
-        "decisions": 118,
+        "vision": 99,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 99
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,12 +76,12 @@
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -95,5 +95,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q99519583" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OKL" }
+  }
 }

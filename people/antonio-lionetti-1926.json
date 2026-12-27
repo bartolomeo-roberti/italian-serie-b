@@ -4,12 +4,15 @@
   "died": "2004",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "unione-sportiva-catanzaro-1927", "from": 1985, "to": 1986 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q15639888" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LIX" }
+  }
 }

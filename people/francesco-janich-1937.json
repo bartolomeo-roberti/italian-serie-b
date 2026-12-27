@@ -4,12 +4,15 @@
   "died": "2019",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "bologna-1909", "from": 1992, "to": 1993 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1441090" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JNC" }
+  }
 }

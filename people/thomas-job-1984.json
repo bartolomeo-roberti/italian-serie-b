@@ -7,15 +7,15 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2009,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 99,
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 99,
@@ -24,33 +24,33 @@
         "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 137,
         "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 213,
+        "workRate": 194,
+        "leadership": 118,
+        "flair": 118,
+        "determination": 194,
         "aggression": 156,
         "bravery": 156,
-        "stability": 156,
+        "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
         "anticipation": 137,
         "vision": 118,
         "decisions": 137,
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 118,
         "bigGameTemperament": 118
       }
     },
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3990659" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JOB" }
+  }
 }

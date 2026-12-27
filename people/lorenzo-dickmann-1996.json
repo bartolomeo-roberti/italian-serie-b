@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2020,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 118,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 194,
-        "heading": 99,
-        "tackling": 175,
+        "heading": 137,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
         "pace": 213,
-        "acceleration": 194,
-        "agility": 175,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 156,
-        "strength": 118,
-        "stamina": 213,
+        "strength": 175,
+        "stamina": 194,
         "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 213,
         "leadership": 137,
-        "flair": 137,
+        "flair": 175,
         "determination": 156,
-        "aggression": 137,
+        "aggression": 99,
         "bravery": 156,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 156,
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "vision": 156,
+        "decisions": 156,
+        "communication": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q28057028" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DKM" }
+  }
 }

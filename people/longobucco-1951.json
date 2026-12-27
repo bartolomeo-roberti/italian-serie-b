@@ -16,29 +16,29 @@
       { "position": "LDF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1977,
     "mainClub": "cagliari-1920",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 42,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 99,
         "heading": 156,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 118,
         "balance": 137,
         "strength": 175,
-        "stamina": 194,
+        "stamina": 213,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
@@ -46,9 +46,9 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 80,
+        "flair": 99,
         "determination": 213,
         "aggression": 156,
         "bravery": 175,
@@ -58,10 +58,10 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 80,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
@@ -83,7 +83,7 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
@@ -113,5 +113,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2262246" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LNB" }
+  }
 }

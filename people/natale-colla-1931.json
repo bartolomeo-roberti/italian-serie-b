@@ -7,26 +7,26 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1951,
     "mainClub": "ac-prato-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 213,
+        "ballControl": 156,
+        "dribbling": 175,
+        "finishing": 194,
         "longShots": 156,
-        "shortPassing": 80,
-        "longPassing": 61,
+        "shortPassing": 99,
+        "longPassing": 80,
         "crossing": 99,
         "heading": 175,
-        "tackling": 42,
+        "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 156,
+        "pace": 175,
+        "acceleration": 194,
+        "agility": 175,
         "balance": 137,
         "strength": 156,
         "stamina": 137,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 99,
-        "flair": 137,
+        "flair": 156,
         "determination": 156,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 137,
         "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
-        "offTheBall": 213,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
         "communication": 99,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -79,9 +79,9 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -101,5 +101,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1869997" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TLC" }
+  }
 }

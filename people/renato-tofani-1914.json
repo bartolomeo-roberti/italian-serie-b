@@ -3,12 +3,15 @@
   "born": "1914",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "taranto-sport-1927", "from": 1970, "to": 1971 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3932812" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OFA" }
+  }
 }

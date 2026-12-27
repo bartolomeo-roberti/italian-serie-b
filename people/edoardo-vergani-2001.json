@@ -7,56 +7,56 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 2023,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 213,
-        "tackling": 118,
-        "sliding": 118
+        "heading": 194,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
-        "balance": 137,
-        "strength": 213,
-        "stamina": 137,
-        "elevation": 213,
-        "reactions": 137,
-        "flexibility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 194,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 137,
+        "composure": 156,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 118,
+        "flair": 137,
         "determination": 156,
         "aggression": 137,
         "bravery": 156,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -95,5 +95,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q67130999" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EVG" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "1993",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "vigevano-calcio-1921", "from": 1958, "to": 1959 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q4015184" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VOM" }
+  }
 }

@@ -11,57 +11,57 @@
       { "position": "CMF", "level": 3 }
     ],
     "foot": "left",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2022,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 156,
+        "ballControl": 194,
+        "dribbling": 175,
         "finishing": 156,
-        "longShots": 194,
-        "shortPassing": 213,
+        "longShots": 175,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 156,
-        "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 99,
+        "tackling": 118,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 156,
-        "strength": 80,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 175,
+        "strength": 118,
         "stamina": 175,
-        "elevation": 80,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
-        "leadership": 118,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 156,
         "determination": 156,
-        "aggression": 80,
-        "bravery": 99,
+        "aggression": 118,
+        "bravery": 118,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 99,
         "offTheBall": 137,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 194,
-        "decisions": 175,
+        "decisions": 194,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,9 +83,9 @@
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16240042" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JAG" }
+  }
 }

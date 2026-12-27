@@ -3,7 +3,7 @@
   "born": "1897",
   "nationality": "HUN",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "hellas-verona-1903", "from": 1952, "to": 1953 },
       { "team": "modena-f-c-1912", "from": 1958, "to": 1959 }
@@ -11,5 +11,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3780200" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LVC" }
+  }
 }

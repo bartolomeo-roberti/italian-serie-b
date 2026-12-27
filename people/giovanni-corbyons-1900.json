@@ -3,7 +3,7 @@
   "born": "1900",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "taranto-sport-1927", "from": 1948, "to": 1949 },
       { "team": "ssc-ancona-1905", "from": 1950, "to": 1951 }
@@ -11,5 +11,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1875879" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CRY" }
+  }
 }

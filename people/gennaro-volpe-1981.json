@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2009,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
         "heading": 137,
         "tackling": 175,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 156,
-        "strength": 156,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 175,
         "stamina": 194,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
+        "composure": 175,
+        "workRate": 232,
         "leadership": 213,
-        "flair": 99,
-        "determination": 213,
+        "flair": 156,
+        "determination": 250,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 156,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
+        "offTheBall": 175,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
         "communication": 175,
-        "gameReading": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 137,
-        "adaptability": 156,
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -105,7 +105,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "virtus-entella-1914", "from": 2017, "to": 2018 },
       { "team": "virtus-entella-1914", "from": 2020, "to": 2021 }
@@ -113,5 +113,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3759863" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VOE" }
+  }
 }

@@ -13,57 +13,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "left",
-    "stature": 194,
+    "stature": 213,
     "primeYear": 2004,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 118,
+        "ballControl": 194,
+        "dribbling": 156,
         "finishing": 194,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
         "heading": 213,
-        "tackling": 99,
+        "tackling": 118,
         "sliding": 80
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 156,
-        "strength": 213,
-        "stamina": 156,
-        "elevation": 213,
-        "reactions": 175,
-        "flexibility": 99,
-        "robustness": 156
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
+        "strength": 232,
+        "stamina": 175,
+        "elevation": 232,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 80,
+        "positioning": 194,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "vision": 156,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +78,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -121,7 +121,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "formation": "4-3-3",
     "spells": [
       { "team": "calcio-lecco-1912-1912", "from": 2023, "to": 2024 }
@@ -129,5 +129,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1337293" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EBZ" }
+  }
 }

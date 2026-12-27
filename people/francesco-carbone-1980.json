@@ -12,52 +12,52 @@
     "mainClub": "u-s-avellino-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 99,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 99,
-        "heading": 137,
+        "heading": 175,
         "tackling": 213,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
+        "pace": 118,
         "acceleration": 118,
         "agility": 118,
         "balance": 137,
-        "strength": 137,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 137,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 194,
-        "leadership": 118,
-        "flair": 61,
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
         "determination": 156,
         "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
-        "offTheBall": 80,
-        "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "positioning": 194,
+        "marking": 213,
+        "offTheBall": 99,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -105,5 +105,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1540252" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FCB" }
+  }
 }

@@ -3,7 +3,7 @@
   "born": "1940",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "3-4-3",
     "spells": [
       { "team": "lucchese-1905-1905", "from": 1990, "to": 1991 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3694289" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ORC" }
+  }
 }

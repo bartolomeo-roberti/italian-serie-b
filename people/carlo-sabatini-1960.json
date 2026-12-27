@@ -3,7 +3,7 @@
   "born": "1960",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-3-1-2",
     "spells": [
       { "team": "calcio-padova-1910", "from": 2009, "to": 2010 },
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3659819" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SBJ" }
+  }
 }

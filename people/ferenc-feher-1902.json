@@ -4,12 +4,15 @@
   "died": "1963",
   "nationality": "HUN",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "novara-calcio-1908", "from": 1958, "to": 1959 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q997135" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FEH" }
+  }
 }

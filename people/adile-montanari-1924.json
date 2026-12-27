@@ -7,52 +7,52 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1950,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 61,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 99,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 118,
         "longPassing": 99,
-        "crossing": 61,
-        "heading": 194,
-        "tackling": 213,
+        "crossing": 42,
+        "heading": 175,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 42,
+        "flair": 61,
         "determination": 175,
-        "aggression": 175,
-        "bravery": 194,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 194,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 61,
+        "marking": 194,
+        "offTheBall": 99,
         "anticipation": 175,
-        "vision": 80,
+        "vision": 99,
         "decisions": 137,
         "communication": 156,
         "gameReading": 175,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 99,
+        "versatility": 80,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,5 +99,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3605346" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AMI" }
+  }
 }

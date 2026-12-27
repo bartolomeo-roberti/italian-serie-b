@@ -7,50 +7,50 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1973,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 61,
-        "finishing": 23,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
         "longShots": 42,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 99,
         "crossing": 80,
-        "heading": 194,
-        "tackling": 213,
+        "heading": 175,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 137,
-        "strength": 175,
+        "strength": 156,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 137,
         "workRate": 156,
         "leadership": 137,
-        "flair": 42,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
+        "flair": 61,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
-        "offTheBall": 80,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
@@ -74,10 +74,10 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 118,
+        "versatility": 99,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 118,
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 118,
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1318757" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BTD" }
+  }
 }

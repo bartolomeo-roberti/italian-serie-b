@@ -3,7 +3,7 @@
   "born": "1956",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "formation": "4-4-2",
     "spells": [
       { "team": "u-s-salernitana-1919-1919", "from": 2009, "to": 2010 }
@@ -11,5 +11,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1540823" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKL" }
+  }
 }

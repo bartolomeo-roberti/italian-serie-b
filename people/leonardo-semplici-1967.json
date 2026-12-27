@@ -3,7 +3,7 @@
   "born": "1967",
   "nationality": "ITA",
   "coach": {
-    "stature": 156,
+    "stature": 175,
     "formation": "3-5-2",
     "otherFormations": ["4-3-3", "4-3-1-2"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q26696437" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SMP" }
+  }
 }

@@ -20,73 +20,73 @@
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
-        "ballControl": 42,
+        "ballControl": 61,
         "dribbling": 23,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 23,
-        "heading": 23,
-        "tackling": 7,
-        "sliding": 7
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 7,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 23
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 99,
-        "agility": 194,
-        "balance": 175,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 232,
+        "balance": 213,
         "strength": 194,
-        "stamina": 175,
-        "elevation": 213,
-        "reactions": 232,
-        "flexibility": 194,
-        "robustness": 213
+        "stamina": 194,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 194
       },
       "mental": {
-        "composure": 213,
+        "composure": 232,
         "workRate": 194,
-        "leadership": 232,
+        "leadership": 213,
         "flair": 137,
         "determination": 232,
-        "aggression": 156,
-        "bravery": 213,
+        "aggression": 175,
+        "bravery": 232,
         "stability": 213,
-        "concentration": 213,
-        "thinkingSpeed": 194
+        "concentration": 232,
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 23,
-        "offTheBall": 23,
-        "anticipation": 213,
-        "vision": 156,
-        "decisions": 194,
-        "communication": 232,
-        "gameReading": 213,
+        "positioning": 250,
+        "marking": 118,
+        "offTheBall": 80,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
         "tacticalDiscipline": 194,
         "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 250,
         "shotStopping": 250,
-        "handling": 250,
+        "handling": 213,
         "parrying": 232,
-        "aerialCommand": 232,
-        "oneOnOnes": 250,
+        "aerialCommand": 213,
+        "oneOnOnes": 232,
         "gkPositioning": 250,
-        "distribution": 194,
-        "sweeping": 194,
-        "penaltySaving": 213
+        "distribution": 175,
+        "sweeping": 175,
+        "penaltySaving": 232
       },
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 213,
-        "versatility": 137,
-        "adaptability": 175,
+        "versatility": 80,
+        "adaptability": 194,
         "injuryResistance": 213,
         "sportsmanship": 194,
-        "roleLearning": 194,
+        "roleLearning": 175,
         "consistency": 213,
         "ambition": 213,
         "bigGameTemperament": 232
@@ -120,7 +120,7 @@
     ]
   },
   "coach": {
-    "stature": 156,
+    "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1", "4-3-3", "4-3-1-2"],
     "spells": [
@@ -129,5 +129,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q294302" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZNG" }
+  }
 }

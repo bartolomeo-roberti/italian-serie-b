@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2012,
     "mainClub": "ss-juve-stabia-1907",
     "attributes": {
       "technical": {
         "ballControl": 118,
         "dribbling": 118,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 99,
-        "crossing": 99,
-        "heading": 156,
+        "crossing": 42,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
         "balance": 137,
-        "strength": 175,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 175,
+        "reactions": 137,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 194,
+        "composure": 137,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 80,
-        "determination": 175,
+        "flair": 99,
+        "determination": 156,
         "aggression": 156,
         "bravery": 156,
         "stability": 137,
-        "concentration": 175,
+        "concentration": 194,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 156,
-        "vision": 99,
+        "offTheBall": 118,
+        "anticipation": 175,
+        "vision": 118,
         "decisions": 137,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 99
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -105,5 +105,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q988782" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BZD" }
+  }
 }

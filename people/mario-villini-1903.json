@@ -4,7 +4,7 @@
   "died": "1986",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "2-3-5",
     "spells": [
       { "team": "venezia-1907", "from": 1948, "to": 1949 },
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3849239" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VIP" }
+  }
 }

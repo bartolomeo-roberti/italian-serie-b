@@ -7,26 +7,26 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1980,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 99,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 118,
         "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "shortPassing": 156,
+        "longPassing": 156,
         "crossing": 80,
-        "heading": 213,
+        "heading": 232,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
@@ -37,22 +37,22 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
+        "workRate": 194,
+        "leadership": 118,
         "flair": 61,
-        "determination": 175,
+        "determination": 156,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 99,
+        "offTheBall": 137,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
         "communication": 156,
         "gameReading": 156,
@@ -76,7 +76,7 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
@@ -100,5 +100,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3956299" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TAD" }
+  }
 }

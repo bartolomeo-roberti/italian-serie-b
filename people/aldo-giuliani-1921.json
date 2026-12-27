@@ -3,12 +3,15 @@
   "born": "1921",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "brescia-1911", "from": 1960, "to": 1961 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3609236" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "UAN" }
+  }
 }

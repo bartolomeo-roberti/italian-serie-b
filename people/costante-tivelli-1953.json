@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1980,
     "mainClub": "cavese-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 194,
+        "dribbling": 194,
         "finishing": 213,
         "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 137,
-        "heading": 156,
-        "tackling": 42,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
         "strength": 156,
         "stamina": 156,
-        "elevation": 137,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 137,
+        "flair": 156,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 42,
-        "offTheBall": 213,
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "vision": 175,
+        "decisions": 175,
         "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
+        "naturalFitness": 175,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 137,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3695410" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TIV" }
+  }
 }

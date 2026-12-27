@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 1949,
     "mainClub": "fc-valdagno",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 156,
-        "longShots": 118,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 99,
-        "heading": 80,
-        "tackling": 42,
+        "heading": 137,
+        "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
-        "balance": 137,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 99,
-        "reactions": 156,
+        "balance": 156,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 118,
-        "leadership": 80,
-        "flair": 194,
+        "composure": 156,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 175,
         "determination": 156,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 42,
+        "positioning": 175,
+        "marking": 61,
         "offTheBall": 194,
-        "anticipation": 137,
-        "vision": 99,
-        "decisions": 118,
-        "communication": 80,
-        "gameReading": 99,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -76,12 +76,12 @@
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 99,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -95,7 +95,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "fc-valdagno", "from": 1955, "to": 1956 },
       { "team": "fc-valdagno", "from": 1958, "to": 1959 }
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q17620312" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SMW" }
+  }
 }

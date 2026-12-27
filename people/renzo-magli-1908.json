@@ -4,7 +4,7 @@
   "died": "1981",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "formation": "2-3-5",
     "spells": [
       { "team": "empoli-fc-1920", "from": 1949, "to": 1950 },
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3933027" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EZM" }
+  }
 }

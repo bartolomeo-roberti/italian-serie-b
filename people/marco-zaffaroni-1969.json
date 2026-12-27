@@ -7,53 +7,53 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1991,
     "mainClub": "taranto-sport-1927",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 80,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 99,
         "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 156,
-        "tackling": 213,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 137,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 137,
         "strength": 194,
         "stamina": 156,
         "elevation": 137,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 175,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
-        "offTheBall": 80,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -110,7 +110,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "3-5-2",
     "otherFormations": ["5-4-1", "5-3-2", "3-4-3"],
     "spells": [
@@ -121,5 +121,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3846591" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZAF" }
+  }
 }

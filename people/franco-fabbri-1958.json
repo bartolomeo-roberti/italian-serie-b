@@ -7,26 +7,26 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1982,
     "mainClub": "bologna-1909",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 156,
         "crossing": 80,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 156,
         "flair": 61,
         "determination": 194,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 232,
         "marking": 213,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 156,
         "communication": 175,
         "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,7 +76,7 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 175,
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3751290" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FFB" }
+  }
 }

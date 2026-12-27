@@ -4,12 +4,15 @@
   "died": "1977",
   "nationality": "ITA",
   "coach": {
-    "stature": 156,
+    "stature": 175,
     "spells": [
       { "team": "udinese-1896", "from": 1955, "to": 1956 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1354344" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IGG" }
+  }
 }

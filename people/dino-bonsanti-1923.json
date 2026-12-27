@@ -4,7 +4,7 @@
   "died": "1997",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "us-livorno-1915-1915", "from": 1964, "to": 1965 },
       { "team": "us-livorno-1915-1915", "from": 1971, "to": 1972 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16549767" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BBW" }
+  }
 }

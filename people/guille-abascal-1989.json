@@ -3,7 +3,7 @@
   "born": "1989",
   "nationality": "ESP",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-2-3-1", "4-3-3"],
     "spells": [
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q51844726" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "UIL" }
+  }
 }

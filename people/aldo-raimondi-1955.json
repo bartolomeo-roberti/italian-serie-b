@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1979,
     "mainClub": "como-1907",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 118,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
         "heading": 156,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 156,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
         "strength": 156,
         "stamina": 175,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
+        "composure": 156,
+        "workRate": 194,
         "leadership": 156,
-        "flair": 80,
+        "flair": 118,
         "determination": 175,
-        "aggression": 175,
-        "bravery": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 194,
-        "offTheBall": 118,
+        "offTheBall": 156,
         "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
+        "vision": 156,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3609298" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RDI" }
+  }
 }

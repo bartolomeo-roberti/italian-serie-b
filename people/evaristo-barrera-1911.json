@@ -4,7 +4,7 @@
   "died": "1982",
   "nationality": "ARG",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "novara-calcio-1908", "from": 1956, "to": 1958 },
       { "team": "novara-calcio-1908", "from": 1961, "to": 1962 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q596882" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EVB" }
+  }
 }

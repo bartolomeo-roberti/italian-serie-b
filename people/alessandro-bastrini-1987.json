@@ -7,56 +7,56 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2011,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 80,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 99,
         "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 213,
-        "tackling": 175,
-        "sliding": 156
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 137,
         "strength": 213,
         "stamina": 156,
-        "elevation": 194,
+        "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 80,
+        "flair": 99,
         "determination": 156,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 175,
-        "offTheBall": 99,
+        "marking": 156,
+        "offTheBall": 137,
         "anticipation": 137,
-        "vision": 118,
-        "decisions": 137,
+        "vision": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1318555" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ASR" }
+  }
 }

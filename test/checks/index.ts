@@ -1,17 +1,26 @@
 // Registry of the spec checks: each stable spec id maps to one runner over the almanac on disk.
 // The conformance adapter uses it to execute rows, and the security test runs SEC-001 through it.
 import type { Doc } from '../../scripts/lib/almanac.ts'
+import type { SpreadTarget } from '../../scripts/lib/spread.ts'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from './clubs.ts'
-import { checkCoachProfile, checkCoachFiles, checkCoachFormations } from './coaches.ts'
 import {
+  checkCoachProfile,
+  checkCoachFiles,
+  checkCoachFormations,
+  checkCoachStatureShares,
+} from './coaches.ts'
+import {
+  checkAttributeSpread,
   checkCareerFigures,
   checkCareerRange,
+  checkDnaCodes,
   checkMainClubInRange,
   checkPerson,
   checkPlayerPositions,
   checkRatings,
   checkSkinTones,
   checkStatureCounts,
+  checkStatureShares,
 } from './players.ts'
 import { checkSourceEntry } from './sources.ts'
 
@@ -22,6 +31,7 @@ export interface AlmanacData {
   researchPeople?: Doc[]
   researchPilotRatings?: Doc
   researchCoaches?: Doc[]
+  researchSpreadTarget?: SpreadTarget
 }
 
 export type CheckRunner = (almanac: AlmanacData) => string[]
@@ -94,6 +104,11 @@ export const CHECKS: Record<string, CheckRunner> = {
     sorted(players(almanac.people)).flatMap(([id, doc]) =>
       checkSkinTones(doc).map((problem) => `people/${id}.json: ${problem}`),
     ),
+  'PLY-005': (almanac) => checkDnaCodes(almanac.people),
+  'PLY-006': (almanac) =>
+    almanac.researchSpreadTarget ? checkStatureShares(almanac.people, almanac.researchSpreadTarget) : [],
+  'PLY-007': (almanac) =>
+    almanac.researchSpreadTarget ? checkAttributeSpread(almanac.people, almanac.researchSpreadTarget) : [],
   'COA-001': (almanac) => {
     const clubIds = new Set(almanac.clubs.keys())
     return sorted(almanac.people).flatMap(([id, doc]) =>
@@ -105,6 +120,8 @@ export const CHECKS: Record<string, CheckRunner> = {
     sorted(almanac.people).flatMap(([id, doc]) =>
       checkCoachFormations(doc).map((problem) => `people/${id}.json: ${problem}`),
     ),
+  'COA-004': (almanac) =>
+    almanac.researchSpreadTarget ? checkCoachStatureShares(almanac.people, almanac.researchSpreadTarget) : [],
   'SEC-001': (almanac) =>
     [
       ...sorted(almanac.clubs).map(([id, doc]) => ['clubs', id, doc] as const),

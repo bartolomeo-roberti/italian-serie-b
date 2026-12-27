@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 61,
+    "stature": 137,
     "primeYear": 2025,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 80,
-        "heading": 99,
+        "ballControl": 137,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
+        "heading": 156,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 42
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 118,
-        "elevation": 118,
-        "reactions": 99,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 137,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 61,
-        "workRate": 118,
-        "leadership": 61,
-        "flair": 156,
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 175,
         "determination": 156,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 118,
-        "stability": 80,
-        "concentration": 80,
-        "thinkingSpeed": 99
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 61,
-        "marking": 42,
-        "offTheBall": 80,
-        "anticipation": 80,
-        "vision": 61,
-        "decisions": 61,
-        "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -75,13 +75,13 @@
         "naturalFitness": 137,
         "professionalism": 118,
         "versatility": 99,
-        "adaptability": 99,
+        "adaptability": 118,
         "injuryResistance": 118,
         "sportsmanship": 118,
-        "roleLearning": 99,
-        "consistency": 61,
+        "roleLearning": 118,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,5 +90,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q130545765" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "KNA" }
+  }
 }

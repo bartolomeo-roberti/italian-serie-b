@@ -4,7 +4,7 @@
   "died": "1979",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "2-3-5",
     "otherFormations": ["4-3-3", "3-2-2-3"],
     "spells": [
@@ -19,5 +19,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2521936" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LRM" }
+  }
 }

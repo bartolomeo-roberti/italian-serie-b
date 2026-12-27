@@ -4,7 +4,7 @@
   "died": "1987",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "formation": "2-3-5",
     "spells": [
       { "team": "ssc-bari-1908", "from": 1950, "to": 1951 },
@@ -18,5 +18,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q909321" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ALQ" }
+  }
 }

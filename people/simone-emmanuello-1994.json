@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2015,
     "mainClub": "fc-pro-vercelli-1892-1892",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 80,
-        "longShots": 99,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 137,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 137
+        "crossing": 156,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
-        "flexibility": 137,
-        "robustness": 137
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 175,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
+        "leadership": 156,
+        "flair": 137,
         "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 99,
-        "offTheBall": 118,
-        "anticipation": 137,
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 175,
         "vision": 194,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -106,5 +106,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q20631010" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EUL" }
+  }
 }

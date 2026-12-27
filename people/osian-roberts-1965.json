@@ -3,7 +3,7 @@
   "born": "1965",
   "nationality": "WAL",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "formation": "4-2-3-1",
     "otherFormations": ["4-2-2-2", "3-4-3", "4-3-1-2"],
     "spells": [
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16199536" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RTS" }
+  }
 }

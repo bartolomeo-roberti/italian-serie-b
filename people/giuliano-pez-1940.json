@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 1964,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 99,
-        "longPassing": 99,
-        "crossing": 80,
-        "heading": 156,
-        "tackling": 213,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 137,
-        "strength": 156,
-        "stamina": 137,
+        "strength": 175,
+        "stamina": 156,
         "elevation": 137,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 61,
-        "determination": 175,
-        "aggression": 175,
-        "bravery": 213,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 118
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 80,
+        "determination": 156,
+        "aggression": 156,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 213,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,13 +75,13 @@
         "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 137,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 118,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3769410" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ULP" }
+  }
 }

@@ -10,57 +10,57 @@
       { "position": "LFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 175,
+    "stature": 213,
     "primeYear": 1951,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 175,
         "finishing": 213,
-        "longShots": 175,
-        "shortPassing": 156,
-        "longPassing": 118,
+        "longShots": 194,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 156,
-        "tackling": 80,
-        "sliding": 99
+        "heading": 194,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 156,
-        "stamina": 156,
-        "elevation": 156,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 175,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 175,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 232,
+        "anticipation": 213,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 194,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -107,12 +107,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "us-triestina-calcio-1918-1918", "from": 1964, "to": 1965 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3849030" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNS" }
+  }
 }

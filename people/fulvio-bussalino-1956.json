@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1976,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 99,
-        "heading": 213,
+        "ballControl": 118,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
         "elevation": 194,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 156
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 80,
+        "flair": 99,
         "determination": 156,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 213,
-        "offTheBall": 99,
+        "offTheBall": 137,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,9 +79,9 @@
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1488725" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FUA" }
+  }
 }

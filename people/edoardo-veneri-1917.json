@@ -7,52 +7,52 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1947,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 61,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 99,
         "crossing": 80,
-        "heading": 194,
-        "tackling": 213,
+        "heading": 175,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 137,
         "strength": 194,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 175,
         "aggression": 156,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 80,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
         "communication": 156,
         "gameReading": 175,
@@ -81,7 +81,7 @@
         "roleLearning": 118,
         "consistency": 156,
         "ambition": 118,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,5 +94,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3719689" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EVE" }
+  }
 }

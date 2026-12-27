@@ -10,57 +10,57 @@
       { "position": "CAM", "level": 3 }
     ],
     "foot": "left",
-    "stature": 194,
+    "stature": 213,
     "primeYear": 1978,
     "mainClub": "unione-sportiva-catanzaro-1927",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 213,
-        "longShots": 232,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 232,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 194,
-        "heading": 99,
-        "tackling": 61,
+        "heading": 156,
+        "tackling": 99,
         "sliding": 61
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
-        "strength": 156,
-        "stamina": 156,
-        "elevation": 137,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 175
       },
       "mental": {
-        "composure": 194,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 213,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 156,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 80,
-        "marking": 42,
-        "offTheBall": 194,
-        "anticipation": 194,
-        "vision": 175,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 175
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3851391" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "PAL" }
+  }
 }

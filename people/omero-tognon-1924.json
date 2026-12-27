@@ -4,7 +4,7 @@
   "died": "1990",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "hellas-verona-1903", "from": 1965, "to": 1967 },
       { "team": "s-s-arezzo-1923", "from": 1969, "to": 1970 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q577222" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OOG" }
+  }
 }

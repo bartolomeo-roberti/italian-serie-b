@@ -3,17 +3,27 @@
 // person whose mainClub or career club is missing, or a row holding both club and clubName.
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { MIDPOINTS } from '../../scripts/lib/almanac.ts'
+import type { SpreadTarget } from '../../scripts/lib/spread.ts'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from '../checks/clubs.ts'
-import { checkCoachFiles, checkCoachFormations, checkCoachProfile } from '../checks/coaches.ts'
 import {
+  checkCoachFiles,
+  checkCoachFormations,
+  checkCoachProfile,
+  checkCoachStatureShares,
+} from '../checks/coaches.ts'
+import {
+  checkAttributeSpread,
   checkCareerFigures,
   checkCareerRange,
+  checkDnaCodes,
   checkMainClubInRange,
   checkPerson,
   checkPlayerPositions,
   checkRatings,
   checkSkinTones,
   checkStatureCounts,
+  checkStatureShares,
 } from '../checks/players.ts'
 import { checkSourceEntry } from '../checks/sources.ts'
 import { CHECKS } from '../checks/index.ts'
@@ -458,10 +468,143 @@ test('PLY-004 rejects a missing and an unknown skin tone', () => {
   assert.ok(checkSkinTones({ appearance: { skinTone: 'pale' }, player: {} }).length > 0, 'expected unknown tone to fail')
 })
 
+const dna = (code: unknown) => ({ extensions: { footballReborn: { dnaCode: code } } })
+
+test('PLY-005 accepts unique three-capital-letter codes for players and coaches', () => {
+  const people = new Map([
+    ['a-1990', { ...dna('SCO'), player: {} }],
+    ['b-1950', { ...dna('ROS'), coach: { stature: 137, spells: [] } }],
+  ])
+  assert.deepEqual(checkDnaCodes(people), [])
+})
+
+test('PLY-005 rejects a missing or badly formed DNA code', () => {
+  for (const bad of [undefined, 'abc', 'AB', 'ABCD', 123]) {
+    const people = new Map([['a-1990', bad === undefined ? { player: {} } : dna(bad)]])
+    const failures = checkDnaCodes(people)
+    assert.equal(failures.length, 1, `expected ${String(bad)} to fail`)
+    assert.ok(failures[0].includes('people/a-1990.json'), failures[0])
+    assert.ok(failures[0].includes('three capital letters'), failures[0])
+  }
+})
+
+test('PLY-005 rejects two people holding the same code', () => {
+  const people = new Map([
+    ['a-1990', dna('SCO')],
+    ['b-1991', dna('SCO')],
+  ])
+  const failures = checkDnaCodes(people)
+  assert.equal(failures.length, 1)
+  assert.ok(failures[0].includes('SCO'), failures[0])
+  assert.ok(failures[0].includes('a-1990') && failures[0].includes('b-1991'), failures[0])
+})
+
+test('PLY-005 applies to a coach who never was a player', () => {
+  const coach = { name: { known: 'A Coach' }, born: '1950', nationality: 'ITA', coach: { stature: 137, spells: [] } }
+  const almanac = { manifest: {}, people: new Map([['a-coach-1950', coach]]), clubs: new Map() }
+  assert.ok(CHECKS['PLY-005'](almanac).length > 0, 'expected the missing code of a coach file to fail')
+  const withCode = new Map([['a-coach-1950', { ...coach, ...dna('COA') }]])
+  assert.deepEqual(CHECKS['PLY-005']({ ...almanac, people: withCode }), [])
+})
+
 test('the player checks skip a person who is a coach and never a player', () => {
   const coach = { name: { known: 'A Coach' }, born: '1950', nationality: 'ITA', coach: { stature: 137, spells: [{ team: 'x', from: 1990, to: 1991 }] } }
   const almanac = { manifest: {}, people: new Map([['a-coach-1950', coach]]), clubs: new Map() }
   for (const id of ['PLY-001', 'PLY-003', 'PLY-004', 'CAR-001', 'CAR-002', 'CAR-003', 'GAM-001']) {
     assert.deepEqual(CHECKS[id](almanac), [], id)
   }
+})
+
+function gridCounts(entries: Record<number, number> = {}): number[] {
+  const out = new Array<number>(MIDPOINTS.length).fill(0)
+  for (const [index, count] of Object.entries(entries)) out[Number(index)] = count
+  return out
+}
+
+function spreadTarget(
+  counts: Partial<Record<'goalkeeper' | 'defender' | 'midfielder' | 'forward', Record<number, number>>> = {},
+  rest: Partial<SpreadTarget> = {},
+): SpreadTarget {
+  return {
+    stature: {
+      goalkeeper: gridCounts(counts.goalkeeper),
+      defender: gridCounts(counts.defender),
+      midfielder: gridCounts(counts.midfielder),
+      forward: gridCounts(counts.forward),
+    },
+    coachStature: gridCounts(),
+    attributeSpread: { goalkeeper: 0, defender: 0, midfielder: 0, forward: 0 },
+    offsets: {},
+    ...rest,
+  }
+}
+
+test('PLY-006 accepts shares within one point of the target and rejects a role outside it', () => {
+  const target = spreadTarget({ defender: { 7: 1, 8: 1 } })
+  const passing = new Map([
+    ['a-1990', { player: { role: 'defender', stature: MIDPOINTS[7] } }],
+    ['b-1990', { player: { role: 'defender', stature: MIDPOINTS[8] } }],
+    ['coach-1950', { coach: { stature: MIDPOINTS[7] } }],
+  ])
+  assert.deepEqual(checkStatureShares(passing, target), [])
+
+  const failing = new Map([
+    ['a-1990', { player: { role: 'defender', stature: MIDPOINTS[7] } }],
+    ['b-1990', { player: { role: 'defender', stature: MIDPOINTS[7] } }],
+  ])
+  const failures = checkStatureShares(failing, target)
+  assert.ok(failures.length > 0, 'expected the share check to fail')
+  assert.ok(failures.some((problem) => problem.includes('defender')), failures.join('\n'))
+})
+
+test('PLY-007 accepts a role mean within 0.1 and rejects one outside it', () => {
+  const target = spreadTarget(
+    { defender: { 7: 1 } },
+    { attributeSpread: { goalkeeper: 0, defender: 0.5, midfielder: 0, forward: 0 } },
+  )
+  const spread = new Map([
+    [
+      'a-1990',
+      {
+        player: {
+          role: 'defender',
+          attributes: { technical: { ballControl: MIDPOINTS[7], dribbling: MIDPOINTS[9] } },
+        },
+      },
+    ],
+  ])
+  assert.deepEqual(checkAttributeSpread(spread, target), [])
+
+  const flat = new Map([
+    [
+      'a-1990',
+      {
+        player: {
+          role: 'defender',
+          attributes: { technical: { ballControl: MIDPOINTS[7], dribbling: MIDPOINTS[7] } },
+        },
+      },
+    ],
+  ])
+  const failures = checkAttributeSpread(flat, target)
+  assert.ok(failures.length > 0, 'expected the attribute spread check to fail')
+  assert.ok(failures.some((problem) => problem.includes('defender')), failures.join('\n'))
+})
+
+test('COA-004 accepts coach shares within 1.5 points and rejects a set outside them', () => {
+  const target = spreadTarget({}, { coachStature: gridCounts({ 7: 1, 9: 1 }) })
+  const passing = new Map([
+    ['a-1950', { coach: { stature: MIDPOINTS[7] } }],
+    ['b-1960', { coach: { stature: MIDPOINTS[9] } }],
+    ['c-1990', { player: { role: 'defender', stature: MIDPOINTS[7] } }],
+  ])
+  assert.deepEqual(checkCoachStatureShares(passing, target), [])
+
+  const failing = new Map([
+    ['a-1950', { coach: { stature: MIDPOINTS[7] } }],
+    ['b-1960', { coach: { stature: MIDPOINTS[7] } }],
+  ])
+  const failures = checkCoachStatureShares(failing, target)
+  assert.ok(failures.length > 0, 'expected the coach share check to fail')
+  assert.ok(failures.some((problem) => problem.includes('coaches')), failures.join('\n'))
 })

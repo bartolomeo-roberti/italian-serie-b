@@ -4,12 +4,15 @@
   "died": "2021",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "as-reggina-1914-1914", "from": 1995, "to": 1996 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3769450" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZRA" }
+  }
 }

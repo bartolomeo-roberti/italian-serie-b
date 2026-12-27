@@ -4,12 +4,15 @@
   "died": "2020",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "unione-sportiva-catanzaro-1927", "from": 1972, "to": 1973 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3951045" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LEK" }
+  }
 }

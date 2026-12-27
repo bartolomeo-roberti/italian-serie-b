@@ -4,12 +4,15 @@
   "died": "2024",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "ssc-bari-1908", "from": 1977, "to": 1978 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2139645" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LSJ" }
+  }
 }

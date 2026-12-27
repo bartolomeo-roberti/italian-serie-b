@@ -4,12 +4,15 @@
   "died": "1981",
   "nationality": "URU",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "taranto-sport-1927", "from": 1957, "to": 1958 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q966495" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AEW" }
+  }
 }

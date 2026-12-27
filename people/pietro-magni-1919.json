@@ -4,7 +4,7 @@
   "died": "1992",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "2-3-5",
     "spells": [
       { "team": "aurora-pro-patria-1919-1919", "from": 1960, "to": 1962 },
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1173642" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ITM" }
+  }
 }

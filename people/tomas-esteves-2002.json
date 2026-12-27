@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2023,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 175,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 118,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 175,
         "balance": 156,
-        "strength": 118,
-        "stamina": 213,
-        "elevation": 118,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 175,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 137,
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -97,5 +97,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q66817818" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ETV" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "2017",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "lecce-1908", "from": 1978, "to": 1979 },
       { "team": "ternana-calcio-1925", "from": 1979, "to": 1980 },
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3904232" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SNX" }
+  }
 }

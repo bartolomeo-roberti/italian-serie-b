@@ -3,12 +3,15 @@
   "born": "1950",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "catania-1908", "from": 1985, "to": 1986 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3945963" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "INH" }
+  }
 }

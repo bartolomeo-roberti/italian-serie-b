@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 2005,
     "mainClub": "fidelis-andria-2018-1920",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 61,
-        "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 80,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
         "heading": 137,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 194,
-        "agility": 156,
-        "balance": 156,
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 175,
         "strength": 194,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 156,
-        "reactions": 137,
-        "flexibility": 156,
-        "robustness": 156
+        "reactions": 156,
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 156,
-        "aggression": 175,
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "stability": 156,
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "versatility": 156,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -104,5 +104,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q4948323" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AYN" }
+  }
 }

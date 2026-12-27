@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2008,
     "mainClub": "f-c-crotone-1923",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 137,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 99,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 156,
-        "strength": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
+        "strength": 194,
         "stamina": 156,
         "elevation": 175,
-        "reactions": 156,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 194
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 156,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 99,
+        "determination": 175,
         "aggression": 175,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "bravery": 194,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "offTheBall": 137,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q925242" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JLI" }
+  }
 }

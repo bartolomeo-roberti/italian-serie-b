@@ -13,57 +13,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "left",
-    "stature": 175,
+    "stature": 213,
     "primeYear": 1997,
     "mainClub": "calcio-foggia-1920-1920",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 213,
-        "heading": 99,
-        "tackling": 194,
-        "sliding": 194
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 194,
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 213
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 175
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 156,
-        "flair": 137,
-        "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "composure": 194,
+        "workRate": 250,
+        "leadership": 194,
+        "flair": 175,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 194,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 137,
-        "anticipation": 175,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 194,
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +78,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 213,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -111,7 +111,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "formation": "4-3-3",
     "spells": [
       { "team": "calcio-foggia-1920-1920", "from": 2018, "to": 2019 }
@@ -119,5 +119,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3897112" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "PDA" }
+  }
 }

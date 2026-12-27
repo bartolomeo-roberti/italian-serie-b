@@ -21,57 +21,57 @@
       { "position": "RFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 213,
+    "stature": 232,
     "primeYear": 2009,
     "mainClub": "us-grosseto-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
+        "ballControl": 213,
+        "dribbling": 194,
         "finishing": 232,
         "longShots": 194,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
         "heading": 232,
-        "tackling": 80,
+        "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 137,
-        "balance": 156,
-        "strength": 213,
-        "stamina": 118,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
+        "balance": 194,
+        "strength": 232,
+        "stamina": 175,
         "elevation": 213,
-        "reactions": 194,
-        "flexibility": 118,
-        "robustness": 99
+        "reactions": 213,
+        "flexibility": 175,
+        "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 99,
-        "leadership": 137,
-        "flair": 194,
-        "determination": 175,
-        "aggression": 194,
-        "bravery": 175,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 175
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 175,
+        "flair": 213,
+        "determination": 194,
+        "aggression": 213,
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 61,
+        "positioning": 213,
+        "marking": 99,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 99,
-        "gameManagement": 137
+        "anticipation": 194,
+        "vision": 194,
+        "decisions": 175,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -86,16 +86,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 80,
-        "sportsmanship": 118,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 194
+        "naturalFitness": 137,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 194,
+        "injuryResistance": 118,
+        "sportsmanship": 137,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 232
       }
     },
     "career": [
@@ -132,5 +132,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1989585" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "PNL" }
+  }
 }

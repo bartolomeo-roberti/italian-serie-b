@@ -4,7 +4,7 @@
   "died": "1976",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "formation": "2-3-5",
     "spells": [
       { "team": "atletico-piombino-1921", "from": 1951, "to": 1952 },
@@ -17,5 +17,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q988806" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FVB" }
+  }
 }

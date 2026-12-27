@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 99,
+    "stature": 137,
     "primeYear": 1953,
     "mainClub": "siracusa-calcio-1924-1924",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 80,
+        "ballControl": 137,
+        "dribbling": 137,
         "finishing": 213,
-        "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
         "heading": 175,
-        "tackling": 118,
-        "sliding": 118
+        "tackling": 156,
+        "sliding": 99
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 137,
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 156,
         "elevation": 156,
         "reactions": 194,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 137,
-        "determination": 194,
-        "aggression": 137,
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 118,
+        "positioning": 213,
+        "marking": 137,
         "offTheBall": 213,
         "anticipation": 213,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 118,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "naturalFitness": 156,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -94,5 +94,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3906715" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TZZ" }
+  }
 }

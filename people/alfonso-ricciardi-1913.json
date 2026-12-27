@@ -4,12 +4,15 @@
   "died": "1980",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "us-livorno-1915-1915", "from": 1950, "to": 1952 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3611235" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RCW" }
+  }
 }

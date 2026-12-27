@@ -29,52 +29,52 @@
     "mainClub": "s-s-arezzo-1923",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 232,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 213,
-        "tackling": 99,
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 232,
+        "tackling": 118,
         "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
-        "balance": 175,
-        "strength": 194,
-        "stamina": 213,
-        "elevation": 213,
-        "reactions": 213,
-        "flexibility": 156,
-        "robustness": 194
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 232,
+        "elevation": 232,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 213
       },
       "mental": {
-        "composure": 194,
-        "workRate": 232,
-        "leadership": 175,
-        "flair": 175,
-        "determination": 232,
-        "aggression": 156,
-        "bravery": 194,
-        "stability": 194,
-        "concentration": 175,
-        "thinkingSpeed": 194
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 213,
+        "flair": 213,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 80,
-        "offTheBall": 232,
-        "anticipation": 213,
-        "vision": 156,
-        "decisions": 194,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 232,
+        "vision": 194,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -89,16 +89,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 194,
-        "ambition": 213,
-        "bigGameTemperament": 232
+        "naturalFitness": 250,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 250
       }
     },
     "career": [
@@ -124,7 +124,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "as-reggina-1914-1914", "from": 1990, "to": 1991 },
       { "team": "u-s-avellino-1912-1912", "from": 1991, "to": 1992 },
@@ -133,5 +133,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q355897" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GRI" }
+  }
 }

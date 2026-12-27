@@ -3,7 +3,7 @@
   "born": "1952",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "formation": "3-5-2",
     "otherFormations": ["4-4-2", "4-3-3", "4-4-1-1"],
     "spells": [
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q5563981" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SBQ" }
+  }
 }

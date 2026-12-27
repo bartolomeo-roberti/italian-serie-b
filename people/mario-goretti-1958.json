@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1984,
     "mainClub": "campobasso-fc-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 118,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
         "heading": 137,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 99,
-        "agility": 137,
-        "balance": 156,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 175,
+        "balance": 175,
         "strength": 156,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 213,
         "leadership": 156,
-        "flair": 80,
+        "flair": 118,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 213,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 175,
         "consistency": 175,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -105,5 +105,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3848655" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OEI" }
+  }
 }

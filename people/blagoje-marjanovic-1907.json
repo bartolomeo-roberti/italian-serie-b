@@ -4,12 +4,15 @@
   "died": "1984",
   "nationality": "YUG",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "catania-1908", "from": 1958, "to": 1959 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2288163" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJN" }
+  }
 }

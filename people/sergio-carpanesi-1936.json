@@ -4,7 +4,7 @@
   "died": "2026",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "pisa-sc-1909", "from": 1979, "to": 1980 },
       { "team": "ac-monza-1912", "from": 1980, "to": 1981 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q677729" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKT" }
+  }
 }

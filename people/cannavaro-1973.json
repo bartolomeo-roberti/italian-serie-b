@@ -3,7 +3,7 @@
   "born": "1973",
   "nationality": "ITA",
   "coach": {
-    "stature": 156,
+    "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["3-5-2", "3-4-2-1"],
     "spells": [
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q102027" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FNV" }
+  }
 }

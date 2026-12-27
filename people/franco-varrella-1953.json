@@ -3,7 +3,7 @@
   "born": "1953",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "brescia-1911", "from": 1989, "to": 1990 },
       { "team": "u-s-salernitana-1919-1919", "from": 1996, "to": 1997 },
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3751653" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FVE" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "2000",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "formation": "2-3-5",
     "otherFormations": ["3-2-2-3"],
     "spells": [
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1405538" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EEA" }
+  }
 }

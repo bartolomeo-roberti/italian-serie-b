@@ -4,12 +4,15 @@
   "died": "2016",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "a-c-reggiana-1919-1919", "from": 1973, "to": 1974 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1536897" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKB" }
+  }
 }

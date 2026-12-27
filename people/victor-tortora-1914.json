@@ -4,7 +4,7 @@
   "died": "1996",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "3-2-2-3",
     "spells": [
       { "team": "modena-f-c-1912", "from": 1949, "to": 1950 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q4016752" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TTJ" }
+  }
 }

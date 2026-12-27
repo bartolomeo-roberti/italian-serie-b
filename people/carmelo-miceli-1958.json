@@ -7,53 +7,53 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1984,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
         "ballControl": 99,
         "dribbling": 80,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 80,
         "shortPassing": 118,
         "longPassing": 99,
-        "crossing": 80,
+        "crossing": 61,
         "heading": 156,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 80,
+        "pace": 118,
+        "acceleration": 99,
         "agility": 99,
         "balance": 137,
         "strength": 156,
         "stamina": 156,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 99,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 213,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 137,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
-        "offTheBall": 61,
+        "marking": 194,
+        "offTheBall": 99,
         "anticipation": 156,
         "vision": 99,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
@@ -74,13 +74,13 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
-        "versatility": 99,
+        "versatility": 80,
         "adaptability": 118,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 137,
-        "ambition": 175,
+        "ambition": 194,
         "bigGameTemperament": 118
       }
     },
@@ -105,5 +105,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3660250" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MIC" }
+  }
 }

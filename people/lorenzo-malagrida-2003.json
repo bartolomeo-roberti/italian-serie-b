@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CAM",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 2024,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 80,
-        "heading": 42,
-        "tackling": 42,
-        "sliding": 42
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 80,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
-        "pace": 99,
+        "pace": 118,
         "acceleration": 118,
         "agility": 118,
-        "balance": 80,
-        "strength": 42,
-        "stamina": 80,
-        "elevation": 42,
-        "reactions": 80,
-        "flexibility": 80,
-        "robustness": 61
+        "balance": 118,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 99,
+        "robustness": 118
       },
       "mental": {
-        "composure": 80,
-        "workRate": 80,
-        "leadership": 42,
-        "flair": 118,
-        "determination": 80,
-        "aggression": 42,
-        "bravery": 61,
-        "stability": 61,
-        "concentration": 61,
-        "thinkingSpeed": 80
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 99,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 118,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 61,
-        "marking": 42,
-        "offTheBall": 80,
-        "anticipation": 61,
-        "vision": 80,
-        "decisions": 61,
-        "communication": 42,
-        "gameReading": 61,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 99,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 80,
-        "professionalism": 80,
-        "versatility": 80,
-        "adaptability": 80,
-        "injuryResistance": 61,
-        "sportsmanship": 80,
-        "roleLearning": 80,
-        "consistency": 61,
-        "ambition": 80,
-        "bigGameTemperament": 42
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -93,5 +93,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q116186163" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJS" }
+  }
 }

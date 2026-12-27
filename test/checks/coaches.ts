@@ -1,8 +1,10 @@
 // Coach profile conformance checks (COA-001, COA-002, COA-003): every coach profile on a person file has a stature on
 // the rating grid and at least one valid spell, every coach of research/coaches.json has a file with a coach profile,
-// and a coach profile's formations are format formations, without repeats.
+// and a coach profile's formations are format formations, without repeats. COA-004 compares the coach stature shares
+// with research/spread-target.json.
 import { MIDPOINTS, type Doc } from '../../scripts/lib/almanac.ts'
 import { isFormation } from '../../scripts/lib/coachforms.ts'
+import { GRID_STEPS, gridIndex, type SpreadTarget } from '../../scripts/lib/spread.ts'
 
 /** COA-001: a person file with a coach profile has a grid stature and valid spells; one without a coach profile passes. */
 export function checkCoachProfile(doc: Doc, clubIds: ReadonlySet<string>): string[] {
@@ -89,5 +91,37 @@ export function checkCoachFiles(coaches: Doc[], people: Map<string, Doc>): strin
     if (!doc) problems.push(`people/${id}.json: missing for a coach of research/coaches.json`)
     else if (doc.coach === undefined) problems.push(`people/${id}.json: has no coach profile`)
   })
+  return problems
+}
+
+/** COA-004: the share of coaches at each overall star level is within 1.5 percentage points of the target. */
+export function checkCoachStatureShares(
+  people: ReadonlyMap<string, Doc> | readonly Doc[],
+  target: SpreadTarget,
+): string[] {
+  const docs: readonly Doc[] = Array.isArray(people) ? people : [...(people as ReadonlyMap<string, Doc>).values()]
+  const actual = new Array<number>(GRID_STEPS).fill(0)
+  for (const doc of docs) {
+    const coach = doc?.coach
+    if (!coach || typeof coach !== 'object' || Array.isArray(coach)) continue
+    if (typeof coach.stature !== 'number') continue
+    actual[gridIndex(coach.stature)]++
+  }
+  const actualTotal = actual.reduce((sum, count) => sum + count, 0)
+  if (actualTotal === 0) return []
+  const reference = target.coachStature
+  const referenceTotal = reference.reduce((sum, count) => sum + count, 0)
+  if (referenceTotal === 0) return ['research/spread-target.json: coachStature has no coaches']
+  const problems: string[] = []
+  for (let index = 0; index < GRID_STEPS; index++) {
+    const actualShare = (actual[index] / actualTotal) * 100
+    const referenceShare = (reference[index] / referenceTotal) * 100
+    if (Math.abs(actualShare - referenceShare) > 1.5 + 1e-9) {
+      const stars = (index + 1) / 2
+      problems.push(
+        `coaches ${stars} stars: ${actualShare.toFixed(2)}% of coaches, target ${referenceShare.toFixed(2)}% (research/spread-target.json)`,
+      )
+    }
+  }
   return problems
 }

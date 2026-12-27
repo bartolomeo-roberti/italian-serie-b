@@ -125,3 +125,18 @@
 **Decision:** the tone comes from All-Time Legends when it holds the player; else from a photo read by two vision models, taking the darker answer when the first reads medium or darker; else from a text model or a known family background; else from the commonest tone of the nation. The text model is not followed where at least 80% of a nation's players are light, unless it says dark. The photos are in neither repository. `research/skin-tones.json` keeps the tone and the step of each player, and an entry with step `owner` wins over the copied tone.
 **Consequence:** 2,664 tones come from a photo, 131 from the text model or the background, 4,483 from the nation. On 137 players with a known tone the photo reading matched 105 and was one step away on 29. 40 of the 6,410 Italians are medium, dark or very dark. A conformance check fails when a player has no valid tone.
 **Principle:** P3
+
+## DEC-19: Every person has a DNA code made from his name
+**Status:** Active
+**Context:** no file gave a `dnaCode`, so the game invented one from the surname in the order of the ids and drew random letters once the surname's combinations were taken: 4,014 of 8,470 people had a letter that is not in their name (Scoglio `HYD`).
+**Decision:** a script assigns all the codes together, the people with more stars first: the All-Time Legends code when it reads as the name, else the first three letters of the surname, else other letters of the surname in order, else the initial of the first name with letters of the surname. No triple letters and no offensive words. `research/dna-codes.json` keeps the codes, a code already in it does not change, and `buildExtensions` in the manifest carries them into the build.
+**Consequence:** 706 codes have a letter from outside the name, held mostly by people with few stars. A person added later takes what is free.
+**Principle:** P3
+
+## DEC-20: Stars and skills are spread as in All-Time Legends
+**Status:** Active
+**Context:** overall stars ran from 1.0 to 7.0 against 3.5 to 7.0 in All-Time Legends, an outfield player's best skill was 1.8 to 1.9 stars above his overall stars against 0.8 to 1.1, and half of the coaches had 2.5 stars. The owner asked on 2026-12-27 for the minimum, maximum and distribution of All-Time Legends, and chose to apply them both to the overall stars and to the skills inside each player, with the champions as exceptions.
+**Decision:** the model's ratings give the order, and `write-people.ts` gives each player of a role, by rank, the star level that rank has in All-Time Legends; each skill moves the same way among the players of the same position and new level. Coaches move by rank on their stars. A player the model rates 7 stars stays at 7, and a player with 6.5 stars or more in All-Time Legends takes its skills and never falls below its stars. `research/spread-target.json` and `research/champions.json` hold the reference.
+**Consequence:** the values have the same shares as in All-Time Legends without being on the same scale of ability. 8,150 of 8,155 players rate four stars or more (5,561 before), and 914 have 6.5 stars (326 before). A player's stars change when players are added, because they depend on his rank.
+**Principle:** P3
+**Exception:** P3 says a star level is judged against Serie B; that holds for the order of the players and no longer for the share of players at each level.

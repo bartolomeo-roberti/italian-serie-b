@@ -24,14 +24,14 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 250,
-        "longShots": 232,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
+        "longShots": 213,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
         "heading": 232,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
@@ -40,20 +40,20 @@
         "agility": 194,
         "balance": 213,
         "strength": 232,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 213,
         "reactions": 232,
         "flexibility": 175,
-        "robustness": 194
+        "robustness": 213
       },
       "mental": {
         "composure": 232,
-        "workRate": 194,
-        "leadership": 213,
-        "flair": 213,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 194,
         "determination": 232,
         "aggression": 194,
-        "bravery": 232,
+        "bravery": 213,
         "stability": 213,
         "concentration": 213,
         "thinkingSpeed": 213
@@ -63,11 +63,11 @@
         "marking": 61,
         "offTheBall": 232,
         "anticipation": 232,
-        "vision": 175,
+        "vision": 194,
         "decisions": 213,
-        "communication": 194,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
+        "communication": 175,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
         "gameManagement": 194
       },
       "goalkeeping": {
@@ -86,12 +86,12 @@
         "naturalFitness": 213,
         "professionalism": 213,
         "versatility": 156,
-        "adaptability": 175,
+        "adaptability": 194,
         "injuryResistance": 175,
-        "sportsmanship": 194,
-        "roleLearning": 175,
+        "sportsmanship": 213,
+        "roleLearning": 194,
         "consistency": 232,
-        "ambition": 213,
+        "ambition": 232,
         "bigGameTemperament": 232
       }
     },
@@ -115,5 +115,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q276026" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RIV" }
+  }
 }

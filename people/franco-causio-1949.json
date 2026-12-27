@@ -31,52 +31,52 @@
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 250,
-        "dribbling": 250,
-        "finishing": 194,
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 213,
         "longShots": 194,
-        "shortPassing": 232,
-        "longPassing": 213,
-        "crossing": 250,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 118
+        "shortPassing": 213,
+        "longPassing": 194,
+        "crossing": 232,
+        "heading": 175,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 232,
         "acceleration": 232,
-        "agility": 250,
+        "agility": 232,
         "balance": 232,
-        "strength": 118,
+        "strength": 213,
         "stamina": 232,
-        "elevation": 118,
+        "elevation": 194,
         "reactions": 232,
         "flexibility": 213,
         "robustness": 213
       },
       "mental": {
         "composure": 232,
-        "workRate": 194,
+        "workRate": 250,
         "leadership": 213,
-        "flair": 250,
-        "determination": 213,
-        "aggression": 118,
-        "bravery": 156,
-        "stability": 213,
-        "concentration": 213,
+        "flair": 232,
+        "determination": 250,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
         "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 80,
+        "positioning": 232,
+        "marking": 156,
         "offTheBall": 232,
-        "anticipation": 213,
+        "anticipation": 232,
         "vision": 232,
-        "decisions": 213,
-        "communication": 213,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -92,15 +92,15 @@
       },
       "intangibles": {
         "naturalFitness": 232,
-        "professionalism": 213,
+        "professionalism": 250,
         "versatility": 213,
-        "adaptability": 213,
-        "injuryResistance": 213,
-        "sportsmanship": 213,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 250,
         "roleLearning": 213,
-        "consistency": 232,
-        "ambition": 232,
-        "bigGameTemperament": 232
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
       }
     },
     "career": [
@@ -132,5 +132,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q355696" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CAU" }
+  }
 }

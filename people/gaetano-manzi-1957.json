@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 1979,
     "mainClub": "asd-nocerina-1910",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 61,
-        "finishing": 23,
-        "longShots": 42,
-        "shortPassing": 118,
-        "longPassing": 80,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 99,
         "crossing": 80,
         "heading": 156,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 80,
-        "balance": 118,
-        "strength": 156,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 99,
+        "balance": 137,
+        "strength": 175,
         "stamina": 137,
         "elevation": 156,
         "reactions": 137,
-        "flexibility": 99,
-        "robustness": 137
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 42,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 61,
         "determination": 137,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 99
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 194,
-        "offTheBall": 61,
-        "anticipation": 137,
-        "vision": 80,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "offTheBall": 99,
+        "anticipation": 156,
+        "vision": 99,
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -78,10 +78,10 @@
         "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 118,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -102,12 +102,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "ssd-savoia-1908-fc-1908", "from": 1999, "to": 2000 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3757038" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NZI" }
+  }
 }

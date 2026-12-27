@@ -7,56 +7,56 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "left",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2021,
     "mainClub": "ac-chievoverona-1929",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
+        "ballControl": 194,
+        "dribbling": 175,
         "finishing": 118,
         "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "shortPassing": 194,
+        "longPassing": 213,
         "crossing": 118,
-        "heading": 213,
+        "heading": 232,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 99,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
-        "elevation": 213,
+        "elevation": 250,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 156,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 118,
-        "determination": 175,
+        "determination": 156,
         "aggression": 175,
-        "bravery": 213,
+        "bravery": 250,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 156,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
+        "vision": 137,
+        "decisions": 118,
+        "communication": 80,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -73,10 +73,10 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
@@ -99,5 +99,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q42763993" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LVB" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "2020",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "formation": "4-4-2",
     "spells": [
       { "team": "a-c-perugia-calcio-1905", "from": 1972, "to": 1973 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3723039" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GSQ" }
+  }
 }

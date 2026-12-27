@@ -7,29 +7,29 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1970,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 42,
-        "dribbling": 23,
+        "ballControl": 61,
+        "dribbling": 42,
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
         "longPassing": 61,
         "crossing": 7,
-        "heading": 7,
+        "heading": 23,
         "tackling": 7,
-        "sliding": 7
+        "sliding": 23
       },
       "physical": {
         "pace": 61,
         "acceleration": 61,
-        "agility": 156,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 118,
+        "agility": 137,
+        "balance": 118,
+        "strength": 137,
+        "stamina": 99,
         "elevation": 194,
         "reactions": 213,
         "flexibility": 156,
@@ -39,25 +39,25 @@
         "composure": 156,
         "workRate": 118,
         "leadership": 137,
-        "flair": 42,
-        "determination": 156,
-        "aggression": 80,
-        "bravery": 194,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 213,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 7,
-        "offTheBall": 7,
+        "positioning": 194,
+        "marking": 23,
+        "offTheBall": 23,
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
         "communication": 156,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 213,
@@ -66,10 +66,10 @@
         "parrying": 194,
         "aerialCommand": 194,
         "oneOnOnes": 175,
-        "gkPositioning": 175,
-        "distribution": 99,
-        "sweeping": 80,
-        "penaltySaving": 137
+        "gkPositioning": 194,
+        "distribution": 137,
+        "sweeping": 99,
+        "penaltySaving": 156
       },
       "intangibles": {
         "naturalFitness": 156,
@@ -79,9 +79,9 @@
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 118,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3938858" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GOK" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "1969",
   "nationality": "HUN",
   "coach": {
-    "stature": 156,
+    "stature": 175,
     "formation": "2-3-5",
     "spells": [
       { "team": "hellas-verona-1903", "from": 1949, "to": 1950 },
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1473072" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SZK" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "1983",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "hellas-verona-1903", "from": 1958, "to": 1959 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q4013692" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VIX" }
+  }
 }

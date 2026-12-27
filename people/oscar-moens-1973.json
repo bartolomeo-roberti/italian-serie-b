@@ -7,13 +7,13 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1999,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 42,
-        "dribbling": 23,
+        "ballControl": 61,
+        "dribbling": 42,
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
@@ -24,63 +24,63 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 194,
         "balance": 156,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 156,
-        "reactions": 213,
-        "flexibility": 175,
-        "robustness": 156
+        "strength": 137,
+        "stamina": 118,
+        "elevation": 80,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 61,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 156,
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 23,
-        "offTheBall": 23,
+        "positioning": 194,
+        "marking": 61,
+        "offTheBall": 61,
         "anticipation": 156,
         "vision": 99,
         "decisions": 137,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 232,
         "shotStopping": 232,
-        "handling": 194,
-        "parrying": 194,
-        "aerialCommand": 175,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 194,
         "oneOnOnes": 213,
-        "gkPositioning": 194,
-        "distribution": 137,
-        "sweeping": 156,
+        "gkPositioning": 213,
+        "distribution": 175,
+        "sweeping": 194,
         "penaltySaving": 175
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 99,
-        "adaptability": 137,
-        "injuryResistance": 137,
+        "professionalism": 137,
+        "versatility": 80,
+        "adaptability": 118,
+        "injuryResistance": 118,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 118,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 175,
         "bigGameTemperament": 137
       }
     },
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1379836" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OMO" }
+  }
 }

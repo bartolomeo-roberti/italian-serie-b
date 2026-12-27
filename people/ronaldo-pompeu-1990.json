@@ -7,29 +7,29 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2017,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 118,
-        "finishing": 99,
-        "longShots": 156,
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 175,
         "shortPassing": 175,
         "longPassing": 175,
         "crossing": 118,
-        "heading": 80,
-        "tackling": 118,
+        "heading": 99,
+        "tackling": 137,
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
         "balance": 137,
-        "strength": 118,
-        "stamina": 213,
+        "strength": 137,
+        "stamina": 175,
         "elevation": 80,
         "reactions": 137,
         "flexibility": 137,
@@ -37,11 +37,11 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 99,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 118,
-        "marking": 99,
-        "offTheBall": 118,
+        "marking": 137,
+        "offTheBall": 137,
         "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
+        "vision": 175,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2490323" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RPM" }
+  }
 }

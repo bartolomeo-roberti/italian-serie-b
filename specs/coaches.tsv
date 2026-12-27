@@ -2,3 +2,4 @@ id	when	expect	file
 COA-001	every file in people/ with a coach profile	its stature is on the rating grid, it has at least one spell, each spell names a club file with from not after to and years from 1948 to 2026, and none is a caretaker spell (DEC-11)	people/*
 COA-002	every coach of research/coaches.json	his people file holds a coach profile	people/*;research/coaches.json
 COA-003	every file in people/ with a coach profile	its formation and otherFormations, when present, name only formations of the format, repeat none, and otherFormations is absent when formation is absent	people/*
+COA-004	every file in people/ with a coach profile	the share of coaches at each overall star level is within 1.5 percentage points of coachStature in research/spread-target.json	people/*;research/spread-target.json

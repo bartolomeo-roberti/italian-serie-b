@@ -4,7 +4,7 @@
   "died": "1997",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "3-2-2-3",
     "spells": [
       { "team": "u-s-salernitana-1919-1919", "from": 1949, "to": 1950 },
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2863031" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NME" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "1997",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["2-3-5", "4-3-3"],
     "spells": [
@@ -23,5 +23,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3779376" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GZE" }
+  }
 }

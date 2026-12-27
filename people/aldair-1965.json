@@ -23,52 +23,52 @@
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 175,
-        "finishing": 118,
-        "longShots": 99,
-        "shortPassing": 213,
-        "longPassing": 213,
-        "crossing": 99,
-        "heading": 213,
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 80,
+        "heading": 232,
         "tackling": 232,
         "sliding": 213
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 213,
-        "strength": 213,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 175,
+        "strength": 250,
         "stamina": 194,
-        "elevation": 213,
+        "elevation": 232,
         "reactions": 213,
-        "flexibility": 175,
-        "robustness": 213
+        "flexibility": 137,
+        "robustness": 250
       },
       "mental": {
         "composure": 232,
-        "workRate": 194,
+        "workRate": 213,
         "leadership": 213,
-        "flair": 156,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 194,
-        "stability": 213,
+        "flair": 99,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 232,
+        "stability": 232,
         "concentration": 232,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 232,
         "marking": 232,
-        "offTheBall": 99,
-        "anticipation": 232,
-        "vision": 194,
-        "decisions": 213,
-        "communication": 194,
+        "offTheBall": 118,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 194,
+        "communication": 213,
         "gameReading": 232,
         "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -85,14 +85,14 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 213,
-        "versatility": 194,
-        "adaptability": 213,
+        "versatility": 137,
+        "adaptability": 175,
         "injuryResistance": 194,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 213,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 232,
         "ambition": 194,
-        "bigGameTemperament": 232
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -123,5 +123,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q297721" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAS" }
+  }
 }

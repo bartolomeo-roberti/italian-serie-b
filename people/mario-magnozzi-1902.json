@@ -4,7 +4,7 @@
   "died": "1971",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "formation": "2-3-5",
     "spells": [
       { "team": "lecce-1908", "from": 1948, "to": 1949 },
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2591305" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MGZ" }
+  }
 }

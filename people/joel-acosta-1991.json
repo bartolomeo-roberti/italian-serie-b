@@ -10,57 +10,57 @@
       { "position": "LFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 61,
+    "stature": 137,
     "primeYear": 2014,
     "mainClub": "pescara-1936",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 194,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 99,
-        "longPassing": 61,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 80,
         "crossing": 99,
-        "heading": 42,
+        "heading": 80,
         "tackling": 42,
-        "sliding": 42
+        "sliding": 23
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 194,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 137,
-        "strength": 61,
-        "stamina": 118,
-        "elevation": 61,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 99,
         "reactions": 137,
-        "flexibility": 137,
-        "robustness": 80
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 80,
-        "workRate": 99,
-        "leadership": 42,
-        "flair": 213,
-        "determination": 99,
-        "aggression": 61,
-        "bravery": 61,
-        "stability": 80,
-        "concentration": 61,
-        "thinkingSpeed": 118
+        "composure": 118,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 175,
+        "determination": 118,
+        "aggression": 99,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 118,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 80,
+        "positioning": 137,
         "marking": 23,
         "offTheBall": 137,
-        "anticipation": 99,
-        "vision": 99,
-        "decisions": 61,
-        "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 61,
-        "gameManagement": 42
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 80,
+        "gameReading": 118,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 80,
+        "naturalFitness": 137,
+        "professionalism": 99,
         "versatility": 99,
         "adaptability": 99,
-        "injuryResistance": 80,
+        "injuryResistance": 118,
         "sportsmanship": 99,
-        "roleLearning": 80,
-        "consistency": 61,
-        "ambition": 99,
-        "bigGameTemperament": 42
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3808732" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JAO" }
+  }
 }

@@ -10,55 +10,55 @@
       { "position": "RFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 156,
     "primeYear": 2014,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 175,
-        "finishing": 194,
-        "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 80,
+        "heading": 118,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 42
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 156,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
         "balance": 137,
-        "strength": 80,
+        "strength": 118,
         "stamina": 137,
-        "elevation": 80,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
         "robustness": 118
       },
       "mental": {
-        "composure": 156,
-        "workRate": 118,
-        "leadership": 99,
-        "flair": 213,
+        "composure": 175,
+        "workRate": 99,
+        "leadership": 118,
+        "flair": 194,
         "determination": 137,
-        "aggression": 80,
-        "bravery": 99,
+        "aggression": 99,
+        "bravery": 118,
         "stability": 118,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 61,
+        "positioning": 137,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
+        "vision": 175,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
         "gameManagement": 99
       },
@@ -75,16 +75,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 118,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 118,
         "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -106,5 +106,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q6700026" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LFC" }
+  }
 }

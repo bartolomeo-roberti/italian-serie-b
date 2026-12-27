@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1994,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 61,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 80,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 42,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 61,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 194,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 156,
         "flair": 61,
         "determination": 194,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
         "concentration": 213,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 61,
-        "anticipation": 175,
+        "offTheBall": 99,
+        "anticipation": 156,
         "vision": 99,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -106,5 +106,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3297730" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OSA" }
+  }
 }

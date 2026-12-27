@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2019,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 118,
+        "dribbling": 156,
         "finishing": 80,
         "longShots": 80,
-        "shortPassing": 137,
+        "shortPassing": 156,
         "longPassing": 118,
         "crossing": 80,
-        "heading": 175,
-        "tackling": 213,
-        "sliding": 175
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 156,
+        "acceleration": 175,
         "agility": 118,
         "balance": 137,
         "strength": 156,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 118,
         "flair": 99,
         "determination": 156,
         "aggression": 156,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 175,
+        "marking": 194,
+        "offTheBall": 118,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,9 +73,9 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
+        "professionalism": 137,
+        "versatility": 99,
+        "adaptability": 118,
         "injuryResistance": 99,
         "sportsmanship": 137,
         "roleLearning": 137,
@@ -100,5 +100,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q58009245" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ACS" }
+  }
 }

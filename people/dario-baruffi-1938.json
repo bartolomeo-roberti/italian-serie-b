@@ -10,57 +10,57 @@
       { "position": "CFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1959,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 175,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "ballControl": 194,
+        "dribbling": 194,
+        "finishing": 213,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 137,
         "crossing": 156,
-        "heading": 118,
-        "tackling": 80,
-        "sliding": 99
+        "heading": 175,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 194,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
-        "workRate": 156,
-        "leadership": 118,
+        "composure": 175,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 194,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 250,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1318111" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BRF" }
+  }
 }

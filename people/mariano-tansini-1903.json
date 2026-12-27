@@ -4,7 +4,7 @@
   "died": "1968",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "formation": "2-3-5",
     "spells": [
       { "team": "calcio-padova-1910", "from": 1952, "to": 1953 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3847807" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNK" }
+  }
 }

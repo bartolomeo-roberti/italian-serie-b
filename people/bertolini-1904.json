@@ -4,7 +4,7 @@
   "died": "1977",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "formation": "4-4-2",
     "spells": [
       { "team": "brescia-1911", "from": 1952, "to": 1953 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q67985" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BBV" }
+  }
 }

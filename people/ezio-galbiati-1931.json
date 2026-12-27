@@ -7,12 +7,12 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 1962,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 23,
+        "ballControl": 7,
         "dribbling": 23,
         "finishing": 7,
         "longShots": 7,
@@ -27,61 +27,61 @@
         "pace": 42,
         "acceleration": 42,
         "agility": 99,
-        "balance": 99,
+        "balance": 80,
         "strength": 118,
-        "stamina": 118,
-        "elevation": 137,
-        "reactions": 213,
+        "stamina": 99,
+        "elevation": 118,
+        "reactions": 194,
         "flexibility": 99,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 118,
-        "leadership": 99,
-        "flair": 7,
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 23,
         "determination": 137,
-        "aggression": 80,
+        "aggression": 118,
         "bravery": 137,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 99
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 175,
         "marking": 7,
         "offTheBall": 7,
-        "anticipation": 118,
+        "anticipation": 156,
         "vision": 61,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "decisions": 137,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
-        "reflexes": 156,
-        "shotStopping": 156,
-        "handling": 118,
-        "parrying": 118,
-        "aerialCommand": 80,
-        "oneOnOnes": 80,
-        "gkPositioning": 99,
-        "distribution": 23,
-        "sweeping": 7,
-        "penaltySaving": 80
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 175,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 99,
+        "sweeping": 42,
+        "penaltySaving": 156
       },
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 23,
-        "adaptability": 99,
+        "adaptability": 118,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 80,
-        "consistency": 118,
-        "ambition": 99,
-        "bigGameTemperament": 99
+        "sportsmanship": 118,
+        "roleLearning": 99,
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -103,7 +103,7 @@
     ]
   },
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "as-reggina-1914-1914", "from": 1969, "to": 1970 },
       { "team": "a-c-reggiana-1919-1919", "from": 1971, "to": 1974 },
@@ -112,5 +112,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3736378" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EGB" }
+  }
 }

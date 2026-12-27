@@ -7,40 +7,40 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1955,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 118,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
         "longShots": 175,
-        "shortPassing": 213,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 137,
-        "heading": 80,
-        "tackling": 137,
+        "heading": 99,
+        "tackling": 156,
         "sliding": 118
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 213,
-        "elevation": 99,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 137,
-        "determination": 175,
+        "flair": 156,
+        "determination": 156,
         "aggression": 137,
         "bravery": 156,
         "stability": 156,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
-        "offTheBall": 137,
+        "positioning": 175,
+        "marking": 137,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 175,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -100,7 +100,7 @@
     ]
   },
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "2-3-5",
     "otherFormations": ["4-3-3"],
     "spells": [
@@ -111,5 +111,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1870359" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CBA" }
+  }
 }

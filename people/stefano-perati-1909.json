@@ -3,12 +3,15 @@
   "born": "1909",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "cagliari-1920", "from": 1957, "to": 1960 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16610320" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "PFF" }
+  }
 }

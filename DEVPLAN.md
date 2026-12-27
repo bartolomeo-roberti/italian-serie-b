@@ -431,7 +431,7 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 
 **Done when:** the rows filled and the rows left are written here, and `v0.4.4` is the latest release.
 
-### M21: Search the careers of the remaining 6,353 players 🔄
+### M21: Search the careers of the remaining 6,353 players ✅
 
 **Why:** 37,842 of 123,733 career rows have no appearances (`v0.4.4`), and 6,353 players with such rows have not been searched.
 
@@ -442,10 +442,12 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 **Tasks:**
 - [x] Choose with the owner the key and the amount to spend: `writing`, whose limit now leaves $100.28, for the whole queue
 - [x] Queue the players by stature with `career-review.ts queue` and answer within that amount
-- [~] Apply, rate again the changed players, rebuild, validate, three flows, game check
-- [ ] Release the next version
+- [x] Apply, rate again the changed players, rebuild, validate, three flows, game check
+- [x] Release the next version
 
 **Result:** all 6,353 queries answered (about $67 at list price); 12,562 rows of 4,841 players filled, no existing figure changed. Rows without appearances: 37,842 before, 25,280 of 123,733 (20.4%) after. 4,841 players rated again; the 413 whose stature moved by a star or more were rated twice more and keep the median, which changed 228 of them.
+
+**Published:** `v0.4.5` is `fb3a430c` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 32,460,015 bytes, identical to `build/almanac.json` at the tag.
 
 **Done when:** the rows filled and the rows left are written here, and the release is the latest one.
 
@@ -462,19 +464,19 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 
 **Done when:** the yield of the sample is written here, and the rows are released or the pass is declined with its reason.
 
-### M23: Read the game's balance run on v0.4.4
+### M23: Read the game's balance run on v0.4.5
 
 **Why:** On v0.3.0 the game measured more injuries (36.9 against 32.1) and more hat-tricks (21.3 against 16.4 per 380 matches) than on the official almanac. M16 changed the goalkeepers and M17 to M20 the coaches, positions and careers; no run has been read since. The game's session was told of `v0.4.4` on 2026-12-26.
 
 **Approach:** The run and any change to the game's rules belong to Football Reborn. This plan takes only what the run traces to the almanac's data.
 
 **Tasks:**
-- [ ] Write here the injuries, hat-tricks and goals a match of the run on `v0.4.4`
+- [ ] Write here the injuries, hat-tricks and goals a match of the run on `v0.4.5`
 - [ ] Open a milestone for each difference that comes from the almanac's data
 
 **Done when:** the figures are written here and each difference is assigned to the almanac or to the game.
 
-### M24: Give every player a skin tone 🔄
+### M24: Give every player a skin tone ✅
 
 **Why:** 7,278 of 8,155 players have no `skinTone` (877 have one, copied from All-Time Legends). For them the game draws a tone from the clone's seed with worldwide weights and ignores the nationality: applied to the names of the 5,888 Italians without a tone, that draw makes 843 (14%) dark or very dark, against 3 of the 522 Italians with a tone. The owner saw it on Domenico Doardo.
 
@@ -487,11 +489,58 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 - [x] Run it on the 7,278 players and show the owner the dark and very dark Italians and the unsettled ones
 - [x] Pirlo's positions follow All-Time Legends (corrected there on 2026-12-26): `CMF` 4, `CAM` 3, `CDF` 1, in `research/position-fixes.json`; the rebuild below writes them
 - [x] Test: conformance — every player has a valid `skinTone`
-- [~] Rebuild, validate, three flows, game check, release
+- [x] Rebuild, validate, three flows, game check, release
 
-**Result so far:** the 7,278 missing tones are in `research/skin-tones.json`: 2,664 from a photo read by two vision models, 131 from the text model or a known background, 4,483 from the commonest tone of the nation. On 137 photos of players with a known tone the first model matched 105 and was one step away on 29. The text model calls light players darker than they are (17 of 25 Brazilians it called dark are light in their photo), so its answer is not used where at least 80% of a nation's players are light, unless it says dark. 40 Italians are medium, dark or very dark; the 47 borderline ones were checked by eye.
+**Result:** the 7,278 missing tones are in `research/skin-tones.json`: 2,664 from a photo read by two vision models, 131 from the text model or a known background, 4,483 from the commonest tone of the nation. On 137 photos of players with a known tone the first model matched 105 and was one step away on 29. The text model calls light players darker than they are (17 of 25 Brazilians it called dark are light in their photo), so its answer is not used where at least 80% of a nation's players are light, unless it says dark. 40 Italians are medium, dark or very dark; the 47 borderline ones were checked by eye.
+
+**Published:** `v0.4.5` is `fb3a430c` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 32,460,015 bytes, identical to `build/almanac.json` at the tag.
 
 **Done when:** no player's tone is drawn by the game, and the counts by step are written here.
+
+### M25: Give every person a DNA code made from his name 🔄
+
+**Why:** no file gives a `dnaCode`, so the game invents one from the surname in the order of the ids, and once the surname's combinations are taken it draws random letters: 4,014 of 8,470 people hold a code with letters that are not in their name (Scoglio `HYD`, Cagni `KYX`, Zeman `ZXS`, Pirlo `SKV`).
+
+**Approach:** a script assigns all the codes together, players and coaches with more stars weighing more: the All-Time Legends code when it reads as the name, else the first three letters of the surname, else other letters of the surname in order, else the initial of the first name with letters of the surname. No triple letters and no offensive words. The codes are kept in `research/dna-codes.json`, `write-people.ts` writes them under `extensions.footballReborn.dnaCode`, and the manifest names the member in `buildExtensions`. A prototype leaves about 550 people with a letter from outside their name, against 4,014.
+
+**Tasks:**
+- [x] Test: unit, the assignment gives unique codes of three capital letters, is the same at every run and keeps a code already in the file
+- [x] Test: conformance, every person has a `dnaCode` that nobody else holds
+- [x] Script `dna-codes.ts`, `write-people.ts` and manifest
+- [x] Rebuild, validate, three flows, game check that the code shown for Scoglio is the file's
+- [ ] Release
+
+**Result so far:** 706 of 8,470 codes have a letter from outside the name (4,014 before), 4,531 are made of the surname alone. Scoglio is `SCO`, Cagni `CGN`, Zeman `ZEM`, Pirlo `PIR`.
+
+**Done when:** the game's reader reports no invented code, and the count of codes with letters from outside the name is written here.
+
+### M26: Bring the spread of the ratings to that of All-Time Legends 🔄
+
+**Why:** requested by the owner on 2026-12-27. Measured on the two builds, in stars: an outfield player's best attribute is 1.8 to 1.9 above his overall stars here and 0.8 to 1.1 there; the median spread inside a player is 0.77 to 0.86 here and 0.49 to 0.74 there; overall stars run from 1.0 to 7.0 here and from 3.5 to 7.0 there; half of the coaches here have 2.5 stars, 41% there have 4.0.
+
+**Approach:** the owner chose both levels on 2026-12-27: the overall stars and the attributes inside each player. The ratings of `scripts/out` stay as they are, and `write-people.ts` moves them to the reference when it writes the files, so a later rating run needs nothing else. `research/spread-target.json` holds the reference, measured on All-Time Legends: how many players of each role, and how many coaches, have each overall star level; and for each main position, overall star level and attribute, how often the attribute is each number of half stars above or below the overall stars. Every value moves by rank: the best player of a role here gets the highest level the role has there, and so on down, so the order of two players never turns over. Ties are ordered by the mean of the attributes, then by appearances, then by id. The champions are exceptions, asked for by the owner: the 54 players rated 7 stars stay at 7, and the 84 who have 6.5 stars or more in All-Time Legends take its attributes and never fall below its stars. This replaces the Serie B scale of the README, where a star level meant a standing in the league.
+
+**Tasks:**
+- [x] Test: unit, the move by rank keeps the order, gives the reference's shares and is the same at every run
+- [x] Test: conformance, the shares of overall stars by role, and the mean and spread of the attributes, are within a tolerance of the reference
+- [x] Script `spread-target.ts`, module and `write-people.ts`
+- [x] Rebuild, validate, three flows, game check; write the measures before and after here
+- [x] README scale and a decision entry
+- [ ] Release with M25
+
+**Result:** in stars, All-Time Legends against this almanac before and after.
+
+| Measure | All-Time Legends | Before | After |
+|---|---|---|---|
+| Overall stars, lowest to highest | 3.5 to 7.0 | 1.0 to 7.0 | 3.5 to 7.0 |
+| Players at 4.0 / 5.0 / 6.0 / 6.5 / 7.0 stars, % | 24.9 / 16.0 / 11.5 / 11.4 / 0.5 | 23.4 / 11.1 / 3.4 / 4.0 / 0.7 | 24.9 / 16.0 / 11.5 / 11.2 / 0.7 |
+| Best attribute above the overall stars, defender / midfielder / forward | 1.06 / 0.83 / 0.92 | 1.81 / 1.80 / 1.88 | 1.28 / 1.04 / 1.08 |
+| Median spread inside a player, defender / midfielder / forward | 0.74 / 0.49 / 0.74 | 0.86 / 0.77 / 0.85 | 0.76 / 0.54 / 0.76 |
+| Coaches at 2.5 / 4.0 stars, % | 0.1 / 40.7 | 49.9 / 3.7 | 0.1 / 40.7 |
+
+No player who had 7 stars lost them, and the 84 champions hold the attributes of All-Time Legends. The game's reader takes all 8,470 codes from the file and invents none (Scoglio is `SCO`), and a career with Scoglio reaches the first draft. A club's heritage counts its players and not their stars, so it does not move.
+
+**Done when:** the measures of the "Why" line, taken again on the build, are written here beside those of All-Time Legends.
 
 ## Out of scope
 

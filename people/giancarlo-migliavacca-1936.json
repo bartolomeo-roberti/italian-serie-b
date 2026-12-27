@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1962,
     "mainClub": "us-alessandria-calcio-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 80,
-        "finishing": 42,
-        "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
+        "ballControl": 175,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
         "heading": 118,
-        "tackling": 213,
-        "sliding": 175
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 156,
+        "pace": 118,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 175,
         "strength": 175,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 194,
+        "composure": 175,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 118,
+        "flair": 156,
         "determination": 194,
-        "aggression": 175,
-        "bravery": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 213,
         "marking": 194,
-        "offTheBall": 118,
+        "offTheBall": 156,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
+        "vision": 156,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 175,
+        "versatility": 137,
+        "adaptability": 156,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -101,5 +101,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3762912" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MGV" }
+  }
 }

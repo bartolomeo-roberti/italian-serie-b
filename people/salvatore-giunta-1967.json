@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1994,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 156,
-        "finishing": 156,
+        "ballControl": 232,
+        "dribbling": 194,
+        "finishing": 175,
         "longShots": 194,
         "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 156,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 175,
-        "elevation": 99,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 156
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 175,
-        "determination": 156,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 194,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 99,
-        "offTheBall": 156,
-        "anticipation": 175,
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 194,
         "vision": 213,
-        "decisions": 175,
+        "decisions": 194,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -107,12 +107,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "brescia-1911", "from": 2014, "to": 2015 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3946091" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SGU" }
+  }
 }

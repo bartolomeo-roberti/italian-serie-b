@@ -4,7 +4,7 @@
   "died": "1995",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "formation": "4-3-3",
     "spells": [
       { "team": "brescia-1911", "from": 1970, "to": 1972 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3615502" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAB" }
+  }
 }

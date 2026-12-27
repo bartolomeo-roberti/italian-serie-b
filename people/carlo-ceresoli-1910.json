@@ -4,12 +4,15 @@
   "died": "1995",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "u-s-salernitana-1919-1919", "from": 1952, "to": 1953 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1042039" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CJN" }
+  }
 }

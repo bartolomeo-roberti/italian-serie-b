@@ -10,57 +10,57 @@
       { "position": "CFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1947,
     "mainClub": "cagliari-1920",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 213,
-        "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "dribbling": 194,
+        "finishing": 175,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 156,
         "heading": 137,
-        "tackling": 99,
-        "sliding": 99
+        "tackling": 118,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 175,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 156,
+        "composure": 232,
+        "workRate": 194,
         "leadership": 156,
         "flair": 175,
         "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 156,
+        "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 80,
+        "positioning": 175,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
-        "decisions": 156,
+        "vision": 194,
+        "decisions": 194,
         "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -104,12 +104,15 @@
     ]
   },
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "cagliari-1920", "from": 1953, "to": 1954 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3887234" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OGA" }
+  }
 }

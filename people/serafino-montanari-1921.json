@@ -4,7 +4,7 @@
   "died": "1988",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "3-2-2-3",
     "otherFormations": ["2-3-5"],
     "spells": [
@@ -17,5 +17,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3955745" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MHY" }
+  }
 }

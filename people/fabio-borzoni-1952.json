@@ -7,55 +7,55 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1976,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 175,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 99,
         "heading": 156,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 99,
+        "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 137,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 156,
         "strength": 156,
         "stamina": 194,
         "elevation": 156,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
+        "composure": 156,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 99,
-        "determination": 213,
-        "aggression": 137,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 156,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 61,
+        "positioning": 175,
+        "marking": 80,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 118,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -100,5 +100,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1464729" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FZO" }
+  }
 }

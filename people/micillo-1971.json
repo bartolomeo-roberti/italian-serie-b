@@ -7,56 +7,56 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1995,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 23,
-        "dribbling": 23,
+        "ballControl": 7,
+        "dribbling": 42,
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
         "longPassing": 42,
         "crossing": 7,
-        "heading": 7,
+        "heading": 23,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
         "pace": 42,
         "acceleration": 42,
-        "agility": 137,
-        "balance": 118,
-        "strength": 137,
-        "stamina": 118,
-        "elevation": 156,
+        "agility": 99,
+        "balance": 80,
+        "strength": 99,
+        "stamina": 99,
+        "elevation": 99,
         "reactions": 213,
-        "flexibility": 137,
-        "robustness": 156
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 137,
         "leadership": 137,
         "flair": 23,
-        "determination": 156,
-        "aggression": 61,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 118,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 156,
-        "vision": 61,
+        "vision": 42,
         "decisions": 137,
         "communication": 156,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -64,23 +64,23 @@
         "shotStopping": 232,
         "handling": 194,
         "parrying": 175,
-        "aerialCommand": 175,
+        "aerialCommand": 194,
         "oneOnOnes": 194,
-        "gkPositioning": 175,
-        "distribution": 118,
-        "sweeping": 118,
+        "gkPositioning": 194,
+        "distribution": 156,
+        "sweeping": 156,
         "penaltySaving": 156
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 118,
         "professionalism": 156,
-        "versatility": 61,
+        "versatility": 42,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 118,
         "consistency": 137,
-        "ambition": 118,
+        "ambition": 99,
         "bigGameTemperament": 137
       }
     },
@@ -112,5 +112,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3703583" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IIL" }
+  }
 }

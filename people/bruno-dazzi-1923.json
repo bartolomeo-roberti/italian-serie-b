@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 1946,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 213,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 61,
-        "agility": 80,
-        "balance": 137,
+        "pace": 99,
+        "acceleration": 99,
+        "agility": 99,
+        "balance": 156,
         "strength": 175,
-        "stamina": 137,
-        "elevation": 194,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 156
+        "stamina": 156,
+        "elevation": 175,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 156,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 175,
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
         "aggression": 213,
-        "bravery": 213,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "bravery": 194,
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 194,
+        "marking": 194,
         "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -104,7 +104,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "parma-1913", "from": 1963, "to": 1965 },
       { "team": "ac-monza-1912", "from": 1965, "to": 1966 },
@@ -113,5 +113,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3645720" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DZZ" }
+  }
 }

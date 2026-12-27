@@ -20,76 +20,76 @@
     "mainClub": "acf-fiorentina-1926",
     "attributes": {
       "technical": {
-        "ballControl": 42,
+        "ballControl": 61,
         "dribbling": 23,
-        "finishing": 7,
-        "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 7,
-        "heading": 23,
-        "tackling": 7,
-        "sliding": 7
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
         "agility": 194,
         "balance": 175,
-        "strength": 194,
+        "strength": 213,
         "stamina": 175,
         "elevation": 213,
-        "reactions": 232,
-        "flexibility": 194,
+        "reactions": 250,
+        "flexibility": 213,
         "robustness": 213
       },
       "mental": {
-        "composure": 213,
-        "workRate": 175,
-        "leadership": 213,
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 232,
         "flair": 99,
         "determination": 213,
-        "aggression": 137,
-        "bravery": 213,
-        "stability": 213,
-        "concentration": 213,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
         "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 7,
-        "offTheBall": 7,
-        "anticipation": 213,
-        "vision": 137,
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 250,
+        "vision": 175,
         "decisions": 213,
-        "communication": 213,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "communication": 232,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 250,
         "shotStopping": 250,
         "handling": 232,
-        "parrying": 232,
-        "aerialCommand": 232,
-        "oneOnOnes": 250,
+        "parrying": 250,
+        "aerialCommand": 194,
+        "oneOnOnes": 232,
         "gkPositioning": 250,
-        "distribution": 213,
-        "sweeping": 194,
+        "distribution": 194,
+        "sweeping": 156,
         "penaltySaving": 232
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 213,
+        "naturalFitness": 213,
+        "professionalism": 232,
         "versatility": 99,
-        "adaptability": 175,
-        "injuryResistance": 213,
-        "sportsmanship": 194,
+        "adaptability": 213,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
         "roleLearning": 175,
-        "consistency": 213,
+        "consistency": 250,
         "ambition": 213,
-        "bigGameTemperament": 232
+        "bigGameTemperament": 250
       }
     },
     "career": [
@@ -120,5 +120,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q234532" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TLD" }
+  }
 }

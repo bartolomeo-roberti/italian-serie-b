@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1968,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 42,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 99,
-        "longPassing": 99,
+        "shortPassing": 118,
+        "longPassing": 118,
         "crossing": 80,
-        "heading": 175,
-        "tackling": 213,
+        "heading": 156,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
         "stamina": 175,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 194,
-        "aggression": 213,
+        "aggression": 232,
         "bravery": 213,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 80,
-        "decisions": 118,
+        "vision": 99,
+        "decisions": 137,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,7 +72,7 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1615740" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ANF" }
+  }
 }

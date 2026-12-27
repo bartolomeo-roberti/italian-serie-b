@@ -13,57 +13,57 @@
       { "position": "RFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 99,
+    "stature": 137,
     "primeYear": 2021,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 137,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 99,
-        "heading": 80,
-        "tackling": 80,
+        "heading": 137,
+        "tackling": 99,
         "sliding": 61
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 118,
-        "strength": 118,
-        "stamina": 213,
-        "elevation": 99,
-        "reactions": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
+        "strength": 137,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
-        "composure": 99,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 99,
-        "flair": 99,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 175,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "leadership": 118,
+        "flair": 137,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 61,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 99,
-        "decisions": 99,
+        "positioning": 175,
+        "marking": 80,
+        "offTheBall": 175,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 99,
-        "tacticalDiscipline": 137,
-        "gameManagement": 80
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,16 +78,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 99,
-        "ambition": 175,
-        "bigGameTemperament": 99
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 156,
+        "consistency": 137,
+        "ambition": 194,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q29033815" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IGP" }
+  }
 }

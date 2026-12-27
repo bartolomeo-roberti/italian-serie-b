@@ -4,12 +4,15 @@
   "died": "1971",
   "nationality": "HUN",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "associazione-calcio-stabia-1933", "from": 1951, "to": 1952 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q586792" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HAJ" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "1991",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "us-triestina-calcio-1918-1918", "from": 1962, "to": 1963 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q257588" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OAU" }
+  }
 }

@@ -24,47 +24,47 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 213,
+        "dribbling": 194,
         "finishing": 232,
-        "longShots": 213,
+        "longShots": 194,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 175,
+        "crossing": 156,
         "heading": 213,
-        "tackling": 80,
-        "sliding": 80
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 213,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 194,
         "strength": 213,
         "stamina": 194,
-        "elevation": 213,
-        "reactions": 232,
+        "elevation": 194,
+        "reactions": 213,
         "flexibility": 194,
         "robustness": 194
       },
       "mental": {
-        "composure": 232,
-        "workRate": 194,
+        "composure": 213,
+        "workRate": 213,
         "leadership": 213,
-        "flair": 213,
-        "determination": 213,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 213,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
         "concentration": 213,
         "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 61,
+        "positioning": 232,
+        "marking": 118,
         "offTheBall": 232,
-        "anticipation": 232,
+        "anticipation": 213,
         "vision": 194,
-        "decisions": 213,
+        "decisions": 194,
         "communication": 194,
         "gameReading": 213,
         "tacticalDiscipline": 194,
@@ -86,10 +86,10 @@
         "naturalFitness": 194,
         "professionalism": 213,
         "versatility": 194,
-        "adaptability": 194,
+        "adaptability": 213,
         "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 194,
+        "sportsmanship": 194,
+        "roleLearning": 213,
         "consistency": 213,
         "ambition": 232,
         "bigGameTemperament": 232
@@ -119,5 +119,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q239688" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLL" }
+  }
 }

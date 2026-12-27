@@ -7,40 +7,40 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1973,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 42,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 99,
         "heading": 156,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
         "stamina": 156,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
-        "determination": 175,
+        "flair": 80,
+        "determination": 156,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
@@ -49,10 +49,10 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 80,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 156,
         "communication": 156,
         "gameReading": 175,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1318601" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ABA" }
+  }
 }

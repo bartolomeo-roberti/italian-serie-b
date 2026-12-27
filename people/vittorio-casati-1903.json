@@ -4,12 +4,15 @@
   "died": "1980",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "asd-fanfulla-1874", "from": 1951, "to": 1952 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1607374" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKU" }
+  }
 }

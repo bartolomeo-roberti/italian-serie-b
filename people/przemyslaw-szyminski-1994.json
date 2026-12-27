@@ -7,50 +7,50 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2021,
     "mainClub": "frosinone-calcio-1928",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 61,
+        "dribbling": 137,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 99,
         "heading": 156,
-        "tackling": 213,
-        "sliding": 175
+        "tackling": 194,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 99,
         "balance": 137,
         "strength": 156,
         "stamina": 156,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 137,
         "workRate": 156,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 99,
         "determination": 156,
-        "aggression": 156,
-        "bravery": 156,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
-        "offTheBall": 99,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
@@ -73,9 +73,9 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 137,
+        "versatility": 118,
+        "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
@@ -97,5 +97,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q25933305" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SZY" }
+  }
 }

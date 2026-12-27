@@ -7,29 +7,29 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1950,
     "mainClub": "fc-valdagno",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 99,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 137,
         "shortPassing": 175,
-        "longPassing": 156,
+        "longPassing": 175,
         "crossing": 118,
         "heading": 137,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 118,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 137,
         "balance": 137,
-        "strength": 156,
-        "stamina": 213,
+        "strength": 175,
+        "stamina": 175,
         "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
@@ -37,10 +37,10 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 80,
-        "determination": 213,
+        "flair": 99,
+        "determination": 175,
         "aggression": 137,
         "bravery": 175,
         "stability": 137,
@@ -48,9 +48,9 @@
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 99,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 118,
         "anticipation": 137,
         "vision": 118,
         "decisions": 137,
@@ -79,9 +79,9 @@
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -98,7 +98,7 @@
     ]
   },
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "us-sambenedettese-1923", "from": 1974, "to": 1976 },
       { "team": "us-sambenedettese-1923", "from": 1977, "to": 1978 },
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1405182" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MBM" }
+  }
 }

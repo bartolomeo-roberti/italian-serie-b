@@ -10,8 +10,10 @@ import { pathToFileURL } from 'node:url'
 import { OUT, ROOT, args, commit, ratingOf, readJsonl, starsOf, type Change, type Doc } from './lib/almanac.ts'
 import { levelKeeper } from './lib/anchors.ts'
 import { isFormation, readFormationFile } from './lib/coachforms.ts'
+import { readDnaCodeFile } from './lib/dnacode.ts'
 import { POSITIONS, lineOf, readPositionFile, type PositionFix } from './lib/positionfix.ts'
 import { readSkinToneFile, type SkinToneEntry } from './lib/skintone.ts'
+import { readChampions, readSpreadTarget, respread } from './lib/spread.ts'
 
 const isObject = (value: unknown): value is Doc =>
   Boolean(value) && typeof value === 'object' && !Array.isArray(value)
@@ -62,6 +64,7 @@ export function coachOnlyDoc(
   rating: Doc,
   clubIds?: ReadonlySet<string>,
   formations?: readonly string[],
+  dnaCode?: string | null,
 ): Doc {
   if (!isObject(coach)) throw new Error('coach is not an object')
   const label = coach.id ?? '(no id)'
@@ -74,6 +77,7 @@ export function coachOnlyDoc(
   doc.nationality = coach.nationality
   doc.coach = coachProfile(coach, rating, clubIds, formations)
   doc.sources = [{ type: 'wikidata', reference: coach.q }]
+  if (dnaCode) doc.extensions = { footballReborn: { dnaCode } }
   return doc
 }
 
@@ -99,6 +103,7 @@ export function personDoc(
   coach?: Doc,
   fix?: PositionFix | null,
   skinTone?: SkinToneEntry | null,
+  dnaCode?: string | null,
 ): Doc {
   if (!isObject(person)) throw new Error('person is not an object')
   if (!isObject(rating)) throw new Error(`person ${person.id ?? '(no id)'}: rating is not an object`)
@@ -171,6 +176,7 @@ export function personDoc(
   doc.player = player
   if (coach) doc.coach = coach
   if (typeof person.q === 'string') doc.sources = [{ type: 'wikidata', reference: person.q }]
+  if (dnaCode) doc.extensions = { footballReborn: { dnaCode } }
   return doc
 }
 
@@ -212,6 +218,7 @@ async function run(): Promise<void> {
   const coachFormations = readFormationFile(path.join(ROOT, 'research', 'coach-formations.json'))
   const positionFixes = readPositionFile(path.join(ROOT, 'research', 'position-fixes.json'))
   const skinTones = readSkinToneFile(path.join(ROOT, 'research', 'skin-tones.json'))
+  const dnaCodes = readDnaCodeFile(path.join(ROOT, 'research', 'dna-codes.json'))
   const coachRatingsById = new Map<string, Doc>()
   for (const record of readJsonl(path.join(OUT, 'coach-ratings.jsonl'))) {
     if (typeof record?.id === 'string') coachRatingsById.set(record.id, record)
@@ -265,7 +272,8 @@ async function run(): Promise<void> {
         : undefined
     const fix = typeof person.id === 'string' ? positionFixes[person.id] : undefined
     const skinTone = typeof person.id === 'string' ? skinTones.get(person.id) : undefined
-    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds, profile, fix, skinTone) })
+    const dnaCode = typeof person.id === 'string' ? dnaCodes.get(person.id) : undefined
+    changes.push({ kind: 'person', id: person.id, doc: personDoc(person, rating, legendDoc, clubIds, profile, fix, skinTone, dnaCode) })
     writtenPersonIds.add(person.id)
   }
 
@@ -284,9 +292,26 @@ async function run(): Promise<void> {
     changes.push({
       kind: 'person',
       id: coach.id,
-      doc: coachOnlyDoc(coach, rating, clubIds, coachFormations[coach.id]?.formations),
+      doc: coachOnlyDoc(
+        coach,
+        rating,
+        clubIds,
+        coachFormations[coach.id]?.formations,
+        typeof coach.id === 'string' ? dnaCodes.get(coach.id) : undefined,
+      ),
     })
     coachFiles++
+  }
+
+  if (limit !== null) {
+    console.log('spread skipped: --limit')
+  } else {
+    const target = readSpreadTarget(path.join(ROOT, 'research', 'spread-target.json'))
+    const champions = readChampions(path.join(ROOT, 'research', 'champions.json'))
+    const docs = new Map<string, Doc>()
+    for (const change of changes) docs.set(change.id, change.doc)
+    const moved = respread(docs, target, champions)
+    for (const change of changes) change.doc = moved.get(change.id) ?? change.doc
   }
 
   const ok = await commit(changes)

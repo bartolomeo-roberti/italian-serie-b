@@ -7,81 +7,81 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 118,
+    "stature": 156,
     "primeYear": 2013,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 23,
-        "dribbling": 7,
-        "finishing": 7,
-        "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 23,
-        "heading": 23,
-        "tackling": 7,
-        "sliding": 7
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 80,
+        "longPassing": 80,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 61,
+        "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
-        "agility": 175,
-        "balance": 156,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 175,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 156
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 213,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 194,
+        "elevation": 194,
+        "reactions": 213,
+        "flexibility": 213,
+        "robustness": 194
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "composure": 213,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 23,
-        "offTheBall": 23,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 175,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 99,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 232,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 213
       },
       "goalkeeping": {
-        "reflexes": 194,
-        "shotStopping": 194,
-        "handling": 175,
-        "parrying": 175,
-        "aerialCommand": 156,
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 194,
         "oneOnOnes": 194,
-        "gkPositioning": 156,
-        "distribution": 137,
-        "sweeping": 118,
-        "penaltySaving": 156
+        "gkPositioning": 194,
+        "distribution": 194,
+        "sweeping": 175,
+        "penaltySaving": 175
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "naturalFitness": 213,
+        "professionalism": 194,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -108,5 +108,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1373108" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "KOS" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "1973",
   "nationality": "HUN",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "us-cremonese-1903", "from": 1948, "to": 1951 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1468301" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JBA" }
+  }
 }

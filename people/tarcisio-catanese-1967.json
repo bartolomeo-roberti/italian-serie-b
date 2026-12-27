@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1990,
     "mainClub": "parma-1913",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 99,
-        "longShots": 137,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 156,
+        "crossing": 156,
+        "heading": 137,
+        "tackling": 175,
         "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 156,
-        "strength": 156,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
+        "composure": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 118,
+        "flair": 137,
         "determination": 213,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 175,
+        "vision": 156,
+        "decisions": 175,
         "communication": 137,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -79,9 +79,9 @@
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1609040" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TCT" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "1987",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "spells": [
       { "team": "spal-1907", "from": 1949, "to": 1951 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1174124" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JNN" }
+  }
 }

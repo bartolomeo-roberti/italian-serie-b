@@ -7,55 +7,55 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1955,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 213,
-        "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 156,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 194,
-        "tackling": 61,
+        "heading": 175,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
-        "balance": 156,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
         "strength": 156,
         "stamina": 137,
         "elevation": 156,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 118,
+        "flair": 137,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 61,
-        "offTheBall": 213,
+        "positioning": 118,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
+        "vision": 137,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -97,12 +97,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "fc-valdagno", "from": 1951, "to": 1952 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3762133" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ISA" }
+  }
 }

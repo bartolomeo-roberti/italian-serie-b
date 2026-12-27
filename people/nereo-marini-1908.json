@@ -4,7 +4,7 @@
   "died": "1978",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "2-3-5",
     "otherFormations": ["4-2-4"],
     "spells": [
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3874740" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJZ" }
+  }
 }

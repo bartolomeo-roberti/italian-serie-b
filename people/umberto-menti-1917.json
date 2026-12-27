@@ -4,12 +4,15 @@
   "died": "2002",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "lr-vicenza-1902", "from": 1952, "to": 1953 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3548202" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "UMN" }
+  }
 }

@@ -3,7 +3,7 @@
   "born": "1958",
   "nationality": "ITA",
   "coach": {
-    "stature": 156,
+    "stature": 175,
     "formation": "4-2-3-1",
     "otherFormations": ["4-4-2"],
     "spells": [
@@ -18,5 +18,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3960825" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SDN" }
+  }
 }

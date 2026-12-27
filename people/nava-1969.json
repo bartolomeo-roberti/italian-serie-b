@@ -13,56 +13,56 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1991,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 61,
+        "ballControl": 175,
+        "dribbling": 213,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 175,
-        "heading": 80,
-        "tackling": 137,
-        "sliding": 137
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 213,
+        "heading": 118,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 194,
         "balance": 156,
-        "strength": 99,
+        "strength": 137,
         "stamina": 175,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 118
       },
       "mental": {
         "composure": 137,
         "workRate": 156,
         "leadership": 118,
-        "flair": 137,
+        "flair": 194,
         "determination": 137,
         "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 137,
-        "marking": 137,
-        "offTheBall": 118,
+        "marking": 80,
+        "offTheBall": 137,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 137,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 118,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -79,12 +79,12 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 137,
+        "professionalism": 118,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 118,
         "consistency": 118,
         "ambition": 137,
         "bigGameTemperament": 118
@@ -110,5 +110,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3497980" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NAV" }
+  }
 }

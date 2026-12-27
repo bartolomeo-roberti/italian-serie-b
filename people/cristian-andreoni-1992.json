@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2024,
     "mainClub": "ascoli-calcio-1898-fc-1898",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 156,
-        "sliding": 156
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "positioning": 175,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 194,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 137,
+        "roleLearning": 175,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q64010009" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ADQ" }
+  }
 }

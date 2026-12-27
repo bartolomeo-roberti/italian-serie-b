@@ -3,7 +3,7 @@
   "born": "1976",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "3-5-2",
     "otherFormations": ["3-4-2-1", "5-4-1", "4-3-1-2", "4-3-3"],
     "spells": [
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q227892" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NEK" }
+  }
 }

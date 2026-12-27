@@ -3,7 +3,7 @@
   "born": "1963",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["3-5-2"],
     "spells": [
@@ -18,5 +18,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1540295" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKG" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "2010",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "as-reggina-1914-1914", "from": 1973, "to": 1974 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3712949" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CJR" }
+  }
 }

@@ -3,12 +3,15 @@
   "born": "1913",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "atletico-piombino-1921", "from": 1952, "to": 1953 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16268169" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NHL" }
+  }
 }

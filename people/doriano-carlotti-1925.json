@@ -7,81 +7,81 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1952,
     "mainClub": "atletico-piombino-1921",
     "attributes": {
       "technical": {
-        "ballControl": 23,
-        "dribbling": 7,
-        "finishing": 7,
-        "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 7,
-        "heading": 23,
-        "tackling": 7,
-        "sliding": 7
+        "ballControl": 61,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 80,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 61,
-        "agility": 137,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 194,
-        "reactions": 213,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 118,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 213,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
-        "leadership": 156,
-        "flair": 23,
-        "determination": 175,
-        "aggression": 99,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 61,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 213,
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 23,
-        "offTheBall": 7,
-        "anticipation": 175,
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 42,
+        "anticipation": 213,
         "vision": 61,
-        "decisions": 156,
-        "communication": 175,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "decisions": 194,
+        "communication": 194,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 175
       },
       "goalkeeping": {
-        "reflexes": 213,
-        "shotStopping": 213,
-        "handling": 194,
-        "parrying": 194,
-        "aerialCommand": 213,
-        "oneOnOnes": 175,
-        "gkPositioning": 194,
-        "distribution": 61,
-        "sweeping": 61,
-        "penaltySaving": 156
+        "reflexes": 232,
+        "shotStopping": 232,
+        "handling": 213,
+        "parrying": 213,
+        "aerialCommand": 232,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 99,
+        "sweeping": 80,
+        "penaltySaving": 175
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 61,
-        "adaptability": 118,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 156
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 80,
+        "adaptability": 137,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -100,5 +100,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1541096" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RLT" }
+  }
 }

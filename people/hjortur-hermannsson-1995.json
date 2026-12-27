@@ -7,39 +7,39 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2021,
     "mainClub": "pisa-sc-1909",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 156,
+        "shortPassing": 156,
+        "longPassing": 175,
         "crossing": 99,
-        "heading": 213,
-        "tackling": 194,
+        "heading": 194,
+        "tackling": 175,
         "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 118,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
-        "elevation": 213,
+        "elevation": 232,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 80,
+        "flair": 99,
         "determination": 156,
         "aggression": 137,
         "bravery": 175,
@@ -50,14 +50,14 @@
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,12 +74,12 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 137,
+        "versatility": 118,
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
       }
@@ -110,5 +110,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3785984" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HRM" }
+  }
 }

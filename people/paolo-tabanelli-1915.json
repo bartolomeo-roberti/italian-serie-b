@@ -4,7 +4,7 @@
   "died": "2000",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "calcio-foggia-1920-1920", "from": 1960, "to": 1961 },
       { "team": "ssc-bari-1908", "from": 1964, "to": 1965 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3894500" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TBP" }
+  }
 }

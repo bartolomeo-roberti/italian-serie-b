@@ -7,81 +7,81 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 2012,
     "mainClub": "us-triestina-calcio-1918-1918",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 213,
-        "longShots": 194,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 61,
-        "tackling": 42,
-        "sliding": 118
+        "ballControl": 99,
+        "dribbling": 99,
+        "finishing": 99,
+        "longShots": 137,
+        "shortPassing": 99,
+        "longPassing": 118,
+        "crossing": 80,
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 137,
+        "acceleration": 156,
         "agility": 175,
-        "balance": 156,
+        "balance": 213,
         "strength": 137,
-        "stamina": 156,
-        "elevation": 137,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 194,
-        "flexibility": 156,
-        "robustness": 156
+        "flexibility": 175,
+        "robustness": 194
       },
       "mental": {
-        "composure": 194,
+        "composure": 232,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 194,
+        "leadership": 175,
+        "flair": 118,
         "determination": 213,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 42,
-        "offTheBall": 213,
-        "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 213,
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 137,
+        "gameManagement": 175
       },
       "goalkeeping": {
-        "reflexes": 137,
-        "shotStopping": 137,
-        "handling": 118,
-        "parrying": 118,
-        "aerialCommand": 99,
-        "oneOnOnes": 118,
-        "gkPositioning": 99,
-        "distribution": 118,
-        "sweeping": 80,
-        "penaltySaving": 118
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 194,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 175,
+        "sweeping": 137,
+        "penaltySaving": 156
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 175,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 175,
-        "bigGameTemperament": 137
+        "naturalFitness": 213,
+        "professionalism": 156,
+        "versatility": 137,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 156,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -112,5 +112,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3932552" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ENP" }
+  }
 }

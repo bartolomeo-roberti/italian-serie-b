@@ -4,7 +4,7 @@
   "died": "2006",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "spells": [
       { "team": "calcio-padova-1910", "from": 1952, "to": 1954 },
       { "team": "ac-monza-1912", "from": 1955, "to": 1956 },
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q378122" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IEV" }
+  }
 }

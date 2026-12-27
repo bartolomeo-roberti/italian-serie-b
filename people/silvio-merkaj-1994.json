@@ -7,26 +7,26 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2024,
     "mainClub": "fc-sudtirol-1974",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 213,
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 194,
         "longShots": 137,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 99,
         "heading": 156,
-        "tackling": 42,
+        "tackling": 61,
         "sliding": 42
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
         "balance": 137,
         "strength": 175,
         "stamina": 156,
@@ -37,25 +37,25 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 99,
         "flair": 99,
-        "determination": 156,
-        "aggression": 118,
+        "determination": 137,
+        "aggression": 137,
         "bravery": 156,
         "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 23,
-        "offTheBall": 213,
+        "offTheBall": 194,
         "anticipation": 156,
-        "vision": 99,
+        "vision": 118,
         "decisions": 118,
         "communication": 99,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 99
       },
@@ -76,12 +76,12 @@
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 118,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,5 +99,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q127387753" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MKJ" }
+  }
 }

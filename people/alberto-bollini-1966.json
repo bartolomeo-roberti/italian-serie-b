@@ -3,7 +3,7 @@
   "born": "1966",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2"],
     "spells": [
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1447817" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BBQ" }
+  }
 }

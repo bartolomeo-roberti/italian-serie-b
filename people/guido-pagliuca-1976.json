@@ -3,7 +3,7 @@
   "born": "1976",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "3-4-2-1",
     "otherFormations": ["3-5-2"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q123920027" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GUC" }
+  }
 }

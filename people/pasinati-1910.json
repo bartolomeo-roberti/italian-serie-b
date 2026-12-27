@@ -4,7 +4,7 @@
   "died": "2000",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "2-3-5",
     "spells": [
       { "team": "unione-sportiva-catanzaro-1927", "from": 1959, "to": 1961 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1350265" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ITP" }
+  }
 }

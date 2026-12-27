@@ -20,76 +20,76 @@
     "mainClub": "rimini-fc-1912",
     "attributes": {
       "technical": {
-        "ballControl": 61,
-        "dribbling": 23,
-        "finishing": 7,
-        "longShots": 7,
-        "shortPassing": 80,
-        "longPassing": 80,
-        "crossing": 7,
-        "heading": 7,
-        "tackling": 7,
-        "sliding": 7
+        "ballControl": 118,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 99,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 194,
-        "balance": 175,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 194,
-        "reactions": 232,
-        "flexibility": 194,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 232,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 232,
         "robustness": 213
       },
       "mental": {
-        "composure": 213,
-        "workRate": 175,
-        "leadership": 194,
-        "flair": 61,
-        "determination": 213,
-        "aggression": 99,
-        "bravery": 194,
-        "stability": 213,
-        "concentration": 213,
-        "thinkingSpeed": 194
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 250
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 7,
-        "offTheBall": 23,
-        "anticipation": 213,
-        "vision": 137,
-        "decisions": 194,
-        "communication": 194,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "positioning": 250,
+        "marking": 137,
+        "offTheBall": 99,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
       },
       "goalkeeping": {
         "reflexes": 250,
         "shotStopping": 250,
         "handling": 232,
         "parrying": 232,
-        "aerialCommand": 213,
+        "aerialCommand": 232,
         "oneOnOnes": 250,
         "gkPositioning": 250,
-        "distribution": 213,
-        "sweeping": 194,
-        "penaltySaving": 232
+        "distribution": 232,
+        "sweeping": 213,
+        "penaltySaving": 250
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 213,
+        "naturalFitness": 232,
+        "professionalism": 250,
         "versatility": 99,
-        "adaptability": 175,
-        "injuryResistance": 213,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 213,
-        "ambition": 213,
-        "bigGameTemperament": 213
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
       }
     },
     "career": [
@@ -119,5 +119,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q213002" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HND" }
+  }
 }

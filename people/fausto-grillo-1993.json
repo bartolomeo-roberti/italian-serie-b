@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2019,
     "mainClub": "fc-trapani-1905-1905",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 137,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 156
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
-        "strength": 118,
-        "stamina": 194,
-        "elevation": 118,
-        "reactions": 137,
-        "flexibility": 156,
-        "robustness": 137
+        "strength": 194,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 118,
+        "leadership": 137,
+        "flair": 99,
         "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
+        "positioning": 194,
+        "marking": 194,
         "offTheBall": 118,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q19847228" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FTG" }
+  }
 }

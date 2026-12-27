@@ -4,12 +4,15 @@
   "died": "1986",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "lr-vicenza-1902", "from": 1950, "to": 1951 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q961728" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LFM" }
+  }
 }

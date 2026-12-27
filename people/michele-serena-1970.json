@@ -3,7 +3,7 @@
   "born": "1970",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-3-1-2",
     "otherFormations": ["4-3-3"],
     "spells": [
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q953439" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HLS" }
+  }
 }

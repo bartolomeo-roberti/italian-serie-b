@@ -7,41 +7,41 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1976,
     "mainClub": "atalanta-1907",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 213,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 194,
         "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 80,
         "heading": 175,
-        "tackling": 80,
+        "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 118,
-        "balance": 137,
+        "pace": 194,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
         "strength": 156,
         "stamina": 156,
         "elevation": 156,
-        "reactions": 156,
-        "flexibility": 118,
+        "reactions": 137,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 118,
-        "flair": 99,
-        "determination": 156,
-        "aggression": 137,
+        "flair": 118,
+        "determination": 137,
+        "aggression": 156,
         "bravery": 156,
         "stability": 137,
         "concentration": 137,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
-        "offTheBall": 213,
-        "anticipation": 156,
-        "vision": 99,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 137,
+        "vision": 118,
         "decisions": 137,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 137,
-        "versatility": 118,
+        "versatility": 137,
         "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1408984" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BEZ" }
+  }
 }

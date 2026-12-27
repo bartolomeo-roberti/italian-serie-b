@@ -12,57 +12,57 @@
       { "position": "CFW", "level": 2 }
     ],
     "foot": "right",
-    "stature": 61,
+    "stature": 137,
     "primeYear": 2019,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 99,
+        "ballControl": 118,
         "dribbling": 118,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 61,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 99,
         "longPassing": 61,
-        "crossing": 80,
-        "heading": 61,
+        "crossing": 61,
+        "heading": 99,
         "tackling": 42,
-        "sliding": 42
+        "sliding": 23
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 213,
-        "balance": 118,
-        "strength": 80,
-        "stamina": 99,
-        "elevation": 80,
-        "reactions": 99,
-        "flexibility": 118,
-        "robustness": 80
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 194,
+        "balance": 137,
+        "strength": 118,
+        "stamina": 137,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 99,
+        "robustness": 118
       },
       "mental": {
-        "composure": 80,
-        "workRate": 99,
-        "leadership": 42,
-        "flair": 137,
-        "determination": 99,
-        "aggression": 80,
-        "bravery": 80,
-        "stability": 80,
-        "concentration": 80,
+        "composure": 99,
+        "workRate": 137,
+        "leadership": 80,
+        "flair": 118,
+        "determination": 118,
+        "aggression": 118,
+        "bravery": 99,
+        "stability": 99,
+        "concentration": 118,
         "thinkingSpeed": 99
       },
       "tactical": {
-        "positioning": 61,
-        "marking": 42,
-        "offTheBall": 80,
-        "anticipation": 80,
-        "vision": 80,
-        "decisions": 61,
-        "communication": 61,
-        "gameReading": 61,
-        "tacticalDiscipline": 80,
-        "gameManagement": 42
+        "positioning": 137,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 99,
+        "communication": 80,
+        "gameReading": 99,
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -77,16 +77,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 99,
-        "professionalism": 99,
+        "naturalFitness": 118,
+        "professionalism": 118,
         "versatility": 99,
         "adaptability": 99,
-        "injuryResistance": 99,
+        "injuryResistance": 118,
         "sportsmanship": 99,
-        "roleLearning": 80,
-        "consistency": 61,
-        "ambition": 99,
-        "bigGameTemperament": 61
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -96,5 +96,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q69685735" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OSF" }
+  }
 }

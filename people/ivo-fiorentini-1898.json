@@ -4,7 +4,7 @@
   "died": "1992",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "4-4-2",
     "spells": [
       { "team": "parma-1913", "from": 1954, "to": 1956 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3804897" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IFO" }
+  }
 }

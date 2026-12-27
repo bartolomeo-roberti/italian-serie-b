@@ -3,7 +3,7 @@
   "born": "1951",
   "nationality": "ARG",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "ascoli-calcio-1898-fc-1898", "from": 2003, "to": 2004 },
       { "team": "u-s-salernitana-1919-1919", "from": 2004, "to": 2005 },
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3609098" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AZS" }
+  }
 }

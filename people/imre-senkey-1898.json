@@ -4,7 +4,7 @@
   "died": "1984",
   "nationality": "HUN",
   "coach": {
-    "stature": 118,
+    "stature": 175,
     "formation": "3-2-2-3",
     "spells": [
       { "team": "brescia-1911", "from": 1948, "to": 1950 },
@@ -18,5 +18,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q841630" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SKY" }
+  }
 }

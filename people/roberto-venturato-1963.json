@@ -3,7 +3,7 @@
   "born": "1963",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "4-3-1-2",
     "otherFormations": ["4-4-2", "4-3-3"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q26520275" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VUO" }
+  }
 }

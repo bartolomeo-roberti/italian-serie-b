@@ -7,36 +7,36 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1990,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
+        "ballControl": 175,
+        "dribbling": 156,
         "finishing": 137,
-        "longShots": 213,
-        "shortPassing": 213,
+        "longShots": 175,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 137,
-        "heading": 80,
-        "tackling": 137,
+        "heading": 99,
+        "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 137,
-        "strength": 137,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 137,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 156,
         "leadership": 137,
         "flair": 156,
@@ -45,19 +45,19 @@
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
-        "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 213,
-        "decisions": 156,
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -79,9 +79,9 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q869249" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AIM" }
+  }
 }

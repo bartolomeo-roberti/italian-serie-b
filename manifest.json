@@ -11,5 +11,8 @@
     { "id": "north", "name": "Northern League" },
     { "id": "centre", "name": "Central League" },
     { "id": "south-islands", "name": "Southern and Island League" }
-  ]
+  ],
+  "buildExtensions": {
+    "footballReborn": ["dnaCode"]
+  }
 }

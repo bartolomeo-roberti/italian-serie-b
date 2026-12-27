@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CAM",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1962,
     "mainClub": "calcio-foggia-1920-1920",
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 213,
-        "longShots": 175,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 137,
-        "tackling": 80,
-        "sliding": 80
+        "heading": 156,
+        "tackling": 156,
+        "sliding": 118
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 156,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 118,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
         "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 213,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 137,
-        "stability": 137,
-        "concentration": 137,
+        "composure": 194,
+        "workRate": 194,
+        "leadership": 137,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 61,
-        "offTheBall": 213,
-        "anticipation": 175,
+        "positioning": 194,
+        "marking": 137,
+        "offTheBall": 175,
+        "anticipation": 194,
         "vision": 175,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
+        "naturalFitness": 175,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3663239" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GMB" }
+  }
 }

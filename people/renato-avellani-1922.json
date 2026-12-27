@@ -7,53 +7,53 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1952,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 61,
-        "finishing": 42,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 99,
+        "shortPassing": 118,
         "longPassing": 99,
         "crossing": 80,
-        "heading": 194,
-        "tackling": 213,
+        "heading": 175,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "pace": 118,
+        "acceleration": 99,
+        "agility": 118,
         "balance": 137,
         "strength": 194,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 213,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 61,
+        "marking": 194,
+        "offTheBall": 99,
         "anticipation": 175,
-        "vision": 80,
-        "decisions": 137,
+        "vision": 99,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
@@ -73,7 +73,7 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
+        "professionalism": 194,
         "versatility": 99,
         "adaptability": 118,
         "injuryResistance": 175,
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,5 +99,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q986989" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RNV" }
+  }
 }

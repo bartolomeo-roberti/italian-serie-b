@@ -3,7 +3,7 @@
   "born": "1977",
   "nationality": "ESP",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-3-1-2",
     "otherFormations": ["4-3-2-1", "4-2-3-1", "4-4-2"],
     "spells": [
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q968148" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JSE" }
+  }
 }

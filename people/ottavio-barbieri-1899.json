@@ -4,12 +4,15 @@
   "died": "1949",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "spells": [
       { "team": "us-1913-seregno-calcio-1913", "from": 1948, "to": 1949 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1316949" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ORB" }
+  }
 }

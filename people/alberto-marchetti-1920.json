@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 175,
+    "stature": 194,
     "primeYear": 1947,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 194,
+        "dribbling": 194,
         "finishing": 213,
-        "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
-        "heading": 213,
-        "tackling": 42,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 194,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 156,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 175,
         "strength": 175,
-        "stamina": 137,
+        "stamina": 156,
         "elevation": 175,
         "reactions": 175,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 99,
-        "leadership": 118,
-        "flair": 137,
+        "workRate": 137,
+        "leadership": 137,
+        "flair": 156,
         "determination": 156,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 42,
-        "offTheBall": 213,
+        "positioning": 213,
+        "marking": 80,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
+        "vision": 156,
+        "decisions": 175,
         "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -103,12 +103,15 @@
     ]
   },
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "fc-valdagno", "from": 1953, "to": 1956 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3608406" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MAH" }
+  }
 }

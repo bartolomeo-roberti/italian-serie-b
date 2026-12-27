@@ -3,7 +3,7 @@
   "born": "1964",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "3-5-2",
     "otherFormations": ["3-4-1-2", "4-4-2", "4-3-3", "3-4-3"],
     "spells": [
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q30505453" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDN" }
+  }
 }

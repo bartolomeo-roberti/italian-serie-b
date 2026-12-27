@@ -4,7 +4,7 @@
   "died": "2000",
   "nationality": "AUT",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "formation": "2-3-5",
     "spells": [
       { "team": "atalanta-1907", "from": 1958, "to": 1959 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q674015" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AMK" }
+  }
 }

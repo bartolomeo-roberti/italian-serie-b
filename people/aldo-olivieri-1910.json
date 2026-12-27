@@ -4,7 +4,7 @@
   "died": "2001",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3"],
     "spells": [
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q967005" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AOV" }
+  }
 }

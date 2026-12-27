@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 194,
     "primeYear": 1997,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 156,
+        "ballControl": 194,
+        "dribbling": 213,
         "finishing": 194,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 99,
-        "crossing": 137,
-        "heading": 137,
-        "tackling": 80,
+        "longShots": 175,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 175,
+        "heading": 156,
+        "tackling": 118,
         "sliding": 118
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 156,
-        "stamina": 194,
-        "elevation": 137,
-        "reactions": 175,
-        "flexibility": 137,
-        "robustness": 156
+        "pace": 232,
+        "acceleration": 250,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 156,
-        "determination": 194,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "composure": 175,
+        "workRate": 232,
+        "leadership": 137,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 61,
-        "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "positioning": 194,
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "naturalFitness": 213,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -106,5 +106,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3750246" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FAO" }
+  }
 }

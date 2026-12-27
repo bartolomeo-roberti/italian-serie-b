@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 175,
+    "stature": 213,
     "primeYear": 1950,
     "mainClub": "novara-calcio-1908",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 61,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 99,
-        "heading": 156,
-        "tackling": 175,
-        "sliding": 156
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 137,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
-        "balance": 156,
-        "strength": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 194,
+        "strength": 194,
         "stamina": 194,
-        "elevation": 156,
-        "reactions": 156,
-        "flexibility": 118,
-        "robustness": 175
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 194
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 175,
-        "flair": 80,
-        "determination": 194,
-        "aggression": 175,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 156
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 137,
+        "determination": 213,
+        "aggression": 194,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 213,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 156,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 175,
+        "positioning": 194,
+        "marking": 194,
+        "offTheBall": 156,
+        "anticipation": 194,
+        "vision": 175,
+        "decisions": 194,
         "communication": 175,
-        "gameReading": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 194,
-        "sportsmanship": 175,
-        "roleLearning": 156,
-        "consistency": 194,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 175,
+        "adaptability": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 213,
+        "ambition": 175,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -109,12 +109,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "novara-calcio-1908", "from": 1959, "to": 1960 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q988630" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BIR" }
+  }
 }

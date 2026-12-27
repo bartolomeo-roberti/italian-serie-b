@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 118,
+    "stature": 156,
     "primeYear": 1972,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 137,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 137,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 156,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 137,
-        "flexibility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
+        "balance": 156,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
-        "leadership": 156,
-        "flair": 99,
-        "determination": 213,
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 175,
+        "flair": 137,
+        "determination": 194,
         "aggression": 156,
         "bravery": 156,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 156,
+        "decisions": 156,
         "communication": 156,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,10 +78,10 @@
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 137,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -100,7 +100,7 @@
     ]
   },
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "spells": [
       { "team": "associazione-calcio-riunite-messina-1947", "from": 1990, "to": 1991 },
       { "team": "casertana-fc-1908", "from": 1991, "to": 1992 },
@@ -113,5 +113,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q868864" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ERZ" }
+  }
 }

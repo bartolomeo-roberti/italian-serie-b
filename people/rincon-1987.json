@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2009,
     "mainClub": "us-grosseto-1912-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "ballControl": 194,
+        "dribbling": 213,
+        "finishing": 99,
+        "longShots": 99,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 175,
-        "heading": 99,
+        "heading": 137,
         "tackling": 175,
-        "sliding": 175
+        "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 156,
-        "strength": 118,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 156,
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 194,
+        "balance": 175,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 194,
-        "leadership": 118,
-        "flair": 137,
+        "leadership": 137,
+        "flair": 156,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 175,
-        "offTheBall": 137,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 137,
+        "vision": 156,
+        "decisions": 156,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -81,7 +81,7 @@
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -106,5 +106,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q60513" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RIF" }
+  }
 }

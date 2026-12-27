@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 118,
+    "stature": 137,
     "primeYear": 2024,
     "mainClub": "as-cittadella-1973",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
-        "finishing": 61,
+        "finishing": 80,
         "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 175,
-        "heading": 99,
-        "tackling": 175,
-        "sliding": 156
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 137,
-        "strength": 99,
-        "stamina": 194,
-        "elevation": 118,
-        "reactions": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 137
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
-        "leadership": 118,
-        "flair": 137,
+        "composure": 156,
+        "workRate": 194,
+        "leadership": 156,
+        "flair": 118,
         "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
+        "positioning": 194,
+        "marking": 194,
         "offTheBall": 137,
-        "anticipation": 137,
-        "vision": 118,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "anticipation": 175,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 137,
+        "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -96,5 +96,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q69562137" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDO" }
+  }
 }

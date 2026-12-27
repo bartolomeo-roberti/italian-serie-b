@@ -12,76 +12,76 @@
     "mainClub": "pistoiese-fc-1921",
     "attributes": {
       "technical": {
-        "ballControl": 42,
-        "dribbling": 23,
-        "finishing": 7,
-        "longShots": 7,
-        "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 7,
-        "heading": 23,
-        "tackling": 7,
-        "sliding": 7
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 23,
+        "longShots": 23,
+        "shortPassing": 61,
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 99,
+        "tackling": 42,
+        "sliding": 42
       },
       "physical": {
-        "pace": 61,
-        "acceleration": 61,
-        "agility": 175,
-        "balance": 137,
-        "strength": 175,
-        "stamina": 156,
-        "elevation": 194,
-        "reactions": 232,
-        "flexibility": 194,
-        "robustness": 194
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 232,
+        "balance": 194,
+        "strength": 194,
+        "stamina": 213,
+        "elevation": 232,
+        "reactions": 250,
+        "flexibility": 232,
+        "robustness": 213
       },
       "mental": {
-        "composure": 213,
-        "workRate": 175,
-        "leadership": 213,
-        "flair": 61,
-        "determination": 213,
-        "aggression": 99,
-        "bravery": 213,
-        "stability": 194,
-        "concentration": 213,
-        "thinkingSpeed": 194
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 232,
+        "flair": 137,
+        "determination": 250,
+        "aggression": 175,
+        "bravery": 250,
+        "stability": 250,
+        "concentration": 250,
+        "thinkingSpeed": 250
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 23,
-        "offTheBall": 23,
-        "anticipation": 213,
-        "vision": 137,
-        "decisions": 194,
-        "communication": 213,
-        "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 194
+        "positioning": 250,
+        "marking": 156,
+        "offTheBall": 99,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 250,
+        "communication": 250,
+        "gameReading": 250,
+        "tacticalDiscipline": 250,
+        "gameManagement": 250
       },
       "goalkeeping": {
         "reflexes": 250,
         "shotStopping": 250,
         "handling": 250,
         "parrying": 232,
-        "aerialCommand": 232,
-        "oneOnOnes": 232,
+        "aerialCommand": 250,
+        "oneOnOnes": 250,
         "gkPositioning": 250,
-        "distribution": 194,
-        "sweeping": 194,
+        "distribution": 213,
+        "sweeping": 213,
         "penaltySaving": 213
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 213,
+        "naturalFitness": 232,
+        "professionalism": 250,
         "versatility": 99,
-        "adaptability": 175,
-        "injuryResistance": 194,
-        "sportsmanship": 194,
-        "roleLearning": 175,
-        "consistency": 213,
-        "ambition": 194,
-        "bigGameTemperament": 213
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 232,
+        "roleLearning": 213,
+        "consistency": 250,
+        "ambition": 250,
+        "bigGameTemperament": 250
       }
     },
     "career": [
@@ -111,12 +111,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "torino", "from": 1996, "to": 1997 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q717675" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VIE" }
+  }
 }

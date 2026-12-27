@@ -4,12 +4,15 @@
   "died": "2012",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "ternana-calcio-1925", "from": 1969, "to": 1970 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16268386" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DFT" }
+  }
 }

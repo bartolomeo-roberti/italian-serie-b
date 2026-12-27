@@ -4,7 +4,7 @@
   "died": "2019",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["3-4-1-2"],
     "spells": [
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q4017982" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "WNC" }
+  }
 }

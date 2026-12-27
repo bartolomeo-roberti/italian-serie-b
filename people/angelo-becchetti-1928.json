@@ -4,7 +4,7 @@
   "died": "2021",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "rimini-fc-1912", "from": 1976, "to": 1977 },
       { "team": "modena-f-c-1912", "from": 1977, "to": 1978 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16268168" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "EHE" }
+  }
 }

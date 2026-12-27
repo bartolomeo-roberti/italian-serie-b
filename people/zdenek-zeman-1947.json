@@ -3,7 +3,7 @@
   "born": "1947",
   "nationality": "CZE",
   "coach": {
-    "stature": 194,
+    "stature": 213,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2"],
     "spells": [
@@ -20,5 +20,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q169092" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZEM" }
+  }
 }

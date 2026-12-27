@@ -4,7 +4,7 @@
   "died": "1984",
   "nationality": "ITA",
   "coach": {
-    "stature": 175,
+    "stature": 194,
     "spells": [
       { "team": "lr-vicenza-1902", "from": 1953, "to": 1955 },
       { "team": "modena-f-c-1912", "from": 1957, "to": 1959 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q765507" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CMP" }
+  }
 }

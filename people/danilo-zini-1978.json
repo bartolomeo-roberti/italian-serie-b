@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2001,
     "mainClub": "pistoiese-fc-1921",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 118,
+        "ballControl": 80,
+        "dribbling": 42,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 156,
-        "heading": 137,
+        "crossing": 118,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 156,
+        "pace": 156,
+        "acceleration": 137,
         "agility": 137,
         "balance": 156,
-        "strength": 156,
-        "stamina": 194,
-        "elevation": 137,
+        "strength": 194,
+        "stamina": 156,
+        "elevation": 175,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
+        "composure": 156,
         "workRate": 194,
-        "leadership": 137,
-        "flair": 80,
+        "leadership": 156,
+        "flair": 61,
         "determination": 156,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 213,
         "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 156,
+        "offTheBall": 80,
+        "anticipation": 175,
         "vision": 99,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "decisions": 156,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -78,10 +78,10 @@
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -108,5 +108,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3702209" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DZN" }
+  }
 }

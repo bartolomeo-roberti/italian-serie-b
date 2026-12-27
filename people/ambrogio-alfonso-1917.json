@@ -7,56 +7,56 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1940,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 61,
-        "finishing": 42,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 99,
         "crossing": 80,
-        "heading": 213,
-        "tackling": 213,
+        "heading": 194,
+        "tackling": 194,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
-        "elevation": 194,
+        "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 175,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 213,
-        "offTheBall": 80,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 99,
-        "decisions": 137,
+        "vision": 118,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 118
       },
       "goalkeeping": {
@@ -79,9 +79,9 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,12 +99,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "ssc-bari-1908", "from": 1950, "to": 1951 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q870538" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AFO" }
+  }
 }

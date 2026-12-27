@@ -4,12 +4,15 @@
   "died": "2008",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "cosenza-calcio-1914", "from": 1961, "to": 1962 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3749897" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DRQ" }
+  }
 }

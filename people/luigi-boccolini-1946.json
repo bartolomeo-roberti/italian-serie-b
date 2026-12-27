@@ -7,30 +7,30 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1974,
     "mainClub": "brindisi-fc-1912",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 99,
-        "longShots": 118,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 175,
         "shortPassing": 213,
         "longPassing": 175,
         "crossing": 137,
-        "heading": 99,
-        "tackling": 156,
-        "sliding": 137
+        "heading": 137,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 137,
+        "pace": 156,
+        "acceleration": 137,
+        "agility": 156,
         "balance": 156,
-        "strength": 156,
+        "strength": 175,
         "stamina": 213,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 156
@@ -39,24 +39,24 @@
         "composure": 156,
         "workRate": 213,
         "leadership": 137,
-        "flair": 118,
+        "flair": 156,
         "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
-        "offTheBall": 137,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 175,
         "anticipation": 156,
-        "vision": 156,
+        "vision": 175,
         "decisions": 156,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 156,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 194,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -72,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
@@ -105,5 +105,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1446581" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "UIB" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "2014",
   "nationality": "SRB",
   "coach": {
-    "stature": 232,
+    "stature": 213,
     "formation": "4-4-2",
     "otherFormations": ["3-5-2", "5-3-2"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q373776" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BKV" }
+  }
 }

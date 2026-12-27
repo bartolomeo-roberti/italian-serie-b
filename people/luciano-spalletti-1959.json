@@ -3,7 +3,7 @@
   "born": "1959",
   "nationality": "ITA",
   "coach": {
-    "stature": 232,
+    "stature": 213,
     "formation": "4-2-3-1",
     "otherFormations": ["4-3-3", "4-6-0", "3-4-2-1", "4-4-2"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q310813" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SPA" }
+  }
 }

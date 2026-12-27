@@ -15,57 +15,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "left",
-    "stature": 213,
+    "stature": 232,
     "primeYear": 2016,
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
         "ballControl": 213,
         "dribbling": 194,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 118,
-        "heading": 99,
-        "tackling": 175,
-        "sliding": 156
+        "finishing": 194,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
+        "heading": 194,
+        "tackling": 232,
+        "sliding": 213
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 156,
-        "balance": 175,
-        "strength": 213,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 175
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 194,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 232
       },
       "mental": {
-        "composure": 175,
-        "workRate": 194,
-        "leadership": 156,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "composure": 232,
+        "workRate": 250,
+        "leadership": 232,
+        "flair": 194,
+        "determination": 250,
+        "aggression": 232,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 137,
-        "anticipation": 156,
-        "vision": 175,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "positioning": 232,
+        "marking": 213,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 232
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -80,16 +80,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 232,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 250,
+        "bigGameTemperament": 232
       }
     },
     "career": [
@@ -114,5 +114,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q151518" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DNC" }
+  }
 }

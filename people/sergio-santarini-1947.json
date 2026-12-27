@@ -3,7 +3,7 @@
   "born": "1947",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "s-c-ravenna-sport-1913", "from": 1997, "to": 1999 },
       { "team": "s-c-ravenna-sport-1913", "from": 2000, "to": 2001 }
@@ -11,5 +11,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3956279" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SNY" }
+  }
 }

@@ -7,41 +7,41 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1964,
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 213,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 194,
         "longShots": 137,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 99,
         "heading": 175,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
-        "balance": 118,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
+        "balance": 137,
         "strength": 137,
         "stamina": 137,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 99,
+        "flexibility": 118,
         "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 99,
         "flair": 118,
-        "determination": 175,
-        "aggression": 99,
+        "determination": 156,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 137,
@@ -49,13 +49,13 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
-        "offTheBall": 213,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 137,
         "communication": 99,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
         "gameManagement": 99
       },
@@ -76,12 +76,12 @@
         "professionalism": 137,
         "versatility": 99,
         "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
         "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 156,
+        "ambition": 118,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3798957" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IEO" }
+  }
 }

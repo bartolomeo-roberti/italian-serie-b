@@ -4,7 +4,7 @@
   "died": "2026",
   "nationality": "ROU",
   "coach": {
-    "stature": 232,
+    "stature": 213,
     "formation": "4-4-2",
     "otherFormations": ["4-3-3"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q342698" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LCS" }
+  }
 }

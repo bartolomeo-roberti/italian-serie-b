@@ -12,52 +12,52 @@
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
         "heading": 156,
-        "tackling": 156,
-        "sliding": 156
+        "tackling": 175,
+        "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 99,
         "balance": 137,
-        "strength": 156,
-        "stamina": 137,
+        "strength": 175,
+        "stamina": 156,
         "elevation": 156,
-        "reactions": 137,
+        "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 137,
-        "leadership": 118,
-        "flair": 61,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 80,
         "determination": 156,
-        "aggression": 156,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 99,
-        "anticipation": 137,
-        "vision": 99,
-        "decisions": 118,
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 137,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,9 +79,9 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 118,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -104,5 +104,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3762311" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VNE" }
+  }
 }

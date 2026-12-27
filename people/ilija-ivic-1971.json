@@ -7,41 +7,41 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1997,
     "mainClub": "torino",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 213,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 194,
         "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 99,
         "heading": 175,
-        "tackling": 61,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 194,
-        "agility": 137,
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 175,
         "balance": 137,
         "strength": 156,
-        "stamina": 118,
+        "stamina": 137,
         "elevation": 156,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 118,
         "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 118,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 137,
+        "flair": 156,
         "determination": 137,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 137,
         "stability": 118,
         "concentration": 118,
@@ -49,14 +49,14 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 42,
-        "offTheBall": 175,
+        "marking": 61,
+        "offTheBall": 156,
         "anticipation": 137,
-        "vision": 99,
+        "vision": 118,
         "decisions": 118,
-        "communication": 99,
+        "communication": 80,
         "gameReading": 118,
-        "tacticalDiscipline": 99,
+        "tacticalDiscipline": 80,
         "gameManagement": 99
       },
       "goalkeeping": {
@@ -75,13 +75,13 @@
         "naturalFitness": 118,
         "professionalism": 118,
         "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 99,
+        "adaptability": 99,
+        "injuryResistance": 118,
         "sportsmanship": 99,
         "roleLearning": 99,
-        "consistency": 118,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -109,5 +109,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q775103" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IVI" }
+  }
 }

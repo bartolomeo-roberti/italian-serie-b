@@ -3,7 +3,7 @@
   "born": "1956",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["4-3-1-2", "3-4-3", "3-5-2"],
     "spells": [
@@ -18,5 +18,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3804902" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "IIO" }
+  }
 }

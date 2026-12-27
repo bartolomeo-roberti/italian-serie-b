@@ -7,25 +7,25 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1963,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 80,
-        "shortPassing": 118,
+        "shortPassing": 137,
         "longPassing": 118,
         "crossing": 80,
         "heading": 175,
-        "tackling": 213,
+        "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 118,
         "balance": 137,
         "strength": 175,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 80,
-        "determination": 175,
+        "flair": 99,
+        "determination": 156,
         "aggression": 156,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 213,
-        "marking": 213,
-        "offTheBall": 80,
+        "marking": 194,
+        "offTheBall": 118,
         "anticipation": 156,
         "vision": 118,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,10 +73,10 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3617132" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "APR" }
+  }
 }

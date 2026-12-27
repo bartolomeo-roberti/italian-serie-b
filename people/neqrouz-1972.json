@@ -7,26 +7,26 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1999,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
-        "heading": 213,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 80,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 61,
+        "heading": 232,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 194,
         "stamina": 156,
@@ -39,22 +39,22 @@
         "composure": 156,
         "workRate": 156,
         "leadership": 156,
-        "flair": 80,
-        "determination": 175,
-        "aggression": 194,
-        "bravery": 194,
+        "flair": 99,
+        "determination": 156,
+        "aggression": 213,
+        "bravery": 175,
         "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
-        "marking": 213,
-        "offTheBall": 99,
-        "anticipation": 175,
-        "vision": 118,
+        "marking": 194,
+        "offTheBall": 137,
+        "anticipation": 156,
+        "vision": 137,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 175,
         "tacticalDiscipline": 175,
         "gameManagement": 156
@@ -73,10 +73,10 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
@@ -100,5 +100,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2536032" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NQR" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "1979",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "us-alessandria-calcio-1912-1912", "from": 1964, "to": 1966 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2319669" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ISD" }
+  }
 }

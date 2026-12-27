@@ -4,7 +4,7 @@
   "died": "1984",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 137,
     "formation": "2-3-5",
     "otherFormations": ["3-2-2-3"],
     "spells": [
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q981310" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ADW" }
+  }
 }

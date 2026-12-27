@@ -4,7 +4,7 @@
   "died": "1999",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "4-4-2",
     "otherFormations": ["2-3-5"],
     "spells": [
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2754863" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NBF" }
+  }
 }

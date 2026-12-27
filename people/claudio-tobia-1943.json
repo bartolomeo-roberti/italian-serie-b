@@ -4,7 +4,7 @@
   "died": "2024",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "spells": [
       { "team": "ternana-calcio-1925", "from": 2001, "to": 2002 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3680245" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "UDT" }
+  }
 }

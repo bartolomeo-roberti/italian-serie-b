@@ -4,7 +4,7 @@
   "died": "1998",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "2-3-5",
     "spells": [
       { "team": "ssc-bari-1908", "from": 1950, "to": 1951 },
@@ -17,5 +17,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1538471" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OCS" }
+  }
 }

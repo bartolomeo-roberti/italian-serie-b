@@ -3,7 +3,7 @@
   "born": "1959",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "pescara-1936", "from": 1998, "to": 1999 },
       { "team": "pescara-1936", "from": 2003, "to": 2004 }
@@ -11,5 +11,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16539162" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CDM" }
+  }
 }

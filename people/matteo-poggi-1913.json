@@ -4,7 +4,7 @@
   "died": "1992",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "formation": "2-3-5",
     "otherFormations": ["4-2-4"],
     "spells": [
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3057276" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TEP" }
+  }
 }

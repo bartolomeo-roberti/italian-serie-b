@@ -16,55 +16,55 @@
       { "position": "LDF", "level": 3 }
     ],
     "foot": "left",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2018,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 194,
+        "longPassing": 213,
         "crossing": 194,
-        "heading": 99,
-        "tackling": 156,
+        "heading": 61,
+        "tackling": 137,
         "sliding": 156
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 213,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 250,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 175,
+        "strength": 156,
+        "stamina": 232,
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 213,
+        "composure": 175,
+        "workRate": 250,
         "leadership": 137,
-        "flair": 137,
+        "flair": 213,
         "determination": 175,
         "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
+        "bravery": 137,
+        "stability": 175,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 137,
+        "positioning": 80,
+        "marking": 156,
+        "offTheBall": 213,
+        "anticipation": 80,
+        "vision": 175,
         "decisions": 137,
-        "communication": 137,
-        "gameReading": 137,
+        "communication": 118,
+        "gameReading": 80,
         "tacticalDiscipline": 156,
         "gameManagement": 118
       },
@@ -81,16 +81,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 232,
         "professionalism": 175,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 213,
+        "adaptability": 213,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -114,5 +114,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q5639659" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HSI" }
+  }
 }

@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1979,
     "mainClub": "campobasso-fc-1919",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 42,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 61,
         "longShots": 61,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "shortPassing": 137,
+        "longPassing": 118,
         "crossing": 80,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 175,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 156,
-        "strength": 194,
+        "strength": 213,
         "stamina": 175,
         "elevation": 194,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 156,
-        "flair": 61,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
         "bravery": 194,
-        "stability": 175,
+        "stability": 194,
         "concentration": 213,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 194,
         "vision": 99,
         "decisions": 156,
         "communication": 175,
         "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "tacticalDiscipline": 213,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,12 +75,12 @@
         "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 156
       }
     },
@@ -105,5 +105,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q986146" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AZV" }
+  }
 }

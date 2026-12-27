@@ -4,7 +4,7 @@
   "died": "2000",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "2-3-5",
     "spells": [
       { "team": "us-livorno-1915-1915", "from": 1964, "to": 1967 },
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1042372" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NPN" }
+  }
 }

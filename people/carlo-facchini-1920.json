@@ -4,7 +4,7 @@
   "died": "2010",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "2-3-5",
     "spells": [
       { "team": "novara-calcio-1908", "from": 1959, "to": 1962 },
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3659316" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CFC" }
+  }
 }

@@ -13,81 +13,81 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 213,
+    "stature": 232,
     "primeYear": 2016,
     "mainClub": "spezia-calcio-1906",
     "attributes": {
       "technical": {
-        "ballControl": 23,
+        "ballControl": 42,
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 61,
+        "shortPassing": 80,
         "longPassing": 80,
         "crossing": 7,
-        "heading": 7,
-        "tackling": 7,
+        "heading": 42,
+        "tackling": 23,
         "sliding": 7
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 175,
-        "balance": 156,
-        "strength": 156,
-        "stamina": 137,
-        "elevation": 156,
-        "reactions": 194,
-        "flexibility": 175,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 156,
+        "elevation": 137,
+        "reactions": 232,
+        "flexibility": 213,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
-        "leadership": 156,
-        "flair": 61,
-        "determination": 175,
-        "aggression": 99,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 156
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 213,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 137,
+        "bravery": 213,
+        "stability": 175,
+        "concentration": 213,
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 7,
-        "offTheBall": 7,
-        "anticipation": 175,
-        "vision": 99,
-        "decisions": 156,
-        "communication": 175,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 232,
+        "marking": 61,
+        "offTheBall": 42,
+        "anticipation": 213,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 250,
         "shotStopping": 250,
         "handling": 232,
         "parrying": 232,
-        "aerialCommand": 194,
+        "aerialCommand": 213,
         "oneOnOnes": 232,
         "gkPositioning": 250,
-        "distribution": 137,
-        "sweeping": 137,
+        "distribution": 156,
+        "sweeping": 156,
         "penaltySaving": 213
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 99,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "naturalFitness": 175,
+        "professionalism": 194,
+        "versatility": 80,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
         "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 194,
+        "ambition": 213,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -113,5 +113,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q721572" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ZOE" }
+  }
 }

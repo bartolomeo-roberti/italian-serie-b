@@ -4,12 +4,15 @@
   "died": "1997",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "fc-valdagno", "from": 1951, "to": 1952 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3764601" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CKA" }
+  }
 }

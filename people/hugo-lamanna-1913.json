@@ -4,7 +4,7 @@
   "died": "1991",
   "nationality": "ARG",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "2-3-5",
     "spells": [
       { "team": "como-1907", "from": 1953, "to": 1960 },
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3787494" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HLM" }
+  }
 }

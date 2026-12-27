@@ -4,7 +4,7 @@
   "died": "1977",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "formation": "2-3-5",
     "spells": [
       { "team": "associazione-calcio-riunite-messina-1947", "from": 1954, "to": 1956 },
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q988107" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BAP" }
+  }
 }

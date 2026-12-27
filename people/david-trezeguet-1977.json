@@ -31,44 +31,44 @@
     "mainClub": "juventus-1897",
     "attributes": {
       "technical": {
-        "ballControl": 213,
-        "dribbling": 156,
+        "ballControl": 194,
+        "dribbling": 175,
         "finishing": 250,
-        "longShots": 194,
+        "longShots": 213,
         "shortPassing": 175,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 137,
         "heading": 232,
-        "tackling": 80,
+        "tackling": 99,
         "sliding": 80
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 194,
         "balance": 194,
-        "strength": 194,
+        "strength": 213,
         "stamina": 175,
-        "elevation": 232,
+        "elevation": 213,
         "reactions": 232,
         "flexibility": 175,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 232,
-        "workRate": 118,
+        "workRate": 175,
         "leadership": 175,
         "flair": 175,
         "determination": 213,
-        "aggression": 137,
+        "aggression": 175,
         "bravery": 194,
         "stability": 194,
-        "concentration": 194,
+        "concentration": 213,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 232,
-        "marking": 80,
+        "marking": 99,
         "offTheBall": 232,
         "anticipation": 232,
         "vision": 175,
@@ -94,7 +94,7 @@
         "naturalFitness": 194,
         "professionalism": 213,
         "versatility": 137,
-        "adaptability": 175,
+        "adaptability": 194,
         "injuryResistance": 175,
         "sportsmanship": 194,
         "roleLearning": 175,
@@ -129,5 +129,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q183967" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TZG" }
+  }
 }

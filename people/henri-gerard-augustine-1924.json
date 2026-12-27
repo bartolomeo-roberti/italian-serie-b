@@ -4,12 +4,15 @@
   "died": "2014",
   "nationality": "FRA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "como-1907", "from": 1962, "to": 1963 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q20306547" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HAU" }
+  }
 }

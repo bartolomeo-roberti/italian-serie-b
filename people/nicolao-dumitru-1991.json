@@ -11,57 +11,57 @@
       { "position": "CAM", "level": 2 }
     ],
     "foot": "right",
-    "stature": 118,
+    "stature": 156,
     "primeYear": 2015,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 194,
-        "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 99,
+        "finishing": 156,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 118,
         "crossing": 156,
-        "heading": 80,
+        "heading": 99,
         "tackling": 61,
-        "sliding": 61
+        "sliding": 42
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 213,
         "balance": 156,
-        "strength": 80,
+        "strength": 118,
         "stamina": 156,
-        "elevation": 80,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 156,
         "robustness": 118
       },
       "mental": {
-        "composure": 118,
-        "workRate": 137,
-        "leadership": 80,
-        "flair": 194,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 99,
+        "flair": 175,
         "determination": 137,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 99,
         "stability": 118,
-        "concentration": 99,
+        "concentration": 118,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 42,
         "offTheBall": 175,
         "anticipation": 137,
         "vision": 118,
         "decisions": 118,
         "communication": 99,
-        "gameReading": 99,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -83,9 +83,9 @@
         "injuryResistance": 118,
         "sportsmanship": 118,
         "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 137,
-        "bigGameTemperament": 99
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -116,5 +116,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q965220" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DUU" }
+  }
 }

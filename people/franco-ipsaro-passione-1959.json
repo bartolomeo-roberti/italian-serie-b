@@ -7,52 +7,52 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1985,
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 80,
-        "finishing": 61,
+        "ballControl": 118,
+        "dribbling": 99,
+        "finishing": 80,
         "longShots": 99,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 118,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 175,
         "stamina": 175,
         "elevation": 175,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 175
+        "flexibility": 137,
+        "robustness": 194
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
+        "composure": 156,
+        "workRate": 194,
         "leadership": 156,
-        "flair": 80,
-        "determination": 194,
+        "flair": 99,
+        "determination": 175,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
         "concentration": 213,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 213,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 99,
+        "vision": 118,
         "decisions": 156,
         "communication": 175,
         "gameReading": 175,
@@ -76,12 +76,12 @@
         "professionalism": 175,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 175,
+        "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -99,5 +99,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3751365" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FNP" }
+  }
 }

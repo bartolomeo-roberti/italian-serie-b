@@ -7,7 +7,7 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 80,
+    "stature": 137,
     "primeYear": 1977,
     "mainClub": "palermo-1900",
     "attributes": {
@@ -19,69 +19,69 @@
         "shortPassing": 42,
         "longPassing": 61,
         "crossing": 7,
-        "heading": 23,
+        "heading": 42,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 156,
-        "balance": 137,
-        "strength": 137,
-        "stamina": 118,
-        "elevation": 156,
-        "reactions": 213,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 137,
+        "balance": 118,
+        "strength": 118,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 194,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 118,
-        "leadership": 80,
-        "flair": 42,
+        "composure": 137,
+        "workRate": 137,
+        "leadership": 118,
+        "flair": 61,
         "determination": 137,
-        "aggression": 80,
+        "aggression": 118,
         "bravery": 156,
-        "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 175,
         "marking": 7,
         "offTheBall": 23,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 61,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 118,
+        "decisions": 137,
+        "communication": 156,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 80
+        "gameManagement": 118
       },
       "goalkeeping": {
-        "reflexes": 137,
-        "shotStopping": 137,
-        "handling": 118,
-        "parrying": 118,
-        "aerialCommand": 80,
-        "oneOnOnes": 99,
-        "gkPositioning": 80,
-        "distribution": 7,
-        "sweeping": 7,
-        "penaltySaving": 80
+        "reflexes": 213,
+        "shotStopping": 213,
+        "handling": 175,
+        "parrying": 194,
+        "aerialCommand": 175,
+        "oneOnOnes": 175,
+        "gkPositioning": 194,
+        "distribution": 80,
+        "sweeping": 61,
+        "penaltySaving": 156
       },
       "intangibles": {
-        "naturalFitness": 118,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 80,
-        "adaptability": 99,
+        "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 99,
+        "consistency": 137,
         "ambition": 118,
-        "bigGameTemperament": 99
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1319669" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BEV" }
+  }
 }

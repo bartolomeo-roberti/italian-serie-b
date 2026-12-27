@@ -4,7 +4,7 @@
   "died": "2018",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "ac-cesena", "from": 1969, "to": 1970 },
       { "team": "bologna-1909", "from": 1982, "to": 1983 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1613318" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CVK" }
+  }
 }

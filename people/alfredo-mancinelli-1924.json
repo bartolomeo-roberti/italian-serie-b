@@ -4,12 +4,15 @@
   "died": "2005",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "potenza-calcio", "from": 1966, "to": 1968 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3611431" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MJC" }
+  }
 }

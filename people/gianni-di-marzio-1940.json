@@ -4,7 +4,7 @@
   "died": "2022",
   "nationality": "ITA",
   "coach": {
-    "stature": 156,
+    "stature": 175,
     "formation": "4-3-3",
     "otherFormations": ["4-4-2"],
     "spells": [
@@ -21,5 +21,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3763498" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DMZ" }
+  }
 }

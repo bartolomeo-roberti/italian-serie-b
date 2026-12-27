@@ -7,81 +7,81 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 118,
+    "stature": 156,
     "primeYear": 2007,
     "mainClub": "torino",
     "attributes": {
       "technical": {
         "ballControl": 23,
-        "dribbling": 7,
-        "finishing": 7,
-        "longShots": 7,
+        "dribbling": 23,
+        "finishing": 23,
+        "longShots": 23,
         "shortPassing": 42,
-        "longPassing": 61,
-        "crossing": 7,
-        "heading": 23,
-        "tackling": 7,
-        "sliding": 7
+        "longPassing": 80,
+        "crossing": 23,
+        "heading": 61,
+        "tackling": 23,
+        "sliding": 23
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 175,
-        "balance": 156,
-        "strength": 156,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 194,
+        "balance": 175,
+        "strength": 137,
         "stamina": 137,
-        "elevation": 156,
+        "elevation": 118,
         "reactions": 194,
         "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 156,
-        "workRate": 137,
+        "composure": 175,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 61,
+        "flair": 80,
         "determination": 156,
-        "aggression": 99,
-        "bravery": 156,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 23,
-        "offTheBall": 23,
-        "anticipation": 156,
+        "positioning": 194,
+        "marking": 42,
+        "offTheBall": 61,
+        "anticipation": 175,
         "vision": 99,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 213,
         "shotStopping": 213,
         "handling": 194,
         "parrying": 194,
-        "aerialCommand": 156,
+        "aerialCommand": 175,
         "oneOnOnes": 175,
-        "gkPositioning": 156,
-        "distribution": 137,
-        "sweeping": 118,
+        "gkPositioning": 194,
+        "distribution": 175,
+        "sweeping": 175,
         "penaltySaving": 175
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 61,
         "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 118,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3703586" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DVM" }
+  }
 }

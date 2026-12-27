@@ -4,7 +4,7 @@
   "died": "1989",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "spells": [
       { "team": "catania-1908", "from": 1967, "to": 1968 },
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3840233" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VLH" }
+  }
 }

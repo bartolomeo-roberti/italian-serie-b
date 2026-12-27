@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "RFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1954,
     "mainClub": "ac-monza-1912",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 213,
+        "ballControl": 194,
+        "dribbling": 232,
         "finishing": 213,
-        "longShots": 156,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "longShots": 175,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 175,
-        "heading": 118,
-        "tackling": 42,
+        "heading": 175,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 175,
-        "strength": 137,
-        "stamina": 156,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
+        "balance": 194,
+        "strength": 175,
+        "stamina": 175,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 137,
-        "leadership": 118,
+        "composure": 194,
+        "workRate": 175,
+        "leadership": 137,
         "flair": 194,
-        "determination": 156,
-        "aggression": 99,
-        "bravery": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 23,
+        "positioning": 194,
+        "marking": 80,
         "offTheBall": 213,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 118,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "anticipation": 194,
+        "vision": 156,
+        "decisions": 175,
+        "communication": 137,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 156,
+        "naturalFitness": 175,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 175,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -104,5 +104,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1486087" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LRG" }
+  }
 }

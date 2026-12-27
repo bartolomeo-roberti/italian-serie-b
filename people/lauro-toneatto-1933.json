@@ -4,7 +4,7 @@
   "died": "2010",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "4-3-3",
     "spells": [
       { "team": "ssc-bari-1908", "from": 1967, "to": 1969 },
@@ -22,5 +22,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3219684" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TNA" }
+  }
 }

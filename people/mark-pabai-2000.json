@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 42,
+    "stature": 137,
     "primeYear": 2021,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
-        "ballControl": 80,
+        "ballControl": 99,
         "dribbling": 99,
         "finishing": 42,
         "longShots": 42,
-        "shortPassing": 80,
-        "longPassing": 61,
-        "crossing": 80,
-        "heading": 80,
+        "shortPassing": 99,
+        "longPassing": 80,
+        "crossing": 42,
+        "heading": 99,
         "tackling": 99,
-        "sliding": 99
+        "sliding": 61
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 213,
         "balance": 137,
-        "strength": 118,
-        "stamina": 137,
-        "elevation": 118,
-        "reactions": 118,
-        "flexibility": 137,
-        "robustness": 118
+        "strength": 175,
+        "stamina": 118,
+        "elevation": 137,
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 137
       },
       "mental": {
-        "composure": 80,
+        "composure": 118,
         "workRate": 137,
-        "leadership": 61,
+        "leadership": 99,
         "flair": 80,
-        "determination": 118,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 99,
-        "concentration": 80,
-        "thinkingSpeed": 99
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 99,
+        "positioning": 156,
+        "marking": 156,
         "offTheBall": 80,
-        "anticipation": 99,
-        "vision": 61,
-        "decisions": 80,
-        "communication": 80,
-        "gameReading": 80,
+        "anticipation": 137,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 118,
         "tacticalDiscipline": 99,
-        "gameManagement": 61
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
+        "naturalFitness": 118,
+        "professionalism": 99,
+        "versatility": 80,
+        "adaptability": 99,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
         "roleLearning": 99,
-        "consistency": 61,
+        "consistency": 118,
         "ambition": 118,
-        "bigGameTemperament": 61
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -90,5 +90,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q62075563" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RKP" }
+  }
 }

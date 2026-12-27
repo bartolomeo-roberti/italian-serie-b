@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1996,
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 99,
+        "ballControl": 194,
+        "dribbling": 156,
         "finishing": 213,
-        "longShots": 137,
-        "shortPassing": 118,
-        "longPassing": 80,
-        "crossing": 80,
-        "heading": 194,
-        "tackling": 61,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
-        "balance": 156,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 175,
         "strength": 194,
-        "stamina": 156,
+        "stamina": 175,
         "elevation": 175,
-        "reactions": 194,
-        "flexibility": 118,
-        "robustness": 175
+        "reactions": 213,
+        "flexibility": 156,
+        "robustness": 194
       },
       "mental": {
-        "composure": 194,
-        "workRate": 137,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 156,
+        "composure": 213,
+        "workRate": 175,
+        "leadership": 156,
+        "flair": 156,
+        "determination": 175,
+        "aggression": 175,
         "bravery": 175,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "stability": 175,
+        "concentration": 175,
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 213,
-        "marking": 61,
+        "marking": 99,
         "offTheBall": 213,
         "anticipation": 194,
-        "vision": 118,
-        "decisions": 156,
+        "vision": 156,
+        "decisions": 175,
         "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 118,
-        "adaptability": 137,
+        "naturalFitness": 175,
+        "professionalism": 175,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 194,
+        "ambition": 175,
+        "bigGameTemperament": 175
       }
     },
     "career": [
@@ -105,12 +105,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "bologna-1909", "from": 2006, "to": 2007 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1610772" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "UAC" }
+  }
 }

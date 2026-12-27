@@ -4,7 +4,7 @@
   "died": "2012",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "formation": "2-3-5",
     "otherFormations": ["3-2-2-3"],
     "spells": [
@@ -18,5 +18,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1460270" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LBZ" }
+  }
 }

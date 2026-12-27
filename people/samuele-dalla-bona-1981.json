@@ -7,50 +7,50 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2002,
     "mainClub": "ssc-napoli-1926",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
+        "ballControl": 213,
+        "dribbling": 213,
         "finishing": 156,
-        "longShots": 213,
-        "shortPassing": 213,
+        "longShots": 175,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 99,
+        "heading": 118,
+        "tackling": 118,
         "sliding": 99
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 118,
-        "agility": 156,
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
         "balance": 156,
         "strength": 137,
-        "stamina": 137,
-        "elevation": 99,
+        "stamina": 118,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 118,
         "leadership": 118,
         "flair": 194,
-        "determination": 156,
+        "determination": 137,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 99,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
-        "offTheBall": 156,
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 175,
         "anticipation": 137,
         "vision": 194,
         "decisions": 156,
@@ -72,12 +72,12 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 118,
+        "professionalism": 118,
         "versatility": 156,
         "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
         "roleLearning": 137,
         "consistency": 118,
         "ambition": 156,
@@ -111,5 +111,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q966590" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BNA" }
+  }
 }

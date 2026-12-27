@@ -4,12 +4,15 @@
   "died": "2019",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "sorrento-calcio-1945-1945", "from": 1971, "to": 1972 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3876173" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NID" }
+  }
 }

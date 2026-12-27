@@ -7,29 +7,29 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2012,
     "mainClub": "u-c-albinoleffe-1998",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 175,
-        "longShots": 80,
-        "shortPassing": 99,
-        "longPassing": 80,
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 194,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
         "crossing": 80,
         "heading": 175,
         "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 137,
         "strength": 156,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 137,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 99,
         "flair": 80,
-        "determination": 213,
-        "aggression": 137,
-        "bravery": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 137,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
-        "offTheBall": 194,
+        "marking": 61,
+        "offTheBall": 175,
         "anticipation": 156,
-        "vision": 80,
+        "vision": 99,
         "decisions": 118,
         "communication": 99,
-        "gameReading": 99,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -76,10 +76,10 @@
         "professionalism": 156,
         "versatility": 99,
         "adaptability": 118,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 137,
         "bigGameTemperament": 118
       }
@@ -115,5 +115,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3876207" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NFR" }
+  }
 }

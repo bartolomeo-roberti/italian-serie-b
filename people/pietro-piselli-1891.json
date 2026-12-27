@@ -4,7 +4,7 @@
   "died": "1960",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "u-s-salernitana-1919-1919", "from": 1948, "to": 1950 },
       { "team": "ssc-bari-1908", "from": 1950, "to": 1951 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3904171" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ETP" }
+  }
 }

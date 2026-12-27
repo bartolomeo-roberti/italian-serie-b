@@ -4,7 +4,7 @@
   "died": "2001",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "venezia-1907", "from": 1950, "to": 1951 },
       { "team": "asd-vigor-trani-calcio-1928", "from": 1964, "to": 1966 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q986414" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AIJ" }
+  }
 }

@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1994,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
-        "ballControl": 80,
-        "dribbling": 61,
-        "finishing": 23,
-        "longShots": 42,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 80,
-        "heading": 194,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 175,
         "tackling": 213,
         "sliding": 194
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 80,
-        "agility": 80,
+        "pace": 137,
+        "acceleration": 118,
+        "agility": 99,
         "balance": 137,
         "strength": 175,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 99,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 194
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 194,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
         "concentration": 194,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 213,
-        "marking": 213,
-        "offTheBall": 61,
+        "marking": 194,
+        "offTheBall": 99,
         "anticipation": 175,
-        "vision": 80,
-        "decisions": 137,
+        "vision": 99,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 137,
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1873460" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RPG" }
+  }
 }

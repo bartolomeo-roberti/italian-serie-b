@@ -3,7 +3,7 @@
   "born": "1961",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "3-5-2",
     "otherFormations": ["4-4-2"],
     "spells": [
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3874477" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NSZ" }
+  }
 }

@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2018,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 118,
-        "longShots": 213,
-        "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 99,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 156,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 194,
+        "crossing": 118,
         "heading": 194,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
-        "balance": 156,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
+        "balance": 175,
         "strength": 213,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 175,
-        "reactions": 156,
-        "flexibility": 118,
-        "robustness": 175
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 194
       },
       "mental": {
-        "composure": 137,
+        "composure": 175,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 118,
+        "leadership": 156,
+        "flair": 156,
         "determination": 175,
-        "aggression": 194,
+        "aggression": 175,
         "bravery": 175,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "stability": 156,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 194,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 137,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 156,
-        "bigGameTemperament": 137
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -102,5 +102,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16070331" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JMI" }
+  }
 }

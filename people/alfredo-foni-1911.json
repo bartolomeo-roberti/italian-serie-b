@@ -4,7 +4,7 @@
   "died": "1985",
   "nationality": "ITA",
   "coach": {
-    "stature": 232,
+    "stature": 213,
     "formation": "4-4-2",
     "otherFormations": ["3-2-2-3"],
     "spells": [
@@ -13,5 +13,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q469096" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FON" }
+  }
 }

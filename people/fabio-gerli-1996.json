@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2023,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 137,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 156,
-        "heading": 80,
-        "tackling": 156,
-        "sliding": 137
+        "ballControl": 232,
+        "dribbling": 213,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 250,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 137,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 156,
-        "balance": 175,
-        "strength": 137,
-        "stamina": 194,
-        "elevation": 118,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 213,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 213,
+        "elevation": 175,
+        "reactions": 232,
+        "flexibility": 232,
+        "robustness": 194
       },
       "mental": {
-        "composure": 194,
-        "workRate": 194,
-        "leadership": 175,
-        "flair": 156,
-        "determination": 175,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 194
+        "composure": 250,
+        "workRate": 213,
+        "leadership": 213,
+        "flair": 194,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 250
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 137,
-        "offTheBall": 156,
-        "anticipation": 175,
-        "vision": 213,
-        "decisions": 213,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "positioning": 213,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 213,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 213,
+        "gameReading": 250,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 175,
-        "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "naturalFitness": 213,
+        "professionalism": 250,
+        "versatility": 194,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 232,
+        "roleLearning": 250,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -101,5 +101,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q28363845" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FGR" }
+  }
 }

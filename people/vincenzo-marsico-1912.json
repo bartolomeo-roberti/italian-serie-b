@@ -4,12 +4,15 @@
   "died": "2003",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "asd-vigor-trani-calcio-1928", "from": 1964, "to": 1965 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q4013384" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MKU" }
+  }
 }

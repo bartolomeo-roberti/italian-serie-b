@@ -21,52 +21,52 @@
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 232,
-        "dribbling": 213,
-        "finishing": 194,
-        "longShots": 213,
-        "shortPassing": 232,
+        "ballControl": 250,
+        "dribbling": 232,
+        "finishing": 213,
+        "longShots": 232,
+        "shortPassing": 250,
         "longPassing": 232,
-        "crossing": 194,
-        "heading": 99,
-        "tackling": 61,
-        "sliding": 61
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
-        "agility": 194,
-        "balance": 194,
-        "strength": 118,
-        "stamina": 156,
-        "elevation": 99,
-        "reactions": 194,
-        "flexibility": 137,
-        "robustness": 156
+        "pace": 194,
+        "acceleration": 213,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 194,
+        "robustness": 194
       },
       "mental": {
-        "composure": 232,
-        "workRate": 118,
+        "composure": 250,
+        "workRate": 175,
         "leadership": 232,
-        "flair": 232,
-        "determination": 194,
-        "aggression": 99,
-        "bravery": 137,
-        "stability": 194,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "flair": 250,
+        "determination": 232,
+        "aggression": 137,
+        "bravery": 194,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 42,
-        "offTheBall": 175,
-        "anticipation": 194,
-        "vision": 232,
-        "decisions": 232,
-        "communication": 213,
-        "gameReading": 213,
-        "tacticalDiscipline": 175,
-        "gameManagement": 213
+        "positioning": 213,
+        "marking": 118,
+        "offTheBall": 213,
+        "anticipation": 232,
+        "vision": 250,
+        "decisions": 250,
+        "communication": 232,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 232
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -81,16 +81,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 194,
-        "versatility": 156,
-        "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 194,
-        "consistency": 194,
-        "ambition": 194,
-        "bigGameTemperament": 213
+        "naturalFitness": 194,
+        "professionalism": 232,
+        "versatility": 194,
+        "adaptability": 232,
+        "injuryResistance": 194,
+        "sportsmanship": 213,
+        "roleLearning": 232,
+        "consistency": 232,
+        "ambition": 232,
+        "bigGameTemperament": 232
       }
     },
     "career": [
@@ -115,7 +115,7 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "spells": [
       { "team": "gallipoli-calcio", "from": 2009, "to": 2010 },
@@ -124,5 +124,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q445694" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GNI" }
+  }
 }

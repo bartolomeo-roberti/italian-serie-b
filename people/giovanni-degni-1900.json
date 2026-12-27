@@ -4,12 +4,15 @@
   "died": "1975",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "ssc-ancona-1905", "from": 1950, "to": 1951 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3767115" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DGW" }
+  }
 }

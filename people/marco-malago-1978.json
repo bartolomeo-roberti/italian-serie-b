@@ -7,53 +7,53 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2002,
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 80,
-        "finishing": 80,
+        "ballControl": 137,
+        "dribbling": 99,
+        "finishing": 99,
         "longShots": 80,
-        "shortPassing": 137,
+        "shortPassing": 156,
         "longPassing": 137,
         "crossing": 80,
-        "heading": 213,
+        "heading": 194,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 80,
-        "acceleration": 80,
-        "agility": 99,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
-        "strength": 213,
+        "strength": 232,
         "stamina": 156,
-        "elevation": 194,
+        "elevation": 175,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 61,
-        "determination": 194,
-        "aggression": 175,
+        "flair": 80,
+        "determination": 175,
+        "aggression": 156,
         "bravery": 213,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 99,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 118,
-        "decisions": 137,
+        "vision": 137,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 175,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -108,5 +108,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2520564" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MLG" }
+  }
 }

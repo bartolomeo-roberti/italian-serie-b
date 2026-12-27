@@ -11,57 +11,57 @@
       { "position": "CAM", "level": 2 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2004,
     "mainClub": "as-reggina-1914-1914",
     "attributes": {
       "technical": {
-        "ballControl": 156,
+        "ballControl": 175,
         "dribbling": 175,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 175,
-        "heading": 80,
-        "tackling": 99,
-        "sliding": 99
+        "heading": 99,
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
         "agility": 156,
         "balance": 137,
-        "strength": 99,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 80,
+        "elevation": 118,
         "reactions": 137,
-        "flexibility": 118,
-        "robustness": 118
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 156,
         "leadership": 118,
-        "flair": 175,
+        "flair": 156,
         "determination": 137,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
+        "stability": 137,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
+        "positioning": 156,
+        "marking": 118,
         "offTheBall": 156,
         "anticipation": 137,
         "vision": 137,
-        "decisions": 118,
+        "decisions": 137,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -83,9 +83,9 @@
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 118,
+        "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -112,5 +112,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2262270" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "UCV" }
+  }
 }

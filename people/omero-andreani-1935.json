@@ -4,7 +4,7 @@
   "died": "2022",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "ternana-calcio-1925", "from": 1975, "to": 1977 },
       { "team": "ternana-calcio-1925", "from": 1979, "to": 1980 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16488046" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODE" }
+  }
 }

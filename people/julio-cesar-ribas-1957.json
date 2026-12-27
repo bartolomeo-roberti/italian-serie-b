@@ -3,7 +3,7 @@
   "born": "1957",
   "nationality": "URU",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "formation": "4-4-2",
     "spells": [
       { "team": "venezia-1907", "from": 2004, "to": 2005 }
@@ -11,5 +11,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2302873" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "JRB" }
+  }
 }

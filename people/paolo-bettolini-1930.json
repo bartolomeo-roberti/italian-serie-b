@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1953,
     "mainClub": "ac-legnano-1913",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 213,
+        "ballControl": 175,
+        "dribbling": 156,
+        "finishing": 194,
         "longShots": 156,
-        "shortPassing": 118,
-        "longPassing": 80,
+        "shortPassing": 137,
+        "longPassing": 99,
         "crossing": 99,
-        "heading": 213,
-        "tackling": 42,
+        "heading": 194,
+        "tackling": 61,
         "sliding": 61
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 137,
+        "balance": 156,
         "strength": 156,
         "stamina": 137,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 118,
         "flair": 118,
         "determination": 156,
-        "aggression": 99,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 42,
-        "offTheBall": 213,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 137,
         "decisions": 137,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,13 +75,13 @@
         "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 99,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 118,
-        "consistency": 137,
+        "roleLearning": 137,
+        "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -97,5 +97,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1409256" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "PTO" }
+  }
 }

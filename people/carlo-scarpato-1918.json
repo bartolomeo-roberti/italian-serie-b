@@ -12,57 +12,57 @@
       { "position": "LDF", "level": 2 }
     ],
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1948,
     "mainClub": "lucchese-1905-1905",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 99,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 175,
+        "longShots": 156,
+        "shortPassing": 156,
+        "longPassing": 137,
         "crossing": 156,
-        "heading": 99,
+        "heading": 156,
         "tackling": 80,
-        "sliding": 80
+        "sliding": 61
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
-        "balance": 137,
-        "strength": 118,
-        "stamina": 213,
-        "elevation": 118,
-        "reactions": 137,
-        "flexibility": 118,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 194,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 137,
         "robustness": 156
       },
       "mental": {
-        "composure": 118,
-        "workRate": 213,
+        "composure": 156,
+        "workRate": 194,
         "leadership": 118,
-        "flair": 137,
-        "determination": 213,
-        "aggression": 118,
+        "flair": 156,
+        "determination": 194,
+        "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 118,
-        "thinkingSpeed": 137
+        "concentration": 156,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 118,
+        "positioning": 156,
         "marking": 80,
-        "offTheBall": 137,
-        "anticipation": 118,
-        "vision": 118,
-        "decisions": 118,
+        "offTheBall": 156,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
         "communication": 118,
-        "gameReading": 118,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
-        "gameManagement": 99
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -83,10 +83,10 @@
         "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -109,12 +109,15 @@
     ]
   },
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "lucchese-1905-1905", "from": 1952, "to": 1953 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3659845" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CSP" }
+  }
 }

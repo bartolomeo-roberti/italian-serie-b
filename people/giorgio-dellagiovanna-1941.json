@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1970,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 61,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 118,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 99,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 137,
         "crossing": 118,
-        "heading": 175,
-        "tackling": 213,
-        "sliding": 194
+        "heading": 213,
+        "tackling": 232,
+        "sliding": 213
       },
       "physical": {
         "pace": 137,
-        "acceleration": 137,
+        "acceleration": 156,
         "agility": 137,
-        "balance": 156,
-        "strength": 175,
-        "stamina": 194,
-        "elevation": 156,
-        "reactions": 156,
-        "flexibility": 137,
-        "robustness": 156
+        "balance": 194,
+        "strength": 213,
+        "stamina": 175,
+        "elevation": 194,
+        "reactions": 194,
+        "flexibility": 156,
+        "robustness": 194
       },
       "mental": {
-        "composure": 156,
+        "composure": 194,
         "workRate": 194,
-        "leadership": 137,
+        "leadership": 175,
         "flair": 118,
-        "determination": 175,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 213,
-        "thinkingSpeed": 156
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 232,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 213,
-        "offTheBall": 118,
-        "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "positioning": 232,
+        "marking": 232,
+        "offTheBall": 137,
+        "anticipation": 232,
+        "vision": 156,
+        "decisions": 213,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 213,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "adaptability": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 175,
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -104,5 +104,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3765425" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DOV" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "2023",
   "nationality": "ITA",
   "coach": {
-    "stature": 194,
+    "stature": 213,
     "formation": "3-5-2",
     "otherFormations": ["4-4-2"],
     "spells": [
@@ -16,5 +16,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1042327" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MAZ" }
+  }
 }

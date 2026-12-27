@@ -3,7 +3,7 @@
   "born": "1949",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "spells": [
       { "team": "fidelis-andria-2018-1920", "from": 1995, "to": 1996 },
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3769433" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "OZG" }
+  }
 }

@@ -7,57 +7,57 @@
     "role": "forward",
     "mainPosition": "CFW",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 1983,
     "mainClub": "varese-calcio-1910",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 175,
-        "finishing": 213,
-        "longShots": 175,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 80,
-        "sliding": 118
+        "ballControl": 232,
+        "dribbling": 232,
+        "finishing": 250,
+        "longShots": 232,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 194,
+        "heading": 156,
+        "tackling": 118,
+        "sliding": 175
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 175,
-        "strength": 156,
-        "stamina": 156,
-        "elevation": 137,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 156
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 232,
+        "strength": 175,
+        "stamina": 194,
+        "elevation": 156,
+        "reactions": 232,
+        "flexibility": 213,
+        "robustness": 194
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
-        "flair": 175,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 175
+        "composure": 194,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 213,
-        "vision": 156,
-        "decisions": 175,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "positioning": 232,
+        "marking": 118,
+        "offTheBall": 250,
+        "anticipation": 250,
+        "vision": 213,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 194,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
+        "injuryResistance": 194,
+        "sportsmanship": 175,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 194,
+        "bigGameTemperament": 232
       }
     },
     "career": [
@@ -101,7 +101,7 @@
     ]
   },
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "3-4-3",
     "spells": [
       { "team": "asd-nocerina-1910", "from": 2011, "to": 2012 },
@@ -110,5 +110,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q986805" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "AUT" }
+  }
 }

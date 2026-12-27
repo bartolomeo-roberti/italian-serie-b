@@ -4,12 +4,15 @@
   "died": "1999",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 61,
     "spells": [
       { "team": "taranto-sport-1927", "from": 1979, "to": 1980 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16268235" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CJI" }
+  }
 }

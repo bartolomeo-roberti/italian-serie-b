@@ -7,12 +7,12 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1952,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
-        "ballControl": 23,
+        "ballControl": 7,
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
@@ -24,63 +24,63 @@
         "sliding": 7
       },
       "physical": {
-        "pace": 61,
+        "pace": 42,
         "acceleration": 80,
-        "agility": 156,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 118,
-        "elevation": 156,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 156
+        "agility": 118,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 61,
+        "elevation": 80,
+        "reactions": 156,
+        "flexibility": 137,
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 137,
         "leadership": 137,
         "flair": 23,
-        "determination": 156,
-        "aggression": 80,
-        "bravery": 175,
-        "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 118
+        "determination": 137,
+        "aggression": 99,
+        "bravery": 156,
+        "stability": 118,
+        "concentration": 61,
+        "thinkingSpeed": 42
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 7,
         "offTheBall": 7,
-        "anticipation": 156,
-        "vision": 61,
-        "decisions": 118,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "anticipation": 137,
+        "vision": 23,
+        "decisions": 42,
+        "communication": 118,
+        "gameReading": 118,
+        "tacticalDiscipline": 42,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 232,
         "shotStopping": 232,
         "handling": 194,
         "parrying": 213,
-        "aerialCommand": 175,
+        "aerialCommand": 194,
         "oneOnOnes": 194,
-        "gkPositioning": 175,
-        "distribution": 61,
-        "sweeping": 42,
+        "gkPositioning": 194,
+        "distribution": 42,
+        "sweeping": 23,
         "penaltySaving": 194
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 61,
-        "adaptability": 118,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 118,
+        "naturalFitness": 118,
+        "professionalism": 118,
+        "versatility": 42,
+        "adaptability": 80,
+        "injuryResistance": 137,
+        "sportsmanship": 99,
+        "roleLearning": 80,
         "consistency": 137,
-        "ambition": 118,
+        "ambition": 80,
         "bigGameTemperament": 137
       }
     },
@@ -103,5 +103,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3837100" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VUT" }
+  }
 }

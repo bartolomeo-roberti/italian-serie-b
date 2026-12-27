@@ -4,12 +4,15 @@
   "died": "2024",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "spells": [
       { "team": "palermo-1900", "from": 1976, "to": 1977 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16268434" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GSX" }
+  }
 }

@@ -3,7 +3,7 @@
   "born": "1940",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 175,
     "formation": "4-5-1",
     "otherFormations": ["4-3-3", "4-4-2"],
     "spells": [
@@ -20,5 +20,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3605703" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BFF" }
+  }
 }

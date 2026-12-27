@@ -7,56 +7,56 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2020,
     "mainClub": "cosenza-calcio-1914",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 213,
-        "longPassing": 156,
-        "crossing": 118,
+        "ballControl": 194,
+        "dribbling": 156,
+        "finishing": 118,
+        "longShots": 156,
+        "shortPassing": 250,
+        "longPassing": 175,
+        "crossing": 137,
         "heading": 118,
-        "tackling": 156,
-        "sliding": 137
+        "tackling": 137,
+        "sliding": 99
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 137,
+        "pace": 175,
+        "acceleration": 156,
+        "agility": 175,
         "balance": 156,
-        "strength": 137,
+        "strength": 156,
         "stamina": 194,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 194,
         "leadership": 137,
-        "flair": 99,
-        "determination": 175,
+        "flair": 156,
+        "determination": 156,
         "aggression": 137,
-        "bravery": 156,
+        "bravery": 137,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 194,
         "marking": 137,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 156,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 194,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 156,
-        "tacticalDiscipline": 213,
+        "communication": 137,
+        "gameReading": 137,
+        "tacticalDiscipline": 232,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -76,12 +76,12 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -100,5 +100,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q26053813" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LPA" }
+  }
 }

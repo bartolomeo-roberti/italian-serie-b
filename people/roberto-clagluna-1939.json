@@ -4,7 +4,7 @@
   "died": "2003",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "4-4-2",
     "spells": [
       { "team": "lazio-1900", "from": 1981, "to": 1983 },
@@ -18,5 +18,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3938702" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CUQ" }
+  }
 }

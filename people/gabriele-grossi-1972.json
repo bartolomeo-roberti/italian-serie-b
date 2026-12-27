@@ -7,19 +7,19 @@
     "role": "defender",
     "mainPosition": "RDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1992,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 156,
-        "heading": 156,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 99,
+        "shortPassing": 156,
+        "longPassing": 156,
+        "crossing": 137,
+        "heading": 194,
         "tackling": 213,
         "sliding": 194
       },
@@ -27,37 +27,37 @@
         "pace": 156,
         "acceleration": 156,
         "agility": 137,
-        "balance": 156,
-        "strength": 175,
+        "balance": 175,
+        "strength": 194,
         "stamina": 175,
-        "elevation": 156,
-        "reactions": 156,
+        "elevation": 175,
+        "reactions": 175,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
-        "composure": 156,
-        "workRate": 175,
-        "leadership": 137,
+        "composure": 175,
+        "workRate": 194,
+        "leadership": 156,
         "flair": 118,
         "determination": 175,
         "aggression": 175,
         "bravery": 175,
-        "stability": 156,
+        "stability": 175,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 213,
         "marking": 213,
-        "offTheBall": 118,
+        "offTheBall": 137,
         "anticipation": 175,
-        "vision": 118,
-        "decisions": 156,
+        "vision": 137,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -79,9 +79,9 @@
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -105,5 +105,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3756612" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GRJ" }
+  }
 }

@@ -4,12 +4,15 @@
   "died": "2008",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 99,
     "spells": [
       { "team": "rimini-fc-1912", "from": 1978, "to": 1979 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16559847" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "BCY" }
+  }
 }

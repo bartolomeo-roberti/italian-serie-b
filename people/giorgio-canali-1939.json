@@ -3,12 +3,15 @@
   "born": "1939",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "spells": [
       { "team": "u-c-sampdoria-1946", "from": 1977, "to": 1979 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16559521" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CFY" }
+  }
 }

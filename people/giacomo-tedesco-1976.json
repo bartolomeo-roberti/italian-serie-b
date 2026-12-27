@@ -7,40 +7,40 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2001,
     "mainClub": "u-s-salernitana-1919-1919",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 99,
-        "longShots": 118,
+        "dribbling": 156,
+        "finishing": 137,
+        "longShots": 156,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 137,
-        "heading": 99,
+        "heading": 118,
         "tackling": 156,
         "sliding": 156
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 156,
-        "stamina": 194,
-        "elevation": 99,
+        "stamina": 175,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 99,
-        "determination": 156,
+        "flair": 118,
+        "determination": 137,
         "aggression": 156,
         "bravery": 156,
         "stability": 137,
@@ -48,12 +48,12 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 137,
-        "offTheBall": 137,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
+        "vision": 156,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
@@ -112,5 +112,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1522184" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TDE" }
+  }
 }

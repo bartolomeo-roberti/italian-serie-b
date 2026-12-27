@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "CDF",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1989,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 61,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 118,
-        "longPassing": 118,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 61,
+        "longShots": 61,
+        "shortPassing": 137,
+        "longPassing": 137,
         "crossing": 61,
-        "heading": 175,
-        "tackling": 194,
+        "heading": 156,
+        "tackling": 175,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 99,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 118,
         "balance": 137,
         "strength": 175,
         "stamina": 156,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 156,
-        "flexibility": 118,
-        "robustness": 156
+        "flexibility": 137,
+        "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 213,
+        "composure": 156,
+        "workRate": 232,
         "leadership": 137,
-        "flair": 61,
+        "flair": 80,
         "determination": 213,
         "aggression": 175,
         "bravery": 194,
         "stability": 156,
         "concentration": 194,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 80,
+        "offTheBall": 118,
         "anticipation": 175,
-        "vision": 80,
-        "decisions": 137,
+        "vision": 99,
+        "decisions": 156,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 118
+        "tacticalDiscipline": 194,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -81,7 +81,7 @@
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -97,5 +97,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3934567" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "PQT" }
+  }
 }

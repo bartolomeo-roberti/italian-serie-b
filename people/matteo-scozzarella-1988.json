@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 156,
+    "stature": 194,
     "primeYear": 2018,
     "mainClub": "fc-trapani-1905-1905",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 156,
-        "finishing": 118,
+        "ballControl": 213,
+        "dribbling": 194,
+        "finishing": 156,
         "longShots": 194,
         "shortPassing": 213,
-        "longPassing": 213,
-        "crossing": 156,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 118
+        "longPassing": 232,
+        "crossing": 175,
+        "heading": 137,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 156,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 194,
         "balance": 156,
-        "strength": 99,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 99,
+        "elevation": 118,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
-        "composure": 175,
-        "workRate": 156,
+        "composure": 194,
+        "workRate": 175,
         "leadership": 137,
-        "flair": 156,
+        "flair": 175,
         "determination": 156,
-        "aggression": 118,
-        "bravery": 118,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 99,
-        "offTheBall": 137,
+        "positioning": 156,
+        "marking": 156,
+        "offTheBall": 175,
         "anticipation": 156,
         "vision": 213,
-        "decisions": 194,
+        "decisions": 213,
         "communication": 175,
-        "gameReading": 175,
+        "gameReading": 194,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,11 +72,11 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
@@ -107,5 +107,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3852220" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SZR" }
+  }
 }

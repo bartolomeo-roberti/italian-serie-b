@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 1950,
     "mainClub": "a-c-reggiana-1919-1919",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 99,
-        "longShots": 99,
-        "shortPassing": 213,
+        "ballControl": 156,
+        "dribbling": 118,
+        "finishing": 137,
+        "longShots": 137,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 118,
-        "heading": 156,
+        "heading": 175,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 137,
         "balance": 156,
         "strength": 156,
-        "stamina": 213,
-        "elevation": 156,
+        "stamina": 194,
+        "elevation": 175,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
         "composure": 156,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 156,
-        "flair": 99,
-        "determination": 194,
+        "flair": 118,
+        "determination": 175,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 137,
-        "offTheBall": 137,
+        "positioning": 175,
+        "marking": 156,
+        "offTheBall": 156,
         "anticipation": 156,
-        "vision": 156,
-        "decisions": 156,
+        "vision": 175,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,13 +75,13 @@
         "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -98,5 +98,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1409397" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TUB" }
+  }
 }

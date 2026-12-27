@@ -3,7 +3,7 @@
   "born": "1954",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "formation": "3-5-2",
     "otherFormations": ["4-4-2", "4-4-1-1"],
     "spells": [
@@ -26,5 +26,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3737975" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "FZC" }
+  }
 }

@@ -10,57 +10,57 @@
       { "position": "CMF", "level": 2 }
     ],
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 1987,
     "mainClub": "associazione-calcio-riunite-messina-1947",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 175,
-        "longShots": 213,
-        "shortPassing": 175,
-        "longPassing": 156,
+        "ballControl": 194,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 175,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 156,
-        "heading": 99,
-        "tackling": 80,
-        "sliding": 118
+        "heading": 118,
+        "tackling": 99,
+        "sliding": 99
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 156,
-        "balance": 156,
+        "pace": 156,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 175,
         "strength": 137,
         "stamina": 156,
         "elevation": 118,
-        "reactions": 156,
-        "flexibility": 137,
+        "reactions": 175,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 137,
         "flair": 175,
         "determination": 156,
-        "aggression": 118,
+        "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 137,
-        "thinkingSpeed": 156
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 80,
-        "offTheBall": 213,
-        "anticipation": 156,
-        "vision": 213,
-        "decisions": 156,
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 175,
         "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 137
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -110,5 +110,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q1609036" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "GNO" }
+  }
 }

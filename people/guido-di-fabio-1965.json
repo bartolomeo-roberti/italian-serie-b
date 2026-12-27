@@ -7,29 +7,29 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 1990,
     "mainClub": "us-sambenedettese-1923",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 99,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 99,
+        "ballControl": 137,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 118,
         "heading": 118,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
-        "agility": 99,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 137,
         "strength": 156,
-        "stamina": 175,
+        "stamina": 156,
         "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
@@ -39,25 +39,25 @@
         "composure": 137,
         "workRate": 175,
         "leadership": 137,
-        "flair": 80,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 156,
+        "flair": 99,
+        "determination": 137,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 137,
-        "offTheBall": 99,
+        "offTheBall": 137,
         "anticipation": 156,
         "vision": 118,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +72,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 156,
+        "naturalFitness": 137,
+        "professionalism": 137,
         "versatility": 118,
-        "adaptability": 137,
+        "adaptability": 118,
         "injuryResistance": 156,
         "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
+        "roleLearning": 118,
+        "consistency": 175,
         "ambition": 137,
         "bigGameTemperament": 118
       }
@@ -113,5 +113,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3779266" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "DFB" }
+  }
 }

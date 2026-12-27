@@ -4,7 +4,7 @@
   "died": "1996",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "2-3-2-3",
     "otherFormations": ["2-3-5"],
     "spells": [
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q632815" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "NIX" }
+  }
 }

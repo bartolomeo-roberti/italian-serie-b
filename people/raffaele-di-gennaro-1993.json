@@ -7,67 +7,67 @@
     "role": "goalkeeper",
     "mainPosition": "GK",
     "foot": "right",
-    "stature": 137,
+    "stature": 156,
     "primeYear": 2013,
     "mainClub": "latina-calcio-1932-1945",
     "attributes": {
       "technical": {
-        "ballControl": 23,
+        "ballControl": 7,
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
         "longPassing": 42,
         "crossing": 7,
-        "heading": 7,
+        "heading": 23,
         "tackling": 7,
         "sliding": 7
       },
       "physical": {
         "pace": 42,
         "acceleration": 42,
-        "agility": 156,
-        "balance": 137,
-        "strength": 156,
-        "stamina": 118,
-        "elevation": 175,
-        "reactions": 194,
+        "agility": 118,
+        "balance": 99,
+        "strength": 137,
+        "stamina": 99,
+        "elevation": 137,
+        "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 156,
         "workRate": 118,
-        "leadership": 118,
+        "leadership": 99,
         "flair": 23,
-        "determination": 156,
-        "aggression": 61,
-        "bravery": 156,
+        "determination": 137,
+        "aggression": 80,
+        "bravery": 137,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 175,
-        "vision": 61,
-        "decisions": 156,
+        "vision": 42,
+        "decisions": 175,
         "communication": 156,
-        "gameReading": 156,
+        "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 213,
         "shotStopping": 213,
         "handling": 194,
         "parrying": 194,
-        "aerialCommand": 175,
-        "oneOnOnes": 213,
-        "gkPositioning": 175,
-        "distribution": 80,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 194,
+        "distribution": 118,
         "sweeping": 61,
         "penaltySaving": 175
       },
@@ -77,8 +77,8 @@
         "versatility": 61,
         "adaptability": 137,
         "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 137,
+        "sportsmanship": 137,
+        "roleLearning": 118,
         "consistency": 137,
         "ambition": 118,
         "bigGameTemperament": 137
@@ -112,5 +112,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q13101126" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "RDG" }
+  }
 }

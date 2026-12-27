@@ -4,7 +4,7 @@
   "died": "1982",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "palermo-1900", "from": 1957, "to": 1958 },
       { "team": "ac-monza-1912", "from": 1959, "to": 1960 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3629250" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "KSS" }
+  }
 }

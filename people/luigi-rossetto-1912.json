@@ -3,7 +3,7 @@
   "born": "1912",
   "nationality": "ITA",
   "coach": {
-    "stature": 99,
+    "stature": 137,
     "formation": "2-3-5",
     "otherFormations": ["4-2-4"],
     "spells": [
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16574328" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "REK" }
+  }
 }

@@ -4,7 +4,7 @@
   "died": "2011",
   "nationality": "BRA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "spells": [
       { "team": "lr-vicenza-1902", "from": 1975, "to": 1976 },
       { "team": "calcio-foggia-1920-1920", "from": 1978, "to": 1979 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q548269" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "HNE" }
+  }
 }

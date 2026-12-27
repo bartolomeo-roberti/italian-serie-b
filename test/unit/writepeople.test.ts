@@ -460,3 +460,34 @@ test('personDoc keeps the skin tone copied from the sibling legend unless the en
   })
   assert.deepEqual(overridden.appearance, { ...siblingLegend.appearance, skinTone: 'dark' })
 })
+
+test('personDoc adds extensions.footballReborn.dnaCode only when the id has one', () => {
+  const doc = personDoc(personOf(), ratingOf(), null, new Set(['milan-1899']), undefined, undefined, undefined, 'ABC')
+  assert.deepEqual(doc.extensions, { footballReborn: { dnaCode: 'ABC' } })
+
+  for (const dnaCode of [undefined, null, '']) {
+    const plain = personDoc(
+      personOf(),
+      ratingOf(),
+      null,
+      new Set(['milan-1899']),
+      undefined,
+      undefined,
+      undefined,
+      dnaCode,
+    )
+    assert.ok(!('extensions' in plain), `dnaCode ${String(dnaCode)} must leave extensions out`)
+  }
+})
+
+test('coachOnlyDoc adds extensions.footballReborn.dnaCode only when the id has one', () => {
+  const coach = coachOf({ player: false, name: { known: 'Adelmo Capelli' }, born: 1937 })
+  const clubIds = new Set(['milan-1899', 'piacenza-1919'])
+  const doc = coachOnlyDoc(coach, coachRatingOf({ stature: 80 }), clubIds, undefined, 'CAP')
+  assert.deepEqual(doc.extensions, { footballReborn: { dnaCode: 'CAP' } })
+
+  for (const dnaCode of [undefined, null, '']) {
+    const plain = coachOnlyDoc(coach, coachRatingOf({ stature: 80 }), clubIds, undefined, dnaCode)
+    assert.ok(!('extensions' in plain), `dnaCode ${String(dnaCode)} must leave extensions out`)
+  }
+})

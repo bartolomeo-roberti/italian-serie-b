@@ -3,7 +3,7 @@
   "born": "1946",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 137,
     "formation": "3-5-2",
     "otherFormations": ["4-4-2", "4-3-3"],
     "spells": [
@@ -19,5 +19,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3750364" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "ODH" }
+  }
 }

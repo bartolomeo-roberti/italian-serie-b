@@ -4,7 +4,7 @@
   "died": "2016",
   "nationality": "ITA",
   "coach": {
-    "stature": 194,
+    "stature": 213,
     "formation": "3-2-2-3",
     "spells": [
       { "team": "calcio-foggia-1920-1920", "from": 1974, "to": 1976 },
@@ -14,5 +14,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q296350" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "MLD" }
+  }
 }

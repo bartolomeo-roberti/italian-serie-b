@@ -4,7 +4,7 @@
   "died": "2007",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 118,
     "formation": "4-4-2",
     "spells": [
       { "team": "spezia-calcio-1906", "from": 1949, "to": 1950 }
@@ -12,5 +12,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2714577" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "SRY" }
+  }
 }

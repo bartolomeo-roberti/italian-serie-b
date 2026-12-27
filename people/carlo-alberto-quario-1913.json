@@ -4,7 +4,7 @@
   "died": "1984",
   "nationality": "ITA",
   "coach": {
-    "stature": 137,
+    "stature": 175,
     "spells": [
       { "team": "ac-monza-1912", "from": 1954, "to": 1955 },
       { "team": "cagliari-1920", "from": 1954, "to": 1955 },
@@ -15,5 +15,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3658954" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "QUR" }
+  }
 }

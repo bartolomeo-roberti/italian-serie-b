@@ -10,57 +10,57 @@
       { "position": "LMF", "level": 3 }
     ],
     "foot": "right",
-    "stature": 99,
+    "stature": 137,
     "primeYear": 2008,
     "mainClub": "s-c-ravenna-sport-1913",
     "attributes": {
       "technical": {
         "ballControl": 194,
         "dribbling": 213,
-        "finishing": 156,
+        "finishing": 213,
         "longShots": 175,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 156,
-        "heading": 80,
-        "tackling": 80,
-        "sliding": 99
+        "heading": 137,
+        "tackling": 99,
+        "sliding": 80
       },
       "physical": {
         "pace": 175,
-        "acceleration": 194,
+        "acceleration": 175,
         "agility": 194,
-        "balance": 156,
-        "strength": 80,
-        "stamina": 137,
-        "elevation": 80,
-        "reactions": 156,
+        "balance": 175,
+        "strength": 137,
+        "stamina": 156,
+        "elevation": 118,
+        "reactions": 175,
         "flexibility": 156,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 118,
-        "leadership": 99,
-        "flair": 213,
-        "determination": 137,
-        "aggression": 99,
-        "bravery": 118,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 156
+        "composure": 175,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 194,
+        "determination": 156,
+        "aggression": 137,
+        "bravery": 137,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 118,
-        "marking": 80,
-        "offTheBall": 156,
-        "anticipation": 137,
-        "vision": 156,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "positioning": 175,
+        "marking": 99,
+        "offTheBall": 194,
+        "anticipation": 175,
+        "vision": 194,
+        "decisions": 194,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -75,16 +75,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 99,
-        "ambition": 137,
-        "bigGameTemperament": 118
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 156,
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -114,5 +114,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3939328" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "TLO" }
+  }
 }

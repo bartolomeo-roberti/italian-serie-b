@@ -4,7 +4,7 @@
   "died": "1983",
   "nationality": "ITA",
   "coach": {
-    "stature": 118,
+    "stature": 156,
     "spells": [
       { "team": "lr-vicenza-1902", "from": 1948, "to": 1949 },
       { "team": "parma-1913", "from": 1948, "to": 1949 },
@@ -17,5 +17,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q3659781" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "CRG" }
+  }
 }

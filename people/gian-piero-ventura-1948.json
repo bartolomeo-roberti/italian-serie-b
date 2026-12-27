@@ -3,7 +3,7 @@
   "born": "1948",
   "nationality": "ITA",
   "coach": {
-    "stature": 175,
+    "stature": 194,
     "formation": "3-5-2",
     "otherFormations": ["4-2-4"],
     "spells": [
@@ -20,5 +20,8 @@
   },
   "sources": [
     { "type": "wikidata", "reference": "Q2631653" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "VET" }
+  }
 }

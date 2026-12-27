@@ -3,12 +3,15 @@
   "born": "1918",
   "nationality": "ITA",
   "coach": {
-    "stature": 80,
+    "stature": 61,
     "spells": [
       { "team": "ac-cesena", "from": 1969, "to": 1970 }
     ]
   },
   "sources": [
     { "type": "wikidata", "reference": "Q16268199" }
-  ]
+  ],
+  "extensions": {
+    "footballReborn": { "dnaCode": "LEB" }
+  }
 }
