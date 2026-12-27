@@ -10,6 +10,7 @@ import { pathToFileURL } from 'node:url'
 import { OUT, ROOT, args, commit, ratingOf, readJsonl, starsOf, type Change, type Doc } from './lib/almanac.ts'
 import { levelKeeper } from './lib/anchors.ts'
 import { isFormation, readFormationFile } from './lib/coachforms.ts'
+import { CHARACTERISTICS, isCharacteristic, readStyleFile } from './lib/coachstyles.ts'
 import { readDnaCodeFile } from './lib/dnacode.ts'
 import { POSITIONS, lineOf, readPositionFile, type PositionFix } from './lib/positionfix.ts'
 import { readSkinToneFile, type SkinToneEntry } from './lib/skintone.ts'
@@ -20,12 +21,35 @@ const isObject = (value: unknown): value is Doc =>
 
 const CAREER_KEYS = ['season', 'club', 'clubName', 'apps', 'goals', 'conceded'] as const
 
-/** The format coach profile of a research coach: his rating's stature, formations and spells in the order given. */
+function validatedCharacteristics(label: unknown, characteristics: unknown): Doc {
+  if (!isObject(characteristics)) throw new Error(`coach ${label}: characteristics is not an object`)
+  for (const key of Object.keys(characteristics)) {
+    if (!(CHARACTERISTICS as readonly string[]).includes(key)) {
+      throw new Error(`coach ${label}: characteristics has unknown kind ${JSON.stringify(key)}`)
+    }
+    if (!isCharacteristic(key, characteristics[key])) {
+      throw new Error(
+        `coach ${label}: characteristics.${key} ${JSON.stringify(characteristics[key])} is not an integer in range`,
+      )
+    }
+  }
+  const out: Doc = {}
+  for (const kind of CHARACTERISTICS) {
+    if (!Object.hasOwn(characteristics, kind)) {
+      throw new Error(`coach ${label}: characteristics is missing ${kind}`)
+    }
+    out[kind] = characteristics[kind]
+  }
+  return out
+}
+
+/** The format coach profile of a research coach: his rating's stature, formations, characteristics and spells. */
 export function coachProfile(
   coach: Doc,
   rating: Doc,
   clubIds?: ReadonlySet<string>,
   formations?: readonly string[],
+  characteristics?: Readonly<Record<string, unknown>>,
 ): Doc {
   if (!isObject(coach)) throw new Error('coach is not an object')
   const label = coach.id ?? coach.name?.known ?? '(no id)'
@@ -51,9 +75,11 @@ export function coachProfile(
     if (seen.has(value)) throw new Error(`coach ${label}: formations repeats ${JSON.stringify(value)}`)
     seen.add(value)
   }
-  if (wanted.length === 0) return { stature: rating.stature, spells: copied }
-  const profile: Doc = { stature: rating.stature, formation: wanted[0] }
+  const cleanCharacteristics = characteristics === undefined ? undefined : validatedCharacteristics(label, characteristics)
+  const profile: Doc = { stature: rating.stature }
+  if (wanted.length > 0) profile.formation = wanted[0]
   if (wanted.length > 1) profile.otherFormations = wanted.slice(1)
+  if (cleanCharacteristics) profile.characteristics = cleanCharacteristics
   profile.spells = copied
   return profile
 }
@@ -65,6 +91,7 @@ export function coachOnlyDoc(
   clubIds?: ReadonlySet<string>,
   formations?: readonly string[],
   dnaCode?: string | null,
+  characteristics?: Readonly<Record<string, unknown>>,
 ): Doc {
   if (!isObject(coach)) throw new Error('coach is not an object')
   const label = coach.id ?? '(no id)'
@@ -75,7 +102,7 @@ export function coachOnlyDoc(
   const doc: Doc = { name, born: String(coach.born) }
   if (coach.died !== undefined && coach.died !== null) doc.died = String(coach.died)
   doc.nationality = coach.nationality
-  doc.coach = coachProfile(coach, rating, clubIds, formations)
+  doc.coach = coachProfile(coach, rating, clubIds, formations, characteristics)
   doc.sources = [{ type: 'wikidata', reference: coach.q }]
   if (dnaCode) doc.extensions = { footballReborn: { dnaCode } }
   return doc
@@ -216,6 +243,7 @@ async function run(): Promise<void> {
   }
   const coaches = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'coaches.json'), 'utf8')) as Doc[]
   const coachFormations = readFormationFile(path.join(ROOT, 'research', 'coach-formations.json'))
+  const coachStyles = readStyleFile(path.join(ROOT, 'research', 'coach-styles.json'))
   const positionFixes = readPositionFile(path.join(ROOT, 'research', 'position-fixes.json'))
   const skinTones = readSkinToneFile(path.join(ROOT, 'research', 'skin-tones.json'))
   const dnaCodes = readDnaCodeFile(path.join(ROOT, 'research', 'dna-codes.json'))
@@ -268,7 +296,13 @@ async function run(): Promise<void> {
     const coachRating = coachRatingsById.get(person.id)
     const profile =
       coach && coach.player === true && coachRating
-        ? coachProfile(coach, coachRating, clubIds, coachFormations[coach.id]?.formations)
+        ? coachProfile(
+            coach,
+            coachRating,
+            clubIds,
+            coachFormations[coach.id]?.formations,
+            coachStyles[coach.id]?.values,
+          )
         : undefined
     const fix = typeof person.id === 'string' ? positionFixes[person.id] : undefined
     const skinTone = typeof person.id === 'string' ? skinTones.get(person.id) : undefined
@@ -298,6 +332,7 @@ async function run(): Promise<void> {
         clubIds,
         coachFormations[coach.id]?.formations,
         typeof coach.id === 'string' ? dnaCodes.get(coach.id) : undefined,
+        coachStyles[coach.id]?.values,
       ),
     })
     coachFiles++

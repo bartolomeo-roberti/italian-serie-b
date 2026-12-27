@@ -43,7 +43,19 @@ const EXCLUSION_REASONS = [
   'no birth year',
   'birth year outside 1880-2010',
   'no nationality',
+  'another person',
 ]
+
+/** Wikidata items the club-season pages link by mistake: the item is a namesake who never coached. */
+const WRONG_PERSON = new Set([
+  'Q932101', // Piero Ferrari, born 1945, the car maker's owner, linked for the Reggiana coach of 1948-49
+])
+
+/** Wikidata items whose English label is not the person's name; the coach keeps the name he is known by. */
+const WRONG_LABEL = new Set([
+  'Q1042372', // Carlo Parola, "don panini"
+  'Q1473987', // Vilmos Wilheim, "Wilmas Wilhelm"
+])
 
 const rows = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'coach-seasons.json'), 'utf8')) as CoachRow[]
 const researchClubs = JSON.parse(fs.readFileSync(path.join(ROOT, 'research', 'clubs.json'), 'utf8')) as ResearchClub[]
@@ -195,6 +207,10 @@ for (const qid of qids) {
     continue
   }
 
+  if (WRONG_PERSON.has(qid)) {
+    addExcluded(qid, title, rowName, 'another person')
+    continue
+  }
   const entity = coachEnts.get(qid)
   if (!entity) {
     addExcluded(qid, title, rowName, 'no Wikidata item')
@@ -240,7 +256,7 @@ for (const qid of qids) {
   const itwiki = title ?? rowName
   const known = enwiki ? pageName(enwiki) : (enLabel ?? itwiki)
   const name: Doc = { known }
-  if (enLabel && fold(enLabel) !== fold(known)) name.full = enLabel
+  if (enLabel && !WRONG_LABEL.has(qid) && fold(enLabel) !== fold(known)) name.full = enLabel
 
   const legendId = legendByQid.get(qid)
   const reused = reusableLegendId(legendId, born)

@@ -7,6 +7,7 @@ import { MIDPOINTS } from '../../scripts/lib/almanac.ts'
 import type { SpreadTarget } from '../../scripts/lib/spread.ts'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from '../checks/clubs.ts'
 import {
+  checkCoachCharacteristics,
   checkCoachFiles,
   checkCoachFormations,
   checkCoachProfile,
@@ -372,6 +373,54 @@ test('COA-003 rejects a repeat, an unknown formation and otherFormations without
 
   const othersOnly = checkCoachFormations({ coach: { otherFormations: ['4-4-2'] } })
   assert.ok(othersOnly.length > 0, 'expected otherFormations without formation to fail')
+})
+
+function validCharacteristics(overrides: Record<string, unknown> = {}): Record<string, unknown> {
+  return {
+    tempo: 3,
+    width: 3,
+    pressing: 3,
+    lineHeight: 3,
+    passingStyle: 3,
+    mentality: 3,
+    discipline: 0,
+    reading: 0,
+    developing: 0,
+    motivating: 0,
+    ...overrides,
+  }
+}
+
+test('COA-005 accepts a coach profile with all ten characteristics in range and no profile', () => {
+  assert.deepEqual(checkCoachCharacteristics({ coach: { characteristics: validCharacteristics() } }), [])
+  assert.deepEqual(checkCoachCharacteristics({ name: { known: 'Player' }, player: {} }), [])
+})
+
+test('COA-005 rejects missing, non-object and out-of-range characteristics', () => {
+  const missing = validCharacteristics()
+  delete missing.tempo
+  const missingOne = checkCoachCharacteristics({ coach: { characteristics: missing } })
+  assert.equal(missingOne.length, 1)
+  assert.ok(missingOne[0].includes('tempo'), missingOne[0])
+
+  const absent = checkCoachCharacteristics({ coach: {} })
+  assert.ok(absent.length > 0, 'expected missing characteristics to fail')
+
+  const notObject = checkCoachCharacteristics({ coach: { characteristics: [] } })
+  assert.ok(notObject.length > 0, 'expected non-object characteristics to fail')
+
+  for (const [kind, value] of [
+    ['tempo', 0],
+    ['tempo', 6],
+    ['width', 2.5],
+    ['discipline', -3],
+    ['reading', 3],
+    ['motivating', '1'],
+  ] as const) {
+    const failures = checkCoachCharacteristics({ coach: { characteristics: validCharacteristics({ [kind]: value }) } })
+    assert.equal(failures.length, 1)
+    assert.ok(failures[0].includes(kind), failures[0])
+  }
 })
 
 test('PLY-003 accepts valid positions and a person without a player profile', () => {

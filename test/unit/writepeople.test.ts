@@ -5,6 +5,7 @@ import assert from 'node:assert/strict'
 import { coachOnlyDoc, coachProfile, personDoc, siblingIdOf } from '../../scripts/write-people.ts'
 import { starsOf, type Doc } from '../../scripts/lib/almanac.ts'
 import { GK_CORE, gkKeepingForStature } from '../../scripts/lib/anchors.ts'
+import { CHARACTERISTICS } from '../../scripts/lib/coachstyles.ts'
 import type { PositionFix } from '../../scripts/lib/positionfix.ts'
 
 function ratingOf(overrides: Doc = {}): Doc {
@@ -360,6 +361,92 @@ test('no formations leaves coachProfile and coachOnlyDoc exactly as before', () 
     assert.deepEqual(doc.coach, expected)
     assert.ok(!('formation' in doc.coach))
     assert.ok(!('otherFormations' in doc.coach))
+  }
+})
+
+function characteristicsOf(overrides: Doc = {}): Doc {
+  return {
+    motivating: 1,
+    developing: -1,
+    reading: 2,
+    discipline: 0,
+    mentality: 4,
+    passingStyle: 2,
+    lineHeight: 3,
+    pressing: 5,
+    width: 1,
+    tempo: 3,
+    ...overrides,
+  }
+}
+
+test('coachProfile and coachOnlyDoc write characteristics in format order after formations and before spells', () => {
+  const clubIds = new Set(['milan-1899', 'piacenza-1919'])
+  const spells = [
+    { team: 'milan-1899', from: 2011, to: 2013 },
+    { team: 'piacenza-1919', from: 2015, to: 2016 },
+  ]
+  const characteristics = characteristicsOf()
+  const expected = {
+    tempo: 3,
+    width: 1,
+    pressing: 5,
+    lineHeight: 3,
+    passingStyle: 2,
+    mentality: 4,
+    discipline: 0,
+    reading: 2,
+    developing: -1,
+    motivating: 1,
+  }
+  const profile = coachProfile(coachOf(), coachRatingOf(), clubIds, ['4-3-3', '3-5-2'], characteristics)
+  assert.deepEqual(Object.keys(profile), ['stature', 'formation', 'otherFormations', 'characteristics', 'spells'])
+  assert.deepEqual(Object.keys(profile.characteristics), [...CHARACTERISTICS])
+  assert.deepEqual(profile.characteristics, expected)
+  assert.deepEqual(profile.spells, spells)
+
+  const noFormation = coachProfile(coachOf(), coachRatingOf(), clubIds, undefined, characteristics)
+  assert.deepEqual(Object.keys(noFormation), ['stature', 'characteristics', 'spells'])
+  assert.deepEqual(noFormation.characteristics, expected)
+
+  const doc = coachOnlyDoc(coachOf({ player: false }), coachRatingOf(), clubIds, ['4-3-3'], 'ABC', characteristics)
+  assert.deepEqual(Object.keys(doc.coach), ['stature', 'formation', 'characteristics', 'spells'])
+  assert.deepEqual(doc.coach.characteristics, expected)
+  assert.equal(doc.extensions.footballReborn.dnaCode, 'ABC')
+})
+
+test('coachProfile and coachOnlyDoc throw for missing, unknown or out-of-range characteristics', () => {
+  const clubIds = new Set(['milan-1899', 'piacenza-1919'])
+  const missing = characteristicsOf()
+  delete missing.motivating
+  const cases: unknown[] = [
+    'not an object',
+    characteristicsOf({ tempo: 6 }),
+    characteristicsOf({ reading: -3 }),
+    characteristicsOf({ width: 2.5 }),
+    characteristicsOf({ unknown: 1 }),
+    missing,
+  ]
+  for (const characteristics of cases) {
+    for (const build of [
+      () => coachProfile(coachOf(), coachRatingOf(), clubIds, ['4-3-3'], characteristics as Doc),
+      () =>
+        coachOnlyDoc(
+          coachOf({ player: false }),
+          coachRatingOf(),
+          clubIds,
+          ['4-3-3'],
+          undefined,
+          characteristics as Doc,
+        ),
+    ]) {
+      assert.throws(build, (error: unknown) => {
+        assert.ok(error instanceof Error)
+        assert.match(error.message, /abate-1986/)
+        assert.match(error.message, /characteristics/)
+        return true
+      })
+    }
   }
 })
 

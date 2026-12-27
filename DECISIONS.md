@@ -147,3 +147,11 @@
 **Decision:** a season missing inside a career is added when the career table of the player's Italian Wikipedia page states the club; it carries figures only when the stated range is that one season. Rows before the age of 15 with no recorded game, at 50 or older, or after the end of the career on the page are removed, and so is a player left without a Serie B season. From 2025-26 on, the second source supplies the league figures and the clubs of the players still active, the season in progress included; a figure never goes down, except on the rows read by hand and found with a wrong club, season or count. A calendar-year season is written as the split season that ends in it. The season in progress is no evidence for the rating.
 **Consequence:** the figures of 2026-27 are those of the day they were read and age from then on; the stars do not change with them.
 **Principle:** P1
+
+## DEC-22: Every coach has a playing style, judged where he is known and estimated elsewhere
+**Status:** Active. Amends DEC-11.
+**Context:** no coach had `characteristics`, because DEC-11 found nothing about style in the pages it read, so the game read the middle or drew a value. The owner asked on 2026-12-27 for the styles of All-Time Legends to be copied, for the others to be judged from knowledge of the coach, and for every coach to be filled, with a random step of one where little is known.
+**Decision:** a value All-Time Legends holds is copied. Otherwise it comes from two independent judgements by a language model that leave blank what they do not know: a gap of one takes the judge who knows the coach better, a gap of two or more is settled by hand in `research/coach-style-fixes.json`. A value neither gives is estimated from the first formation, the years of work, the birth year, the promotions less the relegations and the stars, plus a step of one at most drawn from the coach's id, so a rebuild gives the same value. `research/coach-styles.json` keeps the method of every value.
+**Consequence:** the game no longer draws or measures any of the ten for these coaches. An estimated value says little about the man; the file tells it from a judged one.
+**Principle:** P3
+**Exception:** the estimated values rest on no source about the coach; the owner chose a filled profile over a blank one.

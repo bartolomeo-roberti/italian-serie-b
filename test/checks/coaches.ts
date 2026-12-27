@@ -1,9 +1,10 @@
-// Coach profile conformance checks (COA-001, COA-002, COA-003): every coach profile on a person file has a stature on
-// the rating grid and at least one valid spell, every coach of research/coaches.json has a file with a coach profile,
-// and a coach profile's formations are format formations, without repeats. COA-004 compares the coach stature shares
-// with research/spread-target.json.
+// Coach profile conformance checks (COA-001, COA-002, COA-003, COA-005): every coach profile on a person file has a
+// stature on the rating grid and at least one valid spell, every coach of research/coaches.json has a file with a coach
+// profile, a coach profile's formations are format formations without repeats, and its characteristics are all ten in
+// range. COA-004 compares the coach stature shares with research/spread-target.json.
 import { MIDPOINTS, type Doc } from '../../scripts/lib/almanac.ts'
 import { isFormation } from '../../scripts/lib/coachforms.ts'
+import { CHARACTERISTICS, SLIDERS, isCharacteristic } from '../../scripts/lib/coachstyles.ts'
 import { GRID_STEPS, gridIndex, type SpreadTarget } from '../../scripts/lib/spread.ts'
 
 /** COA-001: a person file with a coach profile has a grid stature and valid spells; one without a coach profile passes. */
@@ -73,6 +74,36 @@ export function checkCoachFormations(doc: Doc): string[] {
       coach.otherFormations.forEach((value: unknown, index: number) =>
         checkFormation(value, `coach otherFormations/${index}`),
       )
+    }
+  }
+  return problems
+}
+
+/** COA-005: a person file with a coach profile holds all ten characteristics in range; no profile passes. */
+export function checkCoachCharacteristics(doc: Doc): string[] {
+  if (!doc || typeof doc !== 'object' || Array.isArray(doc)) return ['person is not an object']
+  if (doc.coach === undefined) return []
+  const coach = doc.coach
+  if (!coach || typeof coach !== 'object' || Array.isArray(coach)) return ['coach is not an object']
+  const problems: string[] = []
+  const characteristics = coach.characteristics
+  if (characteristics === undefined) {
+    problems.push('coach has no characteristics')
+    return problems
+  }
+  if (!characteristics || typeof characteristics !== 'object' || Array.isArray(characteristics)) {
+    problems.push('coach characteristics is not an object')
+    return problems
+  }
+  for (const kind of CHARACTERISTICS) {
+    if (!Object.hasOwn(characteristics, kind)) {
+      problems.push(`coach characteristics.${kind} is missing`)
+      continue
+    }
+    const value = characteristics[kind]
+    if (!isCharacteristic(kind, value)) {
+      const range = (SLIDERS as readonly string[]).includes(kind) ? '1 to 5' : '-2 to 2'
+      problems.push(`coach characteristics.${kind} ${JSON.stringify(value)} is not an integer from ${range}`)
     }
   }
   return problems

@@ -451,7 +451,7 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 
 **Done when:** the rows filled and the rows left are written here, and the release is the latest one.
 
-### M22: Find the seasons still missing from the careers 🔄
+### M22: Find the seasons still missing from the careers ✅
 
 **Why:** 2,022 players have 4,183 seasons missing between their first and last career row. The searches of M20 and M21 fill rows that exist and add none.
 
@@ -490,7 +490,9 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 - [x] Look up the 326 players and fill their seasons
 - [x] Remove Andrea Cisco (1951) and Giovanni Martina (1920): their only Serie B season belonged to a namesake
 - [x] Rate again the changed players, rebuild, validate, three flows
-- [ ] Release `v0.4.7`, together with M27
+- [x] Release `v0.4.7`, together with M27
+
+**Published:** `v0.4.7` is `974a450c` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 33,164,900 bytes, identical to `build/almanac.json` at the tag.
 
 **Done when:** the yield of the sample is written here, and the rows are released or the pass is declined with its reason.
 
@@ -576,7 +578,7 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 
 **Done when:** the measures of the "Why" line, taken again on the build, are written here beside those of All-Time Legends.
 
-### M27: Bring the active players up to today 🔄
+### M27: Bring the active players up to today ✅
 
 **Why:** requested by the owner on 2026-12-27. The careers stop at 2025-26: DEC-17 left out the season in progress, and 960 players have league games in 2025-26 or 2026-27 that their rows lack.
 
@@ -589,11 +591,33 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 - [x] Read by hand the added rows that stand beside a row without a match
 - [x] Apply; write here the rows changed and added
 - [x] Rebuild, validate, three flows
-- [ ] Release `v0.4.7`
+- [x] Release `v0.4.7`
 
 **Result:** 1,509 players read to 2026-12-27; 386 rows updated and 1,115 added. 22 rows were corrected by hand: 10 removed, because the player was at another club that season, and 12 given their season or count. 13 rows of 11 players named Al-Nasr of Dubai with the Arabic name of Sharjah. On 58 rows the almanac's figure is higher than the recorded games and stays; 5 reserve-team seasons are left out. The almanac has 127,754 rows, 26,520 without appearances. No player changed stars; 72 have one or more skills a step away, from ties that appearances decide.
 
+**Published:** `v0.4.7` is `974a450c` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 33,164,900 bytes, identical to `build/almanac.json` at the tag.
+
 **Done when:** no active player's 2026-27 row is behind the recorded games of the day of the reading, and the counts are written here.
+
+### M28: Give every coach a playing style, release v0.4.8 🔄
+
+**Why:** requested by the owner on 2026-12-27. None of the coaches has `characteristics`, so the game reads their sliders as the middle or draws them. The owner asked to copy the styles All-Time Legends holds, to judge the others from knowledge of the coach, and to fill every coach, with a random step of 1 where little is known.
+
+**Approach:** `research/coach-styles.json` holds the ten characteristics of each coach and the method of each value. 37 coaches take the values of All-Time Legends unchanged. The others, and the values missing from those 37, are judged twice independently; the two are merged and the disagreements read by hand. A coach neither judge knows gets a base from his era, formations and results, moved by -1, 0 or +1 with a seed made from his id. Stars and formations do not change.
+
+**Tasks:**
+- [x] Judge the 37 copied coaches blind and write here the agreement with All-Time Legends
+- [x] Two judgements of every coach, merged; disagreements read by hand
+- [x] Test: unit, the merge, the copied values, the estimate (seeded, in range, stable) and the profile written
+- [x] Test: conformance, every coach has the ten characteristics
+- [x] `coach-styles.ts` and `write-people.ts`; decision entry, README
+- [x] Take out Piero Ferrari, a namesake linked by mistake, and the wrong full names of Carlo Parola and Vilmos Wilheim, in `build-coaches.ts`
+- [x] Rebuild, validate, three flows, check in the game
+- [ ] Release `v0.4.8`
+
+**Result:** 783 coaches with ten values each: 169 values copied, 2,993 judged, 11 settled by hand, 4,657 estimated. 269 coaches have no estimated value, 125 have some and 389 have only estimates. Against the 37 coaches of All-Time Legends, judged blind, the two judges gave the same value on 72 of 165 and 71 of 169 and were within one step on 139 and 141; mentality was always within one step. Coaches are 783 and not 784 because the item linked for the Reggiana coach of 1948-49 is the owner of the car maker. Stars go by rank, so his removal moved four coaches by half a star: Chiappella and Senkey down with Zucchini, Donatelli up. The cards of the game show the styles, and a career with Scoglio starts.
+
+**Done when:** all the coaches have the ten characteristics, the counts by method are written here, and `v0.4.8` is the latest release.
 
 ## Out of scope
 

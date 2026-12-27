@@ -1,6 +1,6 @@
 path	scope	rows
 specs/clubs.tsv	clubs/*;scripts/make-clubs.ts;people/*	3
 specs/players.tsv	people/*;research/persons.json;research/pilot-ratings.json;research/spread-target.json;scripts/build-persons.ts;scripts/lib/career.ts;scripts/lib/rating.ts;scripts/lib/positionfix.ts;scripts/lib/spread.ts;scripts/rate-player.ts;scripts/write-people.ts;scripts/career-twins.ts;scripts/club-labels.ts;scripts/page-careers.ts	12
-specs/coaches.tsv	people/*;research/coaches.json;research/spread-target.json;scripts/write-people.ts;scripts/build-coaches.ts;scripts/lib/coachforms.ts;scripts/lib/spread.ts	4
+specs/coaches.tsv	people/*;research/coaches.json;research/spread-target.json;scripts/write-people.ts;scripts/build-coaches.ts;scripts/lib/coachforms.ts;scripts/lib/spread.ts	5
 specs/sources.tsv	clubs/*;people/*;scripts/*	1
 specs/manifest.tsv	manifest.json	1

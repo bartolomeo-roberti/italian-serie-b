@@ -4,6 +4,7 @@ import type { Doc } from '../../scripts/lib/almanac.ts'
 import type { SpreadTarget } from '../../scripts/lib/spread.ts'
 import { checkClubId, checkClubCountryArea, checkMainClubAreas, checkManifestAreas } from './clubs.ts'
 import {
+  checkCoachCharacteristics,
   checkCoachProfile,
   checkCoachFiles,
   checkCoachFormations,
@@ -133,6 +134,10 @@ export const CHECKS: Record<string, CheckRunner> = {
     ),
   'COA-004': (almanac) =>
     almanac.researchSpreadTarget ? checkCoachStatureShares(almanac.people, almanac.researchSpreadTarget) : [],
+  'COA-005': (almanac) =>
+    sorted(almanac.people).flatMap(([id, doc]) =>
+      checkCoachCharacteristics(doc).map((problem) => `people/${id}.json: ${problem}`),
+    ),
   'SEC-001': (almanac) =>
     [
       ...sorted(almanac.clubs).map(([id, doc]) => ['clubs', id, doc] as const),

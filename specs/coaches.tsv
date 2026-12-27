@@ -3,3 +3,4 @@ COA-001	every file in people/ with a coach profile	its stature is on the rating 
 COA-002	every coach of research/coaches.json	his people file holds a coach profile	people/*;research/coaches.json
 COA-003	every file in people/ with a coach profile	its formation and otherFormations, when present, name only formations of the format, repeat none, and otherFormations is absent when formation is absent	people/*
 COA-004	every file in people/ with a coach profile	the share of coaches at each overall star level is within 1.5 percentage points of coachStature in research/spread-target.json	people/*;research/spread-target.json
+COA-005	every file in people/ with a coach profile	its coach characteristics holds all ten, tempo, width, pressing, lineHeight, passingStyle and mentality integers from 1 to 5, discipline, reading, developing and motivating integers from -2 to 2	people/*
