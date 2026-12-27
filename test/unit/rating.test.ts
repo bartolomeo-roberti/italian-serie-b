@@ -304,3 +304,10 @@ test('ratingPrompt carries the data rule and every SS_SCALE level', () => {
     assert.ok(prompt.includes(level.meaning), `prompt lacks meaning for SS ${level.ss}`)
   }
 })
+
+test('evidenceOf leaves out the season in progress', () => {
+  const rows = [{ season: '2025/26', clubName: 'A Club', apps: 30, goals: 2 }]
+  const player = { career: rows }
+  const line = evidenceOf(player, () => undefined)
+  assert.equal(evidenceOf({ career: [...rows, { season: '2026/27', clubName: 'A Club', apps: 9, goals: 1 }] }, () => undefined), line)
+})

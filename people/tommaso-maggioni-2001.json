@@ -17,14 +17,14 @@
         "finishing": 80,
         "longShots": 99,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 156,
+        "longPassing": 137,
+        "crossing": 137,
         "heading": 156,
-        "tackling": 194,
-        "sliding": 175
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 175,
+        "pace": 156,
         "acceleration": 175,
         "agility": 156,
         "balance": 156,
@@ -32,32 +32,32 @@
         "stamina": 175,
         "elevation": 156,
         "reactions": 156,
-        "flexibility": 156,
+        "flexibility": 137,
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 194,
-        "leadership": 137,
-        "flair": 99,
+        "composure": 156,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 118,
         "determination": 156,
         "aggression": 156,
-        "bravery": 175,
+        "bravery": 156,
         "stability": 156,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
-        "marking": 194,
-        "offTheBall": 137,
-        "anticipation": 175,
+        "marking": 156,
+        "offTheBall": 156,
+        "anticipation": 156,
         "vision": 137,
         "decisions": 156,
-        "communication": 156,
-        "gameReading": 175,
+        "communication": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,21 +72,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 137,
-        "bigGameTemperament": 156
+        "consistency": 156,
+        "ambition": 175,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2019/20", "clubName": "USD Real Forte Querceta" },
+      { "season": "2020/21", "club": "s-s-arezzo-1923", "apps": 18, "goals": 0 },
+      { "season": "2021/22", "clubName": "FC Legnago Salus" },
+      { "season": "2021/22", "club": "modena-f-c-1912" },
+      { "season": "2022/23", "club": "ss-juve-stabia-1907", "apps": 36, "goals": 2 },
+      { "season": "2023/24", "club": "mantova-1911-1911", "apps": 14, "goals": 2 },
       { "season": "2024/25", "club": "mantova-1911-1911", "apps": 28, "goals": 3 },
-      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 8, "goals": 0 }
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 30, "goals": 0 },
+      { "season": "2026/27", "club": "ss-juve-stabia-1907", "apps": 15, "goals": 0 }
     ]
   },
   "sources": [

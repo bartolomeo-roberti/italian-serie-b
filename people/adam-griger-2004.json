@@ -8,56 +8,56 @@
     "mainPosition": "CFW",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2022,
+    "primeYear": 2024,
     "mainClub": "cagliari-1920",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 137,
-        "finishing": 175,
+        "dribbling": 156,
+        "finishing": 118,
         "longShots": 99,
         "shortPassing": 118,
         "longPassing": 80,
-        "crossing": 61,
-        "heading": 175,
-        "tackling": 42,
-        "sliding": 23
+        "crossing": 80,
+        "heading": 118,
+        "tackling": 61,
+        "sliding": 42
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 118,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 194,
         "balance": 137,
-        "strength": 175,
-        "stamina": 137,
-        "elevation": 175,
+        "strength": 99,
+        "stamina": 118,
+        "elevation": 118,
         "reactions": 137,
-        "flexibility": 99,
-        "robustness": 118
+        "flexibility": 118,
+        "robustness": 99
       },
       "mental": {
         "composure": 118,
         "workRate": 137,
         "leadership": 80,
         "flair": 118,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 118,
+        "determination": 118,
+        "aggression": 80,
+        "bravery": 99,
+        "stability": 99,
         "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
-        "marking": 42,
-        "offTheBall": 156,
-        "anticipation": 137,
+        "marking": 61,
+        "offTheBall": 137,
+        "anticipation": 118,
         "vision": 99,
-        "decisions": 118,
-        "communication": 99,
+        "decisions": 99,
+        "communication": 80,
         "gameReading": 118,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "tacticalDiscipline": 99,
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -73,19 +73,28 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
+        "professionalism": 118,
         "versatility": 99,
-        "adaptability": 118,
+        "adaptability": 99,
         "injuryResistance": 118,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
-        "ambition": 156,
-        "bigGameTemperament": 118
+        "sportsmanship": 99,
+        "roleLearning": 99,
+        "consistency": 99,
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
-      { "season": "2022/23", "club": "cagliari-1920", "apps": 1, "goals": 0 }
+      { "season": "2020/21", "clubName": "LASK" },
+      { "season": "2020/21", "clubName": "LASK Amateure OÖ" },
+      { "season": "2020/21", "clubName": "Zemplin Michalovce" },
+      { "season": "2021/22", "clubName": "LASK", "apps": 1, "goals": 0 },
+      { "season": "2021/22", "clubName": "LASK Amateure OÖ", "apps": 23, "goals": 3 },
+      { "season": "2022/23", "club": "cagliari-1920", "apps": 1, "goals": 0 },
+      { "season": "2023/24", "clubName": "Recreativo Granada", "apps": 23, "goals": 1 },
+      { "season": "2024/25", "clubName": "FC Hradec Kralove" },
+      { "season": "2025/26", "clubName": "FC Hradec Kralove" },
+      { "season": "2025/26", "clubName": "Slovan Bratislava" }
     ]
   },
   "sources": [

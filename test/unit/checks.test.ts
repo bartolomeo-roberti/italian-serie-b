@@ -16,6 +16,7 @@ import {
   checkAttributeSpread,
   checkCareerFigures,
   checkCareerRange,
+  checkCareerRows,
   checkDnaCodes,
   checkMainClubInRange,
   checkPerson,
@@ -510,7 +511,7 @@ test('PLY-005 applies to a coach who never was a player', () => {
 test('the player checks skip a person who is a coach and never a player', () => {
   const coach = { name: { known: 'A Coach' }, born: '1950', nationality: 'ITA', coach: { stature: 137, spells: [{ team: 'x', from: 1990, to: 1991 }] } }
   const almanac = { manifest: {}, people: new Map([['a-coach-1950', coach]]), clubs: new Map() }
-  for (const id of ['PLY-001', 'PLY-003', 'PLY-004', 'CAR-001', 'CAR-002', 'CAR-003', 'GAM-001']) {
+  for (const id of ['PLY-001', 'PLY-003', 'PLY-004', 'CAR-001', 'CAR-002', 'CAR-003', 'CAR-004', 'GAM-001']) {
     assert.deepEqual(CHECKS[id](almanac), [], id)
   }
 })
@@ -607,4 +608,12 @@ test('COA-004 accepts coach shares within 1.5 points and rejects a set outside t
   const failures = checkCoachStatureShares(failing, target)
   assert.ok(failures.length > 0, 'expected the coach share check to fail')
   assert.ok(failures.some((problem) => problem.includes('coaches')), failures.join('\n'))
+})
+
+test('CAR-004 rejects a row written twice, a club named by its code and a season at 50', () => {
+  const row = { season: '2014/15', clubName: 'Some Club', apps: 3 }
+  assert.deepEqual(checkCareerRows({ born: '1990', career: [row, { ...row, clubName: 'Other Club' }] }), [])
+  assert.equal(checkCareerRows({ born: '1990', career: [row, row] }).length, 1)
+  assert.equal(checkCareerRows({ born: '1990', player: { career: [{ ...row, clubName: 'Q3625798' }] } }).length, 1)
+  assert.equal(checkCareerRows({ born: 1964, career: [row] }).length, 1)
 })

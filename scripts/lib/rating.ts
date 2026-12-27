@@ -67,9 +67,12 @@ const rangeLabel = (firstSeason: unknown, lastSeason: unknown): string => {
   return `${start}-${String(end).slice(-2).padStart(2, '0')}`
 }
 
+/** The last season played to the end; the rows of the season in progress grow every week and are no evidence yet. */
+export const LAST_FULL_SEASON = 2025
+
 /** One compact evidence line from a person's career: consecutive rows at the same club merge, Serie B seasons marked. */
 export function evidenceOf(person: Doc, clubName: ClubName): string {
-  const career = careerOf(person)
+  const career = careerOf(person).filter((row) => !(Number(String(row?.season ?? '').slice(0, 4)) > LAST_FULL_SEASON))
   const isB = (row: Doc): boolean => {
     if (typeof row?.club !== 'string') return false
     const info = clubName(row.club)

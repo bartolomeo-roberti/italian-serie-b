@@ -14,19 +14,19 @@
       "technical": {
         "ballControl": 175,
         "dribbling": 137,
-        "finishing": 99,
+        "finishing": 118,
         "longShots": 118,
         "shortPassing": 194,
-        "longPassing": 194,
-        "crossing": 156,
+        "longPassing": 175,
+        "crossing": 175,
         "heading": 194,
-        "tackling": 213,
+        "tackling": 232,
         "sliding": 194
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 137,
+        "agility": 156,
         "balance": 175,
         "strength": 194,
         "stamina": 194,
@@ -49,8 +49,8 @@
       },
       "tactical": {
         "positioning": 232,
-        "marking": 213,
-        "offTheBall": 137,
+        "marking": 232,
+        "offTheBall": 156,
         "anticipation": 194,
         "vision": 175,
         "decisions": 175,
@@ -74,8 +74,8 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "versatility": 156,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 175,
@@ -105,8 +105,9 @@
       { "season": "2023/24", "club": "brindisi-fc-1912", "apps": 15, "goals": 0 },
       { "season": "2023/24", "clubName": "AC Trento" },
       { "season": "2024/25", "clubName": "AC Trento", "apps": 33, "goals": 0 },
-      { "season": "2025/26", "club": "lr-vicenza-1902" },
-      { "season": "2025/26", "clubName": "AC Trento" }
+      { "season": "2025/26", "club": "lr-vicenza-1902", "apps": 8, "goals": 1 },
+      { "season": "2025/26", "clubName": "AC Trento", "apps": 14, "goals": 1 },
+      { "season": "2026/27", "club": "treviso-f-b-c-1993-1909", "apps": 17, "goals": 2 }
     ]
   },
   "sources": [

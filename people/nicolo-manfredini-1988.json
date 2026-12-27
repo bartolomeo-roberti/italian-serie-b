@@ -16,10 +16,10 @@
         "dribbling": 23,
         "finishing": 23,
         "longShots": 23,
-        "shortPassing": 99,
+        "shortPassing": 80,
         "longPassing": 99,
         "crossing": 23,
-        "heading": 42,
+        "heading": 23,
         "tackling": 23,
         "sliding": 23
       },
@@ -28,7 +28,7 @@
         "acceleration": 118,
         "agility": 194,
         "balance": 137,
-        "strength": 156,
+        "strength": 137,
         "stamina": 137,
         "elevation": 118,
         "reactions": 194,
@@ -38,7 +38,7 @@
       "mental": {
         "composure": 175,
         "workRate": 156,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 42,
         "determination": 175,
         "aggression": 137,
@@ -52,11 +52,11 @@
         "marking": 23,
         "offTheBall": 23,
         "anticipation": 175,
-        "vision": 118,
+        "vision": 99,
         "decisions": 156,
         "communication": 194,
-        "gameReading": 194,
-        "tacticalDiscipline": 175,
+        "gameReading": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -65,23 +65,23 @@
         "handling": 194,
         "parrying": 194,
         "aerialCommand": 175,
-        "oneOnOnes": 194,
+        "oneOnOnes": 175,
         "gkPositioning": 194,
-        "distribution": 175,
-        "sweeping": 80,
-        "penaltySaving": 175
+        "distribution": 156,
+        "sweeping": 61,
+        "penaltySaving": 156
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 99,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [

@@ -13,24 +13,24 @@
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 99,
-        "finishing": 80,
+        "dribbling": 80,
+        "finishing": 99,
         "longShots": 99,
         "shortPassing": 137,
         "longPassing": 137,
         "crossing": 118,
         "heading": 194,
-        "tackling": 194,
+        "tackling": 213,
         "sliding": 175
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 137,
+        "pace": 99,
+        "acceleration": 99,
         "agility": 118,
         "balance": 137,
         "strength": 194,
         "stamina": 156,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 175
@@ -42,20 +42,20 @@
         "flair": 99,
         "determination": 156,
         "aggression": 156,
-        "bravery": 194,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
+        "positioning": 194,
+        "marking": 213,
         "offTheBall": 118,
-        "anticipation": 156,
+        "anticipation": 175,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 137
       },
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 137,
+        "versatility": 118,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -95,6 +95,8 @@
       { "season": "1988/89", "club": "associazione-calcio-riunite-messina-1947" },
       { "season": "1990/91", "clubName": "Viareggio Calcio" },
       { "season": "1991/92", "clubName": "Viareggio Calcio", "apps": 25, "goals": 0 },
+      { "season": "1993/94", "clubName": "Cattolica Calcio 1923" },
+      { "season": "1994/95", "clubName": "Cattolica Calcio 1923" },
       { "season": "1995/96", "clubName": "San Marino Calcio" },
       { "season": "1996/97", "clubName": "F.C. Domagnano" }
     ]

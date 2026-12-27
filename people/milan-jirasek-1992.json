@@ -12,16 +12,16 @@
     "mainClub": "sassuolo-1920",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 99,
         "finishing": 80,
         "longShots": 118,
         "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 80,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 80,
-        "tackling": 80,
-        "sliding": 23
+        "tackling": 99,
+        "sliding": 61
       },
       "physical": {
         "pace": 99,
@@ -30,9 +30,9 @@
         "balance": 118,
         "strength": 118,
         "stamina": 137,
-        "elevation": 80,
-        "reactions": 99,
-        "flexibility": 80,
+        "elevation": 99,
+        "reactions": 118,
+        "flexibility": 99,
         "robustness": 118
       },
       "mental": {
@@ -42,22 +42,22 @@
         "flair": 80,
         "determination": 137,
         "aggression": 99,
-        "bravery": 99,
-        "stability": 99,
-        "concentration": 99,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 118,
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 99,
-        "marking": 42,
-        "offTheBall": 99,
-        "anticipation": 99,
-        "vision": 80,
-        "decisions": 99,
-        "communication": 99,
+        "positioning": 137,
+        "marking": 80,
+        "offTheBall": 118,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
         "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 80
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 80,
+        "professionalism": 118,
+        "versatility": 99,
         "adaptability": 99,
-        "injuryResistance": 99,
-        "sportsmanship": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 118,
-        "ambition": 99,
-        "bigGameTemperament": 80
+        "ambition": 118,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -105,7 +105,8 @@
       { "season": "2022/23", "clubName": "FK Viktoria Zizkov", "apps": 23, "goals": 2 },
       { "season": "2023/24", "clubName": "FK Viktoria Zizkov", "apps": 28, "goals": 3 },
       { "season": "2024/25", "clubName": "FK Viktoria Zizkov", "apps": 26, "goals": 4 },
-      { "season": "2025/26", "clubName": "FK Viktoria Zizkov", "apps": 25, "goals": 4 }
+      { "season": "2025/26", "clubName": "FK Viktoria Zizkov", "apps": 25, "goals": 4 },
+      { "season": "2026/27", "clubName": "FK Viktoria Zizkov", "apps": 3, "goals": 0 }
     ]
   },
   "sources": [

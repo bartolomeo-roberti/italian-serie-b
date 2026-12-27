@@ -15,48 +15,48 @@
     "mainClub": "mantova-1911-1911",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
+        "ballControl": 175,
+        "dribbling": 194,
         "finishing": 99,
         "longShots": 118,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
+        "crossing": 156,
         "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
         "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 156,
-        "strength": 137,
-        "stamina": 175,
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 175,
+        "strength": 118,
+        "stamina": 156,
         "elevation": 118,
-        "reactions": 137,
-        "flexibility": 137,
+        "reactions": 156,
+        "flexibility": 156,
         "robustness": 137
       },
       "mental": {
-        "composure": 118,
-        "workRate": 175,
+        "composure": 137,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 118,
+        "flair": 175,
         "determination": 137,
         "aggression": 118,
-        "bravery": 137,
+        "bravery": 118,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 118,
-        "offTheBall": 118,
+        "positioning": 156,
+        "marking": 99,
+        "offTheBall": 137,
         "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
+        "vision": 194,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
@@ -75,7 +75,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
@@ -83,13 +83,16 @@
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2022/23", "club": "pro-sesto-1913-1913", "apps": 18, "goals": 0 },
+      { "season": "2023/24", "club": "mantova-1911-1911", "apps": 30, "goals": 2 },
       { "season": "2024/25", "club": "mantova-1911-1911", "apps": 29, "goals": 0 },
-      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 7, "goals": 0 }
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 27, "goals": 1 },
+      { "season": "2026/27", "club": "mantova-1911-1911", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

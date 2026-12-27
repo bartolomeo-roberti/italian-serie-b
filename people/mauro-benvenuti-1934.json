@@ -12,7 +12,7 @@
     "mainClub": "catania-1908",
     "attributes": {
       "technical": {
-        "ballControl": 7,
+        "ballControl": 23,
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
@@ -30,17 +30,17 @@
         "balance": 99,
         "strength": 118,
         "stamina": 99,
-        "elevation": 118,
-        "reactions": 194,
+        "elevation": 137,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 156,
-        "workRate": 137,
+        "workRate": 156,
         "leadership": 118,
-        "flair": 23,
-        "determination": 137,
+        "flair": 42,
+        "determination": 175,
         "aggression": 118,
         "bravery": 156,
         "stability": 137,
@@ -52,10 +52,10 @@
         "marking": 7,
         "offTheBall": 7,
         "anticipation": 175,
-        "vision": 42,
+        "vision": 61,
         "decisions": 156,
         "communication": 156,
-        "gameReading": 175,
+        "gameReading": 156,
         "tacticalDiscipline": 137,
         "gameManagement": 118
       },
@@ -73,19 +73,20 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 99,
+        "professionalism": 156,
+        "versatility": 61,
         "adaptability": 118,
         "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
         "consistency": 156,
         "ambition": 118,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "1952/53", "clubName": "Società Sportiva Signa 1914" },
+      { "season": "1955/56", "clubName": "SS Chinotto Neri" },
       { "season": "1956/57", "club": "palermo-1900", "apps": 12, "goals": 0 },
       { "season": "1957/58", "clubName": "Squadra Calcio FEDIT", "apps": 32 },
       { "season": "1958/59", "club": "catania-1908", "apps": 8, "conceded": 10 }

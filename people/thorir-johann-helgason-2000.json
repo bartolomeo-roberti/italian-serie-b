@@ -7,33 +7,33 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
+    "stature": 175,
     "primeYear": 2021,
     "mainClub": "lecce-1908",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 137,
         "finishing": 118,
         "longShots": 137,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 118,
-        "heading": 137,
+        "heading": 118,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 156,
         "balance": 156,
-        "strength": 175,
+        "strength": 137,
         "stamina": 194,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
@@ -41,20 +41,20 @@
         "leadership": 137,
         "flair": 137,
         "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 156,
         "offTheBall": 156,
         "anticipation": 156,
-        "vision": 175,
+        "vision": 156,
         "decisions": 175,
-        "communication": 137,
+        "communication": 156,
         "gameReading": 156,
         "tacticalDiscipline": 175,
         "gameManagement": 156
@@ -85,7 +85,15 @@
       }
     },
     "career": [
-      { "season": "2021/22", "club": "lecce-1908", "apps": 25, "goals": 1 }
+      { "season": "2017/18", "clubName": "FH Hafnarfjördur", "apps": 1, "goals": 1 },
+      { "season": "2018/19", "clubName": "FH Hafnarfjördur", "apps": 16, "goals": 0 },
+      { "season": "2019/20", "clubName": "FH Hafnarfjördur", "apps": 18, "goals": 2 },
+      { "season": "2020/21", "clubName": "FH Hafnarfjördur", "apps": 11, "goals": 0 },
+      { "season": "2021/22", "club": "lecce-1908", "apps": 25, "goals": 1 },
+      { "season": "2022/23", "club": "lecce-1908", "apps": 12, "goals": 0 },
+      { "season": "2023/24", "clubName": "Eintracht Braunschweig" },
+      { "season": "2024/25", "club": "lecce-1908", "apps": 21, "goals": 0 },
+      { "season": "2025/26", "club": "lecce-1908", "apps": 8, "goals": 0 }
     ]
   },
   "sources": [

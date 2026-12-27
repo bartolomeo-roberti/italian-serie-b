@@ -10,3 +10,4 @@ PLY-004	every file in people/ with a player profile	its appearance.skinTone is o
 PLY-005	every file in people/	extensions.footballReborn.dnaCode is three capital letters and no two people hold the same code	people/*
 PLY-006	every file in people/ with a player profile	for each role the share of players at each overall star level is within 1 percentage point of research/spread-target.json	people/*;research/spread-target.json
 PLY-007	every file in people/ with a player profile	for each role the mean over players of the standard deviation of the counted attributes, in stars (grid steps / 2), is within 0.1 of attributeSpread in research/spread-target.json	people/*;research/spread-target.json
+CAR-004	every person of research/persons.json and every file in people/	no two career rows have the same season and club, no clubName is a Wikidata code, and no row's season starts 50 years or more after the year of birth	people/*;research/persons.json

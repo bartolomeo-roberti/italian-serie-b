@@ -5,33 +5,33 @@
   "appearance": { "height": 180, "skinTone": "medium" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CAM",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2009,
+    "primeYear": 2006,
     "mainClub": "ssc-bari-1908",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 175,
+        "dribbling": 156,
         "finishing": 99,
         "longShots": 118,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 99,
         "tackling": 137,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 194,
-        "agility": 194,
-        "balance": 156,
-        "strength": 118,
+        "pace": 137,
+        "acceleration": 156,
+        "agility": 175,
+        "balance": 137,
+        "strength": 137,
         "stamina": 156,
         "elevation": 118,
-        "reactions": 156,
+        "reactions": 137,
         "flexibility": 156,
         "robustness": 137
       },
@@ -39,20 +39,20 @@
         "composure": 137,
         "workRate": 156,
         "leadership": 118,
-        "flair": 156,
-        "determination": 137,
+        "flair": 137,
+        "determination": 156,
         "aggression": 118,
-        "bravery": 118,
+        "bravery": 137,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
-        "offTheBall": 156,
-        "anticipation": 156,
-        "vision": 175,
+        "marking": 137,
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 156,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
@@ -72,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
@@ -80,8 +80,8 @@
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -97,6 +97,8 @@
       { "season": "2010/11", "clubName": "CA Patronato" },
       { "season": "2011/12", "club": "ssc-bari-1908", "apps": 14, "goals": 0 },
       { "season": "2012/13", "club": "ssc-bari-1908" },
+      { "season": "2013/14", "clubName": "Guayaquil City" },
+      { "season": "2013/14", "clubName": "Deportivo Capiata" },
       { "season": "2014/15", "clubName": "Guayaquil City F.C." },
       { "season": "2015/16", "clubName": "Guayaquil City F.C." }
     ]

@@ -20,13 +20,13 @@
         "longPassing": 175,
         "crossing": 156,
         "heading": 99,
-        "tackling": 118,
+        "tackling": 99,
         "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 194,
-        "agility": 194,
+        "agility": 213,
         "balance": 194,
         "strength": 99,
         "stamina": 175,
@@ -39,10 +39,10 @@
         "composure": 175,
         "workRate": 194,
         "leadership": 118,
-        "flair": 156,
+        "flair": 175,
         "determination": 156,
         "aggression": 137,
-        "bravery": 137,
+        "bravery": 156,
         "stability": 137,
         "concentration": 156,
         "thinkingSpeed": 175
@@ -53,7 +53,7 @@
         "offTheBall": 175,
         "anticipation": 156,
         "vision": 175,
-        "decisions": 175,
+        "decisions": 194,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 156,
@@ -79,8 +79,8 @@
         "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 118,
-        "ambition": 156,
+        "consistency": 137,
+        "ambition": 175,
         "bigGameTemperament": 137
       }
     },
@@ -92,7 +92,9 @@
       { "season": "2022/23", "club": "ssc-bari-1908", "apps": 27, "goals": 0 },
       { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 10, "goals": 0 },
       { "season": "2024/25", "club": "fc-sudtirol-1974", "apps": 12, "goals": 1 },
-      { "season": "2025/26", "club": "fc-sudtirol-1974", "apps": 10, "goals": 0 }
+      { "season": "2025/26", "club": "fc-sudtirol-1974", "apps": 10, "goals": 0 },
+      { "season": "2025/26", "clubName": "Union Brescia", "apps": 10, "goals": 0 },
+      { "season": "2026/27", "clubName": "Union Brescia", "apps": 16, "goals": 1 }
     ]
   },
   "sources": [

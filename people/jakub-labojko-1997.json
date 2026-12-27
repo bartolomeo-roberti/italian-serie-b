@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
+    "stature": 175,
     "primeYear": 2021,
     "mainClub": "brescia-1911",
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
         "shortPassing": 213,
         "longPassing": 194,
         "crossing": 156,
-        "heading": 156,
-        "tackling": 175,
-        "sliding": 156
+        "heading": 175,
+        "tackling": 213,
+        "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 194,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 156,
+        "balance": 175,
         "strength": 175,
-        "stamina": 213,
-        "elevation": 156,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 175
+        "stamina": 194,
+        "elevation": 175,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 232,
-        "leadership": 137,
-        "flair": 137,
-        "determination": 232,
+        "leadership": 156,
+        "flair": 175,
+        "determination": 175,
         "aggression": 175,
         "bravery": 175,
         "stability": 175,
-        "concentration": 175,
-        "thinkingSpeed": 194
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 156,
+        "positioning": 213,
+        "marking": 175,
         "offTheBall": 175,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 194,
         "decisions": 194,
-        "communication": 156,
+        "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,23 +72,29 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 232,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 175,
-        "adaptability": 194,
-        "injuryResistance": 175,
-        "sportsmanship": 194,
-        "roleLearning": 194,
+        "adaptability": 175,
+        "injuryResistance": 156,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
-        "ambition": 213,
+        "ambition": 175,
         "bigGameTemperament": 175
       }
     },
     "career": [
+      { "season": "2016/17", "clubName": "Raków Częstochowa", "apps": 15, "goals": 1 },
+      { "season": "2017/18", "clubName": "Raków Częstochowa", "apps": 30, "goals": 2 },
+      { "season": "2018/19", "clubName": "Slask Wroclaw", "apps": 21, "goals": 1 },
+      { "season": "2019/20", "clubName": "Slask Wroclaw", "apps": 33, "goals": 2 },
       { "season": "2020/21", "club": "brescia-1911", "apps": 32, "goals": 1 },
       { "season": "2021/22", "club": "brescia-1911", "apps": 1, "goals": 0 },
       { "season": "2022/23", "club": "brescia-1911", "apps": 30, "goals": 0 },
-      { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 23, "goals": 0 }
+      { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 23, "goals": 0 },
+      { "season": "2024/25", "clubName": "Motor Lublin" },
+      { "season": "2025/26", "clubName": "Motor Lublin", "apps": 29, "goals": 1 }
     ]
   },
   "sources": [

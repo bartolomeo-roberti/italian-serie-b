@@ -8,56 +8,56 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2025,
+    "primeYear": 2024,
     "mainClub": "ac-cesena",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 175,
-        "finishing": 137,
-        "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 194,
-        "crossing": 118,
+        "ballControl": 156,
+        "dribbling": 137,
+        "finishing": 118,
+        "longShots": 118,
+        "shortPassing": 156,
+        "longPassing": 137,
+        "crossing": 99,
         "heading": 137,
         "tackling": 156,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
-        "pace": 175,
+        "pace": 156,
         "acceleration": 175,
-        "agility": 194,
-        "balance": 194,
+        "agility": 156,
+        "balance": 137,
         "strength": 156,
-        "stamina": 213,
-        "elevation": 156,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 175
+        "stamina": 175,
+        "elevation": 118,
+        "reactions": 137,
+        "flexibility": 137,
+        "robustness": 156
       },
       "mental": {
-        "composure": 194,
-        "workRate": 232,
-        "leadership": 137,
-        "flair": 156,
-        "determination": 213,
-        "aggression": 156,
-        "bravery": 175,
-        "stability": 156,
-        "concentration": 194,
-        "thinkingSpeed": 175
+        "composure": 137,
+        "workRate": 175,
+        "leadership": 118,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 156,
         "marking": 156,
-        "offTheBall": 175,
-        "anticipation": 194,
-        "vision": 194,
-        "decisions": 194,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 194,
-        "gameManagement": 156
+        "offTheBall": 137,
+        "anticipation": 137,
+        "vision": 118,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 156,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,21 +72,24 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 194,
-        "injuryResistance": 175,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 175,
-        "ambition": 194,
-        "bigGameTemperament": 156
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2022/23", "club": "ac-cesena", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "club": "ac-cesena", "apps": 36, "goals": 1 },
       { "season": "2024/25", "club": "ac-cesena", "apps": 29, "goals": 0 },
-      { "season": "2025/26", "club": "ac-cesena", "apps": 29, "goals": 1 }
+      { "season": "2025/26", "club": "ac-cesena", "apps": 29, "goals": 1 },
+      { "season": "2026/27", "club": "ac-cesena", "apps": 14, "goals": 1 }
     ]
   },
   "sources": [

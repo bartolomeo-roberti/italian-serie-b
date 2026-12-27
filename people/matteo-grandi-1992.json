@@ -20,14 +20,14 @@
         "longPassing": 23,
         "crossing": 7,
         "heading": 23,
-        "tackling": 23,
+        "tackling": 7,
         "sliding": 23
       },
       "physical": {
         "pace": 80,
         "acceleration": 80,
         "agility": 194,
-        "balance": 156,
+        "balance": 175,
         "strength": 118,
         "stamina": 118,
         "elevation": 118,
@@ -40,12 +40,12 @@
         "workRate": 137,
         "leadership": 118,
         "flair": 80,
-        "determination": 156,
+        "determination": 137,
         "aggression": 156,
         "bravery": 137,
         "stability": 156,
         "concentration": 156,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 194,
@@ -67,7 +67,7 @@
         "aerialCommand": 156,
         "oneOnOnes": 175,
         "gkPositioning": 194,
-        "distribution": 156,
+        "distribution": 137,
         "sweeping": 137,
         "penaltySaving": 175
       },
@@ -81,7 +81,7 @@
         "roleLearning": 118,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -99,6 +99,7 @@
       { "season": "2021/22", "club": "lr-vicenza-1902", "apps": 25, "goals": 0 },
       { "season": "2022/23", "clubName": "Sangiuliano City", "apps": 19, "goals": 0 },
       { "season": "2023/24", "club": "venezia-1907" },
+      { "season": "2024/25", "club": "venezia-1907" },
       { "season": "2025/26", "club": "venezia-1907", "apps": 0, "goals": 0 }
     ]
   },

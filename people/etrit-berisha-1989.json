@@ -20,7 +20,7 @@
         "longPassing": 80,
         "crossing": 23,
         "heading": 80,
-        "tackling": 42,
+        "tackling": 23,
         "sliding": 23
       },
       "physical": {
@@ -48,7 +48,7 @@
         "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 250,
+        "positioning": 232,
         "marking": 118,
         "offTheBall": 99,
         "anticipation": 232,
@@ -62,13 +62,13 @@
       "goalkeeping": {
         "reflexes": 232,
         "shotStopping": 232,
-        "handling": 232,
+        "handling": 213,
         "parrying": 232,
         "aerialCommand": 213,
         "oneOnOnes": 232,
         "gkPositioning": 232,
         "distribution": 194,
-        "sweeping": 194,
+        "sweeping": 175,
         "penaltySaving": 213
       },
       "intangibles": {
@@ -103,8 +103,8 @@
       { "season": "2021/22", "club": "torino", "apps": 10, "goals": 0 },
       { "season": "2022/23", "club": "torino" },
       { "season": "2023/24", "club": "empoli-fc-1920", "apps": 14, "goals": 0 },
-      { "season": "2024/25", "clubName": "BK Häcken", "apps": 12, "goals": 0 },
-      { "season": "2025/26", "clubName": "BK Häcken", "apps": 13, "goals": 0 }
+      { "season": "2024/25", "clubName": "BK Häcken", "apps": 21, "goals": 0, "conceded": 30 },
+      { "season": "2025/26", "clubName": "BK Häcken", "apps": 13, "goals": 0, "conceded": 8 }
     ]
   },
   "sources": [

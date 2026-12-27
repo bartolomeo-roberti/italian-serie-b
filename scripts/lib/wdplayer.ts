@@ -161,7 +161,7 @@ export function parseHeight(entity: RawEntity): number | null {
 
 /** Classify a team from P31 (instance of) and P1532 (country for sport). */
 export function classifyTeam(entity: RawEntity): { kind: TeamKind; label: string; countryQid?: string } {
-  const label = entity.labels?.en?.value ?? entity.id ?? ''
+  const label = (entity.labels?.en ?? entity.labels?.mul ?? entity.labels?.it)?.value ?? entity.id ?? ''
   const p31 = new Set(mainIds(entity, 'P31'))
   const p1532 = mainIds(entity, 'P1532')
   const p17 = mainIds(entity, 'P17')

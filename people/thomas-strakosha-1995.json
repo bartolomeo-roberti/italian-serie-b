@@ -26,7 +26,7 @@
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 213,
+        "agility": 194,
         "balance": 194,
         "strength": 194,
         "stamina": 194,
@@ -37,19 +37,19 @@
       },
       "mental": {
         "composure": 232,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 194,
         "flair": 156,
         "determination": 213,
         "aggression": 175,
-        "bravery": 232,
+        "bravery": 213,
         "stability": 213,
         "concentration": 213,
         "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 213,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 61,
         "anticipation": 232,
         "vision": 194,
@@ -97,7 +97,8 @@
       { "season": "2022/23", "clubName": "Brentford F.C." },
       { "season": "2023/24", "clubName": "Brentford F.C.", "apps": 2, "goals": 0 },
       { "season": "2024/25", "clubName": "AEK Athens F.C.", "apps": 23, "goals": 0 },
-      { "season": "2025/26", "clubName": "AEK Athens", "apps": 26, "goals": 0 }
+      { "season": "2025/26", "clubName": "AEK Athens", "apps": 30, "goals": 0, "conceded": 18 },
+      { "season": "2026/27", "clubName": "AEK Athens F.C.", "apps": 9, "goals": 0, "conceded": 4 }
     ]
   },
   "sources": [

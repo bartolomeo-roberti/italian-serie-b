@@ -5,58 +5,58 @@
   "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "foot": "right",
     "stature": 232,
-    "primeYear": 1958,
+    "primeYear": 1959,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 137,
+        "ballControl": 213,
+        "dribbling": 156,
         "finishing": 99,
-        "longShots": 99,
+        "longShots": 118,
         "shortPassing": 194,
-        "longPassing": 175,
-        "crossing": 118,
+        "longPassing": 194,
+        "crossing": 175,
         "heading": 213,
-        "tackling": 250,
+        "tackling": 232,
         "sliding": 213
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 213,
+        "acceleration": 194,
         "agility": 175,
         "balance": 213,
         "strength": 232,
         "stamina": 213,
-        "elevation": 213,
+        "elevation": 194,
         "reactions": 213,
-        "flexibility": 175,
+        "flexibility": 194,
         "robustness": 213
       },
       "mental": {
         "composure": 213,
         "workRate": 213,
         "leadership": 213,
-        "flair": 137,
+        "flair": 175,
         "determination": 232,
         "aggression": 194,
-        "bravery": 232,
+        "bravery": 213,
         "stability": 213,
         "concentration": 232,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 232,
-        "marking": 250,
-        "offTheBall": 137,
+        "marking": 232,
+        "offTheBall": 175,
         "anticipation": 213,
-        "vision": 175,
+        "vision": 194,
         "decisions": 213,
-        "communication": 213,
+        "communication": 194,
         "gameReading": 232,
-        "tacticalDiscipline": 232,
+        "tacticalDiscipline": 213,
         "gameManagement": 194
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 213,
-        "professionalism": 232,
+        "professionalism": 213,
         "versatility": 175,
         "adaptability": 194,
         "injuryResistance": 194,
         "sportsmanship": 194,
         "roleLearning": 194,
-        "consistency": 232,
+        "consistency": 213,
         "ambition": 213,
-        "bigGameTemperament": 232
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -94,6 +94,7 @@
       { "season": "1958/59", "club": "roma-1927", "apps": 33, "goals": 2 },
       { "season": "1959/60", "club": "roma-1927", "apps": 30, "goals": 0 },
       { "season": "1960/61", "club": "atalanta-1907", "apps": 27, "goals": 0 },
+      { "season": "1961/62", "club": "atalanta-1907" },
       { "season": "1965/66", "club": "us-alessandria-calcio-1912-1912", "apps": 2, "goals": 0 }
     ]
   },

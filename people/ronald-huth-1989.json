@@ -8,24 +8,24 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2013,
+    "primeYear": 2015,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
         "ballControl": 99,
-        "dribbling": 80,
+        "dribbling": 61,
         "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 118,
-        "longPassing": 99,
+        "longShots": 23,
+        "shortPassing": 99,
+        "longPassing": 80,
         "crossing": 61,
         "heading": 175,
         "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 99,
-        "acceleration": 99,
+        "pace": 137,
+        "acceleration": 118,
         "agility": 99,
         "balance": 118,
         "strength": 194,
@@ -36,7 +36,7 @@
         "robustness": 156
       },
       "mental": {
-        "composure": 137,
+        "composure": 118,
         "workRate": 156,
         "leadership": 118,
         "flair": 61,
@@ -44,20 +44,20 @@
         "aggression": 137,
         "bravery": 156,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 175,
         "marking": 175,
-        "offTheBall": 99,
+        "offTheBall": 80,
         "anticipation": 137,
-        "vision": 99,
-        "decisions": 137,
-        "communication": 137,
-        "gameReading": 156,
+        "vision": 80,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
+        "professionalism": 118,
         "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
+        "adaptability": 99,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 118,
         "bigGameTemperament": 118
       }
     },
@@ -96,6 +96,7 @@
       { "season": "2014/15", "clubName": "Tacuary Football Club" },
       { "season": "2015/16", "clubName": "Club Blooming", "apps": 16, "goals": 0 },
       { "season": "2016/17", "clubName": "Club Nacional Asunción" },
+      { "season": "2017/18", "clubName": "Sarmiento" },
       { "season": "2018/19", "clubName": "CA Sarmiento (Resistencia)", "apps": 12, "goals": 1 }
     ]
   },

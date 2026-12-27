@@ -17,7 +17,7 @@
         "finishing": 80,
         "longShots": 80,
         "shortPassing": 137,
-        "longPassing": 137,
+        "longPassing": 118,
         "crossing": 80,
         "heading": 194,
         "tackling": 175,
@@ -25,39 +25,39 @@
       },
       "physical": {
         "pace": 99,
-        "acceleration": 99,
-        "agility": 118,
+        "acceleration": 80,
+        "agility": 99,
         "balance": 156,
         "strength": 213,
-        "stamina": 156,
+        "stamina": 137,
         "elevation": 213,
-        "reactions": 137,
+        "reactions": 118,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
-        "leadership": 137,
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
         "flair": 99,
-        "determination": 175,
+        "determination": 156,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
+        "positioning": 137,
+        "marking": 137,
         "offTheBall": 137,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 99,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 156,
+        "naturalFitness": 118,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 118,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "adaptability": 118,
+        "injuryResistance": 99,
+        "sportsmanship": 118,
+        "roleLearning": 118,
         "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
@@ -105,7 +105,7 @@
       { "season": "2021/22", "clubName": "Club Sporting Cristal", "apps": 31, "goals": 1 },
       { "season": "2022/23", "clubName": "Miramar Misiones" },
       { "season": "2023/24", "clubName": "Miramar Misiones" },
-      { "season": "2024/25", "clubName": "Club Oriental" },
+      { "season": "2024/25", "clubName": "Club Oriental", "apps": 28, "goals": 1 },
       { "season": "2025/26", "clubName": "Club Oriental de Fútbol" }
     ]
   },

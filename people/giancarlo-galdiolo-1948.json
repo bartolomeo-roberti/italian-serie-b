@@ -5,21 +5,21 @@
   "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "CDF",
     "foot": "right",
     "stature": 232,
-    "primeYear": 1975,
+    "primeYear": 1976,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 175,
-        "finishing": 118,
-        "longShots": 118,
+        "finishing": 137,
+        "longShots": 137,
         "shortPassing": 194,
         "longPassing": 194,
         "crossing": 175,
-        "heading": 194,
+        "heading": 232,
         "tackling": 232,
         "sliding": 213
       },
@@ -28,36 +28,36 @@
         "acceleration": 175,
         "agility": 175,
         "balance": 194,
-        "strength": 213,
+        "strength": 232,
         "stamina": 213,
-        "elevation": 175,
+        "elevation": 213,
         "reactions": 213,
-        "flexibility": 175,
-        "robustness": 194
+        "flexibility": 194,
+        "robustness": 232
       },
       "mental": {
-        "composure": 213,
-        "workRate": 250,
-        "leadership": 194,
-        "flair": 118,
+        "composure": 232,
+        "workRate": 232,
+        "leadership": 213,
+        "flair": 137,
         "determination": 232,
         "aggression": 194,
-        "bravery": 213,
-        "stability": 213,
-        "concentration": 213,
-        "thinkingSpeed": 194
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 232,
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 232,
         "marking": 232,
         "offTheBall": 175,
-        "anticipation": 213,
-        "vision": 175,
+        "anticipation": 232,
+        "vision": 194,
         "decisions": 213,
-        "communication": 194,
-        "gameReading": 213,
-        "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "communication": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 213,
+        "naturalFitness": 213,
+        "professionalism": 232,
         "versatility": 175,
         "adaptability": 194,
-        "injuryResistance": 194,
-        "sportsmanship": 194,
+        "injuryResistance": 213,
+        "sportsmanship": 213,
         "roleLearning": 194,
-        "consistency": 213,
+        "consistency": 232,
         "ambition": 213,
-        "bigGameTemperament": 213
+        "bigGameTemperament": 232
       }
     },
     "career": [
       { "season": "1967/68", "club": "calcio-padova-1910" },
+      { "season": "1968/69", "clubName": "Calcio Sandonà", "apps": 33, "goals": 0 },
       { "season": "1969/70", "clubName": "Almas Roma", "apps": 27, "goals": 0 },
       { "season": "1970/71", "club": "acf-fiorentina-1926", "apps": 18, "goals": 0 },
       { "season": "1971/72", "club": "acf-fiorentina-1926", "apps": 30, "goals": 0 },

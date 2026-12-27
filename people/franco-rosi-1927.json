@@ -12,52 +12,52 @@
     "mainClub": "associazione-calcio-stabia-1933",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 137,
-        "longShots": 99,
+        "longShots": 118,
         "shortPassing": 137,
         "longPassing": 118,
-        "crossing": 99,
-        "heading": 99,
+        "crossing": 118,
+        "heading": 118,
         "tackling": 61,
         "sliding": 42
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 175,
+        "agility": 156,
         "balance": 137,
         "strength": 118,
         "stamina": 137,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 137,
-        "robustness": 118
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
+        "workRate": 175,
         "leadership": 99,
-        "flair": 137,
-        "determination": 137,
-        "aggression": 118,
-        "bravery": 118,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 137,
+        "bravery": 137,
         "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 137,
+        "positioning": 156,
         "marking": 61,
-        "offTheBall": 175,
-        "anticipation": 156,
-        "vision": 118,
+        "offTheBall": 156,
+        "anticipation": 137,
+        "vision": 137,
         "decisions": 118,
-        "communication": 99,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 118,
-        "gameManagement": 80
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -74,14 +74,14 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 118,
-        "versatility": 80,
+        "versatility": 118,
         "adaptability": 118,
-        "injuryResistance": 118,
+        "injuryResistance": 137,
         "sportsmanship": 118,
         "roleLearning": 99,
         "consistency": 137,
         "ambition": 118,
-        "bigGameTemperament": 118
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -90,6 +90,7 @@
       { "season": "1947/48", "club": "lazio-1900", "apps": 8, "goals": 0 },
       { "season": "1948/49", "clubName": "Alma Juventus Fano 1906", "apps": 22, "goals": 1 },
       { "season": "1949/50", "club": "lazio-1900" },
+      { "season": "1950/51", "club": "associazione-calcio-stabia-1933" },
       { "season": "1951/52", "club": "associazione-calcio-stabia-1933", "apps": 13, "goals": 0 }
     ]
   },

@@ -15,17 +15,17 @@
     ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 2023,
+    "primeYear": 2022,
     "mainClub": "fc-sudtirol-1974",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 175,
+        "ballControl": 175,
+        "dribbling": 194,
+        "finishing": 194,
         "longShots": 156,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 137,
+        "crossing": 156,
         "heading": 137,
         "tackling": 99,
         "sliding": 80
@@ -36,20 +36,20 @@
         "agility": 194,
         "balance": 175,
         "strength": 137,
-        "stamina": 156,
-        "elevation": 137,
+        "stamina": 194,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 137
+        "flexibility": 175,
+        "robustness": 194
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 213,
         "leadership": 137,
         "flair": 175,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 156,
         "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
@@ -63,7 +63,7 @@
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 137,
+        "tacticalDiscipline": 156,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -80,11 +80,11 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 137,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
-        "sportsmanship": 156,
+        "sportsmanship": 175,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 175,
@@ -92,10 +92,16 @@
       }
     },
     "career": [
+      { "season": "2018/19", "club": "lr-vicenza-1902" },
+      { "season": "2018/19", "club": "pordenone-fc-1920" },
+      { "season": "2019/20", "club": "fc-sudtirol-1974", "apps": 26, "goals": 6 },
+      { "season": "2020/21", "club": "fc-sudtirol-1974", "apps": 36, "goals": 6 },
+      { "season": "2021/22", "club": "fc-sudtirol-1974", "apps": 36, "goals": 7 },
       { "season": "2022/23", "club": "fc-sudtirol-1974", "apps": 36, "goals": 5 },
       { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 18, "goals": 0 },
       { "season": "2024/25", "club": "fc-sudtirol-1974", "apps": 20, "goals": 4 },
-      { "season": "2025/26", "club": "a-c-reggiana-1919-1919", "apps": 32, "goals": 1 }
+      { "season": "2025/26", "club": "a-c-reggiana-1919-1919", "apps": 32, "goals": 1 },
+      { "season": "2026/27", "club": "a-c-reggiana-1919-1919", "apps": 11, "goals": 0 }
     ]
   },
   "sources": [

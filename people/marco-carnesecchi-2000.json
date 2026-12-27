@@ -16,7 +16,7 @@
         "dribbling": 61,
         "finishing": 23,
         "longShots": 23,
-        "shortPassing": 99,
+        "shortPassing": 80,
         "longPassing": 99,
         "crossing": 23,
         "heading": 61,
@@ -40,7 +40,7 @@
         "workRate": 194,
         "leadership": 213,
         "flair": 99,
-        "determination": 232,
+        "determination": 213,
         "aggression": 137,
         "bravery": 232,
         "stability": 232,
@@ -74,7 +74,7 @@
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 232,
-        "versatility": 99,
+        "versatility": 80,
         "adaptability": 213,
         "injuryResistance": 194,
         "sportsmanship": 213,
@@ -91,7 +91,8 @@
       { "season": "2022/23", "club": "us-cremonese-1903", "apps": 27, "goals": 0 },
       { "season": "2023/24", "club": "atalanta-1907", "apps": 27, "goals": 0 },
       { "season": "2024/25", "club": "atalanta-1907", "apps": 34, "goals": 0 },
-      { "season": "2025/26", "club": "atalanta-1907", "apps": 37, "goals": 0 }
+      { "season": "2025/26", "club": "atalanta-1907", "apps": 37, "goals": 0, "conceded": 35 },
+      { "season": "2026/27", "club": "atalanta-1907", "apps": 11, "goals": 0, "conceded": 20 }
     ]
   },
   "sources": [

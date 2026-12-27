@@ -44,15 +44,15 @@
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 156,
+        "concentration": 137,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
         "marking": 61,
-        "offTheBall": 213,
+        "offTheBall": 194,
         "anticipation": 175,
-        "vision": 156,
+        "vision": 137,
         "decisions": 156,
         "communication": 118,
         "gameReading": 156,
@@ -72,23 +72,25 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 118,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 137,
+        "consistency": 118,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2022/23", "club": "como-1907", "apps": 4, "goals": 1 },
       { "season": "2023/24", "club": "unione-sportiva-catanzaro-1927", "apps": 28, "goals": 3 },
       { "season": "2024/25", "club": "frosinone-calcio-1928", "apps": 14, "goals": 2 },
-      { "season": "2025/26", "club": "modena-f-c-1912", "apps": 14, "goals": 2 }
+      { "season": "2025/26", "club": "modena-f-c-1912", "apps": 14, "goals": 2 },
+      { "season": "2025/26", "club": "ssc-napoli-1926", "apps": 3, "goals": 0 },
+      { "season": "2026/27", "club": "modena-f-c-1912", "apps": 19, "goals": 7 }
     ]
   },
   "sources": [

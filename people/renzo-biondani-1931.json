@@ -16,7 +16,7 @@
         "dribbling": 23,
         "finishing": 61,
         "longShots": 80,
-        "shortPassing": 99,
+        "shortPassing": 80,
         "longPassing": 99,
         "crossing": 61,
         "heading": 61,
@@ -30,14 +30,14 @@
         "balance": 99,
         "strength": 156,
         "stamina": 137,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 213,
         "flexibility": 99,
         "robustness": 156
       },
       "mental": {
         "composure": 175,
-        "workRate": 137,
+        "workRate": 118,
         "leadership": 156,
         "flair": 61,
         "determination": 156,
@@ -60,26 +60,26 @@
         "gameManagement": 156
       },
       "goalkeeping": {
-        "reflexes": 232,
+        "reflexes": 213,
         "shotStopping": 213,
         "handling": 194,
         "parrying": 194,
         "aerialCommand": 194,
-        "oneOnOnes": 194,
+        "oneOnOnes": 175,
         "gkPositioning": 213,
         "distribution": 80,
-        "sweeping": 61,
-        "penaltySaving": 175
+        "sweeping": 42,
+        "penaltySaving": 156
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 42,
-        "adaptability": 156,
+        "adaptability": 137,
         "injuryResistance": 156,
         "sportsmanship": 156,
-        "roleLearning": 156,
-        "consistency": 194,
+        "roleLearning": 137,
+        "consistency": 175,
         "ambition": 156,
         "bigGameTemperament": 194
       }

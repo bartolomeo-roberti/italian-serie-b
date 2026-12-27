@@ -12,52 +12,52 @@
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 118,
+        "ballControl": 137,
         "dribbling": 118,
         "finishing": 80,
         "longShots": 99,
-        "shortPassing": 118,
-        "longPassing": 118,
-        "crossing": 118,
-        "heading": 194,
-        "tackling": 175,
-        "sliding": 156
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 175,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 156,
-        "acceleration": 137,
+        "acceleration": 156,
         "agility": 118,
         "balance": 137,
-        "strength": 194,
+        "strength": 175,
         "stamina": 156,
-        "elevation": 194,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 118,
         "robustness": 175
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
+        "composure": 156,
+        "workRate": 156,
         "leadership": 137,
         "flair": 99,
         "determination": 156,
-        "aggression": 137,
+        "aggression": 156,
         "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
-        "marking": 175,
+        "marking": 194,
         "offTheBall": 118,
         "anticipation": 156,
-        "vision": 137,
+        "vision": 118,
         "decisions": 156,
         "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 118,
         "adaptability": 137,
@@ -85,7 +85,15 @@
       }
     },
     "career": [
-      { "season": "2025/26", "club": "venezia-1907", "apps": 18, "goals": 1 }
+      { "season": "2020/21", "clubName": "1.FC Nuremberg II" },
+      { "season": "2021/22", "clubName": "1.FC Nuremberg II" },
+      { "season": "2021/22", "clubName": "Esbjerg fB" },
+      { "season": "2022/23", "clubName": "Akritas Chloraka" },
+      { "season": "2022/23", "clubName": "Degerfors IF", "apps": 25, "goals": 1 },
+      { "season": "2023/24", "clubName": "FK Vojvodina Novi Sad" },
+      { "season": "2024/25", "clubName": "FK Vojvodina Novi Sad", "apps": 24, "goals": 0 },
+      { "season": "2025/26", "club": "venezia-1907", "apps": 18, "goals": 1 },
+      { "season": "2026/27", "club": "hellas-verona-1903", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

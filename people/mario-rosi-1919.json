@@ -5,59 +5,59 @@
   "appearance": { "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "CDF",
     "foot": "right",
-    "stature": 194,
+    "stature": 156,
     "primeYear": 1947,
     "mainClub": "ssc-napoli-1926",
     "attributes": {
       "technical": {
-        "ballControl": 137,
+        "ballControl": 156,
         "dribbling": 118,
-        "finishing": 99,
-        "longShots": 118,
+        "finishing": 80,
+        "longShots": 99,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 118,
-        "heading": 213,
-        "tackling": 232,
-        "sliding": 194
+        "heading": 194,
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
-        "agility": 137,
+        "pace": 137,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 175,
-        "strength": 250,
+        "strength": 213,
         "stamina": 194,
-        "elevation": 213,
-        "reactions": 194,
-        "flexibility": 156,
-        "robustness": 194
+        "elevation": 194,
+        "reactions": 175,
+        "flexibility": 137,
+        "robustness": 213
       },
       "mental": {
         "composure": 175,
         "workRate": 213,
-        "leadership": 175,
-        "flair": 118,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 213,
-        "stability": 213,
-        "concentration": 213,
-        "thinkingSpeed": 156
+        "leadership": 213,
+        "flair": 99,
+        "determination": 213,
+        "aggression": 213,
+        "bravery": 232,
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 232,
+        "positioning": 213,
+        "marking": 194,
         "offTheBall": 137,
-        "anticipation": 213,
+        "anticipation": 194,
         "vision": 156,
         "decisions": 175,
         "communication": 175,
-        "gameReading": 213,
-        "tacticalDiscipline": 213,
-        "gameManagement": 175
+        "gameReading": 175,
+        "tacticalDiscipline": 194,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,13 +75,13 @@
         "naturalFitness": 194,
         "professionalism": 194,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 194,
         "sportsmanship": 175,
         "roleLearning": 156,
-        "consistency": 194,
-        "ambition": 175,
-        "bigGameTemperament": 175
+        "consistency": 175,
+        "ambition": 156,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -89,6 +89,8 @@
       { "season": "1946/47", "club": "ssc-napoli-1926", "apps": 38, "goals": 3 },
       { "season": "1947/48", "club": "ssc-napoli-1926", "apps": 36, "goals": 0 },
       { "season": "1948/49", "club": "ssc-napoli-1926", "apps": 41, "goals": 0 },
+      { "season": "1949/50", "club": "associazione-calcio-stabia-1933" },
+      { "season": "1950/51", "club": "associazione-calcio-stabia-1933" },
       { "season": "1956/57", "clubName": "S.S.D. Ischia Isolaverde", "apps": 12, "goals": 0 }
     ]
   },

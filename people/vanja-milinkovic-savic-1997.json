@@ -28,21 +28,21 @@
         "acceleration": 137,
         "agility": 137,
         "balance": 137,
-        "strength": 213,
+        "strength": 194,
         "stamina": 175,
         "elevation": 232,
         "reactions": 232,
-        "flexibility": 175,
+        "flexibility": 118,
         "robustness": 194
       },
       "mental": {
-        "composure": 232,
+        "composure": 213,
         "workRate": 175,
         "leadership": 213,
         "flair": 99,
         "determination": 213,
         "aggression": 156,
-        "bravery": 232,
+        "bravery": 213,
         "stability": 213,
         "concentration": 213,
         "thinkingSpeed": 213
@@ -77,7 +77,7 @@
         "versatility": 61,
         "adaptability": 194,
         "injuryResistance": 194,
-        "sportsmanship": 175,
+        "sportsmanship": 194,
         "roleLearning": 175,
         "consistency": 213,
         "ambition": 213,
@@ -98,8 +98,8 @@
       { "season": "2022/23", "club": "torino", "apps": 38, "goals": 0 },
       { "season": "2023/24", "club": "torino", "apps": 36, "goals": 0 },
       { "season": "2024/25", "club": "torino", "apps": 37, "goals": 0 },
-      { "season": "2025/26", "club": "ssc-napoli-1926", "apps": 27, "goals": 0 },
-      { "season": "2026/27", "club": "ssc-napoli-1926", "apps": 9, "goals": 0 }
+      { "season": "2025/26", "club": "ssc-napoli-1926", "apps": 27, "goals": 0, "conceded": 24 },
+      { "season": "2026/27", "club": "ssc-napoli-1926", "apps": 9, "goals": 0, "conceded": 7 }
     ]
   },
   "sources": [

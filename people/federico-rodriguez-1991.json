@@ -12,52 +12,52 @@
     "mainClub": "bologna-1909",
     "attributes": {
       "technical": {
-        "ballControl": 175,
-        "dribbling": 194,
-        "finishing": 194,
-        "longShots": 156,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 118,
+        "ballControl": 156,
+        "dribbling": 156,
+        "finishing": 175,
+        "longShots": 118,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 99,
         "heading": 156,
-        "tackling": 61,
-        "sliding": 42
+        "tackling": 42,
+        "sliding": 23
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
-        "balance": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
         "strength": 137,
-        "stamina": 156,
-        "elevation": 156,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 156
+        "stamina": 137,
+        "elevation": 137,
+        "reactions": 156,
+        "flexibility": 118,
+        "robustness": 118
       },
       "mental": {
-        "composure": 175,
+        "composure": 137,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 175,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 137,
-        "stability": 156,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "leadership": 99,
+        "flair": 156,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 118,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 61,
+        "positioning": 156,
+        "marking": 42,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 118,
-        "gameReading": 156,
-        "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "anticipation": 156,
+        "vision": 118,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
+        "tacticalDiscipline": 118,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,20 +72,21 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
-        "ambition": 156,
-        "bigGameTemperament": 156
+        "naturalFitness": 137,
+        "professionalism": 118,
+        "versatility": 118,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 118,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2008/09", "clubName": "CA Bella Vista" },
+      { "season": "2009/10", "clubName": "C.A. Bella Vista", "apps": 30, "goals": 17 },
       { "season": "2010/11", "clubName": "C.A. Bella Vista", "apps": 15, "goals": 10 },
       { "season": "2010/11", "clubName": "Club Atlético Peñarol" },
       { "season": "2011/12", "club": "genoa-cfc-1893" },
@@ -110,9 +111,9 @@
       { "season": "2022/23", "clubName": "CA Bella Vista" },
       { "season": "2022/23", "clubName": "CA Progreso" },
       { "season": "2023/24", "clubName": "CS Cerrito" },
-      { "season": "2024/25", "clubName": "La Luz FC" },
-      { "season": "2024/25", "clubName": "CA River Plate Montevideo" },
-      { "season": "2025/26", "clubName": "La Luz FC" }
+      { "season": "2024/25", "clubName": "La Luz FC", "apps": 9, "goals": 2 },
+      { "season": "2024/25", "clubName": "CA River Plate Montevideo", "apps": 11, "goals": 0 },
+      { "season": "2025/26", "clubName": "La Luz FC", "apps": 16, "goals": 2 }
     ]
   },
   "sources": [

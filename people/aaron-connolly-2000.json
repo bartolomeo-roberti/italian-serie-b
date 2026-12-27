@@ -10,57 +10,57 @@
       { "position": "LFW", "level": 3 }
     ],
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2022,
+    "stature": 175,
+    "primeYear": 2023,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 194,
+        "ballControl": 213,
         "dribbling": 213,
         "finishing": 175,
-        "longShots": 118,
-        "shortPassing": 137,
-        "longPassing": 118,
-        "crossing": 118,
+        "longShots": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
+        "crossing": 156,
         "heading": 118,
         "tackling": 80,
-        "sliding": 42
+        "sliding": 99
       },
       "physical": {
-        "pace": 213,
-        "acceleration": 213,
-        "agility": 194,
-        "balance": 175,
+        "pace": 232,
+        "acceleration": 232,
+        "agility": 232,
+        "balance": 213,
         "strength": 118,
         "stamina": 156,
-        "elevation": 118,
-        "reactions": 156,
-        "flexibility": 156,
-        "robustness": 118
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 194,
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 80,
-        "flair": 175,
-        "determination": 137,
+        "leadership": 137,
+        "flair": 213,
+        "determination": 156,
         "aggression": 137,
-        "bravery": 118,
-        "stability": 118,
+        "bravery": 137,
+        "stability": 156,
         "concentration": 137,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
+        "marking": 118,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 137,
+        "vision": 156,
         "decisions": 137,
-        "communication": 99,
-        "gameReading": 137,
-        "tacticalDiscipline": 118,
-        "gameManagement": 99
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -75,20 +75,29 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
-        "professionalism": 118,
-        "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 99,
-        "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 118,
+        "naturalFitness": 194,
+        "professionalism": 156,
+        "versatility": 156,
+        "adaptability": 156,
+        "injuryResistance": 156,
+        "sportsmanship": 156,
+        "roleLearning": 156,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "2022/23", "club": "venezia-1907", "apps": 5, "goals": 0 }
+      { "season": "2018/19", "clubName": "Luton Town", "apps": 2, "goals": 0 },
+      { "season": "2019/20", "clubName": "Brighton & Hove Albion", "apps": 24, "goals": 3 },
+      { "season": "2020/21", "clubName": "Brighton & Hove Albion", "apps": 17, "goals": 2 },
+      { "season": "2021/22", "clubName": "Brighton & Hove Albion" },
+      { "season": "2021/22", "clubName": "Middlesbrough FC" },
+      { "season": "2022/23", "club": "venezia-1907", "apps": 5, "goals": 0 },
+      { "season": "2023/24", "clubName": "Hull City", "apps": 28, "goals": 8 },
+      { "season": "2024/25", "clubName": "Millwall FC" },
+      { "season": "2024/25", "clubName": "Sunderland AFC" },
+      { "season": "2025/26", "clubName": "Leyton Orient", "apps": 21, "goals": 8 }
     ]
   },
   "sources": [

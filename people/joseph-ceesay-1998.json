@@ -18,34 +18,34 @@
     "mainClub": "empoli-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 194,
         "dribbling": 194,
         "finishing": 137,
         "longShots": 156,
-        "shortPassing": 175,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 175,
-        "heading": 118,
+        "heading": 137,
         "tackling": 137,
-        "sliding": 118
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 175,
+        "agility": 194,
         "balance": 175,
-        "strength": 156,
-        "stamina": 194,
+        "strength": 175,
+        "stamina": 175,
         "elevation": 137,
         "reactions": 175,
-        "flexibility": 156,
-        "robustness": 156
+        "flexibility": 175,
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 194,
         "leadership": 156,
-        "flair": 156,
+        "flair": 194,
         "determination": 175,
         "aggression": 156,
         "bravery": 156,
@@ -56,7 +56,7 @@
       "tactical": {
         "positioning": 175,
         "marking": 137,
-        "offTheBall": 175,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 175,
         "decisions": 175,
@@ -80,19 +80,28 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 175,
+        "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
+      { "season": "2017/18", "clubName": "IK Brage" },
+      { "season": "2018/19", "clubName": "Djurgårdens IF Fotboll", "apps": 0, "goals": 0 },
+      { "season": "2019/20", "clubName": "Helsingborgs IF", "apps": 19, "goals": 0 },
+      { "season": "2020/21", "clubName": "Lechia Gdansk" },
+      { "season": "2021/22", "clubName": "Lechia Gdansk", "apps": 22, "goals": 0 },
+      { "season": "2021/22", "clubName": "Malmö FF" },
+      { "season": "2022/23", "clubName": "Malmö FF", "apps": 19, "goals": 0 },
+      { "season": "2023/24", "clubName": "IFK Norrköping" },
       { "season": "2024/25", "club": "ac-cesena", "apps": 28, "goals": 0 },
-      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 30, "goals": 3 }
+      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 30, "goals": 3 },
+      { "season": "2026/27", "club": "empoli-fc-1920", "apps": 15, "goals": 2 }
     ]
   },
   "sources": [

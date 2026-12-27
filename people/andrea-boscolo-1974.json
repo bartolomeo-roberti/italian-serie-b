@@ -5,22 +5,22 @@
   "appearance": { "height": 165, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2001,
+    "stature": 175,
+    "primeYear": 2002,
     "mainClub": "calcio-padova-1910",
     "attributes": {
       "technical": {
-        "ballControl": 175,
+        "ballControl": 156,
         "dribbling": 156,
         "finishing": 118,
-        "longShots": 137,
+        "longShots": 156,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 137,
-        "heading": 118,
-        "tackling": 213,
+        "crossing": 156,
+        "heading": 156,
+        "tackling": 175,
         "sliding": 156
       },
       "physical": {
@@ -29,32 +29,32 @@
         "agility": 156,
         "balance": 175,
         "strength": 175,
-        "stamina": 175,
-        "elevation": 137,
+        "stamina": 194,
+        "elevation": 156,
         "reactions": 175,
-        "flexibility": 137,
+        "flexibility": 156,
         "robustness": 175
       },
       "mental": {
         "composure": 175,
         "workRate": 213,
-        "leadership": 137,
-        "flair": 118,
-        "determination": 156,
-        "aggression": 137,
-        "bravery": 156,
-        "stability": 156,
+        "leadership": 156,
+        "flair": 137,
+        "determination": 175,
+        "aggression": 156,
+        "bravery": 175,
+        "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 175,
+        "positioning": 194,
+        "marking": 194,
         "offTheBall": 156,
         "anticipation": 175,
-        "vision": 194,
+        "vision": 175,
         "decisions": 194,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 194,
         "tacticalDiscipline": 194,
         "gameManagement": 156
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 137,
-        "bigGameTemperament": 156
+        "consistency": 194,
+        "ambition": 156,
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -108,7 +108,7 @@
       { "season": "2007/08", "clubName": "Calcio Montebelluna 1919" },
       { "season": "2008/09", "clubName": "Casale FBC" },
       { "season": "2009/10", "clubName": "S.S.D. Calcio San Donà" },
-      { "season": "2010/11", "clubName": "Q4005296", "apps": 22, "goals": 0 }
+      { "season": "2010/11", "clubName": "Unione Sportiva Miranese Calcio", "apps": 22, "goals": 0 }
     ]
   },
   "sources": [

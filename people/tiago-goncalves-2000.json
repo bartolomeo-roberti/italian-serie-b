@@ -24,7 +24,7 @@
         "sliding": 156
       },
       "physical": {
-        "pace": 175,
+        "pace": 156,
         "acceleration": 175,
         "agility": 118,
         "balance": 137,
@@ -44,8 +44,8 @@
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 175,
@@ -74,9 +74,9 @@
       "intangibles": {
         "naturalFitness": 137,
         "professionalism": 118,
-        "versatility": 118,
+        "versatility": 99,
         "adaptability": 118,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 118,
         "roleLearning": 118,
         "consistency": 137,
@@ -90,7 +90,9 @@
       { "season": "2022/23", "club": "novara-calcio-1908", "apps": 15, "goals": 0 },
       { "season": "2023/24", "clubName": "CF Os Belenenses", "apps": 14, "goals": 0 },
       { "season": "2024/25", "clubName": "FC Hermannstadt", "apps": 28, "goals": 2 },
-      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 9, "goals": 0 }
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 9, "goals": 0 },
+      { "season": "2025/26", "clubName": "Újpest FC", "apps": 12, "goals": 0 },
+      { "season": "2026/27", "clubName": "FC Argeș", "apps": 7, "goals": 0 }
     ]
   },
   "sources": [

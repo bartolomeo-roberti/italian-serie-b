@@ -26,24 +26,24 @@
         "crossing": 194,
         "heading": 175,
         "tackling": 118,
-        "sliding": 80
+        "sliding": 118
       },
       "physical": {
         "pace": 232,
         "acceleration": 232,
-        "agility": 232,
+        "agility": 213,
         "balance": 232,
-        "strength": 175,
+        "strength": 194,
         "stamina": 194,
         "elevation": 194,
         "reactions": 213,
-        "flexibility": 213,
-        "robustness": 175
+        "flexibility": 194,
+        "robustness": 194
       },
       "mental": {
         "composure": 213,
-        "workRate": 194,
-        "leadership": 175,
+        "workRate": 175,
+        "leadership": 194,
         "flair": 232,
         "determination": 213,
         "aggression": 175,
@@ -54,13 +54,13 @@
       },
       "tactical": {
         "positioning": 213,
-        "marking": 118,
+        "marking": 99,
         "offTheBall": 232,
         "anticipation": 213,
         "vision": 213,
-        "decisions": 194,
+        "decisions": 213,
         "communication": 175,
-        "gameReading": 213,
+        "gameReading": 194,
         "tacticalDiscipline": 175,
         "gameManagement": 175
       },
@@ -79,10 +79,10 @@
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 194,
-        "versatility": 175,
+        "versatility": 194,
         "adaptability": 194,
         "injuryResistance": 194,
-        "sportsmanship": 175,
+        "sportsmanship": 194,
         "roleLearning": 194,
         "consistency": 213,
         "ambition": 213,
@@ -114,6 +114,7 @@
       { "season": "2013/14", "clubName": "América Futebol Clube (MG)", "apps": 24, "goals": 7 },
       { "season": "2014/15", "clubName": "Villa Nova Atlético Clube" },
       { "season": "2014/15", "clubName": "América Futebol Clube" },
+      { "season": "2015/16", "clubName": "Villa Nova", "apps": 11, "goals": 6 },
       { "season": "2016/17", "clubName": "Villa Nova Atlético Clube" }
     ]
   },

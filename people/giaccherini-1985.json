@@ -27,12 +27,12 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 194,
-        "longShots": 194,
-        "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 156,
+        "longShots": 213,
+        "shortPassing": 232,
+        "longPassing": 213,
+        "crossing": 175,
         "heading": 156,
         "tackling": 194,
         "sliding": 175
@@ -41,10 +41,10 @@
         "pace": 194,
         "acceleration": 194,
         "agility": 213,
-        "balance": 213,
+        "balance": 194,
         "strength": 175,
         "stamina": 232,
-        "elevation": 156,
+        "elevation": 137,
         "reactions": 213,
         "flexibility": 194,
         "robustness": 194
@@ -59,19 +59,19 @@
         "bravery": 213,
         "stability": 213,
         "concentration": 213,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 232,
         "marking": 194,
         "offTheBall": 213,
         "anticipation": 213,
-        "vision": 213,
+        "vision": 232,
         "decisions": 232,
         "communication": 194,
-        "gameReading": 213,
+        "gameReading": 232,
         "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -87,14 +87,14 @@
       },
       "intangibles": {
         "naturalFitness": 213,
-        "professionalism": 213,
+        "professionalism": 232,
         "versatility": 194,
         "adaptability": 213,
         "injuryResistance": 194,
         "sportsmanship": 213,
         "roleLearning": 213,
-        "consistency": 194,
-        "ambition": 213,
+        "consistency": 213,
+        "ambition": 232,
         "bigGameTemperament": 232
       }
     },
@@ -117,7 +117,6 @@
       { "season": "2015/16", "club": "bologna-1909", "apps": 28, "goals": 7 },
       { "season": "2016/17", "club": "ssc-napoli-1926", "apps": 16, "goals": 1 },
       { "season": "2017/18", "club": "ssc-napoli-1926", "apps": 4, "goals": 0 },
-      { "season": "2018/19", "club": "ac-chievoverona-1929", "apps": 26, "goals": 3 },
       { "season": "2018/19", "club": "ac-chievoverona-1929", "apps": 26, "goals": 3 },
       { "season": "2019/20", "club": "ac-chievoverona-1929", "apps": 23, "goals": 5 },
       { "season": "2020/21", "club": "ac-chievoverona-1929", "apps": 13, "goals": 2 }

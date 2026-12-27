@@ -8,12 +8,12 @@
     "mainPosition": "GK",
     "foot": "right",
     "stature": 156,
-    "primeYear": 2020,
+    "primeYear": 2021,
     "mainClub": "pordenone-fc-1920",
     "attributes": {
       "technical": {
-        "ballControl": 42,
-        "dribbling": 23,
+        "ballControl": 80,
+        "dribbling": 61,
         "finishing": 23,
         "longShots": 23,
         "shortPassing": 42,
@@ -24,15 +24,15 @@
         "sliding": 23
       },
       "physical": {
-        "pace": 118,
-        "acceleration": 118,
-        "agility": 194,
-        "balance": 175,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 156,
+        "balance": 137,
         "strength": 156,
         "stamina": 137,
         "elevation": 156,
-        "reactions": 194,
-        "flexibility": 194,
+        "reactions": 213,
+        "flexibility": 175,
         "robustness": 156
       },
       "mental": {
@@ -43,19 +43,19 @@
         "determination": 156,
         "aggression": 137,
         "bravery": 175,
-        "stability": 137,
-        "concentration": 194,
-        "thinkingSpeed": 175
+        "stability": 156,
+        "concentration": 175,
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 23,
         "offTheBall": 23,
-        "anticipation": 194,
-        "vision": 99,
-        "decisions": 175,
+        "anticipation": 175,
+        "vision": 118,
+        "decisions": 156,
         "communication": 175,
-        "gameReading": 194,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
         "gameManagement": 137
       },
@@ -64,18 +64,18 @@
         "shotStopping": 213,
         "handling": 194,
         "parrying": 194,
-        "aerialCommand": 175,
-        "oneOnOnes": 175,
-        "gkPositioning": 194,
-        "distribution": 118,
-        "sweeping": 61,
+        "aerialCommand": 194,
+        "oneOnOnes": 194,
+        "gkPositioning": 213,
+        "distribution": 156,
+        "sweeping": 137,
         "penaltySaving": 175
       },
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 80,
-        "adaptability": 137,
+        "versatility": 99,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
@@ -85,10 +85,17 @@
       }
     },
     "career": [
+      { "season": "2017/18", "club": "s-s-arezzo-1923" },
+      { "season": "2017/18", "club": "us-triestina-calcio-1918-1918" },
       { "season": "2018/19", "club": "calcio-padova-1910", "apps": 5, "conceded": 8 },
+      { "season": "2019/20", "club": "udinese-1896", "apps": 0, "goals": 0 },
       { "season": "2020/21", "club": "pordenone-fc-1920", "apps": 35, "conceded": 34 },
       { "season": "2021/22", "club": "pordenone-fc-1920", "apps": 32, "conceded": 59 },
-      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 0, "goals": 0 }
+      { "season": "2022/23", "club": "empoli-fc-1920", "apps": 7, "goals": 0 },
+      { "season": "2023/24", "club": "empoli-fc-1920", "apps": 1, "goals": 0 },
+      { "season": "2024/25", "club": "u-c-sampdoria-1946" },
+      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 0, "goals": 0 },
+      { "season": "2026/27", "club": "empoli-fc-1920", "apps": 2, "goals": 0, "conceded": 0 }
     ]
   },
   "sources": [

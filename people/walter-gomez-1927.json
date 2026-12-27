@@ -16,21 +16,21 @@
         "dribbling": 232,
         "finishing": 232,
         "longShots": 194,
-        "shortPassing": 213,
-        "longPassing": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
         "crossing": 175,
-        "heading": 175,
+        "heading": 194,
         "tackling": 80,
         "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 232,
         "balance": 213,
-        "strength": 175,
+        "strength": 194,
         "stamina": 194,
-        "elevation": 156,
+        "elevation": 194,
         "reactions": 213,
         "flexibility": 194,
         "robustness": 175
@@ -38,19 +38,19 @@
       "mental": {
         "composure": 213,
         "workRate": 194,
-        "leadership": 175,
-        "flair": 213,
-        "determination": 213,
-        "aggression": 137,
+        "leadership": 194,
+        "flair": 232,
+        "determination": 232,
+        "aggression": 156,
         "bravery": 175,
         "stability": 194,
         "concentration": 194,
         "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 232,
         "marking": 99,
-        "offTheBall": 213,
+        "offTheBall": 232,
         "anticipation": 213,
         "vision": 213,
         "decisions": 194,
@@ -72,7 +72,7 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 213,
         "professionalism": 194,
         "versatility": 175,
         "adaptability": 213,
@@ -80,8 +80,8 @@
         "sportsmanship": 194,
         "roleLearning": 194,
         "consistency": 213,
-        "ambition": 213,
-        "bigGameTemperament": 232
+        "ambition": 232,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -94,11 +94,13 @@
       { "season": "1952/53", "clubName": "Club Atlético River Plate" },
       { "season": "1953/54", "clubName": "Club Atlético River Plate" },
       { "season": "1954/55", "clubName": "Club Atlético River Plate" },
+      { "season": "1955/56", "club": "milan-1899", "apps": 0, "goals": 0 },
       { "season": "1956/57", "club": "palermo-1900", "apps": 27, "goals": 4 },
       { "season": "1956/57", "club": "milan-1899" },
       { "season": "1957/58", "club": "palermo-1900", "apps": 20, "goals": 4 },
       { "season": "1958/59", "club": "palermo-1900" },
       { "season": "1959/60", "clubName": "Club Nacional de Football" },
+      { "season": "1960/61", "clubName": "Cucuta", "apps": 26, "goals": 7 },
       { "season": "1961/62", "clubName": "Cúcuta Deportivo" },
       { "season": "1962/63", "clubName": "Once Caldas" },
       { "season": "1963/64", "clubName": "Deportivo Galicia" }

@@ -13,6 +13,7 @@ import {
   checkAttributeSpread,
   checkCareerFigures,
   checkCareerRange,
+  checkCareerRows,
   checkDnaCodes,
   checkMainClubInRange,
   checkPerson,
@@ -79,6 +80,16 @@ export const CHECKS: Record<string, CheckRunner> = {
     const researchFailures = (almanac.researchPeople ?? []).flatMap((doc, index) => {
       const label = typeof doc?.id === 'string' ? `research/persons.json ${doc.id}` : `research/persons.json[${index}]`
       return checkMainClubInRange(doc).map((problem) => `${label}: ${problem}`)
+    })
+    return [...peopleFailures, ...researchFailures]
+  },
+  'CAR-004': (almanac) => {
+    const peopleFailures = sorted(almanac.people).flatMap(([id, doc]) =>
+      checkCareerRows(doc).map((problem) => `people/${id}.json: ${problem}`),
+    )
+    const researchFailures = (almanac.researchPeople ?? []).flatMap((doc, index) => {
+      const label = typeof doc?.id === 'string' ? `research/persons.json ${doc.id}` : `research/persons.json[${index}]`
+      return checkCareerRows(doc).map((problem) => `${label}: ${problem}`)
     })
     return [...peopleFailures, ...researchFailures]
   },

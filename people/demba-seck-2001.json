@@ -11,55 +11,55 @@
       { "position": "RAM", "level": 3 }
     ],
     "foot": "right",
-    "stature": 137,
-    "primeYear": 2021,
+    "stature": 156,
+    "primeYear": 2025,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 156,
-        "finishing": 156,
+        "ballControl": 175,
+        "dribbling": 175,
+        "finishing": 137,
         "longShots": 118,
-        "shortPassing": 118,
-        "longPassing": 99,
-        "crossing": 99,
-        "heading": 175,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 118,
+        "heading": 156,
         "tackling": 80,
-        "sliding": 61
+        "sliding": 42
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 156,
-        "balance": 137,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 175,
+        "pace": 194,
+        "acceleration": 194,
+        "agility": 175,
+        "balance": 156,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 156,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 175,
+        "workRate": 156,
         "leadership": 99,
-        "flair": 137,
+        "flair": 156,
         "determination": 137,
-        "aggression": 137,
-        "bravery": 137,
+        "aggression": 118,
+        "bravery": 118,
         "stability": 118,
         "concentration": 137,
-        "thinkingSpeed": 118
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 137,
-        "marking": 61,
-        "offTheBall": 137,
+        "positioning": 156,
+        "marking": 80,
+        "offTheBall": 156,
         "anticipation": 137,
-        "vision": 118,
+        "vision": 137,
         "decisions": 118,
         "communication": 118,
-        "gameReading": 137,
+        "gameReading": 118,
         "tacticalDiscipline": 118,
         "gameManagement": 99
       },
@@ -76,22 +76,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
+        "naturalFitness": 156,
         "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 137,
         "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 137,
+        "consistency": 118,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2019/20", "clubName": "Sasso Marconi 1924", "apps": 24, "goals": 5 },
       { "season": "2020/21", "club": "spal-1907", "apps": 7, "goals": 0 },
       { "season": "2021/22", "club": "spal-1907", "apps": 18, "goals": 1 },
-      { "season": "2024/25", "club": "unione-sportiva-catanzaro-1927", "apps": 14, "goals": 0 }
+      { "season": "2022/23", "club": "torino", "apps": 19, "goals": 0 },
+      { "season": "2023/24", "club": "frosinone-calcio-1928" },
+      { "season": "2023/24", "club": "torino" },
+      { "season": "2024/25", "club": "unione-sportiva-catanzaro-1927", "apps": 14, "goals": 0 },
+      { "season": "2025/26", "clubName": "FK Partizan Belgrade", "apps": 35, "goals": 6 },
+      { "season": "2026/27", "clubName": "FK Partizan Belgrade", "apps": 13, "goals": 3 }
     ]
   },
   "sources": [

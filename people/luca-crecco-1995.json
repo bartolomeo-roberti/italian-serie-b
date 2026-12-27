@@ -20,15 +20,15 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 175,
+        "dribbling": 156,
         "finishing": 118,
         "longShots": 137,
         "shortPassing": 156,
-        "longPassing": 137,
+        "longPassing": 175,
         "crossing": 175,
         "heading": 118,
         "tackling": 137,
-        "sliding": 99
+        "sliding": 118
       },
       "physical": {
         "pace": 175,
@@ -37,7 +37,7 @@
         "balance": 156,
         "strength": 137,
         "stamina": 175,
-        "elevation": 118,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
         "robustness": 137
@@ -45,9 +45,9 @@
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 118,
-        "flair": 156,
-        "determination": 156,
+        "leadership": 137,
+        "flair": 137,
+        "determination": 175,
         "aggression": 137,
         "bravery": 137,
         "stability": 137,
@@ -60,10 +60,10 @@
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 156,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -79,13 +79,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 175,
         "professionalism": 156,
         "versatility": 137,
-        "adaptability": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
+        "sportsmanship": 156,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 137,
         "bigGameTemperament": 137
@@ -98,6 +98,7 @@
       { "season": "2015/16", "club": "modena-f-c-1912", "apps": 15, "goals": 0 },
       { "season": "2015/16", "club": "asd-lanciano-calcio-1920", "apps": 10, "goals": 0 },
       { "season": "2016/17", "club": "u-s-avellino-1912-1912", "apps": 12, "goals": 0 },
+      { "season": "2017/18", "club": "lazio-1900", "apps": 3, "goals": 1 },
       { "season": "2018/19", "club": "pescara-1936", "apps": 21, "goals": 2 },
       { "season": "2019/20", "club": "pescara-1936", "apps": 22, "goals": 1 },
       { "season": "2020/21", "club": "cosenza-calcio-1914", "apps": 16, "goals": 1 },
@@ -107,7 +108,8 @@
       { "season": "2022/23", "club": "taranto-sport-1927", "apps": 8, "goals": 0 },
       { "season": "2023/24", "club": "latina-calcio-1932-1945", "apps": 33, "goals": 2 },
       { "season": "2024/25", "club": "latina-calcio-1932-1945", "apps": 25, "goals": 3 },
-      { "season": "2025/26", "club": "sorrento-calcio-1945-1945", "apps": 34, "goals": 4 }
+      { "season": "2025/26", "club": "sorrento-calcio-1945-1945", "apps": 34, "goals": 4 },
+      { "season": "2026/27", "club": "sorrento-calcio-1945-1945", "apps": 18, "goals": 1 }
     ]
   },
   "sources": [

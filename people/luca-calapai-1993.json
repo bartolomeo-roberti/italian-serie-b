@@ -25,7 +25,7 @@
       },
       "physical": {
         "pace": 175,
-        "acceleration": 175,
+        "acceleration": 194,
         "agility": 175,
         "balance": 156,
         "strength": 175,
@@ -48,14 +48,14 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 175,
         "marking": 156,
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 137,
         "decisions": 156,
-        "communication": 137,
-        "gameReading": 118,
+        "communication": 156,
+        "gameReading": 137,
         "tacticalDiscipline": 137,
         "gameManagement": 137
       },
@@ -74,11 +74,11 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 156,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 137,
+        "roleLearning": 156,
         "consistency": 156,
         "ambition": 156,
         "bigGameTemperament": 137
@@ -100,7 +100,8 @@
       { "season": "2023/24", "club": "casertana-fc-1908", "apps": 36, "goals": 1 },
       { "season": "2024/25", "club": "casertana-fc-1908" },
       { "season": "2024/25", "club": "spal-1907", "apps": 33, "goals": 0 },
-      { "season": "2025/26", "club": "a-c-perugia-calcio-1905", "apps": 22, "goals": 0 }
+      { "season": "2025/26", "club": "a-c-perugia-calcio-1905", "apps": 22, "goals": 0 },
+      { "season": "2026/27", "clubName": "Altamura S.S.", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

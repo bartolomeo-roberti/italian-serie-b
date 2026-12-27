@@ -19,25 +19,25 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 232,
+        "dribbling": 250,
         "finishing": 194,
-        "longShots": 156,
+        "longShots": 175,
         "shortPassing": 175,
         "longPassing": 137,
         "crossing": 175,
         "heading": 137,
         "tackling": 99,
-        "sliding": 118
+        "sliding": 156
       },
       "physical": {
-        "pace": 250,
+        "pace": 232,
         "acceleration": 250,
         "agility": 213,
         "balance": 213,
         "strength": 156,
         "stamina": 175,
         "elevation": 156,
-        "reactions": 194,
+        "reactions": 213,
         "flexibility": 194,
         "robustness": 156
       },
@@ -58,11 +58,11 @@
         "marking": 99,
         "offTheBall": 194,
         "anticipation": 194,
-        "vision": 175,
+        "vision": 194,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "tacticalDiscipline": 175,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -79,11 +79,11 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 194,
         "versatility": 194,
-        "adaptability": 175,
+        "adaptability": 194,
         "injuryResistance": 156,
-        "sportsmanship": 175,
+        "sportsmanship": 194,
         "roleLearning": 175,
         "consistency": 156,
         "ambition": 175,
@@ -110,7 +110,8 @@
       { "season": "2023/24", "club": "a-c-perugia-calcio-1905", "apps": 28, "goals": 1 },
       { "season": "2024/25", "club": "a-c-perugia-calcio-1905", "apps": 29, "goals": 4 },
       { "season": "2025/26", "club": "a-c-perugia-calcio-1905", "apps": 14, "goals": 1 },
-      { "season": "2025/26", "club": "fc-trapani-1905-1905", "apps": 14, "goals": 0 }
+      { "season": "2025/26", "club": "fc-trapani-1905-1905", "apps": 14, "goals": 0 },
+      { "season": "2026/27", "clubName": "Hibernians FC", "apps": 11, "goals": 2 }
     ]
   },
   "sources": [

@@ -8,19 +8,19 @@
     "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2020,
+    "primeYear": 2018,
     "mainClub": "lr-vicenza-1902",
     "attributes": {
       "technical": {
-        "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 99,
-        "longShots": 137,
+        "ballControl": 118,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 99,
-        "heading": 118,
-        "tackling": 137,
+        "heading": 99,
+        "tackling": 156,
         "sliding": 118
       },
       "physical": {
@@ -28,21 +28,21 @@
         "acceleration": 118,
         "agility": 118,
         "balance": 137,
-        "strength": 194,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 175,
         "leadership": 118,
         "flair": 99,
-        "determination": 156,
+        "determination": 175,
         "aggression": 175,
-        "bravery": 194,
+        "bravery": 137,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
@@ -52,9 +52,9 @@
         "marking": 137,
         "offTheBall": 118,
         "anticipation": 137,
-        "vision": 137,
+        "vision": 118,
         "decisions": 137,
-        "communication": 137,
+        "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 156,
         "gameManagement": 118
@@ -72,10 +72,10 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 137,
         "versatility": 118,
-        "adaptability": 118,
+        "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 118,
         "roleLearning": 137,
@@ -85,7 +85,23 @@
       }
     },
     "career": [
-      { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 5, "goals": 0 }
+      { "season": "2008/09", "clubName": "SC Covilhã", "apps": 7, "goals": 0 },
+      { "season": "2009/10", "clubName": "Boca Juniors II" },
+      { "season": "2010/11", "clubName": "FC Inter Turku", "apps": 24, "goals": 0 },
+      { "season": "2011/12", "clubName": "Inter Turku", "apps": 24, "goals": 0 },
+      { "season": "2012/13", "clubName": "San Marcos de Arica", "apps": 13, "goals": 1 },
+      { "season": "2013/14", "clubName": "Defensores de Belgrano", "apps": 28, "goals": 0 },
+      { "season": "2014/15", "clubName": "Santamarina", "apps": 55, "goals": 0 },
+      { "season": "2015/16", "clubName": "AMSD Atlético de Rafaela", "apps": 7, "goals": 0 },
+      { "season": "2016/17", "club": "catania-1908", "apps": 27, "goals": 0 },
+      { "season": "2017/18", "clubName": "SS Monopoli 1966", "apps": 33, "goals": 1 },
+      { "season": "2018/19", "clubName": "SS Monopoli 1966", "apps": 30, "goals": 0 },
+      { "season": "2019/20", "club": "lr-vicenza-1902", "apps": 13, "goals": 0 },
+      { "season": "2020/21", "club": "lr-vicenza-1902", "apps": 5, "goals": 0 },
+      { "season": "2021/22", "clubName": "Alma Juventus Fano 1906" },
+      { "season": "2022/23", "clubName": "Termoli Calcio 1920" },
+      { "season": "2023/24", "clubName": "Termoli Calcio 1920", "apps": 32, "goals": 1 },
+      { "season": "2024/25", "club": "brindisi-fc-1912" }
     ]
   },
   "sources": [

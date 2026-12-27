@@ -5,30 +5,30 @@
   "appearance": { "height": 175, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1995,
+    "primeYear": 1993,
     "mainClub": "fidelis-andria-2018-1920",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 118,
-        "finishing": 99,
-        "longShots": 99,
+        "finishing": 118,
+        "longShots": 118,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 99,
-        "heading": 99,
-        "tackling": 137,
-        "sliding": 118
+        "crossing": 118,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 118,
+        "acceleration": 118,
         "agility": 118,
         "balance": 137,
-        "strength": 137,
+        "strength": 156,
         "stamina": 156,
         "elevation": 118,
         "reactions": 137,
@@ -38,11 +38,11 @@
       "mental": {
         "composure": 137,
         "workRate": 175,
-        "leadership": 118,
-        "flair": 118,
-        "determination": 175,
+        "leadership": 137,
+        "flair": 99,
+        "determination": 156,
         "aggression": 175,
-        "bravery": 175,
+        "bravery": 194,
         "stability": 137,
         "concentration": 137,
         "thinkingSpeed": 137
@@ -53,11 +53,11 @@
         "offTheBall": 118,
         "anticipation": 137,
         "vision": 137,
-        "decisions": 137,
+        "decisions": 156,
         "communication": 137,
-        "gameReading": 137,
+        "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,15 +72,15 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
+        "naturalFitness": 156,
+        "professionalism": 175,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 118,
+        "ambition": 137,
         "bigGameTemperament": 137
       }
     },
@@ -93,6 +93,7 @@
         "apps": 23,
         "goals": 2
       },
+      { "season": "1989/90", "clubName": "Chioggia", "apps": 20, "goals": 0 },
       {
         "season": "1990/91",
         "clubName": "Enna Calcio Società Cooperativa Sportiva Dilettantistica",

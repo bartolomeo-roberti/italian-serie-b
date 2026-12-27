@@ -451,27 +451,57 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 
 **Done when:** the rows filled and the rows left are written here, and the release is the latest one.
 
-### M22: Find the seasons still missing from the careers
+### M22: Find the seasons still missing from the careers 🔄
 
 **Why:** 2,022 players have 4,183 seasons missing between their first and last career row. The searches of M20 and M21 fill rows that exist and add none.
 
 **Approach:** Take a sample of missing seasons, search each one, and count how many were played at a club and how many were seasons without a league game. The sample gives the yield and the price of the full pass; the owner decides on those figures.
 
+**Measured (2026-12-27):** 441 of the 4,183 seasons are 1943/44 and 1944/45, when Italy had no regular league. 50 of the other 3,742 were drawn at random and searched. The careers were built from Wikidata and the club-season pages; the players' own Italian Wikipedia pages were never read, so the 2,022 pages were then read for all the seasons.
+
+| Seasons, war years left out | On the player's page |
+|---|---|
+| Club stated, range of that one season (511 with appearances) | 741 |
+| Club stated, range of several seasons with one total | 932 |
+| One calendar year only, season to be worked out | 250 |
+| Next to a career row that the page's table does not cover | 562 |
+| Not covered by the page either | 1,257 |
+
+- Paid search on the sample: a club for 23 of 50, $0.78 at list price, about $31 for all 2,022 players. Against the pages it gave a wrong club for Fagni (1979/80), a club for Coubronne when he had none (2012/13) and wrong figures for Kargbo (2022/23).
+- The pages give a club for 23 of the same 50, and one calendar year for 4 more, at no cost. The search adds two seasons the pages lack, both without a league game.
+- 271 rows of 136 players lie two or more years outside the span of the page's table. Some are wrong (Martina, born 1920, at Treviso in 2006/07; Pasetti, born 1945, with rows up to 2011/12), some are youth clubs, and some are recent seasons the page has not reached.
+
+**Proposed:** fill from the players' pages, check the 271 rows, and drop the paid search.
+
+**Found while filling (2026-12-27):**
+- 374 career rows of 291 players repeated the season and club of another row, so their totals counted twice. 304 pairs were identical, 53 had figures on one side only and 17 disagreed.
+- 127 rows named their club with a Wikidata code (29 clubs).
+- 326 players with a career had never been looked up in the second source.
+
+**Result:** 1,576 seasons of 265 players from the second source and 1,927 seasons of 1,241 players from the pages; 198 rows of 65 players removed (158 before the age of 15, 20 at 50 or older, 20 after the end of the career on the page). The seasons missing between the first and last row are 1,969 of 1,075 players, against 4,183 of 2,022. 1,680 players were rated again ($2.91 at list price, plus $0.50 for the 142 whose stature moved by a star or more, rated twice more and kept at the median of three). After the spread, 128 players moved by a star or more; the largest are Edmar (137 to 232) and Jorge Casanova (137 to 213).
+
 **Tasks:**
-- [ ] Search a sample of 50 missing seasons and write here the yield and the price of the full pass
-- [ ] If the owner approves: add the rows found, rate again the changed players, rebuild, validate, three flows
-- [ ] Release the next version
+- [x] Search a sample of 50 missing seasons and write here the yield and the price of the full pass
+- [x] The owner approves the fill from the pages (2026-12-27)
+- [x] Add the seasons stated on the players' pages, with appearances only where the range is one season
+- [x] Check the 271 rows outside the page's span and remove the wrong ones with `scripts/page-careers.ts`
+- [x] Merge the 374 repeated rows (`scripts/career-twins.ts`) and name the 29 clubs (`scripts/club-labels.ts`)
+- [x] Test: conformance, `CAR-004`: no repeated season and club, no club named by its code, no season at 50 or older
+- [x] Look up the 326 players and fill their seasons
+- [x] Remove Andrea Cisco (1951) and Giovanni Martina (1920): their only Serie B season belonged to a namesake
+- [x] Rate again the changed players, rebuild, validate, three flows
+- [ ] Release `v0.4.7`, together with M27
 
 **Done when:** the yield of the sample is written here, and the rows are released or the pass is declined with its reason.
 
-### M23: Read the game's balance run on v0.4.5
+### M23: Read the game's balance run on v0.4.6
 
-**Why:** On v0.3.0 the game measured more injuries (36.9 against 32.1) and more hat-tricks (21.3 against 16.4 per 380 matches) than on the official almanac. M16 changed the goalkeepers and M17 to M20 the coaches, positions and careers; no run has been read since. The game's session was told of `v0.4.4` on 2026-12-26.
+**Why:** On v0.3.0 the game measured more injuries (36.9 against 32.1) and more hat-tricks (21.3 against 16.4 per 380 matches) than on the official almanac. M16 changed the goalkeepers and M17 to M20 the coaches, positions and careers; no run has been read since. M26 changed the spread of stars and skills. The game's session was told of `v0.4.6` on 2026-12-27.
 
 **Approach:** The run and any change to the game's rules belong to Football Reborn. This plan takes only what the run traces to the almanac's data.
 
 **Tasks:**
-- [ ] Write here the injuries, hat-tricks and goals a match of the run on `v0.4.5`
+- [ ] Write here the injuries, hat-tricks and goals a match of the run on `v0.4.6`
 - [ ] Open a milestone for each difference that comes from the almanac's data
 
 **Done when:** the figures are written here and each difference is assigned to the almanac or to the game.
@@ -497,7 +527,7 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 
 **Done when:** no player's tone is drawn by the game, and the counts by step are written here.
 
-### M25: Give every person a DNA code made from his name 🔄
+### M25: Give every person a DNA code made from his name ✅
 
 **Why:** no file gives a `dnaCode`, so the game invents one from the surname in the order of the ids, and once the surname's combinations are taken it draws random letters: 4,014 of 8,470 people hold a code with letters that are not in their name (Scoglio `HYD`, Cagni `KYX`, Zeman `ZXS`, Pirlo `SKV`).
 
@@ -508,13 +538,15 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 - [x] Test: conformance, every person has a `dnaCode` that nobody else holds
 - [x] Script `dna-codes.ts`, `write-people.ts` and manifest
 - [x] Rebuild, validate, three flows, game check that the code shown for Scoglio is the file's
-- [ ] Release
+- [x] Release
 
 **Result so far:** 706 of 8,470 codes have a letter from outside the name (4,014 before), 4,531 are made of the surname alone. Scoglio is `SCO`, Cagni `CGN`, Zeman `ZEM`, Pirlo `PIR`.
 
+**Published:** `v0.4.6` is `d1e29ff8` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 32,838,522 bytes, identical to `build/almanac.json` at the tag.
+
 **Done when:** the game's reader reports no invented code, and the count of codes with letters from outside the name is written here.
 
-### M26: Bring the spread of the ratings to that of All-Time Legends 🔄
+### M26: Bring the spread of the ratings to that of All-Time Legends ✅
 
 **Why:** requested by the owner on 2026-12-27. Measured on the two builds, in stars: an outfield player's best attribute is 1.8 to 1.9 above his overall stars here and 0.8 to 1.1 there; the median spread inside a player is 0.77 to 0.86 here and 0.49 to 0.74 there; overall stars run from 1.0 to 7.0 here and from 3.5 to 7.0 there; half of the coaches here have 2.5 stars, 41% there have 4.0.
 
@@ -526,7 +558,7 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 - [x] Script `spread-target.ts`, module and `write-people.ts`
 - [x] Rebuild, validate, three flows, game check; write the measures before and after here
 - [x] README scale and a decision entry
-- [ ] Release with M25
+- [x] Release with M25
 
 **Result:** in stars, All-Time Legends against this almanac before and after.
 
@@ -540,7 +572,28 @@ Not done: the injury rate (36.9 against 32.1) and the hat-tricks (21.3 against 1
 
 No player who had 7 stars lost them, and the 84 champions hold the attributes of All-Time Legends. The game's reader takes all 8,470 codes from the file and invents none (Scoglio is `SCO`), and a career with Scoglio reaches the first draft. A club's heritage counts its players and not their stars, so it does not move.
 
+**Published:** `v0.4.6` is `d1e29ff8` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 32,838,522 bytes, identical to `build/almanac.json` at the tag.
+
 **Done when:** the measures of the "Why" line, taken again on the build, are written here beside those of All-Time Legends.
+
+### M27: Bring the active players up to today 🔄
+
+**Why:** requested by the owner on 2026-12-27. The careers stop at 2025-26: DEC-17 left out the season in progress, and 960 players have league games in 2025-26 or 2026-27 that their rows lack.
+
+**Approach:** The games of 2025-26 and 2026-27 of every player with a row from 2024 on are read once, at the pace of DEC-2, and summed by club. A row that exists takes the new figures, a club with a league game and no row gets one, and nothing is deleted. The figures of 2026-27 are partial and are left out of the rating evidence, so the stars do not move because of them. It ships with the fill of M22 and amends DEC-17.
+
+**Tasks:**
+- [x] Read the games of the active players, paced
+- [x] Test: unit, the update of an existing row, a transfer in the season, a calendar-year league and a season in progress
+- [x] Test: unit, the rating evidence leaves out the season in progress
+- [x] Read by hand the added rows that stand beside a row without a match
+- [x] Apply; write here the rows changed and added
+- [x] Rebuild, validate, three flows
+- [ ] Release `v0.4.7`
+
+**Result:** 1,509 players read to 2026-12-27; 386 rows updated and 1,115 added. 22 rows were corrected by hand: 10 removed, because the player was at another club that season, and 12 given their season or count. 13 rows of 11 players named Al-Nasr of Dubai with the Arabic name of Sharjah. On 58 rows the almanac's figure is higher than the recorded games and stays; 5 reserve-team seasons are left out. The almanac has 127,754 rows, 26,520 without appearances. No player changed stars; 72 have one or more skills a step away, from ties that appearances decide.
+
+**Done when:** no active player's 2026-27 row is behind the recorded games of the day of the reading, and the counts are written here.
 
 ## Out of scope
 

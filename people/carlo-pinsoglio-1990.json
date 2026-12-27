@@ -14,10 +14,10 @@
       "technical": {
         "ballControl": 99,
         "dribbling": 99,
-        "finishing": 61,
-        "longShots": 42,
+        "finishing": 80,
+        "longShots": 61,
         "shortPassing": 80,
-        "longPassing": 80,
+        "longPassing": 99,
         "crossing": 42,
         "heading": 42,
         "tackling": 80,
@@ -30,7 +30,7 @@
         "balance": 175,
         "strength": 175,
         "stamina": 175,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 213,
         "flexibility": 213,
         "robustness": 194
@@ -43,7 +43,7 @@
         "determination": 213,
         "aggression": 156,
         "bravery": 213,
-        "stability": 213,
+        "stability": 232,
         "concentration": 232,
         "thinkingSpeed": 213
       },
@@ -53,7 +53,7 @@
         "offTheBall": 99,
         "anticipation": 232,
         "vision": 175,
-        "decisions": 213,
+        "decisions": 232,
         "communication": 213,
         "gameReading": 232,
         "tacticalDiscipline": 213,
@@ -100,6 +100,7 @@
       { "season": "2019/20", "club": "juventus-1897", "apps": 1, "goals": 0 },
       { "season": "2020/21", "club": "juventus-1897", "apps": 1, "goals": 0 },
       { "season": "2021/22", "club": "juventus-1897", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "club": "juventus-1897" },
       { "season": "2023/24", "club": "juventus-1897", "apps": 1, "goals": 0 }
     ]
   },

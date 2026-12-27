@@ -17,7 +17,7 @@
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
-        "longPassing": 61,
+        "longPassing": 42,
         "crossing": 23,
         "heading": 23,
         "tackling": 23,
@@ -27,7 +27,7 @@
         "pace": 99,
         "acceleration": 99,
         "agility": 175,
-        "balance": 156,
+        "balance": 175,
         "strength": 156,
         "stamina": 137,
         "elevation": 175,
@@ -45,7 +45,7 @@
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 175
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
@@ -54,7 +54,7 @@
         "anticipation": 175,
         "vision": 99,
         "decisions": 175,
-        "communication": 194,
+        "communication": 213,
         "gameReading": 194,
         "tacticalDiscipline": 156,
         "gameManagement": 156
@@ -68,7 +68,7 @@
         "oneOnOnes": 194,
         "gkPositioning": 194,
         "distribution": 99,
-        "sweeping": 99,
+        "sweeping": 80,
         "penaltySaving": 156
       },
       "intangibles": {
@@ -105,7 +105,8 @@
       { "season": "2023/24", "clubName": "Oud-Heverlee Leuven", "apps": 3, "goals": 0 },
       { "season": "2023/24", "clubName": "Pogoń Szczecin", "apps": 27, "goals": 0 },
       { "season": "2024/25", "clubName": "Pogoń Szczecin", "apps": 34, "goals": 0 },
-      { "season": "2025/26", "clubName": "Pogon Szczecin", "apps": 31, "goals": 0 }
+      { "season": "2025/26", "clubName": "Pogon Szczecin", "apps": 31, "goals": 0, "conceded": 45 },
+      { "season": "2026/27", "clubName": "Pogoń Szczecin", "apps": 17, "goals": 0, "conceded": 17 }
     ]
   },
   "sources": [

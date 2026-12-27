@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CMF",
     "foot": "right",
-    "stature": 194,
+    "stature": 213,
     "primeYear": 2025,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 175,
-        "longShots": 156,
-        "shortPassing": 175,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 232,
+        "ballControl": 213,
+        "dribbling": 213,
+        "finishing": 194,
+        "longShots": 194,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 194,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
         "pace": 213,
-        "acceleration": 213,
-        "agility": 175,
-        "balance": 194,
-        "strength": 250,
-        "stamina": 213,
-        "elevation": 250,
-        "reactions": 194,
-        "flexibility": 175,
-        "robustness": 194
+        "acceleration": 194,
+        "agility": 194,
+        "balance": 213,
+        "strength": 232,
+        "stamina": 232,
+        "elevation": 213,
+        "reactions": 213,
+        "flexibility": 194,
+        "robustness": 213
       },
       "mental": {
-        "composure": 175,
-        "workRate": 232,
-        "leadership": 118,
-        "flair": 175,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 194,
-        "stability": 175,
-        "concentration": 194,
-        "thinkingSpeed": 175
+        "composure": 213,
+        "workRate": 213,
+        "leadership": 175,
+        "flair": 194,
+        "determination": 213,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
+        "concentration": 175,
+        "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 156,
-        "offTheBall": 250,
+        "offTheBall": 232,
         "anticipation": 194,
-        "vision": 175,
+        "vision": 194,
         "decisions": 194,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,19 +73,24 @@
       },
       "intangibles": {
         "naturalFitness": 213,
-        "professionalism": 194,
-        "versatility": 175,
-        "adaptability": 175,
+        "professionalism": 213,
+        "versatility": 194,
+        "adaptability": 194,
         "injuryResistance": 194,
-        "sportsmanship": 175,
+        "sportsmanship": 194,
         "roleLearning": 175,
-        "consistency": 156,
-        "ambition": 213,
-        "bigGameTemperament": 175
+        "consistency": 194,
+        "ambition": 232,
+        "bigGameTemperament": 194
       }
     },
     "career": [
-      { "season": "2025/26", "club": "venezia-1907", "apps": 37, "goals": 8 }
+      { "season": "2021/22", "club": "u-c-albinoleffe-1998", "apps": 9, "goals": 1 },
+      { "season": "2022/23", "club": "u-c-albinoleffe-1998", "apps": 34, "goals": 0 },
+      { "season": "2023/24", "club": "u-c-albinoleffe-1998", "apps": 33, "goals": 2 },
+      { "season": "2024/25", "club": "venezia-1907", "apps": 24, "goals": 0 },
+      { "season": "2025/26", "club": "venezia-1907", "apps": 37, "goals": 8 },
+      { "season": "2026/27", "clubName": "Sporting CP", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

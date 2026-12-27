@@ -8,56 +8,56 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 1980,
+    "primeYear": 1982,
     "mainClub": "hellas-verona-1903",
     "attributes": {
       "technical": {
         "ballControl": 137,
-        "dribbling": 118,
-        "finishing": 99,
-        "longShots": 118,
+        "dribbling": 99,
+        "finishing": 61,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 99,
-        "heading": 99,
-        "tackling": 118,
-        "sliding": 99
+        "heading": 80,
+        "tackling": 80,
+        "sliding": 80
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 118,
-        "agility": 118,
-        "balance": 137,
+        "pace": 80,
+        "acceleration": 80,
+        "agility": 99,
+        "balance": 99,
         "strength": 118,
         "stamina": 137,
-        "elevation": 99,
-        "reactions": 137,
-        "flexibility": 118,
+        "elevation": 80,
+        "reactions": 118,
+        "flexibility": 80,
         "robustness": 118
       },
       "mental": {
-        "composure": 137,
+        "composure": 99,
         "workRate": 156,
-        "leadership": 118,
-        "flair": 99,
-        "determination": 156,
+        "leadership": 99,
+        "flair": 61,
+        "determination": 137,
         "aggression": 118,
-        "bravery": 137,
+        "bravery": 118,
         "stability": 118,
-        "concentration": 137,
-        "thinkingSpeed": 137
+        "concentration": 118,
+        "thinkingSpeed": 118
       },
       "tactical": {
         "positioning": 137,
-        "marking": 118,
-        "offTheBall": 118,
-        "anticipation": 137,
-        "vision": 137,
-        "decisions": 137,
-        "communication": 118,
-        "gameReading": 137,
+        "marking": 80,
+        "offTheBall": 80,
+        "anticipation": 118,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 99,
+        "gameReading": 118,
         "tacticalDiscipline": 137,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,16 +72,16 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 175,
+        "naturalFitness": 118,
+        "professionalism": 118,
         "versatility": 118,
-        "adaptability": 118,
-        "injuryResistance": 118,
-        "sportsmanship": 175,
+        "adaptability": 99,
+        "injuryResistance": 99,
+        "sportsmanship": 99,
         "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 194,
-        "bigGameTemperament": 118
+        "consistency": 118,
+        "ambition": 99,
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -89,6 +89,8 @@
       { "season": "1979/80", "clubName": "Riccione", "apps": 1, "goals": 1 },
       { "season": "1980/81", "club": "hellas-verona-1903", "apps": 3, "goals": 0 },
       { "season": "1981/82", "club": "varese-calcio-1910", "apps": 0, "goals": 0 },
+      { "season": "1982/83", "clubName": "Pescantina", "apps": 16, "goals": 2 },
+      { "season": "1983/84", "club": "bologna-1909" },
       { "season": "1984/85", "club": "bologna-1909" }
     ]
   },

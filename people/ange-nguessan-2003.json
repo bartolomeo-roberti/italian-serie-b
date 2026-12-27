@@ -8,56 +8,56 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2025,
+    "primeYear": 2024,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
-        "ballControl": 118,
-        "dribbling": 118,
-        "finishing": 80,
-        "longShots": 80,
-        "shortPassing": 137,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 194,
+        "ballControl": 99,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
+        "shortPassing": 118,
+        "longPassing": 99,
+        "crossing": 61,
+        "heading": 156,
         "tackling": 175,
-        "sliding": 156
+        "sliding": 137
       },
       "physical": {
         "pace": 156,
-        "acceleration": 137,
+        "acceleration": 156,
         "agility": 118,
-        "balance": 137,
-        "strength": 194,
-        "stamina": 156,
-        "elevation": 194,
+        "balance": 118,
+        "strength": 156,
+        "stamina": 137,
+        "elevation": 137,
         "reactions": 137,
         "flexibility": 118,
-        "robustness": 175
+        "robustness": 156
       },
       "mental": {
-        "composure": 137,
-        "workRate": 175,
-        "leadership": 137,
-        "flair": 99,
-        "determination": 156,
-        "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 137
+        "composure": 118,
+        "workRate": 156,
+        "leadership": 118,
+        "flair": 61,
+        "determination": 137,
+        "aggression": 118,
+        "bravery": 137,
+        "stability": 118,
+        "concentration": 137,
+        "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 156,
         "marking": 175,
-        "offTheBall": 118,
-        "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "offTheBall": 99,
+        "anticipation": 137,
+        "vision": 99,
+        "decisions": 118,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 137,
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +73,25 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 118,
-        "adaptability": 137,
-        "injuryResistance": 137,
-        "sportsmanship": 137,
-        "roleLearning": 137,
-        "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "professionalism": 118,
+        "versatility": 99,
+        "adaptability": 118,
+        "injuryResistance": 118,
+        "sportsmanship": 118,
+        "roleLearning": 118,
+        "consistency": 137,
+        "ambition": 118,
+        "bigGameTemperament": 118
       }
     },
     "career": [
       { "season": "2020/21", "clubName": "RC Lens B", "apps": 4, "goals": 0 },
+      { "season": "2021/22", "clubName": "R.C. Lens", "apps": 4, "goals": 0 },
+      { "season": "2022/23", "club": "torino", "apps": 0, "goals": 0 },
       { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 1, "goals": 0 },
       { "season": "2024/25", "clubName": "NK Bravo", "apps": 25, "goals": 1 },
-      { "season": "2025/26", "clubName": "FC Slovan Liberec", "apps": 25, "goals": 0 }
+      { "season": "2025/26", "clubName": "FC Slovan Liberec", "apps": 28, "goals": 0 },
+      { "season": "2026/27", "clubName": "SK Slavia Prague", "apps": 12, "goals": 2 }
     ]
   },
   "sources": [

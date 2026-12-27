@@ -8,15 +8,15 @@
     "mainPosition": "CDF",
     "foot": "right",
     "stature": 194,
-    "primeYear": 2002,
+    "primeYear": 2005,
     "mainClub": "u-c-sampdoria-1946",
     "attributes": {
       "technical": {
-        "ballControl": 194,
-        "dribbling": 194,
-        "finishing": 118,
-        "longShots": 118,
-        "shortPassing": 194,
+        "ballControl": 175,
+        "dribbling": 137,
+        "finishing": 42,
+        "longShots": 80,
+        "shortPassing": 232,
         "longPassing": 194,
         "crossing": 175,
         "heading": 232,
@@ -36,28 +36,28 @@
         "robustness": 250
       },
       "mental": {
-        "composure": 194,
+        "composure": 232,
         "workRate": 232,
         "leadership": 213,
-        "flair": 118,
+        "flair": 175,
         "determination": 232,
         "aggression": 213,
         "bravery": 232,
         "stability": 232,
         "concentration": 213,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 232
       },
       "tactical": {
         "positioning": 250,
         "marking": 250,
         "offTheBall": 194,
-        "anticipation": 232,
+        "anticipation": 250,
         "vision": 175,
-        "decisions": 194,
+        "decisions": 232,
         "communication": 232,
         "gameReading": 250,
         "tacticalDiscipline": 250,
-        "gameManagement": 194
+        "gameManagement": 250
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,22 +73,21 @@
       },
       "intangibles": {
         "naturalFitness": 213,
-        "professionalism": 232,
-        "versatility": 175,
+        "professionalism": 250,
+        "versatility": 213,
         "adaptability": 213,
         "injuryResistance": 250,
         "sportsmanship": 213,
-        "roleLearning": 213,
-        "consistency": 232,
-        "ambition": 213,
-        "bigGameTemperament": 194
+        "roleLearning": 232,
+        "consistency": 250,
+        "ambition": 232,
+        "bigGameTemperament": 232
       }
     },
     "career": [
       { "season": "1994/95", "club": "ternana-calcio-1925", "apps": 22, "goals": 1 },
       { "season": "1995/96", "club": "lazio-1900", "apps": 4, "goals": 0 },
       { "season": "1995/96", "club": "ternana-calcio-1925", "apps": 30, "goals": 0 },
-      { "season": "1995/96", "club": "lazio-1900", "apps": 4, "goals": 0 },
       { "season": "1996/97", "club": "lazio-1900", "apps": 19, "goals": 1 },
       { "season": "1997/98", "club": "lazio-1900", "apps": 10, "goals": 0 },
       { "season": "1998/99", "club": "u-c-sampdoria-1946", "apps": 31, "goals": 0 },
@@ -105,6 +104,7 @@
       { "season": "2007/08", "club": "us-livorno-1915-1915", "apps": 34, "goals": 2 },
       { "season": "2008/09", "club": "us-livorno-1915-1915", "apps": 18, "goals": 0 },
       { "season": "2009/10", "club": "gallipoli-calcio", "apps": 30 },
+      { "season": "2010/11", "clubName": "Olympiakos Volos", "apps": 0, "goals": 0 },
       { "season": "2011/12", "clubName": "ASD Sporting Terni", "apps": 28, "goals": 2 }
     ]
   },

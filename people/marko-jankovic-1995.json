@@ -12,9 +12,9 @@
       { "position": "CDM", "level": 2 },
       { "position": "CMF", "level": 2 }
     ],
-    "foot": "left",
+    "foot": "right",
     "stature": 137,
-    "primeYear": 2023,
+    "primeYear": 2018,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
@@ -25,20 +25,20 @@
         "shortPassing": 194,
         "longPassing": 175,
         "crossing": 137,
-        "heading": 137,
+        "heading": 99,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
         "pace": 137,
         "acceleration": 137,
-        "agility": 156,
+        "agility": 137,
         "balance": 156,
         "strength": 156,
         "stamina": 194,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 156
       },
       "mental": {
@@ -55,7 +55,7 @@
       },
       "tactical": {
         "positioning": 175,
-        "marking": 137,
+        "marking": 156,
         "offTheBall": 156,
         "anticipation": 175,
         "vision": 175,
@@ -86,14 +86,11 @@
         "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 175,
-        "ambition": 156,
+        "ambition": 137,
         "bigGameTemperament": 156
       }
     },
     "career": [
-      { "season": "2007/08", "clubName": "FK Partizan" },
-      { "season": "2008/09", "clubName": "FK Partizan" },
-      { "season": "2009/10", "clubName": "FK Partizan" },
       { "season": "2010/11", "clubName": "FK Partizan" },
       { "season": "2011/12", "clubName": "FK Partizan" },
       { "season": "2012/13", "clubName": "FK Partizan" },
@@ -114,7 +111,8 @@
       { "season": "2022/23", "clubName": "Hapoel Tel Aviv F.C." },
       { "season": "2023/24", "clubName": "Qarabağ FK", "apps": 24, "goals": 2 },
       { "season": "2024/25", "clubName": "Qarabağ FK", "apps": 21, "goals": 1 },
-      { "season": "2025/26", "clubName": "Qarabağ FK", "apps": 26, "goals": 2 }
+      { "season": "2025/26", "clubName": "Qarabağ FK", "apps": 26, "goals": 2 },
+      { "season": "2026/27", "clubName": "Qarabağ FK", "apps": 14, "goals": 1 }
     ]
   },
   "sources": [

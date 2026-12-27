@@ -13,7 +13,7 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 194,
+        "dribbling": 232,
         "finishing": 99,
         "longShots": 99,
         "shortPassing": 213,
@@ -24,9 +24,9 @@
         "sliding": 175
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 213,
-        "agility": 194,
+        "agility": 232,
         "balance": 194,
         "strength": 194,
         "stamina": 194,
@@ -37,7 +37,7 @@
       },
       "mental": {
         "composure": 194,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 156,
         "flair": 137,
         "determination": 175,
@@ -48,7 +48,7 @@
         "thinkingSpeed": 194
       },
       "tactical": {
-        "positioning": 232,
+        "positioning": 250,
         "marking": 250,
         "offTheBall": 156,
         "anticipation": 194,
@@ -86,10 +86,12 @@
     },
     "career": [
       { "season": "2020/21", "clubName": "Valencia Mestalla", "apps": 20, "goals": 0 },
+      { "season": "2021/22", "clubName": "Valencia Mestalla" },
       { "season": "2022/23", "clubName": "Valencia Mestalla", "apps": 17, "goals": 1 },
       { "season": "2023/24", "club": "u-c-sampdoria-1946", "apps": 28, "goals": 2 },
       { "season": "2024/25", "clubName": "Feyenoord Rotterdam", "apps": 6, "goals": 0 },
-      { "season": "2025/26", "clubName": "Racing Santander", "apps": 27, "goals": 1 }
+      { "season": "2025/26", "clubName": "Racing Santander", "apps": 27, "goals": 1 },
+      { "season": "2026/27", "clubName": "Racing de Santander", "apps": 8, "goals": 0 }
     ]
   },
   "sources": [

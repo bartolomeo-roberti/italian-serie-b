@@ -19,51 +19,51 @@
     "mainClub": "us-livorno-1915-1915",
     "attributes": {
       "technical": {
-        "ballControl": 232,
+        "ballControl": 213,
         "dribbling": 213,
         "finishing": 194,
         "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
         "crossing": 194,
-        "heading": 156,
-        "tackling": 99,
-        "sliding": 80
+        "heading": 99,
+        "tackling": 80,
+        "sliding": 61
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 194,
         "balance": 194,
-        "strength": 156,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 137,
+        "elevation": 118,
         "reactions": 194,
         "flexibility": 175,
-        "robustness": 156
+        "robustness": 137
       },
       "mental": {
         "composure": 175,
-        "workRate": 156,
-        "leadership": 137,
+        "workRate": 175,
+        "leadership": 118,
         "flair": 213,
-        "determination": 156,
+        "determination": 175,
         "aggression": 137,
         "bravery": 137,
-        "stability": 156,
-        "concentration": 175,
-        "thinkingSpeed": 175
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 99,
+        "marking": 80,
         "offTheBall": 194,
         "anticipation": 175,
-        "vision": 175,
+        "vision": 194,
         "decisions": 156,
         "communication": 137,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
+        "gameReading": 156,
+        "tacticalDiscipline": 137,
         "gameManagement": 137
       },
       "goalkeeping": {
@@ -81,14 +81,14 @@
       "intangibles": {
         "naturalFitness": 156,
         "professionalism": 156,
-        "versatility": 175,
-        "adaptability": 175,
+        "versatility": 137,
+        "adaptability": 156,
         "injuryResistance": 137,
         "sportsmanship": 156,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -110,7 +110,9 @@
       { "season": "2021/22", "club": "feralpisalo-2009", "apps": 7, "goals": 0 },
       { "season": "2022/23", "club": "feralpisalo-2009", "apps": 30, "goals": 7 },
       { "season": "2023/24", "club": "spal-1907", "apps": 14, "goals": 1 },
-      { "season": "2025/26", "clubName": "Correggese Calcio 1948", "apps": 31, "goals": 8 }
+      { "season": "2024/25", "clubName": "Correggese Calcio 1948" },
+      { "season": "2025/26", "clubName": "Correggese Calcio 1948", "apps": 31, "goals": 8 },
+      { "season": "2026/27", "clubName": "Correggese Calcio 1948", "apps": 16, "goals": 9 }
     ]
   },
   "sources": [

@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 156,
+        "dribbling": 175,
         "finishing": 232,
         "longShots": 175,
         "shortPassing": 175,
         "longPassing": 156,
-        "crossing": 99,
+        "crossing": 137,
         "heading": 213,
-        "tackling": 99,
-        "sliding": 99
+        "tackling": 118,
+        "sliding": 80
       },
       "physical": {
         "pace": 213,
-        "acceleration": 213,
+        "acceleration": 194,
         "agility": 175,
         "balance": 194,
         "strength": 213,
         "stamina": 175,
         "elevation": 213,
         "reactions": 194,
-        "flexibility": 156,
+        "flexibility": 175,
         "robustness": 175
       },
       "mental": {
         "composure": 194,
         "workRate": 194,
-        "leadership": 156,
+        "leadership": 137,
         "flair": 156,
-        "determination": 175,
-        "aggression": 175,
+        "determination": 194,
+        "aggression": 156,
         "bravery": 175,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 137,
-        "offTheBall": 232,
+        "positioning": 194,
+        "marking": 118,
+        "offTheBall": 213,
         "anticipation": 194,
-        "vision": 175,
+        "vision": 156,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 194,
+        "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,13 +72,13 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
+        "naturalFitness": 175,
         "professionalism": 175,
         "versatility": 156,
-        "adaptability": 175,
+        "adaptability": 156,
         "injuryResistance": 175,
-        "sportsmanship": 156,
-        "roleLearning": 194,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 175
@@ -86,6 +86,8 @@
     },
     "career": [
       { "season": "2015/16", "clubName": "NK Maribor", "apps": 1, "goals": 0 },
+      { "season": "2016/17", "clubName": "NK Maribor" },
+      { "season": "2017/18", "club": "roma-1927" },
       { "season": "2018/19", "club": "roma-1927" },
       { "season": "2019/20", "club": "as-cittadella-1973", "apps": 9, "goals": 1 },
       { "season": "2019/20", "club": "us-cremonese-1903", "apps": 27, "goals": 2 },
@@ -95,7 +97,8 @@
       { "season": "2023/24", "clubName": "FC Lugano", "apps": 36, "goals": 14 },
       { "season": "2024/25", "clubName": "Queens Park Rangers", "apps": 19, "goals": 2 },
       { "season": "2025/26", "clubName": "Fortuna Düsseldorf", "apps": 16, "goals": 0 },
-      { "season": "2025/26", "clubName": "Queens Park Rangers", "apps": 2, "goals": 0 }
+      { "season": "2025/26", "clubName": "Queens Park Rangers", "apps": 2, "goals": 0 },
+      { "season": "2026/27", "clubName": "FC Basel 1893", "apps": 17, "goals": 9 }
     ]
   },
   "sources": [

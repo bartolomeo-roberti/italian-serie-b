@@ -5,7 +5,7 @@
   "appearance": { "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CDM",
+    "mainPosition": "CMF",
     "foot": "right",
     "stature": 175,
     "primeYear": 1950,
@@ -13,10 +13,10 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
+        "dribbling": 137,
         "finishing": 137,
         "longShots": 137,
-        "shortPassing": 175,
+        "shortPassing": 194,
         "longPassing": 175,
         "crossing": 137,
         "heading": 137,
@@ -24,40 +24,40 @@
         "sliding": 137
       },
       "physical": {
-        "pace": 156,
-        "acceleration": 156,
+        "pace": 137,
+        "acceleration": 137,
         "agility": 137,
-        "balance": 175,
+        "balance": 156,
         "strength": 156,
-        "stamina": 194,
+        "stamina": 175,
         "elevation": 137,
-        "reactions": 175,
-        "flexibility": 156,
-        "robustness": 175
+        "reactions": 137,
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 175,
-        "workRate": 213,
+        "composure": 156,
+        "workRate": 175,
         "leadership": 156,
-        "flair": 118,
-        "determination": 213,
-        "aggression": 156,
+        "flair": 137,
+        "determination": 156,
+        "aggression": 137,
         "bravery": 156,
-        "stability": 175,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
+        "positioning": 194,
         "marking": 156,
         "offTheBall": 156,
         "anticipation": 156,
         "vision": 175,
-        "decisions": 175,
+        "decisions": 194,
         "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "tacticalDiscipline": 156,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 137,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
-        "ambition": 175,
-        "bigGameTemperament": 156
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -91,6 +91,7 @@
       { "season": "1942/43", "clubName": "AS Siracusa" },
       { "season": "1943/44", "clubName": "AS Siracusa" },
       { "season": "1944/45", "clubName": "AS Siracusa" },
+      { "season": "1945/46", "clubName": "AS Messina (1945-1946)", "apps": 15, "goals": 7 },
       { "season": "1946/47", "club": "ssc-bari-1908" },
       { "season": "1947/48", "clubName": "AS Siracusa", "apps": 34, "goals": 1 },
       { "season": "1948/49", "club": "siracusa-calcio-1924-1924", "apps": 36, "goals": 5 },
@@ -98,6 +99,8 @@
       { "season": "1950/51", "club": "siracusa-calcio-1924-1924", "apps": 33, "goals": 0 },
       { "season": "1951/52", "club": "siracusa-calcio-1924-1924", "apps": 29, "goals": 0 },
       { "season": "1952/53", "club": "siracusa-calcio-1924-1924", "apps": 12, "goals": 0 },
+      { "season": "1955/56", "clubName": "Idria Francofonte" },
+      { "season": "1956/57", "clubName": "Idria Francofonte" },
       { "season": "1967/68", "club": "cosenza-calcio-1914" }
     ]
   },

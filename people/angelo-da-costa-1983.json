@@ -21,12 +21,12 @@
         "crossing": 42,
         "heading": 42,
         "tackling": 99,
-        "sliding": 80
+        "sliding": 61
       },
       "physical": {
         "pace": 99,
         "acceleration": 99,
-        "agility": 175,
+        "agility": 194,
         "balance": 194,
         "strength": 194,
         "stamina": 175,
@@ -37,10 +37,10 @@
       },
       "mental": {
         "composure": 232,
-        "workRate": 213,
+        "workRate": 194,
         "leadership": 194,
-        "flair": 99,
-        "determination": 213,
+        "flair": 118,
+        "determination": 194,
         "aggression": 175,
         "bravery": 213,
         "stability": 232,
@@ -61,8 +61,8 @@
       },
       "goalkeeping": {
         "reflexes": 194,
-        "shotStopping": 175,
-        "handling": 175,
+        "shotStopping": 194,
+        "handling": 156,
         "parrying": 175,
         "aerialCommand": 213,
         "oneOnOnes": 175,
@@ -73,14 +73,14 @@
       },
       "intangibles": {
         "naturalFitness": 213,
-        "professionalism": 232,
+        "professionalism": 213,
         "versatility": 137,
         "adaptability": 194,
         "injuryResistance": 213,
         "sportsmanship": 175,
         "roleLearning": 213,
         "consistency": 232,
-        "ambition": 194,
+        "ambition": 175,
         "bigGameTemperament": 232
       }
     },
@@ -103,6 +103,7 @@
       { "season": "2015/16", "club": "bologna-1909", "apps": 5, "goals": 0 },
       { "season": "2016/17", "club": "bologna-1909", "apps": 18, "goals": 0 },
       { "season": "2017/18", "club": "bologna-1909", "apps": 4, "goals": 0 },
+      { "season": "2018/19", "club": "bologna-1909" },
       { "season": "2019/20", "club": "bologna-1909", "apps": 1, "goals": 0 },
       { "season": "2020/21", "club": "bologna-1909", "apps": 6, "goals": 0 }
     ]

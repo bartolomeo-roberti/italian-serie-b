@@ -13,12 +13,12 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 232,
-        "longShots": 175,
-        "shortPassing": 175,
-        "longPassing": 137,
-        "crossing": 137,
+        "longShots": 213,
+        "shortPassing": 194,
+        "longPassing": 175,
+        "crossing": 156,
         "heading": 213,
         "tackling": 80,
         "sliding": 80
@@ -27,37 +27,37 @@
         "pace": 213,
         "acceleration": 213,
         "agility": 213,
-        "balance": 194,
-        "strength": 194,
-        "stamina": 175,
-        "elevation": 194,
-        "reactions": 213,
+        "balance": 213,
+        "strength": 213,
+        "stamina": 194,
+        "elevation": 213,
+        "reactions": 232,
         "flexibility": 194,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
         "composure": 213,
-        "workRate": 194,
-        "leadership": 175,
-        "flair": 194,
-        "determination": 194,
-        "aggression": 194,
-        "bravery": 194,
-        "stability": 175,
+        "workRate": 213,
+        "leadership": 194,
+        "flair": 213,
+        "determination": 232,
+        "aggression": 175,
+        "bravery": 213,
+        "stability": 194,
         "concentration": 194,
-        "thinkingSpeed": 194
+        "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 80,
-        "offTheBall": 213,
+        "positioning": 232,
+        "marking": 99,
+        "offTheBall": 232,
         "anticipation": 213,
-        "vision": 175,
-        "decisions": 194,
-        "communication": 156,
+        "vision": 194,
+        "decisions": 213,
+        "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,22 +72,21 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 175,
-        "versatility": 156,
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 194,
         "adaptability": 194,
-        "injuryResistance": 156,
-        "sportsmanship": 175,
-        "roleLearning": 175,
-        "consistency": 175,
-        "ambition": 194,
-        "bigGameTemperament": 194
+        "injuryResistance": 175,
+        "sportsmanship": 194,
+        "roleLearning": 194,
+        "consistency": 213,
+        "ambition": 213,
+        "bigGameTemperament": 232
       }
     },
     "career": [
       { "season": "1959/60", "club": "milan-1899", "apps": 5, "goals": 0 },
       { "season": "1960/61", "club": "lazio-1900", "apps": 7, "goals": 1 },
-      { "season": "1961/62", "club": "lazio-1900", "apps": 7, "goals": 1 },
       { "season": "1961/62", "club": "lazio-1900", "apps": 7, "goals": 0 },
       { "season": "1962/63", "club": "ac-monza-1912", "apps": 27, "goals": 18 },
       { "season": "1963/64", "club": "milan-1899", "apps": 5, "goals": 3 },

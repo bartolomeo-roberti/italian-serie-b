@@ -27,7 +27,7 @@
         "pace": 99,
         "acceleration": 118,
         "agility": 137,
-        "balance": 118,
+        "balance": 99,
         "strength": 137,
         "stamina": 99,
         "elevation": 137,
@@ -37,27 +37,27 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 99,
         "flair": 80,
-        "determination": 156,
-        "aggression": 137,
+        "determination": 137,
+        "aggression": 118,
         "bravery": 156,
         "stability": 156,
-        "concentration": 137,
+        "concentration": 156,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
-        "marking": 61,
-        "offTheBall": 61,
+        "marking": 42,
+        "offTheBall": 42,
         "anticipation": 175,
         "vision": 175,
         "decisions": 156,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 175,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 213,
@@ -76,12 +76,12 @@
         "professionalism": 156,
         "versatility": 118,
         "adaptability": 194,
-        "injuryResistance": 156,
+        "injuryResistance": 137,
         "sportsmanship": 156,
         "roleLearning": 175,
         "consistency": 137,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
@@ -100,7 +100,8 @@
       { "season": "2022/23", "clubName": "FC Penafiel", "apps": 23, "goals": 0 },
       { "season": "2023/24", "clubName": "Moreirense FC", "apps": 4, "goals": 0 },
       { "season": "2024/25", "clubName": "Moreirense FC", "apps": 5, "goals": 0 },
-      { "season": "2025/26", "clubName": "Moreirense FC", "apps": 11, "goals": 0 }
+      { "season": "2025/26", "clubName": "Moreirense FC", "apps": 11, "goals": 0, "conceded": 12 },
+      { "season": "2026/27", "clubName": "Leixões SC", "apps": 2, "goals": 0, "conceded": 3 }
     ]
   },
   "sources": [

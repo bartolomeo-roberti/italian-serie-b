@@ -8,12 +8,12 @@
     "mainPosition": "RDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2022,
+    "primeYear": 2023,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 156,
         "finishing": 99,
         "longShots": 99,
         "shortPassing": 156,
@@ -24,19 +24,19 @@
         "sliding": 175
       },
       "physical": {
-        "pace": 194,
+        "pace": 213,
         "acceleration": 137,
-        "agility": 156,
+        "agility": 137,
         "balance": 175,
-        "strength": 175,
+        "strength": 194,
         "stamina": 194,
         "elevation": 175,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
-        "composure": 156,
+        "composure": 175,
         "workRate": 213,
         "leadership": 156,
         "flair": 118,
@@ -48,16 +48,16 @@
         "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 194,
-        "offTheBall": 137,
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 194,
         "anticipation": 175,
         "vision": 137,
-        "decisions": 156,
-        "communication": 156,
+        "decisions": 175,
+        "communication": 175,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,21 +72,28 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 156,
-        "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 175,
+        "adaptability": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 175,
         "consistency": 175,
         "ambition": 175,
         "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2018/19", "clubName": "Albissola 2010", "apps": 31, "goals": 0 },
+      { "season": "2019/20", "club": "siena-fc-1904", "apps": 20, "goals": 1 },
+      { "season": "2020/21", "club": "as-gubbio-1910-1913", "apps": 33, "goals": 2 },
+      { "season": "2021/22", "club": "as-gubbio-1910-1913" },
+      { "season": "2021/22", "club": "modena-f-c-1912" },
       { "season": "2022/23", "club": "modena-f-c-1912", "apps": 29, "goals": 0 },
-      { "season": "2023/24", "club": "modena-f-c-1912", "apps": 25, "goals": 0 }
+      { "season": "2023/24", "club": "modena-f-c-1912", "apps": 25, "goals": 0 },
+      { "season": "2024/25", "club": "benevento-calcio-1929", "apps": 26, "goals": 1 },
+      { "season": "2025/26", "club": "casertana-fc-1908" }
     ]
   },
   "sources": [

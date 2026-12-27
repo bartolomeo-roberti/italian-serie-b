@@ -27,13 +27,13 @@
     "attributes": {
       "technical": {
         "ballControl": 232,
-        "dribbling": 232,
-        "finishing": 213,
+        "dribbling": 250,
+        "finishing": 194,
         "longShots": 232,
         "shortPassing": 232,
         "longPassing": 213,
         "crossing": 213,
-        "heading": 156,
+        "heading": 137,
         "tackling": 137,
         "sliding": 118
       },
@@ -41,8 +41,8 @@
         "pace": 213,
         "acceleration": 232,
         "agility": 232,
-        "balance": 213,
-        "strength": 175,
+        "balance": 232,
+        "strength": 156,
         "stamina": 194,
         "elevation": 137,
         "reactions": 213,
@@ -56,22 +56,22 @@
         "flair": 232,
         "determination": 213,
         "aggression": 137,
-        "bravery": 194,
-        "stability": 213,
-        "concentration": 213,
+        "bravery": 175,
+        "stability": 194,
+        "concentration": 194,
         "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 213,
+        "positioning": 194,
         "marking": 118,
         "offTheBall": 232,
         "anticipation": 213,
         "vision": 232,
-        "decisions": 232,
+        "decisions": 213,
         "communication": 194,
         "gameReading": 213,
-        "tacticalDiscipline": 194,
-        "gameManagement": 213
+        "tacticalDiscipline": 175,
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -87,15 +87,15 @@
       },
       "intangibles": {
         "naturalFitness": 194,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 194,
-        "adaptability": 213,
+        "adaptability": 194,
         "injuryResistance": 175,
-        "sportsmanship": 194,
+        "sportsmanship": 175,
         "roleLearning": 194,
-        "consistency": 213,
-        "ambition": 232,
-        "bigGameTemperament": 232
+        "consistency": 175,
+        "ambition": 194,
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -108,8 +108,8 @@
       { "season": "2014/15", "clubName": "Southampton F.C.", "apps": 1, "goals": 0 },
       { "season": "2014/15", "clubName": "Hull City A.F.C.", "apps": 22, "goals": 1 },
       { "season": "2015/16", "clubName": "Southampton F.C.", "apps": 3, "goals": 0 },
+      { "season": "2015/16", "clubName": "Middlesbrough F.C.", "apps": 18, "goals": 7 },
       { "season": "2016/17", "clubName": "Middlesbrough F.C.", "apps": 24, "goals": 2 },
-      { "season": "2016/17", "clubName": "Middlesbrough F.C.", "apps": 18, "goals": 7 },
       { "season": "2017/18", "club": "u-c-sampdoria-1946", "apps": 37, "goals": 3 },
       { "season": "2018/19", "club": "u-c-sampdoria-1946", "apps": 27, "goals": 4 },
       { "season": "2019/20", "club": "u-c-sampdoria-1946", "apps": 26, "goals": 7 },
@@ -118,7 +118,9 @@
       { "season": "2022/23", "club": "virtus-entella-1914", "apps": 25, "goals": 2 },
       { "season": "2023/24", "clubName": "CA Peñarol", "apps": 21, "goals": 4 },
       { "season": "2024/25", "clubName": "Club Atlético Peñarol" },
+      { "season": "2024/25", "clubName": "Miramar Misiones", "apps": 20, "goals": 3 },
       { "season": "2025/26", "clubName": "Miramar Misiones" },
+      { "season": "2025/26", "clubName": "CA Boston River", "apps": 21, "goals": 1 },
       { "season": "2026/27", "clubName": "Boston River" }
     ]
   },

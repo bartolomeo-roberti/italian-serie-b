@@ -21,22 +21,22 @@
         "ballControl": 61,
         "dribbling": 42,
         "finishing": 7,
-        "longShots": 23,
+        "longShots": 7,
         "shortPassing": 80,
         "longPassing": 80,
         "crossing": 23,
-        "heading": 61,
+        "heading": 42,
         "tackling": 42,
         "sliding": 42
       },
       "physical": {
-        "pace": 137,
+        "pace": 156,
         "acceleration": 137,
-        "agility": 137,
+        "agility": 99,
         "balance": 175,
         "strength": 175,
         "stamina": 175,
-        "elevation": 213,
+        "elevation": 194,
         "reactions": 232,
         "flexibility": 194,
         "robustness": 175
@@ -59,7 +59,7 @@
         "offTheBall": 61,
         "anticipation": 232,
         "vision": 175,
-        "decisions": 232,
+        "decisions": 213,
         "communication": 232,
         "gameReading": 213,
         "tacticalDiscipline": 213,
@@ -78,7 +78,7 @@
         "penaltySaving": 232
       },
       "intangibles": {
-        "naturalFitness": 213,
+        "naturalFitness": 194,
         "professionalism": 213,
         "versatility": 99,
         "adaptability": 194,
@@ -110,8 +110,9 @@
       { "season": "2023/24", "clubName": "AJ Auxerre" },
       { "season": "2023/24", "clubName": "AFC Bournemouth", "apps": 2, "goals": 0 },
       { "season": "2024/25", "clubName": "Inter Milan" },
-      { "season": "2025/26", "club": "venezia-1907", "apps": 15, "goals": 0 },
-      { "season": "2025/26", "clubName": "RC Celta de Vigo", "apps": 38, "goals": 0 }
+      { "season": "2024/25", "club": "venezia-1907", "apps": 15, "goals": 0 },
+      { "season": "2025/26", "clubName": "RC Celta de Vigo", "apps": 38, "goals": 0, "conceded": 48 },
+      { "season": "2026/27", "clubName": "RC Celta de Vigo", "apps": 17, "goals": 0, "conceded": 21 }
     ]
   },
   "sources": [

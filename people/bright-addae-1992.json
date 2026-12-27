@@ -14,7 +14,7 @@
       "technical": {
         "ballControl": 156,
         "dribbling": 156,
-        "finishing": 137,
+        "finishing": 118,
         "longShots": 137,
         "shortPassing": 175,
         "longPassing": 137,
@@ -26,7 +26,7 @@
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 156,
+        "agility": 137,
         "balance": 175,
         "strength": 213,
         "stamina": 156,
@@ -45,7 +45,7 @@
         "bravery": 194,
         "stability": 156,
         "concentration": 137,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 175,
@@ -54,10 +54,10 @@
         "anticipation": 156,
         "vision": 156,
         "decisions": 175,
-        "communication": 156,
+        "communication": 137,
         "gameReading": 156,
         "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -86,7 +86,6 @@
     },
     "career": [
       { "season": "2009/10", "clubName": "Legon Cities FC" },
-      { "season": "2009/10", "clubName": "Legon Cities FC" },
       { "season": "2010/11", "club": "parma-1913" },
       { "season": "2011/12", "club": "parma-1913" },
       { "season": "2011/12", "clubName": "Terrassa FC" },
@@ -107,7 +106,8 @@
       { "season": "2022/23", "clubName": "AC Nardò" },
       { "season": "2023/24", "clubName": "AC Nardò", "apps": 26, "goals": 1 },
       { "season": "2024/25", "clubName": "AC Nardò", "apps": 16, "goals": 1 },
-      { "season": "2025/26", "clubName": "AC Nardò", "apps": 30, "goals": 2 }
+      { "season": "2025/26", "clubName": "AC Nardò", "apps": 30, "goals": 2 },
+      { "season": "2026/27", "clubName": "Real Aversa 1925", "apps": 13, "goals": 2 }
     ]
   },
   "sources": [

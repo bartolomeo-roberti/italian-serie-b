@@ -25,7 +25,7 @@
         "dribbling": 7,
         "finishing": 7,
         "longShots": 7,
-        "shortPassing": 80,
+        "shortPassing": 61,
         "longPassing": 80,
         "crossing": 7,
         "heading": 23,
@@ -51,8 +51,8 @@
         "flair": 42,
         "determination": 213,
         "aggression": 118,
-        "bravery": 213,
-        "stability": 194,
+        "bravery": 194,
+        "stability": 213,
         "concentration": 232,
         "thinkingSpeed": 194
       },
@@ -69,7 +69,7 @@
         "gameManagement": 194
       },
       "goalkeeping": {
-        "reflexes": 250,
+        "reflexes": 232,
         "shotStopping": 250,
         "handling": 232,
         "parrying": 232,
@@ -103,7 +103,7 @@
       { "season": "2022/23", "clubName": "SC Heerenveen", "apps": 18, "goals": 0 },
       { "season": "2023/24", "clubName": "SC Heerenveen", "apps": 22, "goals": 0 },
       { "season": "2024/25", "clubName": "SC Heerenveen", "apps": 16, "goals": 0 },
-      { "season": "2025/26", "clubName": "SC Heerenveen", "apps": 4, "goals": 0 }
+      { "season": "2025/26", "clubName": "SC Heerenveen", "apps": 4, "goals": 0, "conceded": 7 }
     ]
   },
   "sources": [

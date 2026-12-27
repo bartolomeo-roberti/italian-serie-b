@@ -8,56 +8,56 @@
     "mainPosition": "LDF",
     "foot": "left",
     "stature": 137,
-    "primeYear": 2025,
+    "primeYear": 2024,
     "mainClub": "ternana-calcio-1925",
     "attributes": {
       "technical": {
         "ballControl": 137,
         "dribbling": 137,
-        "finishing": 80,
-        "longShots": 99,
-        "shortPassing": 156,
-        "longPassing": 137,
-        "crossing": 175,
-        "heading": 175,
-        "tackling": 175,
-        "sliding": 156
+        "finishing": 99,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 118,
+        "crossing": 99,
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
-        "pace": 156,
+        "pace": 137,
         "acceleration": 156,
-        "agility": 137,
+        "agility": 175,
         "balance": 156,
-        "strength": 194,
+        "strength": 137,
         "stamina": 156,
-        "elevation": 175,
-        "reactions": 156,
+        "elevation": 137,
+        "reactions": 137,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 137
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 175,
-        "leadership": 137,
-        "flair": 99,
+        "leadership": 99,
+        "flair": 137,
         "determination": 156,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 137,
+        "bravery": 156,
         "stability": 137,
-        "concentration": 156,
-        "thinkingSpeed": 156
+        "concentration": 137,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 194,
-        "offTheBall": 137,
+        "positioning": 156,
+        "marking": 137,
+        "offTheBall": 118,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 156,
-        "communication": 137,
-        "gameReading": 156,
-        "tacticalDiscipline": 175,
-        "gameManagement": 137
+        "vision": 118,
+        "decisions": 137,
+        "communication": 118,
+        "gameReading": 137,
+        "tacticalDiscipline": 156,
+        "gameManagement": 118
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,14 +72,14 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 156,
+        "professionalism": 137,
         "versatility": 137,
-        "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 137,
-        "roleLearning": 156,
-        "consistency": 156,
+        "adaptability": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 118,
+        "roleLearning": 137,
+        "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
       }
@@ -87,7 +87,10 @@
     "career": [
       { "season": "2022/23", "club": "cagliari-1920", "apps": 13, "goals": 0 },
       { "season": "2023/24", "club": "ternana-calcio-1925", "apps": 19, "goals": 1 },
-      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 17, "goals": 0 }
+      { "season": "2024/25", "club": "venezia-1907" },
+      { "season": "2025/26", "club": "empoli-fc-1920", "apps": 17, "goals": 0 },
+      { "season": "2025/26", "club": "parma-1913", "apps": 7, "goals": 0 },
+      { "season": "2026/27", "club": "parma-1913", "apps": 4, "goals": 0 }
     ]
   },
   "sources": [

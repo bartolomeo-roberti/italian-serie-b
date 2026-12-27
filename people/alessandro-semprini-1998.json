@@ -13,9 +13,9 @@
     "attributes": {
       "technical": {
         "ballControl": 99,
-        "dribbling": 61,
-        "finishing": 23,
-        "longShots": 23,
+        "dribbling": 80,
+        "finishing": 42,
+        "longShots": 42,
         "shortPassing": 118,
         "longPassing": 99,
         "crossing": 61,
@@ -32,15 +32,15 @@
         "stamina": 175,
         "elevation": 137,
         "reactions": 137,
-        "flexibility": 80,
+        "flexibility": 99,
         "robustness": 156
       },
       "mental": {
         "composure": 118,
         "workRate": 194,
         "leadership": 118,
-        "flair": 42,
-        "determination": 194,
+        "flair": 61,
+        "determination": 175,
         "aggression": 156,
         "bravery": 175,
         "stability": 137,
@@ -57,7 +57,7 @@
         "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "gameManagement": 99
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -94,7 +94,8 @@
       { "season": "2022/23", "clubName": "AC Trento", "apps": 18, "goals": 0 },
       { "season": "2023/24", "clubName": "Calcio Desenzano" },
       { "season": "2024/25", "clubName": "Ciliverghe Calcio", "apps": 28, "goals": 1 },
-      { "season": "2025/26", "clubName": "Real Calepina FC", "apps": 33, "goals": 4 }
+      { "season": "2025/26", "clubName": "Real Calepina FC", "apps": 33, "goals": 4 },
+      { "season": "2026/27", "clubName": "Real Calepina FC", "apps": 15, "goals": 1 }
     ]
   },
   "sources": [

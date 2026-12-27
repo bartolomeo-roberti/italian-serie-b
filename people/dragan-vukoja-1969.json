@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 194,
-        "dribbling": 213,
-        "finishing": 213,
-        "longShots": 194,
+        "dribbling": 175,
+        "finishing": 194,
+        "longShots": 175,
         "shortPassing": 175,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 137,
         "heading": 213,
-        "tackling": 99,
-        "sliding": 99
+        "tackling": 137,
+        "sliding": 118
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 175,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
         "balance": 194,
-        "strength": 194,
+        "strength": 250,
         "stamina": 175,
         "elevation": 213,
         "reactions": 194,
-        "flexibility": 175,
-        "robustness": 175
+        "flexibility": 156,
+        "robustness": 213
       },
       "mental": {
         "composure": 194,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 156,
-        "flair": 194,
+        "flair": 156,
         "determination": 194,
-        "aggression": 156,
-        "bravery": 175,
+        "aggression": 194,
+        "bravery": 194,
         "stability": 175,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 99,
-        "offTheBall": 194,
+        "positioning": 213,
+        "marking": 137,
+        "offTheBall": 232,
         "anticipation": 194,
-        "vision": 156,
+        "vision": 175,
         "decisions": 175,
         "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -72,14 +72,14 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
+        "naturalFitness": 194,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 156,
+        "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 156,
         "roleLearning": 175,
-        "consistency": 175,
+        "consistency": 194,
         "ambition": 175,
         "bigGameTemperament": 194
       }
@@ -90,10 +90,13 @@
       { "season": "1993/94", "clubName": "NK Osijek", "apps": 29, "goals": 8 },
       { "season": "1994/95", "clubName": "NK Osijek", "apps": 19, "goals": 10 },
       { "season": "1995/96", "clubName": "NK Osijek", "apps": 16, "goals": 6 },
+      { "season": "1996/97", "clubName": "Hrvatski dragovoljac", "apps": 19 },
       { "season": "1997/98", "club": "calcio-foggia-1920-1920", "apps": 35, "goals": 9 },
       { "season": "1998/99", "club": "genoa-cfc-1893", "apps": 24, "goals": 7 },
       { "season": "1999/00", "club": "pescara-1936", "apps": 23, "goals": 6 },
       { "season": "2000/01", "club": "pescara-1936", "apps": 11, "goals": 1 },
+      { "season": "2001/02", "clubName": "Sichuan Shangwutong" },
+      { "season": "2002/03", "clubName": "Sichuan Shangwutong" },
       { "season": "2003/04", "clubName": "NK Osijek", "apps": 12, "goals": 4 },
       { "season": "2004/05", "clubName": "NK Osijek" },
       { "season": "2005/06", "clubName": "NK Osijek" }

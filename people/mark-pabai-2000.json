@@ -5,59 +5,59 @@
   "appearance": { "height": 189, "skinTone": "light" },
   "player": {
     "role": "defender",
-    "mainPosition": "RDF",
+    "mainPosition": "CDF",
     "foot": "right",
     "stature": 137,
-    "primeYear": 2021,
+    "primeYear": 2024,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
-        "ballControl": 99,
-        "dribbling": 99,
-        "finishing": 42,
-        "longShots": 42,
-        "shortPassing": 99,
-        "longPassing": 80,
-        "crossing": 42,
-        "heading": 99,
-        "tackling": 99,
-        "sliding": 61
+        "ballControl": 137,
+        "dribbling": 118,
+        "finishing": 80,
+        "longShots": 80,
+        "shortPassing": 137,
+        "longPassing": 137,
+        "crossing": 99,
+        "heading": 156,
+        "tackling": 175,
+        "sliding": 156
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 213,
-        "balance": 137,
+        "pace": 175,
+        "acceleration": 175,
+        "agility": 156,
+        "balance": 156,
         "strength": 175,
-        "stamina": 118,
-        "elevation": 137,
-        "reactions": 137,
-        "flexibility": 118,
-        "robustness": 137
+        "stamina": 156,
+        "elevation": 156,
+        "reactions": 156,
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
-        "composure": 118,
-        "workRate": 137,
-        "leadership": 99,
-        "flair": 80,
+        "composure": 137,
+        "workRate": 156,
+        "leadership": 137,
+        "flair": 99,
         "determination": 137,
-        "aggression": 118,
-        "bravery": 137,
-        "stability": 118,
-        "concentration": 118,
-        "thinkingSpeed": 118
+        "aggression": 137,
+        "bravery": 156,
+        "stability": 137,
+        "concentration": 156,
+        "thinkingSpeed": 137
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 156,
-        "offTheBall": 80,
-        "anticipation": 137,
-        "vision": 80,
-        "decisions": 118,
-        "communication": 118,
-        "gameReading": 118,
-        "tacticalDiscipline": 99,
-        "gameManagement": 99
+        "positioning": 175,
+        "marking": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
+        "vision": 137,
+        "decisions": 156,
+        "communication": 137,
+        "gameReading": 156,
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,20 +72,27 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 118,
-        "professionalism": 99,
-        "versatility": 80,
-        "adaptability": 99,
+        "naturalFitness": 156,
+        "professionalism": 137,
+        "versatility": 137,
+        "adaptability": 137,
         "injuryResistance": 137,
-        "sportsmanship": 99,
-        "roleLearning": 99,
-        "consistency": 118,
-        "ambition": 118,
-        "bigGameTemperament": 118
+        "sportsmanship": 137,
+        "roleLearning": 137,
+        "consistency": 156,
+        "ambition": 137,
+        "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2021/22", "club": "spal-1907", "apps": 1, "goals": 0 }
+      { "season": "2018/19", "clubName": "FC Utrecht U21" },
+      { "season": "2019/20", "clubName": "FC Utrecht U21", "apps": 16, "goals": 1 },
+      { "season": "2020/21", "clubName": "FC Utrecht U21", "apps": 33, "goals": 1 },
+      { "season": "2021/22", "club": "spal-1907", "apps": 1, "goals": 0 },
+      { "season": "2022/23", "clubName": "NK Tabor Sezana" },
+      { "season": "2023/24", "clubName": "FC Koper", "apps": 31, "goals": 0 },
+      { "season": "2024/25", "clubName": "FC Koper", "apps": 19, "goals": 0 },
+      { "season": "2025/26", "clubName": "FC Koper", "apps": 22, "goals": 0 }
     ]
   },
   "sources": [

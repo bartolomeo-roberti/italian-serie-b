@@ -140,3 +140,10 @@
 **Consequence:** the values have the same shares as in All-Time Legends without being on the same scale of ability. 8,150 of 8,155 players rate four stars or more (5,561 before), and 914 have 6.5 stars (326 before). A player's stars change when players are added, because they depend on his rank.
 **Principle:** P3
 **Exception:** P3 says a star level is judged against Serie B; that holds for the order of the players and no longer for the share of players at each level.
+
+## DEC-21: Careers are completed from the players' pages and kept up to the season in progress
+**Status:** Active. Amends DEC-2 and DEC-17.
+**Context:** 4,183 seasons were missing inside the careers, and the owner asked on 2026-12-27 for the active players to have their figures up to the day. DEC-17 gave the season in progress neither rows nor figures.
+**Decision:** a season missing inside a career is added when the career table of the player's Italian Wikipedia page states the club; it carries figures only when the stated range is that one season. Rows before the age of 15 with no recorded game, at 50 or older, or after the end of the career on the page are removed, and so is a player left without a Serie B season. From 2025-26 on, the second source supplies the league figures and the clubs of the players still active, the season in progress included; a figure never goes down, except on the rows read by hand and found with a wrong club, season or count. A calendar-year season is written as the split season that ends in it. The season in progress is no evidence for the rating.
+**Consequence:** the figures of 2026-27 are those of the day they were read and age from then on; the stars do not change with them.
+**Principle:** P1

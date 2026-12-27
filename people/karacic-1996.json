@@ -27,40 +27,40 @@
         "longShots": 80,
         "shortPassing": 156,
         "longPassing": 137,
-        "crossing": 118,
+        "crossing": 137,
         "heading": 175,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
-        "agility": 137,
+        "pace": 118,
+        "acceleration": 118,
+        "agility": 118,
         "balance": 156,
         "strength": 175,
         "stamina": 175,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 175
+        "flexibility": 118,
+        "robustness": 156
       },
       "mental": {
-        "composure": 156,
+        "composure": 137,
         "workRate": 194,
         "leadership": 137,
-        "flair": 99,
-        "determination": 194,
+        "flair": 80,
+        "determination": 156,
         "aggression": 156,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 194,
         "marking": 194,
-        "offTheBall": 137,
-        "anticipation": 175,
+        "offTheBall": 118,
+        "anticipation": 156,
         "vision": 137,
         "decisions": 156,
         "communication": 156,
@@ -85,18 +85,28 @@
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 137,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
-        "roleLearning": 156,
+        "injuryResistance": 137,
+        "sportsmanship": 137,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 137,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2015/16", "clubName": "NK Lokomotiva Zagreb", "apps": 10, "goals": 0 },
+      { "season": "2016/17", "clubName": "NK Lokomotiva Zagreb", "apps": 19, "goals": 3 },
+      { "season": "2017/18", "clubName": "NK Lokomotiva Zagreb", "apps": 26, "goals": 1 },
+      { "season": "2018/19", "clubName": "NK Lokomotiva Zagreb", "apps": 32, "goals": 1 },
+      { "season": "2019/20", "clubName": "NK Lokomotiva Zagreb", "apps": 30, "goals": 2 },
       { "season": "2020/21", "club": "brescia-1911", "apps": 15, "goals": 0 },
       { "season": "2021/22", "club": "brescia-1911", "apps": 17, "goals": 0 },
-      { "season": "2022/23", "club": "brescia-1911", "apps": 22, "goals": 0 }
+      { "season": "2022/23", "club": "brescia-1911", "apps": 22, "goals": 0 },
+      { "season": "2023/24", "clubName": "NK Rudes" },
+      { "season": "2024/25", "clubName": "NK Lokomotiva Zagreb", "apps": 34, "goals": 4 },
+      { "season": "2025/26", "clubName": "HNK Hajduk Split", "apps": 11, "goals": 1 },
+      { "season": "2025/26", "clubName": "NK Osijek", "apps": 11, "goals": 1 },
+      { "season": "2026/27", "clubName": "NK Lokomotiva Zagreb", "apps": 8, "goals": 1 }
     ]
   },
   "sources": [

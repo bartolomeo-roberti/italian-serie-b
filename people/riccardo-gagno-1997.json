@@ -14,7 +14,7 @@
       "technical": {
         "ballControl": 99,
         "dribbling": 80,
-        "finishing": 42,
+        "finishing": 61,
         "longShots": 42,
         "shortPassing": 99,
         "longPassing": 99,
@@ -25,7 +25,7 @@
       },
       "physical": {
         "pace": 118,
-        "acceleration": 137,
+        "acceleration": 156,
         "agility": 232,
         "balance": 213,
         "strength": 175,
@@ -37,8 +37,8 @@
       },
       "mental": {
         "composure": 213,
-        "workRate": 194,
-        "leadership": 194,
+        "workRate": 175,
+        "leadership": 213,
         "flair": 118,
         "determination": 213,
         "aggression": 156,
@@ -51,12 +51,12 @@
         "positioning": 213,
         "marking": 137,
         "offTheBall": 99,
-        "anticipation": 213,
+        "anticipation": 232,
         "vision": 80,
         "decisions": 213,
         "communication": 213,
         "gameReading": 194,
-        "tacticalDiscipline": 213,
+        "tacticalDiscipline": 194,
         "gameManagement": 194
       },
       "goalkeeping": {
@@ -75,7 +75,7 @@
         "naturalFitness": 194,
         "professionalism": 213,
         "versatility": 118,
-        "adaptability": 194,
+        "adaptability": 213,
         "injuryResistance": 175,
         "sportsmanship": 194,
         "roleLearning": 194,
@@ -98,7 +98,8 @@
       { "season": "2022/23", "club": "modena-f-c-1912", "apps": 37, "conceded": 52 },
       { "season": "2023/24", "club": "modena-f-c-1912", "apps": 22, "conceded": 24 },
       { "season": "2024/25", "club": "modena-f-c-1912", "apps": 37, "conceded": 47 },
-      { "season": "2025/26", "club": "lr-vicenza-1902", "apps": 36, "goals": 0 }
+      { "season": "2025/26", "club": "lr-vicenza-1902", "apps": 36, "goals": 0, "conceded": 25 },
+      { "season": "2026/27", "club": "lr-vicenza-1902", "apps": 18, "goals": 0, "conceded": 34 }
     ]
   },
   "sources": [

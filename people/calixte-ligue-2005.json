@@ -16,12 +16,12 @@
         "dribbling": 99,
         "finishing": 80,
         "longShots": 61,
-        "shortPassing": 118,
+        "shortPassing": 99,
         "longPassing": 99,
         "crossing": 61,
         "heading": 137,
         "tackling": 61,
-        "sliding": 118
+        "sliding": 99
       },
       "physical": {
         "pace": 118,
@@ -37,11 +37,11 @@
       },
       "mental": {
         "composure": 118,
-        "workRate": 156,
+        "workRate": 137,
         "leadership": 118,
-        "flair": 61,
+        "flair": 80,
         "determination": 137,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 137,
         "stability": 118,
         "concentration": 137,
@@ -49,9 +49,9 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 99,
-        "anticipation": 137,
+        "anticipation": 118,
         "vision": 99,
         "decisions": 118,
         "communication": 118,
@@ -74,13 +74,13 @@
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 194,
-        "versatility": 99,
+        "versatility": 80,
         "adaptability": 99,
         "injuryResistance": 118,
         "sportsmanship": 118,
-        "roleLearning": 118,
-        "consistency": 137,
-        "ambition": 213,
+        "roleLearning": 99,
+        "consistency": 118,
+        "ambition": 194,
         "bigGameTemperament": 118
       }
     },
@@ -91,7 +91,8 @@
       { "season": "2023/24", "clubName": "FC Zürich U21", "apps": 14, "goals": 9 },
       { "season": "2024/25", "clubName": "FC Zürich", "apps": 28, "goals": 0 },
       { "season": "2024/25", "clubName": "FC Zürich U21" },
-      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 1, "goals": 0 }
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 1, "goals": 0 },
+      { "season": "2025/26", "clubName": "FC Zürich", "apps": 9, "goals": 0 }
     ]
   },
   "sources": [

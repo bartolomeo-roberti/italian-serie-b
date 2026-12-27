@@ -21,7 +21,7 @@
         "crossing": 99,
         "heading": 213,
         "tackling": 194,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
         "pace": 156,
@@ -31,7 +31,7 @@
         "strength": 213,
         "stamina": 175,
         "elevation": 232,
-        "reactions": 175,
+        "reactions": 156,
         "flexibility": 137,
         "robustness": 175
       },
@@ -54,9 +54,9 @@
         "anticipation": 175,
         "vision": 137,
         "decisions": 156,
-        "communication": 175,
+        "communication": 156,
         "gameReading": 175,
-        "tacticalDiscipline": 175,
+        "tacticalDiscipline": 156,
         "gameManagement": 156
       },
       "goalkeeping": {
@@ -73,15 +73,15 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 175,
-        "versatility": 137,
-        "adaptability": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
         "injuryResistance": 118,
-        "sportsmanship": 175,
+        "sportsmanship": 156,
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -94,7 +94,8 @@
       { "season": "2022/23", "club": "cagliari-1920", "apps": 16, "goals": 0 },
       { "season": "2023/24", "club": "calcio-lecco-1912-1912", "apps": 6, "goals": 0 },
       { "season": "2024/25", "club": "as-cittadella-1973", "apps": 14, "goals": 0 },
-      { "season": "2025/26", "clubName": "FC Universitatea Cluj", "apps": 12, "goals": 1 }
+      { "season": "2025/26", "clubName": "FC Universitatea Cluj", "apps": 14, "goals": 1 },
+      { "season": "2026/27", "clubName": "FC Universitatea Cluj", "apps": 5, "goals": 0 }
     ]
   },
   "sources": [

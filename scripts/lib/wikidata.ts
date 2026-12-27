@@ -41,7 +41,7 @@ export async function entities(qids: string[], props: string, subdir: string): P
       action: 'wbgetentities',
       ids: batch.join('|'),
       props,
-      languages: 'en',
+      languages: 'en|mul|it',
       ...(props.includes('sitelinks') ? { sitefilter: 'enwiki' } : {}),
       format: 'json',
     })

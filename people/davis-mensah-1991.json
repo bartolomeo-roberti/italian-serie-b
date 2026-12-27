@@ -5,7 +5,7 @@
   "appearance": { "height": 186, "skinTone": "dark" },
   "player": {
     "role": "forward",
-    "mainPosition": "CFW",
+    "mainPosition": "LFW",
     "foot": "right",
     "stature": 137,
     "primeYear": 2024,
@@ -13,34 +13,34 @@
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
-        "finishing": 175,
-        "longShots": 118,
+        "dribbling": 175,
+        "finishing": 156,
+        "longShots": 137,
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 99,
-        "heading": 175,
+        "heading": 156,
         "tackling": 80,
         "sliding": 61
       },
       "physical": {
         "pace": 194,
-        "acceleration": 194,
+        "acceleration": 213,
         "agility": 175,
         "balance": 175,
-        "strength": 175,
+        "strength": 156,
         "stamina": 194,
-        "elevation": 175,
+        "elevation": 137,
         "reactions": 156,
         "flexibility": 137,
-        "robustness": 175
+        "robustness": 137
       },
       "mental": {
         "composure": 137,
-        "workRate": 194,
+        "workRate": 213,
         "leadership": 118,
-        "flair": 118,
-        "determination": 156,
+        "flair": 137,
+        "determination": 175,
         "aggression": 156,
         "bravery": 156,
         "stability": 137,
@@ -49,8 +49,8 @@
       },
       "tactical": {
         "positioning": 156,
-        "marking": 80,
-        "offTheBall": 156,
+        "marking": 61,
+        "offTheBall": 194,
         "anticipation": 156,
         "vision": 137,
         "decisions": 137,
@@ -73,19 +73,21 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 137,
-        "versatility": 137,
-        "adaptability": 137,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 137,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
       { "season": "2021/22", "club": "pordenone-fc-1920", "apps": 15, "goals": 0 },
+      { "season": "2022/23", "club": "mantova-1911-1911" },
+      { "season": "2023/24", "club": "mantova-1911-1911" },
       { "season": "2024/25", "club": "mantova-1911-1911", "apps": 35, "goals": 2 },
       { "season": "2025/26", "club": "mantova-1911-1911", "apps": 7, "goals": 0 }
     ]

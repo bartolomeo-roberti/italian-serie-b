@@ -7,57 +7,57 @@
     "role": "defender",
     "mainPosition": "LDF",
     "foot": "left",
-    "stature": 194,
+    "stature": 175,
     "primeYear": 2022,
     "mainClub": "modena-f-c-1912",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 156,
-        "finishing": 80,
-        "longShots": 80,
+        "dribbling": 137,
+        "finishing": 99,
+        "longShots": 118,
         "shortPassing": 175,
-        "longPassing": 156,
+        "longPassing": 137,
         "crossing": 156,
-        "heading": 156,
+        "heading": 194,
         "tackling": 194,
-        "sliding": 194
+        "sliding": 175
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 175,
-        "strength": 175,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 137,
+        "balance": 156,
+        "strength": 194,
         "stamina": 194,
-        "elevation": 137,
-        "reactions": 156,
-        "flexibility": 175,
-        "robustness": 156
+        "elevation": 156,
+        "reactions": 175,
+        "flexibility": 156,
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 213,
-        "leadership": 118,
-        "flair": 137,
-        "determination": 232,
-        "aggression": 156,
+        "leadership": 156,
+        "flair": 118,
+        "determination": 194,
+        "aggression": 175,
         "bravery": 175,
         "stability": 156,
         "concentration": 175,
-        "thinkingSpeed": 137
+        "thinkingSpeed": 156
       },
       "tactical": {
-        "positioning": 175,
-        "marking": 213,
+        "positioning": 194,
+        "marking": 194,
         "offTheBall": 156,
         "anticipation": 175,
-        "vision": 156,
-        "decisions": 156,
-        "communication": 137,
+        "vision": 137,
+        "decisions": 175,
+        "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 194,
-        "gameManagement": 137
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -74,24 +74,29 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 156,
+        "versatility": 137,
         "adaptability": 156,
-        "injuryResistance": 156,
-        "sportsmanship": 156,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
         "roleLearning": 156,
-        "consistency": 156,
+        "consistency": 175,
         "ambition": 156,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [
+      { "season": "2015/16", "clubName": "Olbia Calcio 1905" },
+      { "season": "2016/17", "clubName": "Olbia Calcio 1905", "apps": 35, "goals": 0 },
+      { "season": "2017/18", "clubName": "Olbia Calcio 1905", "apps": 33, "goals": 1 },
+      { "season": "2018/19", "clubName": "Olbia Calcio 1905", "apps": 28, "goals": 0 },
       { "season": "2019/20", "club": "ac-chievoverona-1929", "apps": 9, "goals": 0 },
       { "season": "2020/21", "club": "ac-chievoverona-1929", "apps": 14, "goals": 0 },
       { "season": "2021/22", "club": "frosinone-calcio-1928", "apps": 31, "goals": 0 },
       { "season": "2022/23", "club": "frosinone-calcio-1928", "apps": 27, "goals": 0 },
       { "season": "2023/24", "club": "modena-f-c-1912", "apps": 30, "goals": 0 },
       { "season": "2024/25", "club": "modena-f-c-1912", "apps": 30, "goals": 1 },
-      { "season": "2025/26", "club": "modena-f-c-1912", "apps": 14, "goals": 0 }
+      { "season": "2025/26", "club": "modena-f-c-1912", "apps": 14, "goals": 0 },
+      { "season": "2026/27", "clubName": "AS Ostiamare Lido Calcio", "apps": 10, "goals": 0 }
     ]
   },
   "sources": [

@@ -6,57 +6,57 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
-    "foot": "right",
-    "stature": 213,
-    "primeYear": 2025,
+    "foot": "left",
+    "stature": 194,
+    "primeYear": 2023,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 232,
         "dribbling": 213,
         "finishing": 156,
         "longShots": 175,
-        "shortPassing": 213,
+        "shortPassing": 232,
         "longPassing": 213,
         "crossing": 175,
-        "heading": 156,
-        "tackling": 175,
+        "heading": 137,
+        "tackling": 156,
         "sliding": 156
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
-        "agility": 213,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 232,
         "balance": 213,
-        "strength": 175,
-        "stamina": 194,
+        "strength": 156,
+        "stamina": 213,
         "elevation": 156,
-        "reactions": 194,
+        "reactions": 213,
         "flexibility": 194,
-        "robustness": 175
+        "robustness": 194
       },
       "mental": {
-        "composure": 232,
-        "workRate": 194,
-        "leadership": 175,
+        "composure": 213,
+        "workRate": 250,
+        "leadership": 156,
         "flair": 194,
         "determination": 194,
         "aggression": 156,
         "bravery": 175,
         "stability": 194,
         "concentration": 194,
-        "thinkingSpeed": 213
+        "thinkingSpeed": 232
       },
       "tactical": {
         "positioning": 194,
         "marking": 156,
-        "offTheBall": 175,
+        "offTheBall": 194,
         "anticipation": 194,
-        "vision": 213,
-        "decisions": 213,
+        "vision": 232,
+        "decisions": 232,
         "communication": 194,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
+        "gameReading": 213,
+        "tacticalDiscipline": 213,
         "gameManagement": 194
       },
       "goalkeeping": {
@@ -72,20 +72,31 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 194,
-        "professionalism": 194,
-        "versatility": 175,
+        "naturalFitness": 213,
+        "professionalism": 213,
+        "versatility": 213,
         "adaptability": 194,
         "injuryResistance": 175,
-        "sportsmanship": 194,
+        "sportsmanship": 213,
         "roleLearning": 194,
         "consistency": 194,
-        "ambition": 194,
+        "ambition": 213,
         "bigGameTemperament": 194
       }
     },
     "career": [
-      { "season": "2025/26", "club": "venezia-1907", "apps": 0, "goals": 0 }
+      { "season": "2018/19", "clubName": "Real Valladolid Promesas", "apps": 35, "goals": 2 },
+      { "season": "2019/20", "clubName": "Real Valladolid CF" },
+      { "season": "2019/20", "clubName": "Real Valladolid Promesas", "apps": 25, "goals": 2 },
+      { "season": "2020/21", "clubName": "Real Valladolid CF", "apps": 24, "goals": 0 },
+      { "season": "2021/22", "clubName": "Elche CF" },
+      { "season": "2021/22", "clubName": "Real Valladolid CF" },
+      { "season": "2022/23", "clubName": "Real Valladolid CF", "apps": 36, "goals": 1 },
+      { "season": "2023/24", "clubName": "Rayo Vallecano", "apps": 24, "goals": 1 },
+      { "season": "2024/25", "clubName": "Real Valladolid CF" },
+      { "season": "2024/25", "club": "venezia-1907" },
+      { "season": "2025/26", "club": "venezia-1907", "apps": 35, "goals": 3 },
+      { "season": "2026/27", "club": "venezia-1907", "apps": 15, "goals": 1 }
     ]
   },
   "sources": [

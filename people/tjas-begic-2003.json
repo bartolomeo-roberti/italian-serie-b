@@ -19,11 +19,11 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 175,
+        "dribbling": 194,
         "finishing": 175,
         "longShots": 156,
         "shortPassing": 175,
-        "longPassing": 137,
+        "longPassing": 156,
         "crossing": 156,
         "heading": 137,
         "tackling": 80,
@@ -37,7 +37,7 @@
         "strength": 156,
         "stamina": 175,
         "elevation": 156,
-        "reactions": 175,
+        "reactions": 194,
         "flexibility": 175,
         "robustness": 137
       },
@@ -49,17 +49,17 @@
         "determination": 156,
         "aggression": 137,
         "bravery": 137,
-        "stability": 137,
+        "stability": 156,
         "concentration": 175,
         "thinkingSpeed": 175
       },
       "tactical": {
         "positioning": 175,
-        "marking": 118,
+        "marking": 137,
         "offTheBall": 194,
-        "anticipation": 175,
+        "anticipation": 194,
         "vision": 175,
-        "decisions": 156,
+        "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 156,
@@ -79,7 +79,7 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 137,
@@ -97,7 +97,9 @@
       { "season": "2022/23", "club": "lr-vicenza-1902", "apps": 27, "goals": 3 },
       { "season": "2023/24", "club": "parma-1913", "apps": 8, "goals": 0 },
       { "season": "2024/25", "club": "frosinone-calcio-1928", "apps": 7, "goals": 0 },
-      { "season": "2025/26", "club": "u-c-sampdoria-1946", "apps": 19, "goals": 3 }
+      { "season": "2025/26", "club": "u-c-sampdoria-1946", "apps": 19, "goals": 3 },
+      { "season": "2025/26", "club": "parma-1913", "apps": 1, "goals": 0 },
+      { "season": "2026/27", "club": "u-c-sampdoria-1946", "apps": 19, "goals": 1 }
     ]
   },
   "sources": [

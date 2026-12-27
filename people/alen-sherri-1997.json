@@ -20,8 +20,8 @@
         "longPassing": 80,
         "crossing": 23,
         "heading": 42,
-        "tackling": 42,
-        "sliding": 42
+        "tackling": 23,
+        "sliding": 23
       },
       "physical": {
         "pace": 99,
@@ -36,11 +36,11 @@
         "robustness": 175
       },
       "mental": {
-        "composure": 194,
+        "composure": 175,
         "workRate": 175,
         "leadership": 156,
         "flair": 99,
-        "determination": 175,
+        "determination": 156,
         "aggression": 118,
         "bravery": 194,
         "stability": 175,
@@ -49,12 +49,12 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 42,
+        "marking": 23,
         "offTheBall": 42,
         "anticipation": 194,
         "vision": 118,
-        "decisions": 194,
-        "communication": 194,
+        "decisions": 175,
+        "communication": 175,
         "gameReading": 194,
         "tacticalDiscipline": 175,
         "gameManagement": 175
@@ -74,7 +74,7 @@
       "intangibles": {
         "naturalFitness": 175,
         "professionalism": 175,
-        "versatility": 99,
+        "versatility": 118,
         "adaptability": 156,
         "injuryResistance": 175,
         "sportsmanship": 175,
@@ -87,6 +87,7 @@
     "career": [
       { "season": "2014/15", "clubName": "KS Vllaznia Shkodër", "apps": 7, "goals": 0 },
       { "season": "2015/16", "clubName": "KF Vllaznia", "apps": 3, "goals": 0 },
+      { "season": "2016/17", "clubName": "KF Vllaznia" },
       { "season": "2017/18", "clubName": "KF Vllaznia", "apps": 26, "goals": 0 },
       { "season": "2018/19", "clubName": "KF Vllaznia", "apps": 21, "goals": 0 },
       { "season": "2019/20", "clubName": "KF Vllaznia", "apps": 27, "goals": 0 },

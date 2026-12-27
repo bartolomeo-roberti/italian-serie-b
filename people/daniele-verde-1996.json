@@ -24,16 +24,16 @@
         "longShots": 194,
         "shortPassing": 194,
         "longPassing": 175,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 137,
-        "tackling": 99,
+        "tackling": 80,
         "sliding": 99
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 213,
-        "balance": 194,
+        "balance": 175,
         "strength": 137,
         "stamina": 175,
         "elevation": 156,
@@ -43,7 +43,7 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 137,
         "flair": 250,
         "determination": 175,
@@ -57,7 +57,7 @@
         "positioning": 194,
         "marking": 118,
         "offTheBall": 194,
-        "anticipation": 194,
+        "anticipation": 175,
         "vision": 194,
         "decisions": 175,
         "communication": 156,
@@ -79,9 +79,9 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 175,
+        "professionalism": 156,
         "versatility": 175,
-        "adaptability": 175,
+        "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 175,
@@ -102,7 +102,9 @@
       { "season": "2022/23", "club": "spezia-calcio-1906", "apps": 25, "goals": 3 },
       { "season": "2023/24", "club": "spezia-calcio-1906", "apps": 29, "goals": 7 },
       { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 35, "goals": 3 },
-      { "season": "2025/26", "club": "spezia-calcio-1906", "apps": 6, "goals": 0 }
+      { "season": "2025/26", "club": "spezia-calcio-1906", "apps": 6, "goals": 0 },
+      { "season": "2025/26", "clubName": "Fatih Karagümrük", "apps": 8, "goals": 1 },
+      { "season": "2026/27", "clubName": "Fatih Karagümrük", "apps": 13, "goals": 3 }
     ]
   },
   "sources": [

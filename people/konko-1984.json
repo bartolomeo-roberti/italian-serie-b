@@ -22,23 +22,23 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 137,
         "longShots": 156,
-        "shortPassing": 194,
+        "shortPassing": 213,
         "longPassing": 213,
-        "crossing": 194,
-        "heading": 175,
-        "tackling": 232,
+        "crossing": 232,
+        "heading": 156,
+        "tackling": 213,
         "sliding": 213
       },
       "physical": {
-        "pace": 213,
+        "pace": 232,
         "acceleration": 213,
-        "agility": 213,
+        "agility": 232,
         "balance": 213,
-        "strength": 213,
-        "stamina": 213,
+        "strength": 194,
+        "stamina": 232,
         "elevation": 175,
         "reactions": 213,
         "flexibility": 194,
@@ -49,24 +49,24 @@
         "workRate": 232,
         "leadership": 194,
         "flair": 194,
-        "determination": 232,
+        "determination": 213,
         "aggression": 194,
-        "bravery": 213,
+        "bravery": 194,
         "stability": 213,
         "concentration": 213,
         "thinkingSpeed": 213
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 232,
-        "offTheBall": 175,
+        "positioning": 213,
+        "marking": 213,
+        "offTheBall": 194,
         "anticipation": 213,
         "vision": 194,
         "decisions": 213,
         "communication": 194,
         "gameReading": 213,
         "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -83,19 +83,20 @@
       "intangibles": {
         "naturalFitness": 213,
         "professionalism": 213,
-        "versatility": 194,
+        "versatility": 213,
         "adaptability": 213,
         "injuryResistance": 194,
         "sportsmanship": 194,
         "roleLearning": 194,
         "consistency": 213,
         "ambition": 213,
-        "bigGameTemperament": 213
+        "bigGameTemperament": 232
       }
     },
     "career": [
       { "season": "2000/01", "club": "genoa-cfc-1893" },
       { "season": "2001/02", "club": "genoa-cfc-1893" },
+      { "season": "2003/04", "club": "juventus-1897", "apps": 0, "goals": 0 },
       { "season": "2004/05", "club": "f-c-crotone-1923", "apps": 33, "goals": 3 },
       { "season": "2005/06", "club": "f-c-crotone-1923", "apps": 41, "goals": 4 },
       { "season": "2006/07", "club": "juventus-1897" },

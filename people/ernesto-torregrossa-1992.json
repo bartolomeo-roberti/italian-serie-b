@@ -16,19 +16,19 @@
         "dribbling": 175,
         "finishing": 213,
         "longShots": 175,
-        "shortPassing": 156,
-        "longPassing": 156,
+        "shortPassing": 175,
+        "longPassing": 137,
         "crossing": 137,
         "heading": 213,
-        "tackling": 137,
+        "tackling": 99,
         "sliding": 99
       },
       "physical": {
-        "pace": 175,
-        "acceleration": 175,
+        "pace": 194,
+        "acceleration": 194,
         "agility": 175,
-        "balance": 175,
-        "strength": 213,
+        "balance": 194,
+        "strength": 232,
         "stamina": 175,
         "elevation": 194,
         "reactions": 194,
@@ -37,10 +37,10 @@
       },
       "mental": {
         "composure": 175,
-        "workRate": 194,
+        "workRate": 213,
         "leadership": 175,
         "flair": 156,
-        "determination": 213,
+        "determination": 194,
         "aggression": 194,
         "bravery": 194,
         "stability": 175,
@@ -49,15 +49,15 @@
       },
       "tactical": {
         "positioning": 194,
-        "marking": 118,
+        "marking": 80,
         "offTheBall": 194,
-        "anticipation": 175,
-        "vision": 156,
+        "anticipation": 194,
+        "vision": 175,
         "decisions": 175,
         "communication": 156,
         "gameReading": 175,
         "tacticalDiscipline": 175,
-        "gameManagement": 175
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -73,9 +73,9 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 194,
+        "professionalism": 175,
         "versatility": 156,
-        "adaptability": 194,
+        "adaptability": 175,
         "injuryResistance": 156,
         "sportsmanship": 175,
         "roleLearning": 175,
@@ -91,8 +91,7 @@
       { "season": "2011/12", "club": "ac-monza-1912", "apps": 23, "goals": 4 },
       { "season": "2012/13", "club": "hellas-verona-1903" },
       { "season": "2012/13", "club": "como-1907", "apps": 11, "goals": 1 },
-      { "season": "2013/14", "clubName": "A.C. Lumezzane" },
-      { "season": "2013/14", "clubName": "A.C. Lumezzane" },
+      { "season": "2013/14", "clubName": "A.C. Lumezzane", "apps": 28, "goals": 13 },
       { "season": "2014/15", "club": "f-c-crotone-1923", "apps": 35, "goals": 8 },
       { "season": "2015/16", "club": "fc-trapani-1905-1905", "apps": 15, "goals": 3 },
       { "season": "2016/17", "club": "brescia-1911", "apps": 29, "goals": 5 },
@@ -105,7 +104,8 @@
       { "season": "2022/23", "club": "pisa-sc-1909", "apps": 13, "goals": 5 },
       { "season": "2023/24", "club": "pisa-sc-1909", "apps": 18, "goals": 2 },
       { "season": "2024/25", "club": "u-s-salernitana-1919-1919", "apps": 11, "goals": 0 },
-      { "season": "2025/26", "club": "carrarese-calcio-1908-1908", "apps": 21, "goals": 1 }
+      { "season": "2025/26", "club": "carrarese-calcio-1908-1908", "apps": 21, "goals": 1 },
+      { "season": "2026/27", "clubName": "A.C. Lumezzane", "apps": 6, "goals": 0 }
     ]
   },
   "sources": [

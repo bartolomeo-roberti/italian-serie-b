@@ -14,38 +14,38 @@
       "technical": {
         "ballControl": 156,
         "dribbling": 137,
-        "finishing": 118,
+        "finishing": 99,
         "longShots": 137,
         "shortPassing": 156,
-        "longPassing": 156,
-        "crossing": 137,
-        "heading": 118,
+        "longPassing": 137,
+        "crossing": 118,
+        "heading": 99,
         "tackling": 137,
         "sliding": 118
       },
       "physical": {
         "pace": 156,
-        "acceleration": 156,
-        "agility": 156,
-        "balance": 137,
+        "acceleration": 175,
+        "agility": 175,
+        "balance": 156,
         "strength": 137,
         "stamina": 175,
         "elevation": 118,
         "reactions": 156,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 137
       },
       "mental": {
         "composure": 137,
         "workRate": 175,
-        "leadership": 137,
+        "leadership": 118,
         "flair": 118,
         "determination": 175,
-        "aggression": 137,
+        "aggression": 118,
         "bravery": 137,
         "stability": 137,
         "concentration": 156,
-        "thinkingSpeed": 156
+        "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 156,
@@ -80,12 +80,15 @@
         "sportsmanship": 137,
         "roleLearning": 137,
         "consistency": 156,
-        "ambition": 137,
+        "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
-      { "season": "2025/26", "club": "virtus-entella-1914", "apps": 12, "goals": 0 }
+      { "season": "2023/24", "club": "virtus-entella-1914", "apps": 27, "goals": 0 },
+      { "season": "2024/25", "club": "virtus-entella-1914", "apps": 36, "goals": 5 },
+      { "season": "2025/26", "club": "virtus-entella-1914", "apps": 37, "goals": 0 },
+      { "season": "2026/27", "club": "virtus-entella-1914", "apps": 19, "goals": 0 }
     ]
   },
   "sources": [

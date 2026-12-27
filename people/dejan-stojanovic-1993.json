@@ -13,10 +13,10 @@
     "attributes": {
       "technical": {
         "ballControl": 80,
-        "dribbling": 80,
+        "dribbling": 61,
         "finishing": 23,
         "longShots": 23,
-        "shortPassing": 61,
+        "shortPassing": 42,
         "longPassing": 80,
         "crossing": 23,
         "heading": 61,
@@ -30,7 +30,7 @@
         "balance": 137,
         "strength": 156,
         "stamina": 137,
-        "elevation": 175,
+        "elevation": 156,
         "reactions": 194,
         "flexibility": 194,
         "robustness": 156
@@ -44,7 +44,7 @@
         "aggression": 80,
         "bravery": 156,
         "stability": 137,
-        "concentration": 175,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
@@ -57,10 +57,10 @@
         "communication": 175,
         "gameReading": 156,
         "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "gameManagement": 137
       },
       "goalkeeping": {
-        "reflexes": 232,
+        "reflexes": 213,
         "shotStopping": 213,
         "handling": 194,
         "parrying": 194,
@@ -72,16 +72,16 @@
         "penaltySaving": 175
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
+        "naturalFitness": 156,
+        "professionalism": 156,
         "versatility": 99,
         "adaptability": 156,
         "injuryResistance": 156,
         "sportsmanship": 156,
         "roleLearning": 156,
-        "consistency": 175,
+        "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 175
+        "bigGameTemperament": 156
       }
     },
     "career": [
@@ -105,7 +105,8 @@
       { "season": "2022/23", "clubName": "SSV Jahn Regensburg", "apps": 14, "goals": 0 },
       { "season": "2023/24", "clubName": "SCR Altach", "apps": 26, "goals": 0 },
       { "season": "2024/25", "clubName": "SCR Altach", "apps": 29, "goals": 0 },
-      { "season": "2025/26", "clubName": "SCR Altach", "apps": 32, "goals": 0 }
+      { "season": "2025/26", "clubName": "SCR Altach", "apps": 32, "goals": 0, "conceded": 37 },
+      { "season": "2026/27", "clubName": "SCR Altach", "apps": 16, "goals": 0, "conceded": 28 }
     ]
   },
   "sources": [

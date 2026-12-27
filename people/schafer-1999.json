@@ -14,58 +14,58 @@
   "player": {
     "role": "midfielder",
     "mainPosition": "CMF",
-    "foot": "left",
+    "foot": "right",
     "stature": 232,
-    "primeYear": 2023,
+    "primeYear": 2024,
     "mainClub": "ac-chievoverona-1929",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 232,
         "dribbling": 213,
         "finishing": 175,
-        "longShots": 232,
-        "shortPassing": 213,
+        "longShots": 175,
+        "shortPassing": 232,
         "longPassing": 213,
-        "crossing": 194,
+        "crossing": 175,
         "heading": 156,
-        "tackling": 175,
-        "sliding": 156
+        "tackling": 213,
+        "sliding": 213
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
         "agility": 213,
-        "balance": 213,
-        "strength": 175,
+        "balance": 232,
+        "strength": 213,
         "stamina": 232,
-        "elevation": 137,
-        "reactions": 194,
+        "elevation": 175,
+        "reactions": 232,
         "flexibility": 194,
         "robustness": 194
       },
       "mental": {
-        "composure": 194,
+        "composure": 213,
         "workRate": 232,
-        "leadership": 175,
-        "flair": 213,
-        "determination": 213,
-        "aggression": 175,
+        "leadership": 194,
+        "flair": 194,
+        "determination": 232,
+        "aggression": 194,
         "bravery": 213,
-        "stability": 194,
-        "concentration": 194,
-        "thinkingSpeed": 213
+        "stability": 213,
+        "concentration": 213,
+        "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 194,
-        "marking": 156,
+        "positioning": 213,
+        "marking": 194,
         "offTheBall": 213,
-        "anticipation": 194,
-        "vision": 213,
-        "decisions": 194,
-        "communication": 175,
-        "gameReading": 213,
-        "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "anticipation": 232,
+        "vision": 232,
+        "decisions": 232,
+        "communication": 194,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -80,16 +80,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 213,
-        "versatility": 194,
-        "adaptability": 213,
-        "injuryResistance": 194,
-        "sportsmanship": 194,
-        "roleLearning": 194,
-        "consistency": 194,
-        "ambition": 213,
-        "bigGameTemperament": 194
+        "naturalFitness": 232,
+        "professionalism": 232,
+        "versatility": 213,
+        "adaptability": 232,
+        "injuryResistance": 175,
+        "sportsmanship": 213,
+        "roleLearning": 213,
+        "consistency": 213,
+        "ambition": 232,
+        "bigGameTemperament": 232
       }
     },
     "career": [
@@ -98,12 +98,12 @@
       { "season": "2018/19", "clubName": "MTK Budapest FC", "apps": 14, "goals": 1 },
       { "season": "2019/20", "club": "ac-chievoverona-1929" },
       { "season": "2020/21", "clubName": "FC DAC 1904 Dunajská Streda", "apps": 27, "goals": 0 },
-      { "season": "2020/21", "clubName": "FC DAC 1904 Dunajská Streda", "apps": 27, "goals": 0 },
       { "season": "2021/22", "clubName": "FC DAC 1904 Dunajská Streda", "apps": 17, "goals": 3 },
       { "season": "2022/23", "clubName": "1. FC Union Berlin", "apps": 16, "goals": 0 },
       { "season": "2023/24", "clubName": "1.FC Union Berlin", "apps": 20, "goals": 1 },
       { "season": "2024/25", "clubName": "1.FC Union Berlin", "apps": 26, "goals": 1 },
-      { "season": "2025/26", "clubName": "1.FC Union Berlin", "apps": 28, "goals": 2 }
+      { "season": "2025/26", "clubName": "1.FC Union Berlin", "apps": 28, "goals": 2 },
+      { "season": "2026/27", "clubName": "1. FC Union Berlin", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

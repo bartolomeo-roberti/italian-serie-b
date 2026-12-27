@@ -7,57 +7,57 @@
     "role": "midfielder",
     "mainPosition": "CDM",
     "foot": "right",
-    "stature": 156,
-    "primeYear": 2022,
+    "stature": 137,
+    "primeYear": 2021,
     "mainClub": "palermo-1900",
     "attributes": {
       "technical": {
         "ballControl": 156,
-        "dribbling": 137,
+        "dribbling": 156,
         "finishing": 118,
         "longShots": 137,
-        "shortPassing": 156,
-        "longPassing": 137,
+        "shortPassing": 175,
+        "longPassing": 156,
         "crossing": 137,
-        "heading": 137,
-        "tackling": 175,
-        "sliding": 175
+        "heading": 118,
+        "tackling": 156,
+        "sliding": 137
       },
       "physical": {
         "pace": 156,
         "acceleration": 156,
-        "agility": 175,
-        "balance": 175,
+        "agility": 137,
+        "balance": 156,
         "strength": 156,
         "stamina": 194,
         "elevation": 137,
         "reactions": 156,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 156,
         "workRate": 194,
-        "leadership": 118,
+        "leadership": 137,
         "flair": 137,
-        "determination": 156,
+        "determination": 194,
         "aggression": 156,
-        "bravery": 156,
-        "stability": 137,
-        "concentration": 137,
+        "bravery": 175,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
         "marking": 156,
         "offTheBall": 156,
-        "anticipation": 137,
+        "anticipation": 156,
         "vision": 156,
-        "decisions": 156,
-        "communication": 137,
+        "decisions": 175,
+        "communication": 156,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 137
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -73,7 +73,7 @@
       },
       "intangibles": {
         "naturalFitness": 175,
-        "professionalism": 156,
+        "professionalism": 175,
         "versatility": 156,
         "adaptability": 156,
         "injuryResistance": 156,
@@ -81,12 +81,19 @@
         "roleLearning": 156,
         "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2017/18", "club": "lucchese-1905-1905", "apps": 25, "goals": 0 },
+      { "season": "2018/19", "clubName": "Vigor Campagnano GialloBlu", "apps": 27, "goals": 1 },
+      { "season": "2019/20", "club": "carrarese-calcio-1908-1908", "apps": 26, "goals": 0 },
       { "season": "2020/21", "club": "empoli-fc-1920", "apps": 19, "goals": 0 },
-      { "season": "2022/23", "club": "palermo-1900", "apps": 27, "goals": 0 }
+      { "season": "2021/22", "club": "palermo-1900" },
+      { "season": "2022/23", "club": "palermo-1900", "apps": 27, "goals": 0 },
+      { "season": "2023/24", "clubName": "Juventus Next Gen", "apps": 25, "goals": 4 },
+      { "season": "2024/25", "club": "ternana-calcio-1925", "apps": 8, "goals": 0 },
+      { "season": "2025/26", "club": "ascoli-calcio-1898-fc-1898", "apps": 32, "goals": 1 }
     ]
   },
   "sources": [

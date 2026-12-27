@@ -13,26 +13,26 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 194,
+        "dribbling": 213,
         "finishing": 250,
-        "longShots": 194,
+        "longShots": 175,
         "shortPassing": 194,
-        "longPassing": 137,
-        "crossing": 118,
-        "heading": 250,
-        "tackling": 137,
-        "sliding": 156
+        "longPassing": 175,
+        "crossing": 156,
+        "heading": 175,
+        "tackling": 118,
+        "sliding": 99
       },
       "physical": {
         "pace": 232,
         "acceleration": 232,
         "agility": 213,
-        "balance": 213,
-        "strength": 213,
+        "balance": 194,
+        "strength": 175,
         "stamina": 194,
-        "elevation": 232,
-        "reactions": 213,
-        "flexibility": 194,
+        "elevation": 156,
+        "reactions": 194,
+        "flexibility": 175,
         "robustness": 194
       },
       "mental": {
@@ -40,24 +40,24 @@
         "workRate": 213,
         "leadership": 175,
         "flair": 194,
-        "determination": 213,
-        "aggression": 194,
-        "bravery": 194,
-        "stability": 194,
-        "concentration": 213,
+        "determination": 194,
+        "aggression": 175,
+        "bravery": 175,
+        "stability": 175,
+        "concentration": 194,
         "thinkingSpeed": 194
       },
       "tactical": {
         "positioning": 194,
-        "marking": 194,
-        "offTheBall": 250,
-        "anticipation": 213,
-        "vision": 194,
-        "decisions": 213,
-        "communication": 175,
-        "gameReading": 213,
-        "tacticalDiscipline": 213,
-        "gameManagement": 194
+        "marking": 99,
+        "offTheBall": 232,
+        "anticipation": 232,
+        "vision": 175,
+        "decisions": 194,
+        "communication": 156,
+        "gameReading": 194,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -72,16 +72,16 @@
         "penaltySaving": 42
       },
       "intangibles": {
-        "naturalFitness": 213,
-        "professionalism": 213,
+        "naturalFitness": 194,
+        "professionalism": 194,
         "versatility": 175,
         "adaptability": 194,
-        "injuryResistance": 194,
-        "sportsmanship": 213,
-        "roleLearning": 213,
-        "consistency": 175,
+        "injuryResistance": 175,
+        "sportsmanship": 175,
+        "roleLearning": 194,
+        "consistency": 194,
         "ambition": 213,
-        "bigGameTemperament": 213
+        "bigGameTemperament": 194
       }
     },
     "career": [
@@ -105,6 +105,7 @@
       { "season": "2014/15", "club": "venezia-1907", "apps": 29, "goals": 9 },
       { "season": "2015/16", "club": "feralpisalo-2009", "apps": 13, "goals": 3 },
       { "season": "2016/17", "club": "s-s-arezzo-1923", "apps": 27, "goals": 13 },
+      { "season": "2017/18", "clubName": "Rosselli Mutina", "apps": 27, "goals": 13 },
       { "season": "2018/19", "clubName": "SSD Axys Zola", "apps": 9, "goals": 1 }
     ]
   },

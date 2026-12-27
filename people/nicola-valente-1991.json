@@ -11,7 +11,7 @@
       { "position": "RFW", "level": 3 },
       { "position": "RMF", "level": 2 }
     ],
-    "foot": "right",
+    "foot": "left",
     "stature": 156,
     "primeYear": 2022,
     "mainClub": "palermo-1900",
@@ -19,43 +19,43 @@
       "technical": {
         "ballControl": 175,
         "dribbling": 175,
-        "finishing": 137,
+        "finishing": 118,
         "longShots": 137,
-        "shortPassing": 156,
+        "shortPassing": 175,
         "longPassing": 137,
         "crossing": 175,
         "heading": 118,
-        "tackling": 137,
+        "tackling": 156,
         "sliding": 118
       },
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 175,
+        "agility": 156,
         "balance": 156,
         "strength": 137,
-        "stamina": 175,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 156,
-        "flexibility": 137,
-        "robustness": 137
+        "flexibility": 156,
+        "robustness": 156
       },
       "mental": {
         "composure": 156,
-        "workRate": 175,
+        "workRate": 194,
         "leadership": 137,
         "flair": 156,
         "determination": 175,
         "aggression": 137,
         "bravery": 137,
-        "stability": 137,
+        "stability": 156,
         "concentration": 156,
         "thinkingSpeed": 156
       },
       "tactical": {
         "positioning": 156,
-        "marking": 118,
-        "offTheBall": 175,
+        "marking": 137,
+        "offTheBall": 156,
         "anticipation": 156,
         "vision": 156,
         "decisions": 156,
@@ -90,8 +90,21 @@
       }
     },
     "career": [
+      { "season": "2011/12", "clubName": "FC Legnago Salus", "apps": 33, "goals": 5 },
+      { "season": "2012/13", "clubName": "FC Legnago Salus", "apps": 32, "goals": 7 },
+      { "season": "2013/14", "clubName": "FC Legnago Salus", "apps": 32, "goals": 9 },
+      { "season": "2014/15", "clubName": "FC Legnago Salus", "apps": 31, "goals": 6 },
+      { "season": "2015/16", "club": "pordenone-fc-1920", "apps": 18, "goals": 1 },
+      { "season": "2016/17", "club": "siracusa-calcio-1924-1924", "apps": 32, "goals": 6 },
+      { "season": "2017/18", "club": "us-sambenedettese-1923", "apps": 31, "goals": 0 },
+      { "season": "2018/19", "club": "carrarese-calcio-1908-1908", "apps": 33, "goals": 2 },
+      { "season": "2019/20", "club": "carrarese-calcio-1908-1908", "apps": 25, "goals": 6 },
+      { "season": "2020/21", "club": "palermo-1900", "apps": 31, "goals": 5 },
+      { "season": "2021/22", "club": "palermo-1900", "apps": 30, "goals": 7 },
       { "season": "2022/23", "club": "palermo-1900", "apps": 32, "goals": 3 },
-      { "season": "2023/24", "club": "palermo-1900", "apps": 10, "goals": 0 }
+      { "season": "2023/24", "club": "palermo-1900", "apps": 10, "goals": 0 },
+      { "season": "2024/25", "club": "calcio-padova-1910", "apps": 20, "goals": 2 },
+      { "season": "2025/26", "club": "siracusa-calcio-1924-1924", "apps": 31, "goals": 1 }
     ]
   },
   "sources": [

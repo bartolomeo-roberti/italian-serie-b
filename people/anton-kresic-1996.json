@@ -15,7 +15,7 @@
         "ballControl": 137,
         "dribbling": 137,
         "finishing": 99,
-        "longShots": 118,
+        "longShots": 99,
         "shortPassing": 156,
         "longPassing": 156,
         "crossing": 118,
@@ -37,7 +37,7 @@
       },
       "mental": {
         "composure": 156,
-        "workRate": 194,
+        "workRate": 175,
         "leadership": 156,
         "flair": 99,
         "determination": 156,
@@ -72,7 +72,7 @@
         "penaltySaving": 23
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 156,
         "professionalism": 156,
         "versatility": 137,
         "adaptability": 156,
@@ -102,7 +102,10 @@
       { "season": "2023/24", "clubName": "CFR Cluj", "apps": 21, "goals": 0 },
       { "season": "2024/25", "clubName": "CFR Cluj", "apps": 3, "goals": 0 },
       { "season": "2025/26", "clubName": "HNK Gorica" },
-      { "season": "2026/27", "clubName": "K.F. Tirana" }
+      { "season": "2025/26", "clubName": "CFR Cluj", "apps": 3, "goals": 0 },
+      { "season": "2025/26", "clubName": "K.F. Tirana", "apps": 15, "goals": 1 },
+      { "season": "2026/27", "clubName": "K.F. Tirana" },
+      { "season": "2026/27", "clubName": "CFR Cluj", "apps": 5, "goals": 1 }
     ]
   },
   "sources": [

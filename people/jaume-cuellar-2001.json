@@ -10,16 +10,16 @@
       { "position": "RFW", "level": 3 },
       { "position": "CFW", "level": 2 }
     ],
-    "foot": "left",
+    "foot": "right",
     "stature": 137,
-    "primeYear": 2020,
+    "primeYear": 2022,
     "mainClub": "spal-1907",
     "attributes": {
       "technical": {
-        "ballControl": 156,
-        "dribbling": 175,
+        "ballControl": 137,
+        "dribbling": 156,
         "finishing": 99,
-        "longShots": 118,
+        "longShots": 99,
         "shortPassing": 118,
         "longPassing": 99,
         "crossing": 99,
@@ -28,22 +28,22 @@
         "sliding": 42
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 175,
-        "agility": 175,
-        "balance": 156,
+        "pace": 156,
+        "acceleration": 156,
+        "agility": 156,
+        "balance": 137,
         "strength": 118,
         "stamina": 137,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 137,
+        "flexibility": 118,
         "robustness": 99
       },
       "mental": {
         "composure": 137,
         "workRate": 137,
         "leadership": 99,
-        "flair": 175,
+        "flair": 118,
         "determination": 137,
         "aggression": 99,
         "bravery": 99,
@@ -89,7 +89,12 @@
       }
     },
     "career": [
-      { "season": "2020/21", "club": "spal-1907", "apps": 0, "goals": 0 }
+      { "season": "2019/20", "club": "spal-1907" },
+      { "season": "2020/21", "club": "spal-1907", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "clubName": "CD Lugo", "apps": 34, "goals": 2 },
+      { "season": "2022/23", "clubName": "CD Lugo", "apps": 37, "goals": 2 },
+      { "season": "2023/24", "clubName": "FC Barcelona Atlètic", "apps": 27, "goals": 1 },
+      { "season": "2024/25", "clubName": "CD Lugo", "apps": 12, "goals": 0 }
     ]
   },
   "sources": [

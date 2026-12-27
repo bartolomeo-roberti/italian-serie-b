@@ -13,7 +13,7 @@
     ],
     "foot": "right",
     "stature": 175,
-    "primeYear": 2024,
+    "primeYear": 2021,
     "mainClub": "venezia-1907",
     "attributes": {
       "technical": {
@@ -24,16 +24,16 @@
         "shortPassing": 156,
         "longPassing": 137,
         "crossing": 137,
-        "heading": 118,
+        "heading": 137,
         "tackling": 80,
         "sliding": 61
       },
       "physical": {
-        "pace": 213,
+        "pace": 194,
         "acceleration": 194,
         "agility": 194,
         "balance": 175,
-        "strength": 118,
+        "strength": 137,
         "stamina": 156,
         "elevation": 137,
         "reactions": 175,
@@ -57,8 +57,8 @@
         "marking": 80,
         "offTheBall": 175,
         "anticipation": 156,
-        "vision": 137,
-        "decisions": 137,
+        "vision": 156,
+        "decisions": 156,
         "communication": 118,
         "gameReading": 137,
         "tacticalDiscipline": 137,
@@ -78,23 +78,32 @@
       },
       "intangibles": {
         "naturalFitness": 156,
-        "professionalism": 156,
+        "professionalism": 137,
         "versatility": 137,
         "adaptability": 137,
         "injuryResistance": 137,
         "sportsmanship": 137,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 137,
         "ambition": 156,
         "bigGameTemperament": 137
       }
     },
     "career": [
+      { "season": "2017/18", "clubName": "Ajax Amsterdam" },
+      { "season": "2017/18", "clubName": "Ajax Amsterdam U21", "apps": 27, "goals": 7 },
+      { "season": "2018/19", "clubName": "Ajax Amsterdam" },
+      { "season": "2018/19", "clubName": "Ajax Amsterdam U21" },
+      { "season": "2018/19", "clubName": "SC Heerenveen" },
+      { "season": "2019/20", "clubName": "PEC Zwolle", "apps": 23, "goals": 1 },
       { "season": "2020/21", "club": "venezia-1907", "apps": 0, "goals": 0 },
+      { "season": "2021/22", "club": "venezia-1907", "apps": 26, "goals": 1 },
       { "season": "2022/23", "club": "venezia-1907", "apps": 33, "goals": 3 },
       { "season": "2023/24", "club": "us-cremonese-1903", "apps": 12, "goals": 2 },
       { "season": "2024/25", "club": "us-cremonese-1903", "apps": 17, "goals": 2 },
-      { "season": "2025/26", "club": "palermo-1900", "apps": 13, "goals": 1 }
+      { "season": "2025/26", "club": "palermo-1900", "apps": 13, "goals": 1 },
+      { "season": "2025/26", "club": "us-cremonese-1903", "apps": 11, "goals": 1 },
+      { "season": "2026/27", "club": "palermo-1900", "apps": 19, "goals": 13 }
     ]
   },
   "sources": [

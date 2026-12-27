@@ -5,7 +5,7 @@
   "appearance": { "height": 186, "skinTone": "light" },
   "player": {
     "role": "midfielder",
-    "mainPosition": "CMF",
+    "mainPosition": "CDM",
     "foot": "right",
     "stature": 137,
     "primeYear": 2014,
@@ -13,51 +13,51 @@
     "attributes": {
       "technical": {
         "ballControl": 175,
-        "dribbling": 156,
-        "finishing": 137,
+        "dribbling": 137,
+        "finishing": 118,
         "longShots": 156,
-        "shortPassing": 194,
-        "longPassing": 213,
-        "crossing": 156,
+        "shortPassing": 175,
+        "longPassing": 175,
+        "crossing": 137,
         "heading": 137,
         "tackling": 156,
         "sliding": 137
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 137,
+        "pace": 156,
+        "acceleration": 156,
         "agility": 156,
-        "balance": 175,
+        "balance": 156,
         "strength": 175,
-        "stamina": 213,
+        "stamina": 194,
         "elevation": 137,
         "reactions": 175,
         "flexibility": 156,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 175,
+        "workRate": 213,
         "leadership": 175,
-        "flair": 137,
+        "flair": 118,
         "determination": 156,
         "aggression": 137,
         "bravery": 156,
-        "stability": 175,
-        "concentration": 175,
+        "stability": 156,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 194,
+        "positioning": 175,
         "marking": 156,
         "offTheBall": 156,
-        "anticipation": 194,
-        "vision": 213,
-        "decisions": 213,
-        "communication": 175,
-        "gameReading": 194,
-        "tacticalDiscipline": 194,
-        "gameManagement": 175
+        "anticipation": 175,
+        "vision": 175,
+        "decisions": 175,
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 156
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,15 +72,15 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 156,
-        "versatility": 175,
+        "naturalFitness": 194,
+        "professionalism": 175,
+        "versatility": 156,
         "adaptability": 175,
-        "injuryResistance": 156,
+        "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 194,
-        "ambition": 156,
+        "consistency": 175,
+        "ambition": 175,
         "bigGameTemperament": 175
       }
     },
@@ -99,6 +99,7 @@
       { "season": "2015/16", "clubName": "Fulham F.C.", "apps": 6, "goals": 0 },
       { "season": "2016/17", "clubName": "Sönderjyske Fodbold", "apps": 18, "goals": 1 },
       { "season": "2017/18", "clubName": "Fredrikstad FK" },
+      { "season": "2018/19", "clubName": "Fredrikstad", "apps": 5, "goals": 0 },
       { "season": "2019/20", "clubName": "Helsinki IFK", "apps": 17, "goals": 4 },
       { "season": "2020/21", "clubName": "Helsinki IFK", "apps": 17, "goals": 1 },
       { "season": "2021/22", "clubName": "Helsinki IFK", "apps": 17, "goals": 1 }

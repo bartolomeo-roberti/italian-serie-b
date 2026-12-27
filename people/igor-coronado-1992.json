@@ -28,7 +28,7 @@
         "crossing": 156,
         "heading": 99,
         "tackling": 99,
-        "sliding": 80
+        "sliding": 61
       },
       "physical": {
         "pace": 194,
@@ -40,14 +40,14 @@
         "elevation": 118,
         "reactions": 156,
         "flexibility": 175,
-        "robustness": 137
+        "robustness": 118
       },
       "mental": {
         "composure": 156,
         "workRate": 175,
-        "leadership": 118,
+        "leadership": 80,
         "flair": 213,
-        "determination": 156,
+        "determination": 118,
         "aggression": 99,
         "bravery": 118,
         "stability": 137,
@@ -55,16 +55,16 @@
         "thinkingSpeed": 118
       },
       "tactical": {
-        "positioning": 156,
+        "positioning": 137,
         "marking": 80,
         "offTheBall": 156,
-        "anticipation": 156,
+        "anticipation": 118,
         "vision": 213,
-        "decisions": 137,
+        "decisions": 118,
         "communication": 99,
         "gameReading": 118,
         "tacticalDiscipline": 118,
-        "gameManagement": 118
+        "gameManagement": 80
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -79,16 +79,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 156,
+        "naturalFitness": 137,
         "professionalism": 156,
         "versatility": 99,
         "adaptability": 175,
-        "injuryResistance": 137,
+        "injuryResistance": 118,
         "sportsmanship": 80,
-        "roleLearning": 156,
+        "roleLearning": 137,
         "consistency": 156,
         "ambition": 156,
-        "bigGameTemperament": 137
+        "bigGameTemperament": 99
       }
     },
     "career": [
@@ -107,7 +107,8 @@
       { "season": "2023/24", "clubName": "Al-Ittihad Club", "apps": 15, "goals": 5 },
       { "season": "2023/24", "clubName": "Sport Club Corinthians Paulista", "apps": 30, "goals": 1 },
       { "season": "2024/25", "clubName": "Sport Club Corinthians Paulista", "apps": 15, "goals": 2 },
-      { "season": "2025/26", "clubName": "Sharjah FC", "apps": 22, "goals": 5 }
+      { "season": "2025/26", "clubName": "Sharjah FC", "apps": 22, "goals": 5 },
+      { "season": "2026/27", "clubName": "Sharjah FC", "apps": 8, "goals": 3 }
     ]
   },
   "sources": [

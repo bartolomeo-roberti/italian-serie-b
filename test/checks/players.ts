@@ -229,6 +229,23 @@ export function checkCareerRange(person: Doc): string[] {
   return problems
 }
 
+/** CAR-004: no career season and club comes twice, every club has a name and no season starts at 50 or older. */
+export function checkCareerRows(person: Doc): string[] {
+  const career = person?.career ?? person?.player?.career
+  if (!Array.isArray(career)) return []
+  const problems: string[] = []
+  const born = Number(String(person.born ?? '').slice(0, 4))
+  const seen = new Set<string>()
+  career.forEach((row: Doc, index: number) => {
+    const key = `${row?.season} ${row?.club ?? row?.clubName}`
+    if (seen.has(key)) problems.push(`career/${index} repeats ${key}`)
+    seen.add(key)
+    if (/^Q\d+$/.test(String(row?.clubName ?? ''))) problems.push(`career/${index} names its club ${row.clubName}`)
+    if (born > 0 && Number(String(row?.season ?? '').slice(0, 4)) - born >= 50) problems.push(`career/${index} season ${row.season} starts at 50 or older`)
+  })
+  return problems
+}
+
 /** The attributes of a grouped (or flat) attribute object, by name. */
 function attributesOf(value: unknown): Map<string, unknown> {
   const out = new Map<string, unknown>()

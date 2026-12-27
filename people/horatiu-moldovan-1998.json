@@ -24,19 +24,19 @@
     "attributes": {
       "technical": {
         "ballControl": 80,
-        "dribbling": 42,
+        "dribbling": 23,
         "finishing": 7,
-        "longShots": 23,
+        "longShots": 7,
         "shortPassing": 80,
         "longPassing": 99,
         "crossing": 23,
-        "heading": 99,
+        "heading": 80,
         "tackling": 42,
-        "sliding": 42
+        "sliding": 23
       },
       "physical": {
-        "pace": 137,
-        "acceleration": 156,
+        "pace": 156,
+        "acceleration": 175,
         "agility": 213,
         "balance": 194,
         "strength": 175,
@@ -80,10 +80,10 @@
         "gkPositioning": 232,
         "distribution": 175,
         "sweeping": 175,
-        "penaltySaving": 213
+        "penaltySaving": 194
       },
       "intangibles": {
-        "naturalFitness": 175,
+        "naturalFitness": 194,
         "professionalism": 213,
         "versatility": 80,
         "adaptability": 194,
@@ -109,8 +109,8 @@
       { "season": "2022/23", "clubName": "FC Rapid București", "apps": 30, "goals": 0 },
       { "season": "2023/24", "clubName": "FC Rapid București", "apps": 22, "goals": 0 },
       { "season": "2024/25", "club": "sassuolo-1920", "apps": 25, "conceded": 21 },
-      { "season": "2025/26", "clubName": "Real Oviedo", "apps": 2, "goals": 0 },
-      { "season": "2026/27", "clubName": "Eyüpspor", "apps": 8, "goals": 0 }
+      { "season": "2025/26", "clubName": "Real Oviedo", "apps": 2, "goals": 0, "conceded": 4 },
+      { "season": "2026/27", "clubName": "Eyüpspor", "apps": 8, "goals": 0, "conceded": 19 }
     ]
   },
   "sources": [

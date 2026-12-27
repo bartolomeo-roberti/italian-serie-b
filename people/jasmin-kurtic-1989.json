@@ -8,11 +8,11 @@
     "mainPosition": "CMF",
     "foot": "right",
     "stature": 232,
-    "primeYear": 2019,
+    "primeYear": 2016,
     "mainClub": "fc-sudtirol-1974",
     "attributes": {
       "technical": {
-        "ballControl": 213,
+        "ballControl": 232,
         "dribbling": 194,
         "finishing": 194,
         "longShots": 232,
@@ -20,41 +20,41 @@
         "longPassing": 213,
         "crossing": 175,
         "heading": 194,
-        "tackling": 213,
-        "sliding": 194
+        "tackling": 194,
+        "sliding": 175
       },
       "physical": {
         "pace": 194,
         "acceleration": 194,
         "agility": 175,
         "balance": 213,
-        "strength": 232,
-        "stamina": 250,
+        "strength": 213,
+        "stamina": 232,
         "elevation": 194,
         "reactions": 213,
-        "flexibility": 175,
-        "robustness": 232
+        "flexibility": 194,
+        "robustness": 213
       },
       "mental": {
         "composure": 213,
-        "workRate": 250,
+        "workRate": 232,
         "leadership": 213,
         "flair": 194,
-        "determination": 250,
+        "determination": 232,
         "aggression": 194,
-        "bravery": 232,
+        "bravery": 213,
         "stability": 232,
-        "concentration": 232,
-        "thinkingSpeed": 232
+        "concentration": 213,
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 232,
-        "marking": 213,
-        "offTheBall": 232,
-        "anticipation": 232,
+        "marking": 194,
+        "offTheBall": 213,
+        "anticipation": 213,
         "vision": 232,
         "decisions": 232,
-        "communication": 213,
+        "communication": 194,
         "gameReading": 232,
         "tacticalDiscipline": 232,
         "gameManagement": 232
@@ -72,16 +72,16 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 232,
+        "naturalFitness": 213,
         "professionalism": 232,
         "versatility": 213,
-        "adaptability": 232,
-        "injuryResistance": 232,
-        "sportsmanship": 213,
+        "adaptability": 213,
+        "injuryResistance": 213,
+        "sportsmanship": 194,
         "roleLearning": 213,
-        "consistency": 232,
+        "consistency": 213,
         "ambition": 232,
-        "bigGameTemperament": 232
+        "bigGameTemperament": 213
       }
     },
     "career": [
@@ -99,9 +99,7 @@
       { "season": "2016/17", "club": "atalanta-1907", "apps": 37, "goals": 6 },
       { "season": "2017/18", "club": "atalanta-1907" },
       { "season": "2018/19", "club": "spal-1907", "apps": 30, "goals": 6 },
-      { "season": "2018/19", "club": "spal-1907", "apps": 30, "goals": 6 },
       { "season": "2019/20", "club": "spal-1907" },
-      { "season": "2020/21", "club": "parma-1913", "apps": 34, "goals": 4 },
       { "season": "2020/21", "club": "parma-1913", "apps": 34, "goals": 4 },
       { "season": "2021/22", "club": "parma-1913" },
       { "season": "2021/22", "clubName": "PAOK FC" },
@@ -109,7 +107,8 @@
       { "season": "2022/23", "clubName": "PAOK FC" },
       { "season": "2023/24", "club": "fc-sudtirol-1974", "apps": 14, "goals": 1 },
       { "season": "2024/25", "club": "fc-sudtirol-1974", "apps": 13, "goals": 0 },
-      { "season": "2025/26", "clubName": "NK Olimpija Ljubljana" }
+      { "season": "2025/26", "clubName": "NK Olimpija Ljubljana", "apps": 10, "goals": 0 },
+      { "season": "2026/27", "clubName": "NK Brinje Grosuplje", "apps": 14, "goals": 0 }
     ]
   },
   "sources": [

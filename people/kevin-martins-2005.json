@@ -31,17 +31,17 @@
       "physical": {
         "pace": 175,
         "acceleration": 175,
-        "agility": 156,
+        "agility": 175,
         "balance": 137,
         "strength": 118,
         "stamina": 137,
         "elevation": 118,
         "reactions": 137,
-        "flexibility": 118,
+        "flexibility": 137,
         "robustness": 118
       },
       "mental": {
-        "composure": 118,
+        "composure": 137,
         "workRate": 156,
         "leadership": 99,
         "flair": 137,
@@ -49,7 +49,7 @@
         "aggression": 118,
         "bravery": 118,
         "stability": 118,
-        "concentration": 118,
+        "concentration": 137,
         "thinkingSpeed": 137
       },
       "tactical": {
@@ -78,8 +78,8 @@
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 118,
-        "versatility": 99,
+        "professionalism": 137,
+        "versatility": 118,
         "adaptability": 118,
         "injuryResistance": 118,
         "sportsmanship": 118,
@@ -91,7 +91,8 @@
     },
     "career": [
       { "season": "2024/25", "club": "ac-monza-1912", "apps": 9, "goals": 0 },
-      { "season": "2025/26", "club": "ac-monza-1912" }
+      { "season": "2025/26", "club": "ac-monza-1912" },
+      { "season": "2025/26", "club": "us-sambenedettese-1923", "apps": 8, "goals": 0 }
     ]
   },
   "sources": [

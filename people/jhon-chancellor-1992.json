@@ -19,45 +19,45 @@
         "shortPassing": 137,
         "longPassing": 118,
         "crossing": 80,
-        "heading": 175,
+        "heading": 194,
         "tackling": 194,
         "sliding": 175
       },
       "physical": {
         "pace": 137,
-        "acceleration": 118,
-        "agility": 99,
+        "acceleration": 137,
+        "agility": 118,
         "balance": 137,
         "strength": 194,
         "stamina": 156,
         "elevation": 175,
         "reactions": 156,
         "flexibility": 118,
-        "robustness": 156
+        "robustness": 175
       },
       "mental": {
         "composure": 137,
-        "workRate": 156,
-        "leadership": 137,
+        "workRate": 175,
+        "leadership": 175,
         "flair": 80,
-        "determination": 175,
+        "determination": 156,
         "aggression": 175,
         "bravery": 194,
-        "stability": 137,
-        "concentration": 156,
+        "stability": 156,
+        "concentration": 175,
         "thinkingSpeed": 137
       },
       "tactical": {
         "positioning": 175,
         "marking": 194,
-        "offTheBall": 99,
-        "anticipation": 156,
+        "offTheBall": 118,
+        "anticipation": 175,
         "vision": 118,
-        "decisions": 137,
-        "communication": 137,
+        "decisions": 156,
+        "communication": 175,
         "gameReading": 156,
-        "tacticalDiscipline": 156,
-        "gameManagement": 118
+        "tacticalDiscipline": 175,
+        "gameManagement": 137
       },
       "goalkeeping": {
         "reflexes": 7,
@@ -72,21 +72,38 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 137,
-        "professionalism": 137,
-        "versatility": 99,
-        "adaptability": 118,
-        "injuryResistance": 137,
-        "sportsmanship": 118,
+        "naturalFitness": 156,
+        "professionalism": 156,
+        "versatility": 118,
+        "adaptability": 137,
+        "injuryResistance": 156,
+        "sportsmanship": 137,
         "roleLearning": 137,
-        "consistency": 137,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "consistency": 156,
+        "ambition": 156,
+        "bigGameTemperament": 156
       }
     },
     "career": [
+      { "season": "2010/11", "clubName": "Mineros de Guayana" },
+      { "season": "2011/12", "clubName": "Mineros de Guayana" },
+      { "season": "2012/13", "clubName": "Mineros de Guayana" },
+      { "season": "2013/14", "clubName": "Deportivo Lara" },
+      { "season": "2014/15", "clubName": "Deportivo Lara" },
+      { "season": "2015/16", "clubName": "Mineros de Guayana", "apps": 12, "goals": 2 },
+      { "season": "2016/17", "clubName": "Deportivo La Guaira", "apps": 9, "goals": 0 },
+      { "season": "2016/17", "clubName": "Delfin", "apps": 38, "goals": 3 },
+      { "season": "2017/18", "clubName": "Anzhi Makhachkala" },
+      { "season": "2018/19", "clubName": "Al-Ahli SC" },
+      { "season": "2018/19", "clubName": "Anzhi Makhachkala" },
+      { "season": "2019/20", "club": "brescia-1911", "apps": 26, "goals": 3 },
       { "season": "2020/21", "club": "brescia-1911", "apps": 21, "goals": 0 },
-      { "season": "2021/22", "club": "brescia-1911", "apps": 14, "goals": 1 }
+      { "season": "2021/22", "club": "brescia-1911", "apps": 14, "goals": 1 },
+      { "season": "2022/23", "clubName": "Coritiba Foot Ball Club" },
+      { "season": "2023/24", "clubName": "Club Necaxa" },
+      { "season": "2023/24", "clubName": "CD Universidad Católica", "apps": 4, "goals": 0 },
+      { "season": "2024/25", "clubName": "CD Universidad Católica", "apps": 16, "goals": 0 },
+      { "season": "2025/26", "clubName": "CD Universidad Católica", "apps": 27, "goals": 2 }
     ]
   },
   "sources": [

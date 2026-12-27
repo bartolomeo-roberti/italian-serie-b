@@ -23,52 +23,52 @@
     "mainClub": "virtus-entella-1914",
     "attributes": {
       "technical": {
-        "ballControl": 250,
+        "ballControl": 232,
         "dribbling": 232,
         "finishing": 194,
         "longShots": 194,
         "shortPassing": 213,
-        "longPassing": 175,
-        "crossing": 156,
+        "longPassing": 194,
+        "crossing": 175,
         "heading": 175,
-        "tackling": 99,
-        "sliding": 80
+        "tackling": 156,
+        "sliding": 118
       },
       "physical": {
         "pace": 213,
         "acceleration": 213,
-        "agility": 213,
-        "balance": 194,
+        "agility": 194,
+        "balance": 213,
         "strength": 213,
         "stamina": 194,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 213,
         "flexibility": 175,
-        "robustness": 137
+        "robustness": 156
       },
       "mental": {
         "composure": 194,
         "workRate": 194,
-        "leadership": 156,
+        "leadership": 175,
         "flair": 250,
         "determination": 213,
-        "aggression": 175,
+        "aggression": 194,
         "bravery": 213,
-        "stability": 175,
-        "concentration": 156,
-        "thinkingSpeed": 194
+        "stability": 194,
+        "concentration": 194,
+        "thinkingSpeed": 213
       },
       "tactical": {
         "positioning": 213,
-        "marking": 99,
+        "marking": 137,
         "offTheBall": 213,
-        "anticipation": 156,
+        "anticipation": 213,
         "vision": 175,
         "decisions": 175,
-        "communication": 156,
-        "gameReading": 175,
-        "tacticalDiscipline": 175,
-        "gameManagement": 156
+        "communication": 175,
+        "gameReading": 194,
+        "tacticalDiscipline": 194,
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -83,29 +83,34 @@
         "penaltySaving": 7
       },
       "intangibles": {
-        "naturalFitness": 175,
-        "professionalism": 175,
-        "versatility": 156,
-        "adaptability": 175,
+        "naturalFitness": 194,
+        "professionalism": 194,
+        "versatility": 194,
+        "adaptability": 194,
         "injuryResistance": 156,
         "sportsmanship": 175,
-        "roleLearning": 175,
+        "roleLearning": 194,
         "consistency": 175,
         "ambition": 213,
-        "bigGameTemperament": 232
+        "bigGameTemperament": 213
       }
     },
     "career": [
       { "season": "2016/17", "club": "virtus-entella-1914", "apps": 7, "goals": 0 },
+      { "season": "2017/18", "club": "virtus-entella-1914", "apps": 7, "goals": 0 },
       { "season": "2018/19", "club": "roma-1927", "apps": 27, "goals": 4 },
       { "season": "2019/20", "club": "roma-1927", "apps": 26, "goals": 6 },
+      { "season": "2020/21", "club": "roma-1927" },
       { "season": "2021/22", "club": "roma-1927", "apps": 28, "goals": 2 },
       { "season": "2022/23", "clubName": "Galatasaray", "apps": 10, "goals": 5 },
       { "season": "2022/23", "club": "roma-1927", "apps": 13, "goals": 1 },
       { "season": "2023/24", "clubName": "Aston Villa", "apps": 25, "goals": 2 },
       { "season": "2024/25", "club": "acf-fiorentina-1926", "apps": 9, "goals": 0 },
       { "season": "2024/25", "club": "atalanta-1907", "apps": 14, "goals": 2 },
-      { "season": "2025/26", "club": "acf-fiorentina-1926" }
+      { "season": "2025/26", "club": "acf-fiorentina-1926" },
+      { "season": "2025/26", "clubName": "Galatasaray S.K.", "apps": 4, "goals": 0 },
+      { "season": "2025/26", "club": "udinese-1896", "apps": 32, "goals": 5 },
+      { "season": "2026/27", "club": "udinese-1896", "apps": 11, "goals": 3 }
     ]
   },
   "sources": [

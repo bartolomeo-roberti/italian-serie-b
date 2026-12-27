@@ -17,7 +17,7 @@
         "finishing": 7,
         "longShots": 7,
         "shortPassing": 42,
-        "longPassing": 61,
+        "longPassing": 42,
         "crossing": 7,
         "heading": 23,
         "tackling": 7,
@@ -26,12 +26,12 @@
       "physical": {
         "pace": 61,
         "acceleration": 61,
-        "agility": 118,
-        "balance": 118,
-        "strength": 137,
-        "stamina": 118,
-        "elevation": 137,
-        "reactions": 194,
+        "agility": 99,
+        "balance": 99,
+        "strength": 118,
+        "stamina": 80,
+        "elevation": 118,
+        "reactions": 175,
         "flexibility": 137,
         "robustness": 137
       },
@@ -39,9 +39,9 @@
         "composure": 156,
         "workRate": 137,
         "leadership": 118,
-        "flair": 61,
+        "flair": 42,
         "determination": 137,
-        "aggression": 118,
+        "aggression": 99,
         "bravery": 156,
         "stability": 137,
         "concentration": 175,
@@ -52,9 +52,9 @@
         "marking": 23,
         "offTheBall": 23,
         "anticipation": 175,
-        "vision": 61,
+        "vision": 99,
         "decisions": 156,
-        "communication": 156,
+        "communication": 194,
         "gameReading": 175,
         "tacticalDiscipline": 156,
         "gameManagement": 137
@@ -67,26 +67,27 @@
         "aerialCommand": 175,
         "oneOnOnes": 175,
         "gkPositioning": 194,
-        "distribution": 99,
-        "sweeping": 80,
+        "distribution": 137,
+        "sweeping": 99,
         "penaltySaving": 156
       },
       "intangibles": {
         "naturalFitness": 137,
-        "professionalism": 137,
+        "professionalism": 156,
         "versatility": 99,
         "adaptability": 118,
         "injuryResistance": 137,
-        "sportsmanship": 137,
+        "sportsmanship": 156,
         "roleLearning": 137,
         "consistency": 156,
-        "ambition": 137,
-        "bigGameTemperament": 137
+        "ambition": 118,
+        "bigGameTemperament": 156
       }
     },
     "career": [
       { "season": "2013/14", "club": "brescia-1911" },
       { "season": "2014/15", "club": "brescia-1911", "apps": 3, "goals": 0 },
+      { "season": "2015/16", "club": "como-1907", "apps": 0, "goals": 0 },
       { "season": "2016/17", "clubName": "Alma Juventus Fano 1906", "apps": 13, "goals": 0 },
       { "season": "2017/18", "club": "brescia-1911", "apps": 13, "goals": 0 },
       { "season": "2018/19", "club": "brescia-1911", "apps": 7, "goals": 0 },
@@ -96,7 +97,8 @@
       { "season": "2022/23", "club": "brescia-1911", "apps": 22, "conceded": 33 },
       { "season": "2023/24", "club": "brescia-1911", "apps": 9, "conceded": 9 },
       { "season": "2024/25", "club": "brescia-1911", "apps": 1, "goals": 0 },
-      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 0, "goals": 0 }
+      { "season": "2025/26", "club": "mantova-1911-1911", "apps": 0, "goals": 0 },
+      { "season": "2026/27", "clubName": "A.C. Lumezzane", "apps": 19, "goals": 0, "conceded": 26 }
     ]
   },
   "sources": [
