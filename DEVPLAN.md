@@ -599,7 +599,7 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 
 **Done when:** no active player's 2026-27 row is behind the recorded games of the day of the reading, and the counts are written here.
 
-### M28: Give every coach a playing style, release v0.4.8 🔄
+### M28: Give every coach a playing style, release v0.4.8 ✅
 
 **Why:** requested by the owner on 2026-12-27. None of the coaches has `characteristics`, so the game reads their sliders as the middle or draws them. The owner asked to copy the styles All-Time Legends holds, to judge the others from knowledge of the coach, and to fill every coach, with a random step of 1 where little is known.
 
@@ -613,11 +613,30 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 - [x] `coach-styles.ts` and `write-people.ts`; decision entry, README
 - [x] Take out Piero Ferrari, a namesake linked by mistake, and the wrong full names of Carlo Parola and Vilmos Wilheim, in `build-coaches.ts`
 - [x] Rebuild, validate, three flows, check in the game
-- [ ] Release `v0.4.8`
+- [x] Release `v0.4.8`
 
 **Result:** 783 coaches with ten values each: 169 values copied, 2,993 judged, 11 settled by hand, 4,657 estimated. 269 coaches have no estimated value, 125 have some and 389 have only estimates. Against the 37 coaches of All-Time Legends, judged blind, the two judges gave the same value on 72 of 165 and 71 of 169 and were within one step on 139 and 141; mentality was always within one step. Coaches are 783 and not 784 because the item linked for the Reggiana coach of 1948-49 is the owner of the car maker. Stars go by rank, so his removal moved four coaches by half a star: Chiappella and Senkey down with Zucchini, Donatelli up. The cards of the game show the styles, and a career with Scoglio starts.
 
+**Published:** `v0.4.8` is `71ebd781` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 33,396,004 bytes, identical to `build/almanac.json` at the tag.
+
 **Done when:** all the coaches have the ten characteristics, the counts by method are written here, and `v0.4.8` is the latest release.
+
+### M29: Full-backs stored as centre-backs, release v0.4.9 🔄
+
+**Why:** requested by the owner on 2026-12-30, from Cassetti's card: a right-back stored as `CDF`. His positions were copied from All-Time Legends, as were those of all the 69 players here whose main position is `CDF` with a full-back position at level 3 or 4.
+
+**Approach:** All-Time Legends is corrected first (its M-POS-FB), against the games recorded per position and Wikipedia. The corrected positions are copied again into `research/position-fixes.json` for the entries whose only method is `legends`, and `write-people.ts` writes them. Stars do not change.
+
+**Tasks:**
+- [x] `position-review.ts copy` refreshes the entries copied from All-Time Legends; test: unit
+- [x] Positions copied again, differences read by hand
+- [x] Cassetti's career rows of 2003/04 and 2015/16
+- [x] Rebuild, validate, three flows
+- [ ] Release `v0.4.9`
+
+**Result:** 29 players move from `CDF` to `RDF` or `LDF`: Ampuero, Cassetti, Cervato, Comotto, D'Ambrosio, De Agostini, Fabio Moro, Falsini, Favalli, Feltscher, Foglio, Francini, Gonzalo Martínez, Helveg, Koźmiński, Longobucco, Maldera, Mogos, Mussi, Nappi (born 1951), Nela, Paramatti, Coly, Sabadini, Lanna, Spinosi, Tassotti, Tramezzani and Zenoni. Centre-back stays among their other positions where the games recorded support it. The other 40 stay `CDF`. Attributes are spread by position group, so the move shifts 2,292 single attributes in 1,109 other players, 2,267 of them by one step of half a star; no stature changes. Nappi, Gonzalo Martínez and Fabio Moro were rated as centre-backs and keep high heading and marking for a full-back. Cassetti: 2003/04 is Lecce (30 games, 5 goals), 2014/15 has its 10 games at Como.
+
+**Done when:** Cassetti is `RDF` in both almanacs, the counts are written here, and `v0.4.9` is the latest release.
 
 ## Out of scope
 

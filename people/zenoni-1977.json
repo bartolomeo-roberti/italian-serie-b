@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "LDF", "level": 2 },
+      { "position": "RMF", "level": 3 }
     ],
     "foot": "right",
     "stature": 232,
@@ -27,10 +28,10 @@
         "longShots": 118,
         "shortPassing": 194,
         "longPassing": 194,
-        "crossing": 194,
-        "heading": 175,
+        "crossing": 232,
+        "heading": 156,
         "tackling": 213,
-        "sliding": 213
+        "sliding": 194
       },
       "physical": {
         "pace": 213,
@@ -41,17 +42,17 @@
         "stamina": 232,
         "elevation": 175,
         "reactions": 213,
-        "flexibility": 213,
-        "robustness": 232
+        "flexibility": 194,
+        "robustness": 194
       },
       "mental": {
         "composure": 213,
-        "workRate": 250,
-        "leadership": 213,
-        "flair": 175,
+        "workRate": 232,
+        "leadership": 194,
+        "flair": 194,
         "determination": 213,
-        "aggression": 175,
-        "bravery": 194,
+        "aggression": 194,
+        "bravery": 213,
         "stability": 213,
         "concentration": 213,
         "thinkingSpeed": 213
@@ -59,14 +60,14 @@
       "tactical": {
         "positioning": 213,
         "marking": 194,
-        "offTheBall": 194,
+        "offTheBall": 213,
         "anticipation": 213,
         "vision": 194,
         "decisions": 213,
         "communication": 213,
         "gameReading": 213,
         "tacticalDiscipline": 213,
-        "gameManagement": 175
+        "gameManagement": 194
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -84,13 +85,13 @@
         "naturalFitness": 213,
         "professionalism": 213,
         "versatility": 194,
-        "adaptability": 194,
+        "adaptability": 213,
         "injuryResistance": 194,
         "sportsmanship": 194,
         "roleLearning": 194,
         "consistency": 213,
         "ambition": 213,
-        "bigGameTemperament": 232
+        "bigGameTemperament": 213
       }
     },
     "career": [

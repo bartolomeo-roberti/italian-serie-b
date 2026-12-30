@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "RMF", "level": 4 }
     ],
     "foot": "right",
     "stature": 194,
@@ -21,52 +21,52 @@
     "mainClub": "us-cremonese-1903",
     "attributes": {
       "technical": {
-        "ballControl": 232,
-        "dribbling": 213,
+        "ballControl": 194,
+        "dribbling": 194,
         "finishing": 175,
         "longShots": 175,
-        "shortPassing": 213,
-        "longPassing": 232,
-        "crossing": 250,
-        "heading": 137,
-        "tackling": 137,
+        "shortPassing": 194,
+        "longPassing": 213,
+        "crossing": 213,
+        "heading": 156,
+        "tackling": 175,
         "sliding": 156
       },
       "physical": {
-        "pace": 232,
-        "acceleration": 232,
-        "agility": 250,
+        "pace": 213,
+        "acceleration": 213,
+        "agility": 213,
         "balance": 175,
-        "strength": 137,
-        "stamina": 250,
+        "strength": 156,
+        "stamina": 213,
         "elevation": 118,
         "reactions": 175,
-        "flexibility": 194,
+        "flexibility": 175,
         "robustness": 175
       },
       "mental": {
         "composure": 175,
-        "workRate": 250,
+        "workRate": 232,
         "leadership": 156,
-        "flair": 250,
-        "determination": 175,
-        "aggression": 137,
-        "bravery": 156,
+        "flair": 175,
+        "determination": 194,
+        "aggression": 156,
+        "bravery": 175,
         "stability": 175,
-        "concentration": 137,
+        "concentration": 156,
         "thinkingSpeed": 175
       },
       "tactical": {
-        "positioning": 156,
-        "marking": 118,
-        "offTheBall": 250,
-        "anticipation": 137,
-        "vision": 232,
+        "positioning": 194,
+        "marking": 156,
+        "offTheBall": 194,
+        "anticipation": 156,
+        "vision": 213,
         "decisions": 175,
-        "communication": 137,
-        "gameReading": 137,
-        "tacticalDiscipline": 156,
-        "gameManagement": 156
+        "communication": 156,
+        "gameReading": 175,
+        "tacticalDiscipline": 175,
+        "gameManagement": 175
       },
       "goalkeeping": {
         "reflexes": 23,
@@ -83,14 +83,14 @@
       "intangibles": {
         "naturalFitness": 194,
         "professionalism": 175,
-        "versatility": 213,
+        "versatility": 194,
         "adaptability": 175,
         "injuryResistance": 175,
         "sportsmanship": 175,
         "roleLearning": 175,
-        "consistency": 137,
+        "consistency": 156,
         "ambition": 175,
-        "bigGameTemperament": 156
+        "bigGameTemperament": 175
       }
     },
     "career": [

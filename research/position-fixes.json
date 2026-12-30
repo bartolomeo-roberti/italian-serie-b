@@ -1436,7 +1436,7 @@
     "copiedFrom": "amoruso-1974"
   },
   "ampuero-1992": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
@@ -1447,7 +1447,7 @@
         "level": 3
       },
       {
-        "position": "LDF",
+        "position": "CDF",
         "level": 3
       }
     ],
@@ -4921,15 +4921,19 @@
     "copiedFrom": "casiraghi-1969"
   },
   "cassetti-1977": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
+      },
+      {
+        "position": "RMF",
+        "level": 4
       }
     ],
     "copiedFrom": "cassetti-1977"
@@ -5043,14 +5047,14 @@
     "copiedFrom": "cerci-1987"
   },
   "cervato-1929": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
+        "position": "CDF",
         "level": 3
       }
     ],
@@ -5617,14 +5621,18 @@
     "copiedFrom": "coly-1973"
   },
   "comotto-1978": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
+        "position": "CDF",
+        "level": 3
+      },
+      {
+        "position": "RMF",
         "level": 3
       }
     ],
@@ -6081,15 +6089,23 @@
     "copiedFrom": "dainelli-1979"
   },
   "dambrosio-1988": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
+        "position": "CDF",
         "level": 3
+      },
+      {
+        "position": "LDF",
+        "level": 2
+      },
+      {
+        "position": "RMF",
+        "level": 2
       }
     ],
     "copiedFrom": "dambrosio-1988"
@@ -6720,15 +6736,15 @@
     "copiedFrom": "dawidowicz-1995"
   },
   "de-agostini-1961": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
-        "level": 3
+        "position": "LMF",
+        "level": 4
       }
     ],
     "copiedFrom": "de-agostini-1961"
@@ -8659,15 +8675,15 @@
     ]
   },
   "fabio-moro-1975": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
       }
     ],
     "copiedFrom": "fabio-moro-1975"
@@ -8778,15 +8794,15 @@
     "copiedFrom": "falcone-1974"
   },
   "falsini-1975": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
-        "level": 3
+        "position": "LMF",
+        "level": 4
       }
     ],
     "copiedFrom": "falsini-1975"
@@ -8873,22 +8889,22 @@
     "copiedFrom": "fava-1977"
   },
   "favalli-1972": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
-        "level": 3
-      },
-      {
         "position": "RDF",
         "level": 3
       },
       {
         "position": "CDM",
+        "level": 2
+      },
+      {
+        "position": "CDF",
         "level": 2
       }
     ],
@@ -9065,19 +9081,19 @@
     ]
   },
   "feltscher-1990": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
+        "position": "LDF",
         "level": 3
       },
       {
-        "position": "LDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
       }
     ],
     "copiedFrom": "feltscher-1990"
@@ -9423,14 +9439,14 @@
     "copiedFrom": "floccari-1981"
   },
   "foglio-1975": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
+        "position": "RMF",
         "level": 3
       }
     ],
@@ -9759,14 +9775,18 @@
     ]
   },
   "francini-1963": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
+        "position": "CDF",
+        "level": 3
+      },
+      {
+        "position": "LMF",
         "level": 3
       }
     ],
@@ -12060,15 +12080,19 @@
     "copiedFrom": "gonnella-1976"
   },
   "gonzalo-martinez-1975": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
+      },
+      {
+        "position": "RMF",
+        "level": 4
       }
     ],
     "copiedFrom": "gonzalo-martinez-1975"
@@ -12450,15 +12474,15 @@
     "copiedFrom": "helander-1993"
   },
   "helveg-1971": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "RMF",
+        "level": 4
       }
     ],
     "copiedFrom": "helveg-1971"
@@ -14290,15 +14314,15 @@
     "copiedFrom": "kozak-1989"
   },
   "kozminski-1971": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
-        "level": 3
+        "position": "LMF",
+        "level": 4
       }
     ],
     "copiedFrom": "kozminski-1971"
@@ -14742,14 +14766,14 @@
     "copiedFrom": "lombardo-1966"
   },
   "longobucco-1951": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
+        "position": "CDF",
         "level": 3
       }
     ],
@@ -15669,15 +15693,15 @@
     "copiedFrom": "makinwa-1983"
   },
   "maldera-1953": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
-        "level": 3
+        "position": "LMF",
+        "level": 2
       }
     ],
     "copiedFrom": "maldera-1953"
@@ -18057,15 +18081,15 @@
     "copiedFrom": "modesto-1982"
   },
   "mogos-1992": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "RMF",
+        "level": 4
       }
     ],
     "copiedFrom": "mogos-1992"
@@ -18342,15 +18366,19 @@
     "copiedFrom": "murgita-1968"
   },
   "mussi-1963": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
+      },
+      {
+        "position": "LDF",
+        "level": 2
       }
     ],
     "copiedFrom": "mussi-1963"
@@ -18521,15 +18549,15 @@
     "copiedFrom": "nandez-1995"
   },
   "nappi-1951": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
       }
     ],
     "copiedFrom": "nappi-1951"
@@ -18599,15 +18627,19 @@
     "copiedFrom": "negro-1972"
   },
   "nela-1961": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
+        "position": "CDF",
         "level": 3
+      },
+      {
+        "position": "RDF",
+        "level": 2
       }
     ],
     "copiedFrom": "nela-1961"
@@ -20126,15 +20158,23 @@
     ]
   },
   "paramatti-1968": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
+        "position": "CDF",
         "level": 3
+      },
+      {
+        "position": "RDF",
+        "level": 3
+      },
+      {
+        "position": "LMF",
+        "level": 2
       }
     ],
     "copiedFrom": "paramatti-1968"
@@ -21086,15 +21126,19 @@
     "copiedFrom": "racic-1998"
   },
   "racine-coly-1995": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
+      },
+      {
+        "position": "LMF",
+        "level": 2
       }
     ],
     "copiedFrom": "racine-coly-1995"
@@ -22411,14 +22455,18 @@
     ]
   },
   "sabadini-1949": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
+        "position": "LDF",
+        "level": 2
+      },
+      {
+        "position": "RMF",
         "level": 3
       }
     ],
@@ -22538,16 +22586,10 @@
     ]
   },
   "salvatore-lanna-1976": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
-    ],
-    "otherPositions": [
-      {
-        "position": "LDF",
-        "level": 3
-      }
     ],
     "copiedFrom": "salvatore-lanna-1976"
   },
@@ -23629,14 +23671,14 @@
     ]
   },
   "spinosi-1950": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
+        "position": "CDF",
         "level": 3
       }
     ],
@@ -24228,15 +24270,15 @@
     ]
   },
   "tassotti-1960": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
-        "level": 3
+        "position": "CDF",
+        "level": 2
       }
     ],
     "copiedFrom": "tassotti-1960"
@@ -24659,15 +24701,15 @@
     "copiedFrom": "tovalieri-1965"
   },
   "tramezzani-1970": {
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "LDF",
-        "level": 3
+        "position": "LMF",
+        "level": 4
       }
     ],
     "copiedFrom": "tramezzani-1970"
@@ -26038,14 +26080,18 @@
     "copiedFrom": "zebli-1997"
   },
   "zenoni-1977": {
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "role": "defender",
     "methods": [
       "legends"
     ],
     "otherPositions": [
       {
-        "position": "RDF",
+        "position": "LDF",
+        "level": 2
+      },
+      {
+        "position": "RMF",
         "level": 3
       }
     ],

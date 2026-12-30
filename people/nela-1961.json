@@ -11,9 +11,10 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "RDF", "level": 2 }
     ],
     "foot": "right",
     "stature": 232,
@@ -21,25 +22,25 @@
     "mainClub": "genoa-cfc-1893",
     "attributes": {
       "technical": {
-        "ballControl": 232,
+        "ballControl": 213,
         "dribbling": 213,
-        "finishing": 118,
+        "finishing": 137,
         "longShots": 156,
-        "shortPassing": 213,
-        "longPassing": 213,
+        "shortPassing": 232,
+        "longPassing": 194,
         "crossing": 213,
         "heading": 194,
         "tackling": 250,
         "sliding": 232
       },
       "physical": {
-        "pace": 232,
+        "pace": 250,
         "acceleration": 250,
-        "agility": 232,
+        "agility": 250,
         "balance": 232,
         "strength": 194,
         "stamina": 232,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 232,
         "flexibility": 213,
         "robustness": 232
@@ -51,21 +52,21 @@
         "flair": 213,
         "determination": 250,
         "aggression": 194,
-        "bravery": 213,
+        "bravery": 232,
         "stability": 232,
-        "concentration": 232,
+        "concentration": 250,
         "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 213,
-        "marking": 194,
+        "positioning": 232,
+        "marking": 213,
         "offTheBall": 213,
-        "anticipation": 213,
+        "anticipation": 232,
         "vision": 213,
         "decisions": 232,
         "communication": 232,
-        "gameReading": 213,
-        "tacticalDiscipline": 213,
+        "gameReading": 232,
+        "tacticalDiscipline": 232,
         "gameManagement": 213
       },
       "goalkeeping": {

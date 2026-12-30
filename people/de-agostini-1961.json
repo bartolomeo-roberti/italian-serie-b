@@ -11,9 +11,9 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "LDF",
     "otherPositions": [
-      { "position": "LDF", "level": 3 }
+      { "position": "LMF", "level": 4 }
     ],
     "foot": "left",
     "stature": 232,
@@ -23,7 +23,7 @@
       "technical": {
         "ballControl": 232,
         "dribbling": 213,
-        "finishing": 118,
+        "finishing": 137,
         "longShots": 194,
         "shortPassing": 232,
         "longPassing": 213,
@@ -36,13 +36,13 @@
         "pace": 232,
         "acceleration": 232,
         "agility": 232,
-        "balance": 213,
+        "balance": 232,
         "strength": 194,
         "stamina": 232,
-        "elevation": 175,
+        "elevation": 194,
         "reactions": 232,
         "flexibility": 213,
-        "robustness": 250
+        "robustness": 232
       },
       "mental": {
         "composure": 232,
@@ -51,18 +51,18 @@
         "flair": 213,
         "determination": 250,
         "aggression": 175,
-        "bravery": 213,
-        "stability": 250,
-        "concentration": 232,
+        "bravery": 232,
+        "stability": 232,
+        "concentration": 250,
         "thinkingSpeed": 232
       },
       "tactical": {
-        "positioning": 232,
-        "marking": 194,
+        "positioning": 250,
+        "marking": 213,
         "offTheBall": 213,
-        "anticipation": 232,
+        "anticipation": 250,
         "vision": 232,
-        "decisions": 250,
+        "decisions": 232,
         "communication": 232,
         "gameReading": 250,
         "tacticalDiscipline": 250,
@@ -87,7 +87,7 @@
         "adaptability": 232,
         "injuryResistance": 232,
         "sportsmanship": 232,
-        "roleLearning": 213,
+        "roleLearning": 232,
         "consistency": 250,
         "ambition": 250,
         "bigGameTemperament": 250

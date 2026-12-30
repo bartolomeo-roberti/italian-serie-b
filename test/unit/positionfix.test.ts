@@ -14,6 +14,7 @@ import {
   fixFromAnswer,
   lineOf,
   readPositionFile,
+  refreshFix,
   summarise,
   validateFix,
   writePositionFile,
@@ -221,6 +222,74 @@ test('copyFix copies the legend main, role and others, and returns null for a go
   assert.equal(copyFix(legend, currentOf('defender', 'GK')), null)
   assert.equal(copyFix({ player: { role: 'defender', mainPosition: 'LIB' } }, current), null)
   assert.equal(copyFix({ player: { role: 'defender', mainPosition: 'GK' } }, currentOf('defender', 'CDF')), null)
+})
+
+test('refreshFix refreshes a legends-only entry when the copy changed and returns null otherwise', () => {
+  const legend: Doc = {
+    player: {
+      role: 'defender',
+      mainPosition: 'CDF',
+      otherPositions: [
+        { position: 'RDF', level: 3 },
+        { position: 'CDM', level: 2 },
+      ],
+    },
+  }
+  const current = currentOf('forward', 'LFW')
+  const base: PositionFix = {
+    mainPosition: 'CDF',
+    role: 'defender',
+    otherPositions: [
+      { position: 'RDF', level: 3 },
+      { position: 'CDM', level: 2 },
+    ],
+    methods: ['legends'],
+    copiedFrom: 'old',
+  }
+
+  const changedMain = refreshFix({ ...base, mainPosition: 'RDF' }, legend, current, 'legend-1')
+  assert.deepEqual(changedMain, {
+    mainPosition: 'CDF',
+    role: 'defender',
+    otherPositions: [
+      { position: 'RDF', level: 3 },
+      { position: 'CDM', level: 2 },
+    ],
+    methods: ['legends'],
+    copiedFrom: 'legend-1',
+  })
+
+  const changedLevel = refreshFix(
+    { ...base, otherPositions: [{ position: 'RDF', level: 4 }, { position: 'CDM', level: 2 }] },
+    legend,
+    current,
+    'legend-1',
+  )
+  assert.deepEqual(changedLevel?.otherPositions, [
+    { position: 'RDF', level: 3 },
+    { position: 'CDM', level: 2 },
+  ])
+  assert.equal(changedLevel?.copiedFrom, 'legend-1')
+
+  const reordered = refreshFix(
+    {
+      ...base,
+      otherPositions: [
+        { position: 'CDM', level: 2 },
+        { position: 'RDF', level: 3 },
+      ],
+    },
+    legend,
+    current,
+    'legend-1',
+  )
+  assert.equal(reordered, null)
+
+  assert.equal(refreshFix({ ...base, methods: ['review'] }, legend, current, 'legend-1'), null)
+  assert.equal(refreshFix({ ...base, methods: ['legends', 'review'] }, legend, current, 'legend-1'), null)
+
+  const keeperLegend: Doc = { player: { role: 'goalkeeper', mainPosition: 'GK' } }
+  assert.equal(refreshFix(base, keeperLegend, current, 'legend-1'), null)
 })
 
 test('buildLine keys the player and fills name, year, nationality, peak, club and stored main in both texts', () => {

@@ -1,6 +1,6 @@
 // Fills research/position-fixes.json for the players of people/: copies the positions of the same person from
 // All-Time Legends, queues position reviews for the wide and flank players, applies the answers and reports the counts.
-// Usage: node scripts/position-review.ts copy [--legends <dir>] [--write] | queue <queue.jsonl> [--only id,id] |
+// Usage: node scripts/position-review.ts copy [--legends <dir>] [--refresh] [--write] | queue <queue.jsonl> [--only id,id] |
 //   apply <out.jsonl> [--write] | report
 import fs from 'node:fs'
 import path from 'node:path'
@@ -12,17 +12,21 @@ import {
   buildLine,
   copyFix,
   readPositionFile,
+  refreshFix,
   summarise,
   writePositionFile,
   type PositionFile,
 } from './lib/positionfix.ts'
 
-const USAGE = 'Usage: node scripts/position-review.ts copy [--legends <dir>] [--write] | queue <queue.jsonl> [--only id,id] | apply <out.jsonl> [--write] | report'
+const USAGE = 'Usage: node scripts/position-review.ts copy [--legends <dir>] [--refresh] [--write] | queue <queue.jsonl> [--only id,id] | apply <out.jsonl> [--write] | report'
 
 const fixesFile = path.join(ROOT, 'research', 'position-fixes.json')
 const peopleDir = path.join(ROOT, 'people')
 const clubsDir = path.join(ROOT, 'clubs')
 const REVIEW_POSITIONS = new Set(['RAM', 'LAM', 'RFW', 'LFW', 'RMF', 'LMF', 'CAM'])
+
+const formatOthers = (others?: { position: string; level: number }[]): string =>
+  (others ?? []).map((other) => `${other.position}:${other.level}`).join(' ')
 
 function readPeople(): Record<string, Doc> {
   const out: Record<string, Doc> = {}
@@ -60,6 +64,7 @@ if (isMain) {
   const write = flags.has('write')
 
   if (mode === 'copy') {
+    const refresh = flags.has('refresh')
     const legendsFlag = flags.get('legends')
     if (legendsFlag !== undefined && typeof legendsFlag !== 'string') {
       console.error(USAGE)
@@ -83,6 +88,7 @@ if (isMain) {
     let copied = 0
     let differentMain = 0
     let gainedOthers = 0
+    let refreshed = 0
     for (const [id, person] of Object.entries(people)) {
       if (!person?.player) continue
       const sources = Array.isArray(person.sources) ? person.sources : []
@@ -92,7 +98,17 @@ if (isMain) {
       const legend = byQ.get(q)
       if (!legend || !legend.doc?.player) continue
       matched++
-      if (Object.prototype.hasOwnProperty.call(existing, id)) continue
+      if (Object.prototype.hasOwnProperty.call(existing, id)) {
+        if (!refresh) continue
+        const updated = refreshFix(existing[id], legend.doc, person, legend.id)
+        if (!updated) continue
+        result[id] = updated
+        refreshed++
+        console.log(
+          `${id}: ${existing[id].mainPosition} [${formatOthers(existing[id].otherPositions)}] -> ${updated.mainPosition} [${formatOthers(updated.otherPositions)}]`,
+        )
+        continue
+      }
       const fix = copyFix(legend.doc, person)
       if (!fix) continue
       result[id] = { ...fix, copiedFrom: legend.id }
@@ -100,8 +116,9 @@ if (isMain) {
       if (fix.mainPosition !== person.player.mainPosition) differentMain++
       if ((fix.otherPositions?.length ?? 0) > 0) gainedOthers++
     }
+    const refreshPart = refresh ? ` · refreshed ${refreshed}` : ''
     console.log(
-      `matched ${matched} · copied ${copied} · different main ${differentMain} · gain other positions ${gainedOthers}`,
+      `matched ${matched} · copied ${copied} · different main ${differentMain} · gain other positions ${gainedOthers}${refreshPart}`,
     )
     if (write) writePositionFile(fixesFile, result)
   } else if (mode === 'queue') {

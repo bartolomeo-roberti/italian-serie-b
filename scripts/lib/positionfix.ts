@@ -171,6 +171,25 @@ export function copyFix(legend: Doc, current: Doc): PositionFix | null {
   return fix
 }
 
+/** Refreshes an existing legend-copied fix from the legend document, or null when it is not a pure copy or changes nothing. */
+export function refreshFix(
+  existing: PositionFix,
+  legendDoc: Doc,
+  current: Doc,
+  legendId: string,
+): PositionFix | null {
+  if (existing.methods.length !== 1 || existing.methods[0] !== 'legends') return null
+  const fix = copyFix(legendDoc, current)
+  if (!fix) return null
+  if (fix.mainPosition === existing.mainPosition && fix.role === existing.role) {
+    const key = (other: { position: string; level: number }): string => `${other.position}:${other.level}`
+    const before = new Set((existing.otherPositions ?? []).map(key))
+    const after = new Set((fix.otherPositions ?? []).map(key))
+    if (before.size === after.size && [...before].every((entry) => after.has(entry))) return null
+  }
+  return { ...fix, copiedFrom: legendId }
+}
+
 /** The review queue line of one player: a search over every position he played, then one judge. */
 export function buildLine(person: Doc, clubName: string): QueueLine {
   const name = person?.name?.known ?? ''

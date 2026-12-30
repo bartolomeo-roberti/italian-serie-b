@@ -11,9 +11,11 @@
   },
   "player": {
     "role": "defender",
-    "mainPosition": "CDF",
+    "mainPosition": "RDF",
     "otherPositions": [
-      { "position": "RDF", "level": 3 }
+      { "position": "CDF", "level": 3 },
+      { "position": "LDF", "level": 2 },
+      { "position": "RMF", "level": 2 }
     ],
     "foot": "right",
     "stature": 232,
@@ -22,24 +24,24 @@
     "attributes": {
       "technical": {
         "ballControl": 213,
-        "dribbling": 156,
-        "finishing": 118,
-        "longShots": 156,
+        "dribbling": 175,
+        "finishing": 137,
+        "longShots": 175,
         "shortPassing": 213,
-        "longPassing": 194,
-        "crossing": 175,
+        "longPassing": 213,
+        "crossing": 194,
         "heading": 232,
         "tackling": 232,
         "sliding": 232
       },
       "physical": {
-        "pace": 194,
-        "acceleration": 194,
+        "pace": 175,
+        "acceleration": 175,
         "agility": 194,
         "balance": 213,
-        "strength": 232,
+        "strength": 250,
         "stamina": 232,
-        "elevation": 232,
+        "elevation": 213,
         "reactions": 232,
         "flexibility": 194,
         "robustness": 232
@@ -48,25 +50,25 @@
         "composure": 232,
         "workRate": 250,
         "leadership": 232,
-        "flair": 137,
+        "flair": 156,
         "determination": 250,
         "aggression": 213,
         "bravery": 232,
         "stability": 232,
-        "concentration": 250,
+        "concentration": 232,
         "thinkingSpeed": 232
       },
       "tactical": {
         "positioning": 250,
         "marking": 250,
-        "offTheBall": 175,
+        "offTheBall": 194,
         "anticipation": 232,
         "vision": 213,
         "decisions": 232,
-        "communication": 232,
+        "communication": 213,
         "gameReading": 232,
-        "tacticalDiscipline": 250,
-        "gameManagement": 232
+        "tacticalDiscipline": 232,
+        "gameManagement": 213
       },
       "goalkeeping": {
         "reflexes": 42,
@@ -90,7 +92,7 @@
         "roleLearning": 213,
         "consistency": 232,
         "ambition": 232,
-        "bigGameTemperament": 250
+        "bigGameTemperament": 232
       }
     },
     "career": [
