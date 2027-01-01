@@ -1,6 +1,6 @@
 {
   "formatVersion": "1.2",
-  "fingerprint": "sha256:a3ae8c7ac6807b06f2d3293e68bc163d3ba60bc0cfef8d8e01a036ce828309f8",
+  "fingerprint": "sha256:e9d94c80fd0b753cdeec1adafac3c519f062f12b46c0fd316fb892a49f7914c6",
   "manifest": {
     "formatVersion": "1.2",
     "kind": "almanac",
@@ -10,14 +10,14 @@
     "license": "CC-BY-SA-4.0",
     "authors": ["bartolomeo-roberti"],
     "language": "en",
+    "buildExtensions": {
+      "footballReborn": ["dnaCode"]
+    },
     "areas": [
       { "id": "north", "name": "Northern League" },
       { "id": "centre", "name": "Central League" },
       { "id": "south-islands", "name": "Southern and Island League" }
-    ],
-    "buildExtensions": {
-      "footballReborn": ["dnaCode"]
-    }
+    ]
   },
   "people": {
     "aaron-connolly-2000": {
@@ -167,8 +167,8 @@
             "sliding": 194
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 250,
+            "acceleration": 250,
             "agility": 213,
             "balance": 213,
             "strength": 194,
@@ -11122,8 +11122,8 @@
             "sliding": 42
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 175,
             "balance": 156,
             "strength": 156,
@@ -30962,8 +30962,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 250,
-            "acceleration": 232,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 232,
             "balance": 213,
             "strength": 194,
@@ -78640,8 +78640,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 175,
+            "pace": 232,
+            "acceleration": 232,
             "agility": 156,
             "balance": 175,
             "strength": 213,
@@ -85624,8 +85624,8 @@
             "sliding": 118
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 175,
             "strength": 175,
@@ -86835,8 +86835,8 @@
             "sliding": 99
           },
           "physical": {
-            "pace": 250,
-            "acceleration": 232,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 232,
             "balance": 232,
             "strength": 175,
@@ -103760,8 +103760,8 @@
             "sliding": 118
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 213,
             "balance": 194,
             "strength": 156,
@@ -128499,8 +128499,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 194,
             "balance": 213,
             "strength": 232,
@@ -131544,8 +131544,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 194,
             "balance": 213,
             "strength": 194,
@@ -131892,8 +131892,8 @@
             "sliding": 232
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 194,
             "balance": 213,
             "strength": 250,
@@ -144568,8 +144568,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 250,
-            "acceleration": 250,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 194,
             "balance": 194,
             "strength": 213,
@@ -146184,8 +146184,8 @@
             "sliding": 137
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 194,
             "strength": 213,
@@ -152442,8 +152442,8 @@
             "sliding": 99
           },
           "physical": {
-            "pace": 213,
-            "acceleration": 213,
+            "pace": 232,
+            "acceleration": 232,
             "agility": 232,
             "balance": 213,
             "strength": 175,
@@ -152555,8 +152555,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 213,
             "strength": 213,
@@ -160091,8 +160091,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 213,
-            "acceleration": 213,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 194,
             "balance": 213,
             "strength": 232,
@@ -184703,8 +184703,8 @@
             "sliding": 118
           },
           "physical": {
-            "pace": 250,
-            "acceleration": 250,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 250,
             "balance": 250,
             "strength": 213,
@@ -196419,8 +196419,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 213,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 232,
             "balance": 213,
             "strength": 175,
@@ -199791,8 +199791,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 156,
             "balance": 194,
             "strength": 194,
@@ -201709,8 +201709,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 194,
             "balance": 175,
             "strength": 175,
@@ -209117,8 +209117,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 175,
             "balance": 194,
             "strength": 213,
@@ -210463,8 +210463,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 175,
             "balance": 194,
             "strength": 175,
@@ -224806,8 +224806,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 175,
             "balance": 194,
             "strength": 194,
@@ -225310,8 +225310,8 @@
             "sliding": 137
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 194,
             "balance": 156,
             "strength": 156,
@@ -227153,8 +227153,8 @@
             "sliding": 118
           },
           "physical": {
-            "pace": 250,
-            "acceleration": 250,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 250,
             "balance": 250,
             "strength": 250,
@@ -242587,8 +242587,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 213,
-            "acceleration": 213,
+            "pace": 232,
+            "acceleration": 232,
             "agility": 175,
             "balance": 175,
             "strength": 137,
@@ -278229,8 +278229,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 213,
             "balance": 232,
             "strength": 232,
@@ -280694,8 +280694,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 213,
             "balance": 213,
             "strength": 232,
@@ -280975,8 +280975,8 @@
             "sliding": 61
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 213,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 213,
             "balance": 232,
             "strength": 156,
@@ -286334,8 +286334,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 194,
             "balance": 213,
             "strength": 213,
@@ -318963,8 +318963,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 175,
             "balance": 194,
             "strength": 232,
@@ -321194,8 +321194,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 213,
             "strength": 175,
@@ -345381,7 +345381,7 @@
             "sliding": 99
           },
           "physical": {
-            "pace": 175,
+            "pace": 156,
             "acceleration": 194,
             "agility": 194,
             "balance": 232,
@@ -356896,8 +356896,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 175,
             "balance": 175,
             "strength": 175,
@@ -363567,8 +363567,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 213,
             "balance": 194,
             "strength": 175,
@@ -369403,8 +369403,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 250,
-            "acceleration": 250,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 250,
             "balance": 232,
             "strength": 175,
@@ -376655,8 +376655,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 175,
             "balance": 194,
             "strength": 194,
@@ -391215,8 +391215,8 @@
             "sliding": 118
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 213,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 232,
             "balance": 232,
             "strength": 175,
@@ -413104,8 +413104,8 @@
             "sliding": 194
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 213,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 213,
             "balance": 213,
             "strength": 213,
@@ -455484,8 +455484,8 @@
             "sliding": 250
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 232,
             "balance": 232,
             "strength": 250,
@@ -466670,8 +466670,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 175,
             "balance": 194,
             "strength": 194,
@@ -470817,7 +470817,7 @@
             "sliding": 61
           },
           "physical": {
-            "pace": 175,
+            "pace": 194,
             "acceleration": 194,
             "agility": 194,
             "balance": 175,
@@ -487238,8 +487238,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 213,
             "balance": 232,
             "strength": 213,
@@ -488797,8 +488797,8 @@
             "sliding": 232
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 232,
             "balance": 232,
             "strength": 250,
@@ -489815,8 +489815,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 250,
+            "acceleration": 250,
             "agility": 232,
             "balance": 194,
             "strength": 156,
@@ -490808,8 +490808,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 213,
+            "pace": 232,
+            "acceleration": 232,
             "agility": 175,
             "balance": 156,
             "strength": 250,
@@ -491520,8 +491520,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 213,
             "balance": 250,
             "strength": 194,
@@ -512220,8 +512220,8 @@
             "sliding": 194
           },
           "physical": {
-            "pace": 250,
-            "acceleration": 250,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 213,
             "balance": 194,
             "strength": 194,
@@ -513272,8 +513272,8 @@
             "sliding": 194
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 250,
+            "acceleration": 250,
             "agility": 213,
             "balance": 232,
             "strength": 194,
@@ -537780,8 +537780,8 @@
             "sliding": 194
           },
           "physical": {
-            "pace": 156,
-            "acceleration": 156,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 175,
             "balance": 194,
             "strength": 213,
@@ -574497,8 +574497,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 194,
             "strength": 156,
@@ -588271,8 +588271,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 213,
             "strength": 232,
@@ -664916,8 +664916,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 194,
             "balance": 194,
             "strength": 194,
@@ -665862,8 +665862,8 @@
             "sliding": 99
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 213,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 213,
             "balance": 194,
             "strength": 156,
@@ -668738,8 +668738,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 213,
-            "acceleration": 213,
+            "pace": 232,
+            "acceleration": 232,
             "agility": 213,
             "balance": 194,
             "strength": 194,
@@ -671924,8 +671924,8 @@
             "sliding": 175
           },
           "physical": {
-            "pace": 213,
-            "acceleration": 213,
+            "pace": 232,
+            "acceleration": 232,
             "agility": 213,
             "balance": 232,
             "strength": 213,
@@ -701669,8 +701669,8 @@
             "sliding": 99
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 194,
             "strength": 194,
@@ -718309,8 +718309,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 232,
             "balance": 194,
             "strength": 175,
@@ -722050,8 +722050,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 194,
+            "acceleration": 194,
             "agility": 194,
             "balance": 194,
             "strength": 194,
@@ -741968,8 +741968,8 @@
             "sliding": 156
           },
           "physical": {
-            "pace": 137,
-            "acceleration": 137,
+            "pace": 118,
+            "acceleration": 118,
             "agility": 175,
             "balance": 213,
             "strength": 156,
@@ -800539,8 +800539,8 @@
             "sliding": 213
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 156,
             "balance": 194,
             "strength": 194,
@@ -820288,8 +820288,8 @@
             "sliding": 118
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 175,
             "balance": 213,
             "strength": 213,
@@ -844635,8 +844635,8 @@
             "sliding": 80
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 232,
             "balance": 232,
             "strength": 213,
@@ -848861,8 +848861,8 @@
             "sliding": 118
           },
           "physical": {
-            "pace": 232,
-            "acceleration": 232,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 213,
             "balance": 213,
             "strength": 175,
@@ -882385,8 +882385,8 @@
             "sliding": 232
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 175,
+            "acceleration": 175,
             "agility": 194,
             "balance": 213,
             "strength": 232,
@@ -886221,8 +886221,8 @@
             "sliding": 99
           },
           "physical": {
-            "pace": 194,
-            "acceleration": 194,
+            "pace": 213,
+            "acceleration": 213,
             "agility": 194,
             "balance": 194,
             "strength": 213,
@@ -911084,8 +911084,8 @@
             "sliding": 99
           },
           "physical": {
-            "pace": 175,
-            "acceleration": 175,
+            "pace": 156,
+            "acceleration": 156,
             "agility": 156,
             "balance": 194,
             "strength": 232,
@@ -915218,7 +915218,7 @@
             "sliding": 61
           },
           "physical": {
-            "pace": 194,
+            "pace": 213,
             "acceleration": 213,
             "agility": 232,
             "balance": 213,
@@ -916592,7 +916592,6 @@
       "fullName": "Associazione Calcio Perugia",
       "shortName": "ACP",
       "country": "ITA",
-      "area": "centre",
       "founded": "1905",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "leo" },
@@ -916618,13 +916617,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q16344" }
-      ]
+      ],
+      "area": "centre"
     },
     "a-c-r-messina-1900": {
       "name": "A.C.R. Messina",
       "shortName": "MEA",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1900",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend", "charge": "corona" },
@@ -916650,14 +916649,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q29390" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "a-c-reggiana-1919-1919": {
       "name": "A.C. Reggiana 1919",
       "fullName": "Associazione Calcio Reggiana 1919",
       "shortName": "REG",
       "country": "ITA",
-      "area": "north",
       "founded": "1919",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "bordure", "charge": "equus" },
@@ -916683,25 +916682,25 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q289707" }
-      ]
+      ],
+      "area": "north"
     },
     "ac-carpi-1909": {
       "name": "AC Carpi",
       "fullName": "A.C. Carpi",
       "country": "ITA",
-      "area": "north",
       "founded": "1909",
       "sources": [
         { "type": "wikidata", "reference": "Q610621" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AC_Carpi" }
-      ]
+      ],
+      "area": "north"
     },
     "ac-cesena": {
       "name": "AC Cesena",
       "fullName": "Associazione Calcio Cesena",
       "shortName": "ACC",
       "country": "ITA",
-      "area": "north",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "turris" },
       "kits": [
@@ -916726,14 +916725,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q16848949" }
-      ]
+      ],
+      "area": "north"
     },
     "ac-chievoverona-1929": {
       "name": "AC ChievoVerona",
       "fullName": "Associazione Calcio ChievoVerona",
       "shortName": "CHV",
       "country": "ITA",
-      "area": "north",
       "founded": "1929",
       "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
       "crest": { "partition": "chief", "charge": "falco" },
@@ -916759,68 +916758,68 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2037" }
-      ]
+      ],
+      "area": "north"
     },
     "ac-legnano-1913": {
       "name": "AC Legnano",
       "fullName": "A.C. Legnano",
       "country": "ITA",
-      "area": "north",
       "founded": "1913",
       "sources": [
         { "type": "wikidata", "reference": "Q289289" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AC_Legnano" }
-      ]
+      ],
+      "area": "north"
     },
     "ac-monza-1912": {
       "name": "AC Monza",
       "country": "ITA",
-      "area": "north",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q289482" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AC_Monza" }
-      ]
+      ],
+      "area": "north"
     },
     "ac-pavia-1911-ssd-1911": {
       "name": "AC Pavia 1911 SSD",
       "fullName": "AC Pavia 1911",
       "country": "ITA",
-      "area": "north",
       "founded": "1911",
       "sources": [
         { "type": "wikidata", "reference": "Q289521" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AC_Pavia_1911_SSD" }
-      ]
+      ],
+      "area": "north"
     },
     "ac-prato-1908": {
       "name": "AC Prato",
       "fullName": "A.C. Prato",
       "country": "ITA",
-      "area": "centre",
       "founded": "1908",
       "sources": [
         { "type": "wikidata", "reference": "Q289656" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AC_Prato" }
-      ]
+      ],
+      "area": "centre"
     },
     "acd-castel-di-sangro-cep-1953-1953": {
       "name": "ACD Castel di Sangro Cep 1953",
       "fullName": "A.S.D. Castel di Sangro Calcio",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1953",
       "sources": [
         { "type": "wikidata", "reference": "Q297431" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ACD_Castel_di_Sangro_Cep_1953" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "acf-fiorentina-1926": {
       "name": "ACF Fiorentina",
       "fullName": "Associazione Calcio Fiorentina",
       "shortName": "ACF",
       "country": "ITA",
-      "area": "centre",
       "founded": "1926",
       "colours": { "primary": "#8054c0", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "rosa" },
@@ -916846,36 +916845,36 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2052" }
-      ]
+      ],
+      "area": "centre"
     },
     "as-cittadella-1973": {
       "name": "AS Cittadella",
       "fullName": "Associazione Sportiva Cittadella",
       "country": "ITA",
-      "area": "north",
       "founded": "1973",
       "sources": [
         { "type": "wikidata", "reference": "Q6673" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AS_Cittadella" }
-      ]
+      ],
+      "area": "north"
     },
     "as-gubbio-1910-1913": {
       "name": "AS Gubbio 1910",
       "fullName": "A.S. Gubbio 1910",
       "country": "ITA",
-      "area": "centre",
       "founded": "1913",
       "sources": [
         { "type": "wikidata", "reference": "Q298314" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/AS_Gubbio_1910" }
-      ]
+      ],
+      "area": "centre"
     },
     "as-reggina-1914-1914": {
       "name": "AS Reggina 1914",
       "fullName": "Associazione Sportiva Reggina 1914",
       "shortName": "ASR",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1914",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "fulmen" },
@@ -916901,14 +916900,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q8476" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ascoli-calcio-1898-fc-1898": {
       "name": "Ascoli Calcio 1898 FC",
       "fullName": "Ascoli Calcio 1898 Football Club",
       "shortName": "ASC",
       "country": "ITA",
-      "area": "centre",
       "founded": "1898",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "fulmen" },
@@ -916935,85 +916934,85 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q6630" }
-      ]
+      ],
+      "area": "centre"
     },
     "asd-fanfulla-1874": {
       "name": "ASD Fanfulla",
       "fullName": "A.C. Fanfulla 1874",
       "country": "ITA",
-      "area": "north",
       "founded": "1874",
       "sources": [
         { "type": "wikidata", "reference": "Q289186" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Fanfulla" }
-      ]
+      ],
+      "area": "north"
     },
     "asd-lanciano-calcio-1920": {
       "name": "ASD Lanciano Calcio 1920",
       "fullName": "Società Sportiva Virtus Lanciano 1924",
       "country": "ITA",
-      "area": "south-islands",
       "sources": [
         { "type": "wikidata", "reference": "Q99970434" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Lanciano_Calcio_1920" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "asd-licata-calcio-1931": {
       "name": "ASD Licata Calcio",
       "fullName": "S.S.D. Licata 1931",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1931",
       "sources": [
         { "type": "wikidata", "reference": "Q1082282" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Licata_Calcio" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "asd-nocerina-1910": {
       "name": "ASD Nocerina 1910",
       "fullName": "A.S.D. Nocerina 1910",
       "country": "ITA",
-      "area": "south-islands",
       "sources": [
         { "type": "wikidata", "reference": "Q56387165" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Nocerina_1910" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "asd-vigor-trani-calcio-1928": {
       "name": "ASD Vigor Trani Calcio",
       "fullName": "ASD Soccer Trani",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1928",
       "sources": [
         { "type": "wikidata", "reference": "Q1082273" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/ASD_Vigor_Trani_Calcio" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "associazione-calcio-riunite-messina-1947": {
       "name": "Associazione Calcio Riunite Messina",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1947",
       "sources": [
         { "type": "wikidata", "reference": "Q3626292" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "associazione-calcio-stabia-1933": {
       "name": "Associazione Calcio Stabia",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1933",
       "sources": [
         { "type": "wikidata", "reference": "Q20009055" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "atalanta-1907": {
       "name": "Atalanta",
       "fullName": "Atalanta Bergamasca Calcio",
       "shortName": "ATA",
       "country": "ITA",
-      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#1b1712", "secondary": "#3a72c8" },
       "crest": { "partition": "per-pale", "charge": "mons" },
@@ -917040,34 +917039,34 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1886" }
-      ]
+      ],
+      "area": "north"
     },
     "atletico-piombino-1921": {
       "name": "Atletico Piombino",
       "country": "ITA",
-      "area": "centre",
       "founded": "1921",
       "sources": [
         { "type": "wikidata", "reference": "Q1089769" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Atletico_Piombino" }
-      ]
+      ],
+      "area": "centre"
     },
     "aurora-pro-patria-1919-1919": {
       "name": "Aurora Pro Patria 1919",
       "country": "ITA",
-      "area": "north",
       "founded": "1919",
       "sources": [
         { "type": "wikidata", "reference": "Q777337" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Aurora_Pro_Patria_1919" }
-      ]
+      ],
+      "area": "north"
     },
     "benevento-calcio-1929": {
       "name": "Benevento Calcio",
       "fullName": "Benevento Football Club",
       "shortName": "BEN",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1929",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-saltire", "charge": "gladius" },
@@ -917094,14 +917093,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q652516" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "bologna-1909": {
       "name": "Bologna",
       "fullName": "Bologna Football Club 1909",
       "shortName": "BOL",
       "country": "ITA",
-      "area": "north",
       "founded": "1909",
       "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
       "crest": { "partition": "chief", "charge": "corona" },
@@ -917128,14 +917127,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1893" }
-      ]
+      ],
+      "area": "north"
     },
     "brescia-1911": {
       "name": "Brescia",
       "fullName": "Brescia Calcio",
       "shortName": "BRC",
       "country": "ITA",
-      "area": "north",
       "founded": "1911",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "leo" },
@@ -917161,25 +917160,25 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q6651" }
-      ]
+      ],
+      "area": "north"
     },
     "brindisi-fc-1912": {
       "name": "Brindisi FC",
       "fullName": "F.B. Brindisi 1912",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q2247329" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Brindisi_FC" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "cagliari-1920": {
       "name": "Cagliari",
       "fullName": "Cagliari Calcio",
       "shortName": "CAG",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1920",
       "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
       "crest": { "partition": "per-fess", "charge": "cervus" },
@@ -917206,13 +917205,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1900" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "calcio-foggia-1920-1920": {
       "name": "Calcio Foggia 1920",
       "shortName": "FOG",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1920",
       "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
       "crest": { "partition": "per-fess", "charge": "spica" },
@@ -917239,23 +917238,23 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q139399" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "calcio-lecco-1912-1912": {
       "name": "Calcio Lecco 1912",
       "country": "ITA",
-      "area": "north",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q944876" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Calcio_Lecco_1912" }
-      ]
+      ],
+      "area": "north"
     },
     "calcio-padova-1910": {
       "name": "Calcio Padova",
       "shortName": "PDV",
       "country": "ITA",
-      "area": "north",
       "founded": "1910",
       "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend", "charge": "turris" },
@@ -917282,46 +917281,46 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q8428" }
-      ]
+      ],
+      "area": "north"
     },
     "campobasso-fc-1919": {
       "name": "Campobasso FC",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1919",
       "sources": [
         { "type": "wikidata", "reference": "Q3394275" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Campobasso_FC" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "carrarese-calcio-1908-1908": {
       "name": "Carrarese Calcio 1908",
       "fullName": "Carrarese Calcio",
       "country": "ITA",
-      "area": "centre",
       "founded": "1908",
       "sources": [
         { "type": "wikidata", "reference": "Q650365" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Carrarese_Calcio_1908" }
-      ]
+      ],
+      "area": "centre"
     },
     "casertana-fc-1908": {
       "name": "Casertana FC",
       "fullName": "A.S.D. Casertana Calcio",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1908",
       "sources": [
         { "type": "wikidata", "reference": "Q1886341" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Casertana_FC" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "catania-1908": {
       "name": "Catania",
       "fullName": "Calcio Catania",
       "shortName": "CAT",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1908",
       "colours": { "primary": "#dc3a2c", "secondary": "#7fbcdc" },
       "crest": { "partition": "quarterly", "charge": "aquila" },
@@ -917348,24 +917347,24 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2018" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "cavese-1919-1919": {
       "name": "Cavese 1919",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1919",
       "sources": [
         { "type": "wikidata", "reference": "Q1520422" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Cavese_1919" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "como-1907": {
       "name": "Como",
       "fullName": "Como 1907",
       "shortName": "COM",
       "country": "ITA",
-      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "plain", "charge": "piscis" },
@@ -917391,14 +917390,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1120838" }
-      ]
+      ],
+      "area": "north"
     },
     "cosenza-calcio-1914": {
       "name": "Cosenza Calcio",
       "fullName": "Cosenza Calcio Srl",
       "shortName": "CSN",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1914",
       "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
       "crest": { "partition": "chief", "charge": "aper" },
@@ -917425,14 +917424,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1136016" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "empoli-fc-1920": {
       "name": "Empoli FC",
       "fullName": "Empoli Football Club",
       "shortName": "EMP",
       "country": "ITA",
-      "area": "centre",
       "founded": "1920",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "quarterly", "charge": "arbor" },
@@ -917458,14 +917457,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q6703" }
-      ]
+      ],
+      "area": "centre"
     },
     "f-c-crotone-1923": {
       "name": "F.C. Crotone",
       "fullName": "Football Club Crotone",
       "shortName": "CRO",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1923",
       "colours": { "primary": "#3a72c8", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-saltire", "charge": "delphinus" },
@@ -917492,106 +917491,106 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q6690" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "fc-pro-vercelli-1892-1892": {
       "name": "FC Pro Vercelli 1892",
       "fullName": "F.C. Pro Vercelli 1892",
       "country": "ITA",
-      "area": "north",
       "founded": "1892",
       "sources": [
         { "type": "wikidata", "reference": "Q8455" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/FC_Pro_Vercelli_1892" }
-      ]
+      ],
+      "area": "north"
     },
     "fc-sudtirol-1974": {
       "name": "FC Südtirol",
       "fullName": "F.C. Südtirol",
       "country": "ITA",
-      "area": "north",
       "founded": "1974",
       "sources": [
         { "type": "wikidata", "reference": "Q1387710" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/FC_S%C3%BCdtirol" }
-      ]
+      ],
+      "area": "north"
     },
     "fc-trapani-1905-1905": {
       "name": "FC Trapani 1905",
       "fullName": "F.C. Trapani 1905",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1905",
       "sources": [
         { "type": "wikidata", "reference": "Q2114224" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/FC_Trapani_1905" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "fc-valdagno": {
       "name": "FC Valdagno",
       "fullName": "A.C.D. Trissino-Valdagno",
       "country": "ITA",
-      "area": "north",
       "sources": [
         { "type": "wikidata", "reference": "Q2253772" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/FC_Valdagno" }
-      ]
+      ],
+      "area": "north"
     },
     "feralpisalo-2009": {
       "name": "Feralpisalò",
       "country": "ITA",
-      "area": "north",
       "founded": "2009",
       "sources": [
         { "type": "wikidata", "reference": "Q31821" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Feralpisal%C3%B2" }
-      ]
+      ],
+      "area": "north"
     },
     "fermana-fc-1920": {
       "name": "Fermana FC",
       "fullName": "U.S. Fermana",
       "country": "ITA",
-      "area": "centre",
       "founded": "1920",
       "sources": [
         { "type": "wikidata", "reference": "Q2095117" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Fermana_FC" }
-      ]
+      ],
+      "area": "centre"
     },
     "fidelis-andria-2018-1920": {
       "name": "Fidelis Andria 2018",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1920",
       "sources": [
         { "type": "wikidata", "reference": "Q287695" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Fidelis_Andria_2018" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "frosinone-calcio-1928": {
       "name": "Frosinone Calcio",
       "country": "ITA",
-      "area": "centre",
       "founded": "1928",
       "sources": [
         { "type": "wikidata", "reference": "Q845043" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Frosinone_Calcio" }
-      ]
+      ],
+      "area": "centre"
     },
     "gallipoli-calcio": {
       "name": "Gallipoli Calcio",
       "country": "ITA",
-      "area": "south-islands",
       "sources": [
         { "type": "wikidata", "reference": "Q142183854" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "genoa-cfc-1893": {
       "name": "Genoa CFC",
       "fullName": "Genoa Cricket and Football Club",
       "shortName": "GEO",
       "country": "ITA",
-      "area": "north",
       "founded": "1893",
       "colours": { "primary": "#dc3a2c", "secondary": "#3a72c8" },
       "crest": { "partition": "bordure", "charge": "turris" },
@@ -917618,14 +917617,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2074" }
-      ]
+      ],
+      "area": "north"
     },
     "hellas-verona-1903": {
       "name": "Hellas Verona",
       "fullName": "Hellas Verona Football Club",
       "shortName": "VRN",
       "country": "ITA",
-      "area": "north",
       "founded": "1903",
       "colours": { "primary": "#ecc42a", "secondary": "#3a72c8" },
       "crest": { "partition": "quarterly", "charge": "leo" },
@@ -917651,14 +917650,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q8639" }
-      ]
+      ],
+      "area": "north"
     },
     "juventus-1897": {
       "name": "Juventus",
       "fullName": "Juventus Football Club",
       "shortName": "JUV",
       "country": "ITA",
-      "area": "north",
       "founded": "1897",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend", "charge": "sol" },
@@ -917685,24 +917684,24 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1422" }
-      ]
+      ],
+      "area": "north"
     },
     "latina-calcio-1932-1945": {
       "name": "Latina Calcio 1932",
       "country": "ITA",
-      "area": "centre",
       "founded": "1945",
       "sources": [
         { "type": "wikidata", "reference": "Q2118510" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Latina_Calcio_1932" }
-      ]
+      ],
+      "area": "centre"
     },
     "lazio-1900": {
       "name": "Lazio",
       "fullName": "Società Sportiva Lazio",
       "shortName": "LAZ",
       "country": "ITA",
-      "area": "centre",
       "founded": "1900",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "delphinus" },
@@ -917728,14 +917727,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2609" }
-      ]
+      ],
+      "area": "centre"
     },
     "lecce-1908": {
       "name": "Lecce",
       "fullName": "Unione Sportiva Lecce",
       "shortName": "LCE",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1908",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-saltire", "charge": "quercus" },
@@ -917762,24 +917761,24 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q13391" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "lr-vicenza-1902": {
       "name": "LR Vicenza",
       "country": "ITA",
-      "area": "north",
       "founded": "1902",
       "sources": [
         { "type": "wikidata", "reference": "Q56542463" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/LR_Vicenza" }
-      ]
+      ],
+      "area": "north"
     },
     "lucchese-1905-1905": {
       "name": "Lucchese 1905",
       "fullName": "Associazione Sportiva Lucchese-Libertas",
       "shortName": "LUC",
       "country": "ITA",
-      "area": "centre",
       "founded": "1905",
       "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
       "crest": { "partition": "per-bend-sinister", "charge": "porta" },
@@ -917806,35 +917805,35 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q298333" }
-      ]
+      ],
+      "area": "centre"
     },
     "mantova-1911-1911": {
       "name": "Mantova 1911",
       "country": "ITA",
-      "area": "north",
       "founded": "1911",
       "sources": [
         { "type": "wikidata", "reference": "Q430993" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Mantova_1911" }
-      ]
+      ],
+      "area": "north"
     },
     "matera-1933-1933": {
       "name": "Matera 1933",
       "fullName": "FC Matera",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1933",
       "sources": [
         { "type": "wikidata", "reference": "Q1082290" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Matera_1933" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "milan-1899": {
       "name": "Milan",
       "fullName": "Associazione Calcio Milan",
       "shortName": "MLN",
       "country": "ITA",
-      "area": "north",
       "founded": "1899",
       "colours": { "primary": "#dc3a2c", "secondary": "#1b1712" },
       "crest": { "partition": "per-pale", "charge": "fulmen" },
@@ -917861,23 +917860,23 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1543" }
-      ]
+      ],
+      "area": "north"
     },
     "modena-f-c-1912": {
       "name": "Modena F.C.",
       "country": "ITA",
-      "area": "north",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q8408" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Modena_FC_2018" }
-      ]
+      ],
+      "area": "north"
     },
     "novara-calcio-1908": {
       "name": "Novara Calcio",
       "shortName": "NOV",
       "country": "ITA",
-      "area": "north",
       "founded": "1908",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend", "charge": "leo" },
@@ -917903,14 +917902,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q8416" }
-      ]
+      ],
+      "area": "north"
     },
     "palermo-1900": {
       "name": "Palermo",
       "fullName": "Palermo Football Club",
       "shortName": "PAL",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1900",
       "colours": { "primary": "#ec729c", "secondary": "#1b1712" },
       "crest": { "partition": "per-chevron", "charge": "sol" },
@@ -917928,14 +917927,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2674" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "parma-1913": {
       "name": "Parma",
       "fullName": "Parma Calcio 1913",
       "shortName": "PAR",
       "country": "ITA",
-      "area": "north",
       "founded": "1913",
       "colours": { "primary": "#efe6d4", "secondary": "#1b1712" },
       "crest": { "partition": "plain", "charge": "lilium" },
@@ -917962,14 +917961,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2693" }
-      ]
+      ],
+      "area": "north"
     },
     "pescara-1936": {
       "name": "Pescara",
       "fullName": "Delfino Pescara 1936",
       "shortName": "PES",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1936",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "piscis" },
@@ -917996,14 +917995,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2710" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "piacenza-1919": {
       "name": "Piacenza",
       "fullName": "Piacenza Calcio 1919",
       "shortName": "PIA",
       "country": "ITA",
-      "area": "north",
       "founded": "1919",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "spica" },
@@ -918029,14 +918028,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q459794" }
-      ]
+      ],
+      "area": "north"
     },
     "pisa-sc-1909": {
       "name": "Pisa SC",
       "fullName": "Pisa Sporting Club",
       "shortName": "PAE",
       "country": "ITA",
-      "area": "centre",
       "founded": "1909",
       "colours": { "primary": "#3a72c8", "secondary": "#1b1712" },
       "crest": { "partition": "per-pale", "charge": "navis" },
@@ -918063,14 +918062,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q289613" }
-      ]
+      ],
+      "area": "centre"
     },
     "pistoiese-fc-1921": {
       "name": "Pistoiese FC",
       "fullName": "Associazione Sportiva Dilettantistica Pistoiese",
       "shortName": "PIS",
       "country": "ITA",
-      "area": "centre",
       "founded": "1921",
       "colours": { "primary": "#ec7820", "secondary": "#3a72c8" },
       "crest": { "partition": "chief", "charge": "gladius" },
@@ -918096,43 +918095,43 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1279917" }
-      ]
+      ],
+      "area": "centre"
     },
     "pordenone-fc-1920": {
       "name": "Pordenone FC",
       "country": "ITA",
-      "area": "north",
       "founded": "1920",
       "sources": [
         { "type": "wikidata", "reference": "Q257078" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Nuovo_Pordenone_2024_FC_ASD" }
-      ]
+      ],
+      "area": "north"
     },
     "portogruaro-calcio-asd-1990": {
       "name": "Portogruaro Calcio ASD",
       "fullName": "Calcio Portogruaro Summaga",
       "country": "ITA",
-      "area": "north",
       "founded": "1990",
       "sources": [
         { "type": "wikidata", "reference": "Q913041" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Portogruaro_Calcio_ASD" }
-      ]
+      ],
+      "area": "north"
     },
     "potenza-calcio": {
       "name": "Potenza Calcio",
       "country": "ITA",
-      "area": "south-islands",
       "sources": [
         { "type": "wikidata", "reference": "Q2457991" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Potenza_Calcio" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "pro-sesto-1913-1913": {
       "name": "Pro Sesto 1913",
       "shortName": "PSE",
       "country": "ITA",
-      "area": "north",
       "founded": "1913",
       "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
       "crest": { "partition": "plain", "charge": "rota" },
@@ -918160,14 +918159,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2703612" }
-      ]
+      ],
+      "area": "north"
     },
     "rimini-fc-1912": {
       "name": "Rimini FC",
       "fullName": "Associazione Calcio Rimini 1912",
       "shortName": "RIM",
       "country": "ITA",
-      "area": "north",
       "founded": "1912",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend", "charge": "hasta" },
@@ -918194,14 +918193,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q289713" }
-      ]
+      ],
+      "area": "north"
     },
     "roma-1927": {
       "name": "Roma",
       "fullName": "Associazione Sportiva Roma",
       "shortName": "ROM",
       "country": "ITA",
-      "area": "centre",
       "founded": "1927",
       "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
       "crest": { "partition": "plain", "charge": "aquila" },
@@ -918227,13 +918226,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2739" }
-      ]
+      ],
+      "area": "centre"
     },
     "s-c-ravenna-sport-1913": {
       "name": "S.C. Ravenna Sport",
       "shortName": "RAV",
       "country": "ITA",
-      "area": "north",
       "founded": "1913",
       "colours": { "primary": "#dc3a2c", "secondary": "#ecc42a" },
       "crest": { "partition": "quarterly", "charge": "clavis" },
@@ -918259,13 +918258,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1349814" }
-      ]
+      ],
+      "area": "north"
     },
     "s-s-arezzo-1923": {
       "name": "S.S. Arezzo",
       "shortName": "ARE",
       "country": "ITA",
-      "area": "centre",
       "founded": "1923",
       "colours": { "primary": "#88282e", "secondary": "#1b1712" },
       "crest": { "partition": "quarterly", "charge": "stella" },
@@ -918291,14 +918290,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q297430" }
-      ]
+      ],
+      "area": "centre"
     },
     "sassuolo-1920": {
       "name": "Sassuolo",
       "fullName": "Unione Sportiva Sassuolo Calcio",
       "shortName": "SAS",
       "country": "ITA",
-      "area": "north",
       "founded": "1920",
       "colours": { "primary": "#50b04a", "secondary": "#1b1712" },
       "crest": { "partition": "per-pale", "charge": "taurus" },
@@ -918325,24 +918324,24 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q8603" }
-      ]
+      ],
+      "area": "north"
     },
     "savona-fbc-1907": {
       "name": "Savona FBC",
       "fullName": "Savona F.B.C.",
       "country": "ITA",
-      "area": "north",
       "founded": "1907",
       "sources": [
         { "type": "wikidata", "reference": "Q1681805" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Savona_FBC" }
-      ]
+      ],
+      "area": "north"
     },
     "siena-fc-1904": {
       "name": "Siena FC",
       "shortName": "SIE",
       "country": "ITA",
-      "area": "centre",
       "founded": "1904",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "turris" },
@@ -918369,34 +918368,34 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2756" }
-      ]
+      ],
+      "area": "centre"
     },
     "siracusa-calcio-1924-1924": {
       "name": "Siracusa Calcio 1924",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1924",
       "sources": [
         { "type": "wikidata", "reference": "Q4647072" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Siracusa_Calcio_1924" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "sorrento-calcio-1945-1945": {
       "name": "Sorrento Calcio 1945",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1945",
       "sources": [
         { "type": "wikidata", "reference": "Q1508747" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Sorrento_Calcio_1945" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "spal-1907": {
       "name": "SPAL",
       "fullName": "SPAL Ferrara",
       "shortName": "SAV",
       "country": "ITA",
-      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "bordure", "charge": "stella" },
@@ -918423,46 +918422,46 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q13385" }
-      ]
+      ],
+      "area": "north"
     },
     "spezia-calcio-1906": {
       "name": "Spezia Calcio",
       "country": "ITA",
-      "area": "north",
       "founded": "1906",
       "sources": [
         { "type": "wikidata", "reference": "Q8615" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Spezia_Calcio" }
-      ]
+      ],
+      "area": "north"
     },
     "ss-barletta-1922-1922": {
       "name": "SS Barletta 1922",
       "fullName": "A.S.D. Barletta 1922",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1922",
       "sources": [
         { "type": "wikidata", "reference": "Q2095185" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SS_Barletta_1922" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ss-juve-stabia-1907": {
       "name": "SS Juve Stabia",
       "fullName": "S.S. Juve Stabia",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1907",
       "sources": [
         { "type": "wikidata", "reference": "Q6748" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SS_Juve_Stabia" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ssc-ancona-1905": {
       "name": "SSC Ancona",
       "fullName": "Società Sportiva Calcio Ancona",
       "shortName": "ANC",
       "country": "ITA",
-      "area": "centre",
       "founded": "1905",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "navis" },
@@ -918488,14 +918487,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q289029" }
-      ]
+      ],
+      "area": "centre"
     },
     "ssc-bari-1908": {
       "name": "SSC Bari",
       "fullName": "Società Sportiva Calcio Bari",
       "shortName": "SSC",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1908",
       "colours": { "primary": "#efe6d4", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend-sinister", "charge": "clavis" },
@@ -918521,14 +918520,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q6641" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ssc-napoli-1926": {
       "name": "SSC Napoli",
       "fullName": "Società Sportiva Calcio Napoli",
       "shortName": "SSN",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1926",
       "colours": { "primary": "#7fbcdc", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "delphinus" },
@@ -918554,56 +918553,56 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2641" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ssd-citta-di-acireale-1946-1946": {
       "name": "SSD Città di Acireale 1946",
       "fullName": "Acireale Football Club",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1946",
       "sources": [
         { "type": "wikidata", "reference": "Q1052365" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SSD_Citt%C3%A0_di_Acireale_1946" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ssd-savoia-1908-fc-1908": {
       "name": "SSD Savoia 1908 FC",
       "fullName": "Savoia 1908 FC",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1908",
       "sources": [
         { "type": "wikidata", "reference": "Q2158769" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SSD_Savoia_1908_FC" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ssd-virtus-ciseranobergamo-1909-1909": {
       "name": "SSD Virtus CiseranoBergamo 1909",
       "fullName": "F.C. AlzanoCene 1909",
       "country": "ITA",
-      "area": "north",
       "founded": "1909",
       "sources": [
         { "type": "wikidata", "reference": "Q1153687" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SSD_Virtus_CiseranoBergamo_1909" }
-      ]
+      ],
+      "area": "north"
     },
     "taranto-sport-1927": {
       "name": "Taranto Sport",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1927",
       "sources": [
         { "type": "wikidata", "reference": "Q29400" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/SS_Taranto_2025" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "ternana-calcio-1925": {
       "name": "Ternana Calcio",
       "shortName": "TEA",
       "country": "ITA",
-      "area": "centre",
       "founded": "1925",
       "colours": { "primary": "#dc3a2c", "secondary": "#50b04a" },
       "crest": { "partition": "chief", "charge": "gladius" },
@@ -918630,14 +918629,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q8623" }
-      ]
+      ],
+      "area": "centre"
     },
     "torino": {
       "name": "Torino",
       "fullName": "Torino Football Club",
       "shortName": "TOR",
       "country": "ITA",
-      "area": "north",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-pale", "charge": "gladius" },
       "kits": [
@@ -918662,13 +918661,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2768" }
-      ]
+      ],
+      "area": "north"
     },
     "treviso-f-b-c-1993-1909": {
       "name": "Treviso F.B.C. 1993",
       "shortName": "TRE",
       "country": "ITA",
-      "area": "north",
       "founded": "1909",
       "colours": { "primary": "#efe6d4", "secondary": "#7fbcdc" },
       "crest": { "partition": "per-chevron", "charge": "rota" },
@@ -918695,13 +918694,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q611222" }
-      ]
+      ],
+      "area": "north"
     },
     "u-c-albinoleffe-1998": {
       "name": "U.C. AlbinoLeffe",
       "shortName": "ALB",
       "country": "ITA",
-      "area": "north",
       "founded": "1998",
       "colours": { "primary": "#7fbcdc", "secondary": "#3a72c8" },
       "crest": { "partition": "per-bend", "charge": "mons" },
@@ -918727,14 +918726,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q752483" }
-      ]
+      ],
+      "area": "north"
     },
     "u-c-sampdoria-1946": {
       "name": "U.C. Sampdoria",
       "fullName": "Unione Calcio Sampdoria",
       "shortName": "UCS",
       "country": "ITA",
-      "area": "north",
       "founded": "1946",
       "colours": { "primary": "#3a72c8", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "navis" },
@@ -918760,14 +918759,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q1457" }
-      ]
+      ],
+      "area": "north"
     },
     "u-s-avellino-1912-1912": {
       "name": "U.S. Avellino 1912",
       "fullName": "Unione Sportiva Avellino 1912",
       "shortName": "AVE",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1912",
       "colours": { "primary": "#50b04a", "secondary": "#efe6d4" },
       "crest": { "partition": "per-bend-sinister", "charge": "mons" },
@@ -918793,13 +918792,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q298217" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "u-s-salernitana-1919-1919": {
       "name": "U.S. Salernitana 1919",
       "shortName": "SLR",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1919",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-fess", "charge": "flamma" },
@@ -918826,14 +918825,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q847587" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "udinese-1896": {
       "name": "Udinese",
       "fullName": "Udinese Calcio",
       "shortName": "UDI",
       "country": "ITA",
-      "area": "north",
       "founded": "1896",
       "colours": { "primary": "#1b1712", "secondary": "#efe6d4" },
       "crest": { "partition": "quarterly", "charge": "turris" },
@@ -918860,13 +918859,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q2798" }
-      ]
+      ],
+      "area": "north"
     },
     "unione-sportiva-catanzaro-1927": {
       "name": "Unione Sportiva Catanzaro",
       "shortName": "UNE",
       "country": "ITA",
-      "area": "south-islands",
       "founded": "1927",
       "colours": { "primary": "#ecc42a", "secondary": "#dc3a2c" },
       "crest": { "partition": "plain", "charge": "mons" },
@@ -918894,24 +918893,24 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q501372" }
-      ]
+      ],
+      "area": "south-islands"
     },
     "us-1913-seregno-calcio-1913": {
       "name": "US 1913 Seregno Calcio",
       "fullName": "U.S.D. 1913 Seregno Calcio",
       "country": "ITA",
-      "area": "north",
       "founded": "1913",
       "sources": [
         { "type": "wikidata", "reference": "Q1637277" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/US_1913_Seregno_Calcio" }
-      ]
+      ],
+      "area": "north"
     },
     "us-alessandria-calcio-1912-1912": {
       "name": "US Alessandria Calcio 1912",
       "shortName": "ALE",
       "country": "ITA",
-      "area": "north",
       "founded": "1912",
       "colours": { "primary": "#a59c8c", "secondary": "#efe6d4" },
       "crest": { "partition": "chief", "charge": "hasta" },
@@ -918937,13 +918936,13 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q16348" }
-      ]
+      ],
+      "area": "north"
     },
     "us-cremonese-1903": {
       "name": "US Cremonese",
       "shortName": "CRM",
       "country": "ITA",
-      "area": "north",
       "founded": "1903",
       "colours": { "primary": "#a59c8c", "secondary": "#dc3a2c" },
       "crest": { "partition": "per-bend", "charge": "leo" },
@@ -918970,25 +918969,25 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q759482" }
-      ]
+      ],
+      "area": "north"
     },
     "us-grosseto-1912-1912": {
       "name": "US Grosseto 1912",
       "fullName": "U.S. Grosseto 1912",
       "country": "ITA",
-      "area": "centre",
       "founded": "1912",
       "sources": [
         { "type": "wikidata", "reference": "Q6721" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/US_Grosseto_1912" }
-      ]
+      ],
+      "area": "centre"
     },
     "us-livorno-1915-1915": {
       "name": "US Livorno 1915",
       "fullName": "Unione Sportiva Livorno 1915",
       "shortName": "LVR",
       "country": "ITA",
-      "area": "centre",
       "founded": "1915",
       "colours": { "primary": "#88282e", "secondary": "#efe6d4" },
       "crest": { "partition": "per-saltire", "charge": "ancora" },
@@ -919014,34 +919013,34 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q6767" }
-      ]
+      ],
+      "area": "centre"
     },
     "us-massese-1919-1919": {
       "name": "US Massese 1919",
       "country": "ITA",
-      "area": "centre",
       "founded": "1919",
       "sources": [
         { "type": "wikidata", "reference": "Q1968424" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/US_Massese_1919" }
-      ]
+      ],
+      "area": "centre"
     },
     "us-sambenedettese-1923": {
       "name": "US Sambenedettese",
       "fullName": "S.S. Sambenedettese Calcio",
       "country": "ITA",
-      "area": "centre",
       "founded": "1923",
       "sources": [
         { "type": "wikidata", "reference": "Q1785447" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/US_Sambenedettese" }
-      ]
+      ],
+      "area": "centre"
     },
     "us-triestina-calcio-1918-1918": {
       "name": "US Triestina Calcio 1918",
       "shortName": "TNA",
       "country": "ITA",
-      "area": "north",
       "founded": "1918",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "per-chevron", "charge": "sol" },
@@ -919067,14 +919066,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q13381" }
-      ]
+      ],
+      "area": "north"
     },
     "varese-calcio-1910": {
       "name": "Varese Calcio",
       "fullName": "A.S.D. Città di Varese",
       "shortName": "VRS",
       "country": "ITA",
-      "area": "north",
       "founded": "1910",
       "colours": { "primary": "#dc3a2c", "secondary": "#efe6d4" },
       "crest": { "partition": "plain", "charge": "delphinus" },
@@ -919100,14 +919099,14 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q8633" }
-      ]
+      ],
+      "area": "north"
     },
     "venezia-1907": {
       "name": "Venezia",
       "fullName": "Venezia FC",
       "shortName": "VNZ",
       "country": "ITA",
-      "area": "north",
       "founded": "1907",
       "colours": { "primary": "#ec7820", "secondary": "#1b1712" },
       "crest": { "partition": "per-bend", "charge": "serpens" },
@@ -919133,27 +919132,28 @@
       ],
       "sources": [
         { "type": "wikidata", "reference": "Q501245" }
-      ]
+      ],
+      "area": "north"
     },
     "vigevano-calcio-1921": {
       "name": "Vigevano Calcio",
       "country": "ITA",
-      "area": "north",
       "founded": "1921",
       "sources": [
         { "type": "wikidata", "reference": "Q1628616" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Vigevano_Calcio" }
-      ]
+      ],
+      "area": "north"
     },
     "virtus-entella-1914": {
       "name": "Virtus Entella",
       "country": "ITA",
-      "area": "north",
       "founded": "1914",
       "sources": [
         { "type": "wikidata", "reference": "Q2276413" },
         { "type": "wikipedia", "reference": "https://en.wikipedia.org/wiki/Virtus_Entella" }
-      ]
+      ],
+      "area": "north"
     }
   },
   "nations": {},

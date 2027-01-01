@@ -12,6 +12,7 @@ import { levelKeeper } from './lib/anchors.ts'
 import { isFormation, readFormationFile } from './lib/coachforms.ts'
 import { CHARACTERISTICS, isCharacteristic, readStyleFile } from './lib/coachstyles.ts'
 import { readDnaCodeFile } from './lib/dnacode.ts'
+import { applyPace, readPaceFile } from './lib/pacefix.ts'
 import { POSITIONS, lineOf, readPositionFile, type PositionFix } from './lib/positionfix.ts'
 import { readSkinToneFile, type SkinToneEntry } from './lib/skintone.ts'
 import { readChampions, readSpreadTarget, respread } from './lib/spread.ts'
@@ -346,7 +347,10 @@ async function run(): Promise<void> {
     const docs = new Map<string, Doc>()
     for (const change of changes) docs.set(change.id, change.doc)
     const moved = respread(docs, target, champions)
-    for (const change of changes) change.doc = moved.get(change.id) ?? change.doc
+    const paceFixes = readPaceFile(path.join(ROOT, 'research', 'pace-fixes.json'))
+    const paced = applyPace(moved, paceFixes)
+    for (const change of changes) change.doc = paced.docs.get(change.id) ?? change.doc
+    console.log(`speed fixes: ${paced.changed} applied, ${paced.unknown.length} unknown`)
   }
 
   const ok = await commit(changes)

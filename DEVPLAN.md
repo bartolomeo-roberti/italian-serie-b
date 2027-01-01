@@ -621,7 +621,7 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 
 **Done when:** all the coaches have the ten characteristics, the counts by method are written here, and `v0.4.8` is the latest release.
 
-### M29: Full-backs stored as centre-backs, release v0.4.9 🔄
+### M29: Full-backs stored as centre-backs, release v0.4.9 ✅
 
 **Why:** requested by the owner on 2026-12-30, from Cassetti's card: a right-back stored as `CDF`. His positions were copied from All-Time Legends, as were those of all the 69 players here whose main position is `CDF` with a full-back position at level 3 or 4.
 
@@ -632,11 +632,29 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 - [x] Positions copied again, differences read by hand
 - [x] Cassetti's career rows of 2003/04 and 2015/16
 - [x] Rebuild, validate, three flows
-- [ ] Release `v0.4.9`
+- [x] Release `v0.4.9`
 
 **Result:** 29 players move from `CDF` to `RDF` or `LDF`: Ampuero, Cassetti, Cervato, Comotto, D'Ambrosio, De Agostini, Fabio Moro, Falsini, Favalli, Feltscher, Foglio, Francini, Gonzalo Martínez, Helveg, Koźmiński, Longobucco, Maldera, Mogos, Mussi, Nappi (born 1951), Nela, Paramatti, Coly, Sabadini, Lanna, Spinosi, Tassotti, Tramezzani and Zenoni. Centre-back stays among their other positions where the games recorded support it. The other 40 stay `CDF`. Attributes are spread by position group, so the move shifts 2,292 single attributes in 1,109 other players, 2,267 of them by one step of half a star; no stature changes. Nappi, Gonzalo Martínez and Fabio Moro were rated as centre-backs and keep high heading and marking for a full-back. Cassetti: 2003/04 is Lecce (30 games, 5 goals), 2014/15 has its 10 games at Como.
 
+**Published:** `v0.4.9` is `7a6923ba` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 33,396,542 bytes, identical to `build/almanac.json` at the tag.
+
 **Done when:** Cassetti is `RDF` in both almanacs, the counts are written here, and `v0.4.9` is the latest release.
+
+### M30: Speed checked against what is written about the players, release v0.4.10 🔄
+
+**Why:** requested by the owner on 2027-01-01. 102 outfield players have `pace` 250, among them some known for being slow (Mario Corso) and centre-backs whose pages say nothing about speed; others described as very quick are below.
+
+**Approach:** the same reading as M-PACE of All-Time Legends: English and Italian Wikipedia pages of the players with `pace` 213 or more or overall 194 or more, sentences about the player's own speed, the groups that disagree with the value read by hand. The values here stay relative to Serie B. The corrections are in `research/pace-fixes.json`, each with its ground, and `write-people.ts` applies them after the move by rank, so a later rating run keeps them. They touch `pace` and `acceleration` only; overall stars do not change. A legend shared with All-Time Legends follows the same direction there and here.
+
+**Tasks:**
+- [x] Groups listed and read by hand, `research/pace-fixes.json`
+- [x] `write-people.ts` applies the file; test: unit
+- [x] Rebuild, validate, three flows
+- [~] Release `v0.4.10`
+
+**Result:** 67 players change, 27 up and 40 down; 57 on a sentence of their pages and 10 on judgement (Diego Milito, La Gumina, Saurini, Caleb Okoli, Alessandro Bianco, Puricelli, Miglionico, Guarneri, Brio, Padalino). Corso goes from 250 to 156, Diego Milito from 250 to 213; Biabiany, Spinazzola and Abate go up to 250. The pages of about 360 players at 232 or 250 say nothing about speed, and their value stays. Nobody's overall stars change.
+
+**Done when:** the counts are written here, no player's overall stars change, and `v0.4.10` is the latest release.
 
 ## Out of scope
 
