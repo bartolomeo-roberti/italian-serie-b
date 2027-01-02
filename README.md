@@ -30,7 +30,7 @@ The 84 players who rate 6.5 stars or more in All-Time Legends have the same skil
 
 The 783 coaches are spread in the same way against the coaches of All-Time Legends: 41% have 4 stars, 33% have fewer and 26% have more.
 
-The ratings were given by a language model (`deepseek/deepseek-v4.1-flash-1214`) from each player's name, birth year, role, nationality and career rows, together with what the model knows of football, and every answer was checked against the grid the format allows. A coach's stature came from the same model, from his name, birth year, nationality and the seasons he held with the final league position of each. These answers give the order of the players and of the coaches, and a script then moves them to the shares above (`research/spread-target.json`). The speed of 67 players is corrected afterwards (`research/pace-fixes.json`), mostly from what their Wikipedia pages say about it. A rating is an estimate, not a measurement.
+The ratings were given by a language model (`deepseek/deepseek-v4.1-flash-1214`) from each player's name, birth year, role, nationality and career rows, together with what the model knows of football, and every answer was checked against the grid the format allows. A coach's stature came from the same model, from his name, birth year, nationality and the seasons he held with the final league position of each. These answers give the order of the players and of the coaches, and a script then moves them to the shares above (`research/spread-target.json`). The speed of 275 players is corrected afterwards (`research/pace-fixes.json`), from what their Wikipedia pages say about it or, for most, on judgement. A rating is an estimate, not a measurement.
 
 ## Playing it
 

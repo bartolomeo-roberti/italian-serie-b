@@ -640,7 +640,7 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 
 **Done when:** Cassetti is `RDF` in both almanacs, the counts are written here, and `v0.4.9` is the latest release.
 
-### M30: Speed checked against what is written about the players, release v0.4.10 🔄
+### M30: Speed checked against what is written about the players, release v0.4.10 ✅
 
 **Why:** requested by the owner on 2027-01-01. 102 outfield players have `pace` 250, among them some known for being slow (Mario Corso) and centre-backs whose pages say nothing about speed; others described as very quick are below.
 
@@ -650,11 +650,28 @@ No player who had 7 stars lost them, and the 84 champions hold the attributes of
 - [x] Groups listed and read by hand, `research/pace-fixes.json`
 - [x] `write-people.ts` applies the file; test: unit
 - [x] Rebuild, validate, three flows
-- [~] Release `v0.4.10`
+- [x] Release `v0.4.10`
 
 **Result:** 67 players change, 27 up and 40 down; 57 on a sentence of their pages and 10 on judgement (Diego Milito, La Gumina, Saurini, Caleb Okoli, Alessandro Bianco, Puricelli, Miglionico, Guarneri, Brio, Padalino). Corso goes from 250 to 156, Diego Milito from 250 to 213; Biabiany, Spinazzola and Abate go up to 250. The pages of about 360 players at 232 or 250 say nothing about speed, and their value stays. Nobody's overall stars change.
 
+**Published:** `v0.4.10` is `7e1fd03f` of `bartolomeo-roberti/italian-serie-b`, latest release, asset 33,396,542 bytes, identical to `build/almanac.json` at the tag.
+
 **Done when:** the counts are written here, no player's overall stars change, and `v0.4.10` is the latest release.
+
+### M31: The 6.5 and 7 star speeds no page had confirmed, release v0.4.11 🔄
+
+**Why:** requested by the owner on 2027-01-02. M30 left as they were the players at `pace` 232 or 250 whose English and Italian Wikipedia pages have no clear sentence on speed.
+
+**Approach:** the Spanish, French, German, Portuguese and Dutch pages are read as well. A player confirmed by a page keeps his value; the others are judged on what is written of their game, position and height, and go down by half a star to a star and a half when nothing supports the value. The changes go to `research/pace-fixes.json`, each with its ground, a judgement marked as one. A player shared with All-Time Legends follows the same direction there and here. Overall stars do not change.
+
+**Tasks:**
+- [x] Pages read, unconfirmed players judged, `research/pace-fixes.json` extended
+- [x] Rebuild, validate, three flows
+- [~] Release `v0.4.11`
+
+**Result:** of 379 players checked, a page confirms 31 and 348 have no confirmation. 208 change, all down and all on judgement, which the file says for each: 156 by role, build and record, among them Stefano Desideri, Virdis and Amarildo to 194, and 52 from 250 to 232 because no page names speed among their qualities. 140 keep their value: players known for speed, and players of whom little is written, most of them forwards and wingers of the 1940s to 1980s. Nine keep 250 with no page: Okereke, Keita Baldé, Muccinelli, Makinwa, Damiani, Laurienté, Nomvethe, Papa Waigo, Acosty. Nobody's overall stars change.
+
+**Done when:** the counts are written here, no player's overall stars change, and `v0.4.11` is the latest release.
 
 ## Out of scope
 
